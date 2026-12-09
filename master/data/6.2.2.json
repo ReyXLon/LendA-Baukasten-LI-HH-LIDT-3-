@@ -1,0 +1,104 @@
+{
+  "nr": "6.2.2",
+  "titel": "Den durch digitale Technologien hervorgerufenen wirtschaftlichen Wandel erfassen, die Folgen reflektieren und Zielkonflikte erkennen",
+  "satz": "Ich kann beschreiben, wie digitale Technik Arbeit verändert, und Zielkonflikte begründet abwägen.",
+  "erklaerung": "Digitale Technik verändert Berufe, Abläufe und Märkte. Automatisierung spart Zeit und Kosten, kann aber Tätigkeiten ersetzen oder verändern. Lernende erfassen Veränderungen, reflektieren Folgen und benennen Zielkonflikte wie Effizienz gegen Beschäftigung.",
+  "beispiel": "Lernende untersuchen einen fiktiven Beruf in der Verwaltung vor und nach Automatisierung. Sie ordnen Tätigkeiten: bleibt, verändert sich, entfällt.",
+  "begriffe": [
+    ["Automatisierung", "Maschinen oder Software übernehmen Tätigkeiten, die vorher Menschen erledigten."],
+    ["Strukturwandel", "Dauerhafte Verschiebung von Branchen, Berufen und Arbeitsorten."],
+    ["Zielkonflikt", "Zwei erwünschte Ziele, die sich nicht gleichzeitig vollständig erreichen lassen."]
+  ],
+  "indikatoren": [
+    "ordnen Tätigkeiten eines Berufs nach: bleibt, verändert sich, entfällt.",
+    "benennen Folgen für mindestens zwei Gruppen, z. B. Beschäftigte und Betriebe.",
+    "formulieren einen Zielkonflikt und begründen ein eigenes, abgewogenes Urteil."
+  ],
+  "stolpersteine": [
+    ["Technik ersetzt alles", "Meist verändern sich Tätigkeiten, statt Berufe ganz zu verschwinden. Nach Tätigkeiten differenzieren."],
+    ["Eine Perspektive", "Betriebe, Beschäftigte und Kundschaft sehen Folgen verschieden. Perspektiven bewusst wechseln."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Automatisierung kognitiver Tätigkeiten",
+    "erklaerung": "KI übernimmt auch Schreib-, Analyse- und Planungsaufgaben. Lernende prüfen, welche Tätigkeiten eines Berufs KI unterstützen kann und wo menschliches Urteil bleibt. Jg 5–7: mit Fallkarten, ohne digitale KI.",
+    "beispiel": "Lernende zerlegen einen fiktiven Beruf in Tätigkeiten. Sie markieren, wo KI helfen kann und wo Verantwortung bei Menschen bleibt.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "unterscheiden Tätigkeiten, die KI unterstützen kann, von solchen mit menschlicher Verantwortung.",
+      "benennen einen Zielkonflikt beim KI-Einsatz im Beruf und gewichten die Argumente."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatik, Mensch und Gesellschaft", "aktion": "Lernende analysieren Automatisierung, indem sie einen Arbeitsablauf als Ablaufplan darstellen und automatisierbare Schritte markieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Arbeitswelt und Berufe", "aktion": "Lernende vergleichen Stellenanzeigen früher und heute, indem sie veränderte Anforderungen auf Englisch beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erörtern und Argumentieren", "aktion": "Lernende erörtern „Automatisierung: Chance oder Bedrohung?“, indem sie eine gegliederte Pro-Contra-Argumentation verfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Funktionen und Daten", "aktion": "Lernende vergleichen Kosten von Handarbeit und Maschine, indem sie ein einfaches Modell mit Stückzahlen aufstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Technik und Energie bewerten", "aktion": "Lernende vergleichen Energiebedarf von Handarbeit und Maschine, indem sie Leistung und Zeit berechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Ethik, Arbeit und Technik", "aktion": "Lernende erörtern den Wert von Arbeit, indem sie einen Fachtext mit Beispielen zur Automatisierung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft, Arbeit und Wandel", "aktion": "Lernende beurteilen Folgen der Automatisierung, indem sie Interessen von Betrieben und Beschäftigten gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Würde der Arbeit und Verantwortung", "aktion": "Lernende erörtern, was Arbeit für Würde bedeutet, indem sie Fallgeschichten aus verschiedenen Berufen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung und Handwerk", "aktion": "Lernende vergleichen handwerkliche und maschinelle Herstellung, indem sie Gestaltungsspielräume beider Verfahren beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musikproduktion und Musikberufe", "aktion": "Lernende untersuchen den Wandel von Musikberufen, indem sie Aufnahme und Vertrieb früher und heute vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatik, Mensch und Gesellschaft", "aktion": "Lernende beurteilen KI-Automatisierung, indem sie Aufgaben nach Regelhaftigkeit ordnen und Grenzen der Automatisierung begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Arbeitswelt und Berufe", "aktion": "Lernende diskutieren auf Englisch KI am Arbeitsplatz, indem sie Pro- und Contra-Argumente aus Texten sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erörtern und Argumentieren", "aktion": "Lernende erörtern KI im Beruf, indem sie eine KI-Argumentation mit eigener Argumentation vergleichen und bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Funktionen und Daten", "aktion": "Lernende bewerten Prognosen zu KI und Arbeitsplätzen, indem sie Annahmen und Datengrundlage kritisch prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Technik und Energie bewerten", "aktion": "Lernende bewerten KI-gesteuerte Messprozesse, indem sie Nutzen, Fehlerquellen und Kontrollbedarf abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Fragen, Argumente und Gedankenexperimente", "aktion": "Lernende erörtern „Soll eine Maschine meinen Beruf übernehmen?“, indem sie ein Gedankenexperiment mit Argumenten prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft, Arbeit und Wandel", "aktion": "Lernende beurteilen KI-Einsatz in Betrieben, indem sie Effizienz, Beschäftigung und Verantwortung gegeneinander abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Gerechtigkeit", "aktion": "Lernende erörtern, wer Verantwortung bei KI-Entscheidungen trägt, indem sie Fallbeispiele nach Würde prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestaltung und Berufswelt", "aktion": "Lernende untersuchen KI im Gestaltungsberuf, indem sie Aufgaben nach Ersetzbarkeit und kreativem Eigenanteil ordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musikproduktion und Musikberufe", "aktion": "Lernende reflektieren KI in der Musikproduktion, indem sie Aufgaben von Komponierenden mit KI-Möglichkeiten vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Beruf im Wandel",
+    "ablauf": "Gruppen (3–4) erhalten einen fiktiven Beruf mit zehn Tätigkeitskarten. In 8 Min. sortieren sie nach bleibt, verändert sich, entfällt und benennen einen Zielkonflikt. Anschließend Perspektivwechsel: Beschäftigte, Betrieb, Kundschaft.",
+    "moderation": "Differenzieren statt Panik. Zielkonflikte offen lassen und Abwägung begründen lassen.",
+    "leitfrage": "Welche Tätigkeiten in Ihrem Beruf werden sich verändern – und was bleibt Ihr menschlicher Kern?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 10 · Wandel und Zielkonflikt",
+    "muster": [
+      "Beschreibe eine Veränderung durch Automatisierung in [Berufsfeld deines Fachs]. (3 P · AFB I)",
+      "Erkläre Folgen für zwei betroffene Gruppen. (4 P · AFB II)",
+      "Erörtere einen Zielkonflikt und beziehe begründet Stellung. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Veränderung konkret und sachlich beschrieben.",
+      "Folgen für zwei Gruppen nachvollziehbar und unterschieden.",
+      "Zielkonflikt benannt, Argumente gewichtet, eigenes Urteil begründet."
+    ],
+    "stunden": [
+      ["Beruf im Wandel", "Gruppe: Tätigkeiten sortieren, Zielkonflikt benennen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Beruf, Wandel – Folgen – Urteil", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass digitale Technik Berufe eher verändert als ganz ersetzt.",
+    "zerlegen einen Beruf in Tätigkeiten und ordnen sie nach bleibt, verändert sich, entfällt.",
+    "unterscheiden Folgen für Beschäftigte, Betriebe und Kundschaft.",
+    "recherchieren Zahlen zu Berufswandel und prüfen deren Quelle und Aktualität.",
+    "nehmen eigene Berufsperspektiven offen und ohne Panik in den Blick.",
+    "beurteilen begründet einen Zielkonflikt zwischen Effizienz und Beschäftigung.",
+    "beurteilen, ob KI-Prognosen zur Arbeitswelt belegt sind."
+  ],
+  "kel": {
+    "titel": "Berufsporträt im Wandel",
+    "produkt": "Berufsporträt mit Tätigkeitsanalyse, Wandel durch Automatisierung, Zielkonflikt-Erörterung und eigener Position.",
+    "prozess": "Recherchejournal über mehrere Sitzungen, Zwischenstand mit Peer-Feedback, Reflexion zur Quellenlage und KI-Bezug.",
+    "summativ": "Bewertet wird das Lernprodukt: Porträt und Erörterung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Journal, Zwischenstand, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Berufswahl mit Begründung; Kurzgespräch zur Erörterung; Versionsverlauf; KI-Nutzung dokumentiert.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Keine Zahlen zu Arbeitsplatzverlusten genannt; Prognosen im Unterricht nur mit Quellenprüfung nutzen.",
+    "Kunst Jg 8 ohne KI: Berufsbezug ist Empfehlung, kein Plan-Beleg."
+  ]
+}

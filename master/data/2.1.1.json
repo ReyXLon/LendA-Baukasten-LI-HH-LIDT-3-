@@ -1,0 +1,270 @@
+{
+  "nr": "2.1.1",
+  "titel": "Mit Hilfe verschiedener digitaler Kommunikationsmöglichkeiten kommunizieren, einschließlich der Unterstützung durch dialogorientierte KI-Systeme und Assistenzfunktionen",
+  "satz": "Ich kann über verschiedene digitale Kanäle sachlich und verständlich kommunizieren.",
+  "erklaerung": "Digitale Kommunikation läuft über Messenger, Forum, E-Mail und Videokonferenz. Lernende wählen Kanal und Form passend zum Anliegen. Sie formulieren klar, antworten bezogen auf den Beitrag und halten Absprachen fest.",
+  "beispiel": "Eine Klasse diskutiert im Forum der Lernplattform eine Fachfrage. Jede Antwort greift einen früheren Beitrag auf und nennt ein Argument.",
+  "begriffe": [
+    [
+      "Asynchron",
+      "Kommunikation mit Zeitversatz, etwa Forum oder E-Mail. Beiträge bleiben nachlesbar."
+    ],
+    [
+      "Synchron",
+      "Kommunikation in Echtzeit, etwa Videokonferenz oder Live-Chat."
+    ],
+    [
+      "Bezugnahme",
+      "Antwort, die ausdrücklich auf einen früheren Beitrag eingeht."
+    ]
+  ],
+  "indikatoren": [
+    "verfassen Forumsbeiträge, die eine These und ein Argument enthalten.",
+    "beziehen sich in Antworten sichtbar auf einen früheren Beitrag.",
+    "nutzen in der Lernplattform den passenden Kanal für ihr Anliegen."
+  ],
+  "stolpersteine": [
+    [
+      "Beiträge nebeneinander",
+      "Alle schreiben eigene Meinungen. Niemand antwortet. Es entsteht kein Gespräch."
+    ],
+    [
+      "Kanal nach Gewohnheit",
+      "Wichtige Absprachen landen im privaten Messenger. Sie sind später nicht auffindbar."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Dialog führen und Gesprächsbeiträge prüfen",
+    "erklaerung": "Dialogorientierte KI antwortet flüssig, aber nicht verlässlich. Lernende führen einen Dialog mit klarem Auftrag. Sie prüfen jede Antwort auf Richtigkeit und Bezug zur Frage. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Im KI-Chat klärt ein Schüler per Nachfrage einen Fachbegriff. Er markiert eine unbelegte Behauptung und prüft sie im Lehrbuch.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "formulieren Nachfragen, die eine KI-Antwort präzisieren oder hinterfragen.",
+      "belegen mit einer Quelle, welche KI-Aussage stimmt und welche nicht.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Kommunizieren und Kooperieren",
+      "aktion": "Lernende kommunizieren sachlich, indem sie im Schulnetz-Messenger eine Rückfrage zur Aufgabe stellen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Interkulturelle und funktionale kommunikative Kompetenz",
+      "aktion": "Lernende diskutieren ein Themenfeld, indem sie im Kursforum auf Englisch auf drei Beiträge antworten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Sprechen und Zuhören, Schreiben",
+      "aktion": "Lernende antworten sachlich, indem sie im Klassenforum mit Bezug und einem Grund auf einen Beitrag reagieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende klären eine Aufgabe, indem sie im Kurskanal Rückfragen zum Lösungsweg stellen und beantworten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kommunikation",
+      "aktion": "Lernende besprechen Messabweichungen, indem sie im Forum der Lernplattform Messreihen mit Fachbegriffen kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Argumentieren und Diskutieren",
+      "aktion": "Lernende führen eine Fachdiskussion, indem sie im Forum Thesen anderer prüfen und begründet erwidern.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Politische Urteils- und Handlungskompetenz",
+      "aktion": "Lernende debattieren eine Streitfrage, indem sie im Forum Pro- und Contra-Beiträge verfassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Dialogfähigkeit",
+      "aktion": "Lernende tauschen Sichtweisen respektvoll aus, indem sie im Kursforum Textstellen deuten und kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Bildbetrachtung und Kommunikation über Kunst",
+      "aktion": "Lernende sprechen über Bildwirkung, indem sie Kommentare zu Werken der Klasse in der Kursablage schreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Über Musik sprechen",
+      "aktion": "Lernende beschreiben Klangwirkung, indem sie unter Aufnahmen Kommentare mit Fachbegriffen verfassen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Informatiksysteme verstehen (unplugged)",
+      "aktion": "Lernende untersuchen Dialogsysteme (unplugged), indem sie auf Papier Frage- und Antwortkarten eines Bots nachspielen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Sprachmittlung und Sprachbewusstheit",
+      "aktion": "Lernende üben Gesprächsfloskeln, indem sie im KI-Chat Rollenspiele führen und Fehler der KI prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende vergleichen Gesprächsbeiträge, indem sie ausgedruckte KI-Antworten auf Bezug und Tonfall prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kommunizieren und Argumentieren",
+      "aktion": "Lernende prüfen Erklärungen, indem sie einen KI-Lösungsweg im KI-Chat erfragen und Fehler markieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Bewerten und Kommunizieren",
+      "aktion": "Lernende hinterfragen eine KI-Erklärung, indem sie sie mit eigenen Messdaten und Lehrbuch abgleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Argumentationsanalyse",
+      "aktion": "Lernende analysieren Argumente, indem sie einen KI-Dialog zu einer Ethikfrage auf Schlüssigkeit prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende prüfen Einseitigkeit, indem sie KI-Antworten zu einer Streitfrage mit Quellen vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Deutungs- und Urteilsfähigkeit",
+      "aktion": "Lernende reflektieren Antworttreue, indem sie eine KI-Erklärung zu einem Text mit dem Originaltext abgleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Bildbetrachtung und Reflexion",
+      "aktion": "Lernende prüfen eine KI-Bildbeschreibung, indem sie sie mit ihrer eigenen Beobachtung vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Über Musik reflektieren",
+      "aktion": "Lernende prüfen eine KI-Höranalyse, indem sie die Aussagen am Hörbeispiel bestätigen oder widerlegen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Kanal-Check mit KI-Dialog",
+    "ablauf": "Gruppen (3–4) erhalten eine Fachfrage. In 6 Min. diskutieren sie diese im Forum-Format auf Karten. Dann prüfen sie eine KI-Antwort und pitchen in 60 Sek. ihr Ergebnis.",
+    "moderation": "Erst menschlicher Austausch, dann KI-Antwort als Prüfobjekt. Auf Bezugnahme zwischen Beiträgen achten.",
+    "leitfrage": "Woran erkennen Sie in einer Prüfung, dass Lernende selbst kommuniziert haben und nicht eine KI?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Forumsbeitrag und Antwort",
+    "muster": [
+      "Verfasse einen Forumsbeitrag zu [Thema deines Fachs] mit These und Argument. (3 P · AFB II)",
+      "Antworte auf den vorgegebenen Beitrag mit Bezugnahme. (4 P · AFB II)",
+      "Bewerte den vorgegebenen KI-Beitrag: Markiere eine unbelegte Aussage und nenne, wie du sie prüfst. (3 P · AFB III)"
+    ],
+    "eh": [
+      "These klar, Argument fachlich korrekt, Ton sachlich.",
+      "Antwort greift konkreten Punkt auf und ergänzt Argument.",
+      "Unbelegte Aussage markiert; Prüfweg nennt Quelle oder Gegenprobe."
+    ],
+    "stunden": [
+      [
+        "Forum üben",
+        "Paar: Fachfrage in Forum der Lernplattform oder Forum der Lernplattform diskutieren",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Beitrag und Antwort auf Vorlage",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Kriterienraster an Beispielbeiträgen anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Kanäle sich in Zeitversatz, Öffentlichkeit und Verbindlichkeit unterscheiden.",
+    "bedienen Forum, Nachrichtenfunktion und Videokonferenz und halten Absprachen schriftlich fest.",
+    "erkennen, wann Antworten nur nebeneinanderstehen und keinen Bezug zum Beitrag nehmen.",
+    "unterscheiden asynchrone und synchrone Kommunikation und wählen die passende Form.",
+    "nehmen die Sicht der Lesenden ein und antworten so, dass das Gespräch weitergeht.",
+    "beurteilen Beiträge nach Sachbezug, Argument und Ton.",
+    "begründen, ob sie eine Klärung per KI-Rückfrage oder durch Mitlernende suchen."
+  ],
+  "kel": {
+    "titel": "Fachdiskussion im Kursforum über drei Wochen",
+    "produkt": "Diskussionsstrang mit eigener These, drei Bezugnahmen und Zusammenfassung des Ergebnisses.",
+    "prozess": "Beitragsprotokoll mit Kanalwahl und Überarbeitungen nach Rückmeldung; Kurzreflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Diskussionsstrang und Zusammenfassung (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Beitragsprotokoll, Überarbeitungen, Reflexion (40 %).",
+    "eigenleistung": "Kolloquium (5 Min.) zu einem eigenen Beitrag; Versionsverlauf der Beiträge. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und Änderung durch Lernende je Beitrag.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest."
+  ]
+}

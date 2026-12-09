@@ -1,0 +1,103 @@
+{
+  "nr": "1.3.2",
+  "titel": "Informationen und Daten zusammenfassen, organisieren und strukturiert aufbewahren",
+  "satz": "Ich kann Material zusammenfassen und übersichtlich ablegen.",
+  "erklaerung": "Wer viel recherchiert, braucht Ordnung. Lernende fassen Quellen kurz zusammen und legen sie in beschrifteten Ordnern ab. Eine Übersicht verlinkt alles. So finden sie Material auch nach Wochen wieder.",
+  "beispiel": "Zu einem Projekt entsteht ein Ordner mit Unterordnern „Quellen“, „Entwürfe“, „Final“. Eine Übersichtstabelle verlinkt jede Quelle mit Kurzfassung.",
+  "begriffe": [
+    ["Ordnerstruktur", "Sinnvolle Gliederung in Ordnern und Unterordnern nach Thema, Zweck oder Status."],
+    ["Dateiname", "Aussagekräftiger Name mit Datum oder Version, z. B. 2026-12-08_Quelle_Studie_v2."],
+    ["Kurzfassung", "Zusammenfassung in zwei bis drei Sätzen mit Fundstelle."]
+  ],
+  "indikatoren": [
+    "ordnen Recherchematerial in beschriftete Ordner nach einer erkennbaren Logik.",
+    "benennen Dateien einheitlich mit Thema, Datum und Version.",
+    "erstellen eine verlinkte Übersicht mit Kurzfassungen."
+  ],
+  "stolpersteine": [
+    ["Alles im Download-Ordner", "Ohne Struktur sucht man später länger, als man vorher recherchiert hat."],
+    ["Kurzfassung ohne Fundstelle", "Eine Zusammenfassung ohne Quelle lässt sich nicht mehr prüfen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Zusammenfassen üben mit Coach",
+    "erklaerung": "Nach selbst erarbeiteten Kurzfassungen gibt KI als Coach Rückmeldung. Fehlt etwas Wichtiges? Ist etwas verfälscht? Lernende prüfen die Rückmeldung am Originaltext.",
+    "beispiel": "Eine Gruppe schreibt eine Kurzfassung. Der KI-Chat der Schule kommentiert sie. Die Gruppe vermerkt übernommene Hinweise.",
+    "tools": [],
+    "ampel": "GRÜN",
+    "indikatoren_ki": [
+      "vergleichen KI-Rückmeldung und Originaltext und vermerken übernommen, angepasst oder nicht verwendet.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Dateien und Ordner organisieren", "aktion": "Lernende legen eine Ordnerstruktur an, indem sie Dateien benennen und in Unterordner sortieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte zusammenfassen", "aktion": "Lernende fassen englische Artikel in je drei Sätzen zusammen und legen sie in einer Übersicht ab.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen ordnen und aufbereiten", "aktion": "Lernende ordnen Recherchematerial in Ordnern und erstellen eine Übersicht mit Kurzfassungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Daten strukturieren und dokumentieren", "aktion": "Lernende strukturieren Daten in einer Tabelle mit Spaltenbeschriftung und Datenquelle.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Versuchsdaten ordnen und aufbewahren", "aktion": "Lernende ordnen Messreihen nach Versuch und Datum und ergänzen ein Protokoll mit Kurzfassung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Positionen zusammenfassen und ordnen", "aktion": "Lernende fassen Positionen zu einer Streitfrage zusammen und ordnen sie nach Argumenten in einer Übersicht.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen zu gesellschaftlichen Themen ordnen", "aktion": "Lernende legen ein Themendossier an, indem sie Quellen nach Akteuren ordnen und kurz zusammenfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Materialien zu Glaubensthemen ordnen", "aktion": "Lernende ordnen Materialien zu Festen und Schriften in Ordnern und fassen jedes in zwei Sätzen zusammen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bildmaterial sammeln und ordnen", "aktion": "Lernende legen eine Bildsammlung mit Herkunftsangabe und Stichworten pro Bild an.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musikalische Materialien ordnen", "aktion": "Lernende ordnen Aufnahmen, Noten und Hörnotizen in Ordnern und verlinken sie in einer Übersicht.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Dateien und Ordner organisieren", "aktion": "Lernende spielen unplugged einen Ordnungs-Assistenten: Sie schlagen Ordnernamen vor, die Gruppe prüft sie.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Texte zusammenfassen", "aktion": "Lernende vergleichen ihre englische Kurzfassung mit einer KI-Fassung und markieren Auslassungen und Fehler.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen ordnen und aufbereiten", "aktion": "Lernende lassen eigene Kurzfassungen von KI kommentieren und entscheiden begründet über Änderungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Daten strukturieren und dokumentieren", "aktion": "Lernende prüfen eine KI-bereinigte Datentabelle auf Veränderungen und dokumentieren jede Abweichung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Versuchsdaten ordnen und aufbewahren", "aktion": "Lernende vergleichen KI-Zusammenfassungen ihres Versuchsprotokolls mit den Rohdaten und halten Fehler fest.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Positionen zusammenfassen und ordnen", "aktion": "Lernende prüfen eine KI-Zusammenfassung eines Gedankenexperiments auf Verkürzung und ergänzen Fehlendes.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Informationen zu gesellschaftlichen Themen ordnen", "aktion": "Lernende prüfen KI-Kurzfassungen ihres Dossiers auf verschobene Gewichtung der Akteure.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Materialien zu Glaubensthemen ordnen", "aktion": "Lernende vergleichen KI-Kurzfassungen religiöser Texte mit dem Original und kennzeichnen Wertungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildmaterial sammeln und ordnen", "aktion": "Lernende prüfen KI-Stichworte zu ihrer Bildsammlung und ändern unpassende Angaben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musikalische Materialien ordnen", "aktion": "Lernende vergleichen KI-Werkbeschreibungen mit ihren Hörnotizen und streichen Unbelegtes.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Ordnung in 15 Minuten",
+    "ablauf": "Gruppen erhalten zehn ungeordnete Dateinamen. Sie bauen eine Ordnerstruktur, benennen um und schreiben zu drei Dateien eine Kurzfassung.",
+    "moderation": "Strukturen vergleichen, nicht bewerten. Auf einheitliche Dateinamen achten.",
+    "leitfrage": "Welche Ordnungsregel geben Sie Ihren Lernenden vor, welche lassen Sie entwickeln?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Material ordnen und zusammenfassen",
+    "muster": [
+      "Ordne die zehn Dateien zu [Thema deines Fachs] in eine Ordnerstruktur. (4 P · AFB II)",
+      "Fasse eine Quelle in drei Sätzen mit Fundstelle zusammen. (3 P · AFB II)",
+      "Bewerte die vorgegebene KI-Kurzfassung: Was fehlt, was ist verfälscht? (3 P · AFB III)"
+    ],
+    "eh": [
+      "Logische Struktur, einheitliche Benennung.",
+      "Kernaussagen erfasst, Fundstelle genannt.",
+      "Benennt mindestens eine Auslassung oder Verfälschung am Original."
+    ],
+    "stunden": [
+      ["Ordnung in 15 Minuten", "Gruppe: Dateien ordnen, benennen, Kurzfassung schreiben", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: neues Material ordnen und zusammenfassen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Ordnerstruktur, Dateiname und Kurzfassung gemeinsam Wiederfinden ermöglichen.",
+    "legen eine Ordnerstruktur nach Thema, Zweck oder Status an.",
+    "benennen Dateien einheitlich mit Thema, Datum und Version.",
+    "erstellen eine verlinkte Übersicht mit Kurzfassungen und Fundstellen.",
+    "pflegen ihre Ablage regelmäßig, weil sie Ordnung als Voraussetzung für verlässliches Arbeiten sehen.",
+    "unterscheiden Wesentliches von Nebensächlichem beim Zusammenfassen.",
+    "beurteilen begründet, ob eine Struktur nach Wochen noch auffindbar bleibt."
+  ],
+  "kel": {
+    "titel": "Wissensordner mit Übersicht",
+    "produkt": "Wissensordner: Ordnerstruktur, Namenskonvention und verlinkte Übersicht mit Kurzfassungen zu einem Unterrichtsthema.",
+    "prozess": "Lerntagebuch: Umbauten der Struktur mit Grund; Wiederfinde-Test im Peer-Review.",
+    "summativ": "Bewertet wird das Lernprodukt: Struktur, Übersicht und Kurzfassungen (50 %).",
+    "formativ": "Prozessorientiert bewertet: Lerntagebuch, Umbauten, Wiederfinde-Test (50 %).",
+    "eigenleistung": "Kurzgespräch: Lernende finden drei genannte Inhalte live wieder. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Änderung von KI-Zusammenfassungen.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "Leitfach Geschichte fehlt in der Kartenreihe; über Deutsch, PGW und Religion abgebildet."
+  ]
+}

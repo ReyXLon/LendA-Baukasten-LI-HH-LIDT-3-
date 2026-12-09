@@ -1,0 +1,103 @@
+{
+  "nr": "4.2.4",
+  "titel": "Jugendschutz- und Verbraucherschutzmaßnahmen berücksichtigen",
+  "satz": "Ich kann Altersfreigaben, Schutzoptionen und Kostenfallen prüfen und mich schützen.",
+  "erklaerung": "Alterskennzeichnungen, Schutzoptionen und Verbraucherrechte helfen bei Auswahl und Nutzung digitaler Dienste. Kostenfallen entstehen durch unklare Abos, In-App-Käufe und Probezeiträume. Lernende prüfen Dienste systematisch, bevor sie sie nutzen.",
+  "beispiel": "Ein fiktiver Spieldienst wirbt mit „gratis“. Lernende finden Altersfreigabe, Kaufoptionen und Kündigungsfrist und entscheiden begründet über die Nutzung.",
+  "begriffe": [
+    ["Altersfreigabe", "Kennzeichnung, ab welchem Alter ein Inhalt oder Dienst als geeignet gilt."],
+    ["Kostenfalle", "Angebot, bei dem unklare Hinweise zu ungewollten Zahlungen führen."],
+    ["Widerrufsrecht", "Recht, bestimmte Online-Verträge innerhalb einer Frist ohne Grund zu widerrufen."]
+  ],
+  "indikatoren": [
+    "prüfen Altersfreigabe und Schutzoptionen eines Beispieldienstes.",
+    "benennen Kostenfallen: Abo, In-App-Kauf, Probezeitraum.",
+    "entscheiden begründet, ob sie den Dienst nutzen würden."
+  ],
+  "stolpersteine": [
+    ["Gratis heißt kostenlos", "Viele Dienste finanzieren sich über Daten oder spätere Käufe. Kosten nicht nur in Euro denken."],
+    ["Altersfreigabe als Garantie", "Kennzeichnungen sind Orientierung. Inhalt und Nutzung bewerten Lernende selbst mit."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Altersgrenzen und Kosten bei KI-Diensten prüfen",
+    "erklaerung": "Auch KI-Dienste haben Altersgrenzen, Abo-Modelle und Nutzungsbedingungen. Lernende prüfen, ab welchem Alter ein Dienst gedacht ist und welche Funktionen kostenpflichtig sind. Eine KI darf Verbraucherauskünfte nicht ersetzen.",
+    "beispiel": "Lernende vergleichen die Altersangabe und das Preismodell eines fiktiven KI-Dienstes mit den Aussagen eines KI-Chats dazu und notieren Abweichungen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen Altersgrenze und Kostenmodell eines KI-Dienstes in den Nutzungsbedingungen.",
+      "bewerten, warum KI-Auskünfte zu Rechten gegen Originalquellen geprüft werden."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende prüfen Schutzoptionen eines Dienstes, indem sie Jugendschutzeinstellungen finden und testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende werten englische Nutzungsbedingungen aus, indem sie Preis, Laufzeit und Kündigung markieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Medien untersuchen", "aktion": "Lernende untersuchen Werbesprache bei Gratis-Angeboten, indem sie Versprechen und Kleingedrucktes vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Prozent- und Zinsrechnung", "aktion": "Lernende berechnen Gesamtkosten eines Abos, indem sie Monatspreis und Laufzeit hochrechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende prüfen Geräte-Zubehörangebote, indem sie Leistungsangaben auf Plausibilität kontrollieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Fragen und Argumente", "aktion": "Lernende fragen, wer bei Schutzregeln entscheiden darf, indem sie Gründe für und gegen Altersgrenzen sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende wenden Widerrufsrecht und Jugendschutzregeln an, indem sie fiktive Verträge prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende erörtern Schutz Jüngerer, indem sie Fürsorgepflichten in einem Fallbeispiel abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung untersuchen", "aktion": "Lernende untersuchen Werbegestaltung, indem sie Farben, Buttons und Hinweise auf Kaufdruck analysieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende prüfen Streaming-Abos, indem sie Kosten, Laufzeit und Altersfreigaben vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende prüfen Altersgrenzen und Schutzoptionen eines KI-Dienstes, indem sie Einstellungen erkunden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende vergleichen englische Nutzungsbedingungen eines KI-Dienstes mit dessen eigener Zusammenfassung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Medien reflektieren", "aktion": "Lernende untersuchen Werbesprache für KI-Dienste, indem sie Versprechen und Einschränkungen gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Prozent- und Zinsrechnung", "aktion": "Lernende vergleichen Preismodelle von KI-Diensten, indem sie Jahreskosten selbst berechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Energie und Technik", "aktion": "Lernende bewerten Werbeversprechen eines KI-Geräts, indem sie technische Angaben nachrechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gedankenexperimente", "aktion": "Lernende erörtern im Gedankenexperiment Altersgrenzen für KI-Dienste und begründen Regeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende prüfen Verbraucherrechte bei KI-Abos, indem sie Fallbeispiele mit Gesetzestexten abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende beurteilen Schutzpflichten gegenüber Jugendlichen bei KI-Diensten, indem sie Positionen abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Bildwirkung untersuchen", "aktion": "Lernende analysieren Werbebilder von KI-Diensten, indem sie Gestaltungsmittel und Versprechen benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende prüfen KI-Musikdienste auf Altersgrenzen und Kosten, indem sie Bedingungen vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Kostenfallen-Detektive",
+    "ablauf": "Kleingruppen erhalten die fiktive Beschreibung eines Gratis-Dienstes. In 8 Min. finden sie Altersfreigabe, Kosten und Schutzoptionen und tragen Befunde in ein Raster ein.",
+    "moderation": "Kosten breit fassen: Geld, Daten, Zeit. Keine echten Dienste nennen lassen.",
+    "leitfrage": "Welche Kostenfalle erwischt Ihre Lernenden im Alltag am ehesten?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Dienst prüfen",
+    "muster": [
+      "Entnimm der Beschreibung zu [Thema deines Fachs] Altersfreigabe und Preis. (3 P · AFB I)",
+      "Erkläre zwei mögliche Kostenfallen. (4 P · AFB II)",
+      "Beurteile begründet, ob der Dienst für dich geeignet ist. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Altersangabe und Preis korrekt aus dem Text übernommen.",
+      "Zwei Kostenfallen mit Wirkung erklärt, etwa Abo oder Kauf.",
+      "Urteil stützt sich auf Alter, Kosten und Schutzoptionen."
+    ],
+    "stunden": [
+      ["Kostenfallen-Detektive", "Gruppen prüfen fiktiven Dienst mit Raster", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Dienst, Befund und Urteil", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Altersfreigaben Orientierung bieten und nicht jede Gefahr abdecken.",
+    "finden in einem Dienst die Einstellungen für Jugendschutz und Kaufbegrenzung.",
+    "erkennen Kostenfallen wie unklare Abos, In-App-Käufe und Probezeiträume.",
+    "rechnen Gesamtkosten eines Angebots über die Laufzeit aus.",
+    "kennen das Widerrufsrecht und wissen, wo sie Rat finden.",
+    "beurteilen begründet, ob ein Dienst altersgerecht und preiswert ist.",
+    "prüfen, ob KI-Auskünfte zu Verbraucherrechten mit Originalquellen übereinstimmen."
+  ],
+  "kel": {
+    "titel": "Verbraucher-Check eines Dienstes",
+    "produkt": "Prüfbericht zu einem fiktiven Dienst: Altersfreigabe, Schutzoptionen, Kostenrechnung, Empfehlung als Merkblatt.",
+    "prozess": "Lerntagebuch über drei Sitzungen: Prüfschritte, Funde, Zwischenstand mit Peer-Feedback, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Bericht, Rechnung, Empfehlung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung, Reflexion zur KI-Auskunft (z. B. 40 %).",
+    "eigenleistung": "Eigene Kostenrechnung nachvollziehbar; Kurzgespräch zur Empfehlung; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Rechtsstand zu Widerruf und Jugendschutz nicht geprüft; vor Einsatz aktuelle Verbraucherinformation heranziehen."
+  ]
+}

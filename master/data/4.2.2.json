@@ -1,0 +1,110 @@
+{
+  "nr": "4.2.2",
+  "titel": "Privatsphäre in digitalen Umgebungen durch geeignete Maßnahmen schützen, Datenschutz und Datensparsamkeit berücksichtigen",
+  "satz": "Ich kann meine Privatsphäre mit Einstellungen schützen und gebe nur nötige Daten preis.",
+  "erklaerung": "Privatsphäre schützen heißt: Berechtigungen begrenzen, Sichtbarkeit steuern, nur nötige Daten angeben. Lernende prüfen, was ein Dienst wirklich braucht, und stellen den Rest ab. Datensparsamkeit ist eine Haltung, keine einmalige Einstellung.",
+  "beispiel": "Eine fiktive Übungsanwendung verlangt Standort, Kontakte und Mikrofon. Lernende begrenzen die Berechtigungen auf das Nötige und begründen jede Entscheidung.",
+  "begriffe": [
+    ["Berechtigung", "Erlaubnis für eine Anwendung, auf Funktionen oder Daten des Geräts zuzugreifen."],
+    ["Datensparsamkeit", "Nur Daten erheben und angeben, die für den Zweck nötig sind."],
+    ["Sichtbarkeit", "Einstellung, wer Beiträge, Profil oder Standort einsehen kann."]
+  ],
+  "indikatoren": [
+    "öffnen die Datenschutz-Einstellungen einer Übungsanwendung und begrenzen Berechtigungen.",
+    "begründen, welche Daten ein Dienst für seinen Zweck wirklich braucht.",
+    "stellen die Sichtbarkeit eines Profils auf das nötige Maß ein."
+  ],
+  "stolpersteine": [
+    ["Erlauben, um weiterzukommen", "Standardmäßig zustimmen spart Zeit, kostet aber Kontrolle. Berechtigungen einzeln prüfen."],
+    ["Privat bedeutet unsichtbar", "Privates Profil schützt nicht vor Weitergabe durch Kontakte oder Dienst."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Berechtigungen von KI-Anwendungen bewerten",
+    "erklaerung": "KI-Anwendungen verlangen oft Zugriff auf Mikrofon, Kamera oder Dateien. Lernende bewerten, ob der Zugriff für den Zweck nötig ist, und prüfen, ob Eingaben zum Training verwendet werden.",
+    "beispiel": "Eine fiktive KI-Foto-App fordert Zugriff auf alle Bilder. Lernende begrenzen auf einzelne Bilder und lesen die Hinweise zur weiteren Nutzung.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "unterscheiden nötige von unnötigen Berechtigungen einer KI-Anwendung.",
+      "finden in den Datenschutzhinweisen, ob Eingaben zum Training genutzt werden."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende begrenzen Berechtigungen einer Übungsanwendung, indem sie jede Freigabe am Zweck prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende lesen englische Einstellungsmenüs, indem sie Optionen deuten und Sichtbarkeit anpassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Sachtexte verstehen", "aktion": "Lernende fassen Datenschutzhinweise zusammen, indem sie Kernaussagen in einfacher Sprache formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten darstellen", "aktion": "Lernende werten Berechtigungslisten aus, indem sie Anfragen zählen und im Diagramm darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende klären, welche Sensoren ein Gerät besitzt, indem sie Messfunktionen den Berechtigungen zuordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik und Gesellschaft", "aktion": "Lernende erörtern, ob Privatsphäre ein Recht oder eine Handelsware ist, und begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende prüfen Datenschutzrechte, indem sie Auskunft und Löschung an fiktiven Fällen anwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende erörtern, warum private Bereiche Würde schützen, indem sie Fallgeschichten deuten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten ein Profilbild ohne Personenbezug, indem sie Symbole oder Zeichnungen verwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende teilen Aufnahmen nur mit gewählten Personen, indem sie Freigaben bewusst einstellen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende bewerten Berechtigungen einer KI-Anwendung, indem sie Zugriff und Zweck gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende lesen englische Datenschutzhinweise eines KI-Dienstes und markieren Aussagen zur Datennutzung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Medien reflektieren", "aktion": "Lernende beurteilen, ob KI-Dienste Texte speichern, indem sie Nutzungsbedingungen auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende zeigen, wie Profilmerkmale Personen eingrenzen, indem sie Gruppen schrittweise verkleinern.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende klären, welche Sensordaten KI-Dienste nutzen, und begründen nötige Freigaben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik und Medien", "aktion": "Lernende erörtern, ob kostenlose KI-Nutzung die Preisgabe von Daten rechtfertigt, und begründen Positionen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende prüfen Widerspruchsrechte gegen Trainingsnutzung, indem sie Einstellungen und Hinweise auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende beurteilen Datensammlung durch KI, indem sie Menschenwürde und Selbstbestimmung abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende klären, welche Bilder sie in Bild-KI laden dürfen, und nutzen eigene Skizzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende prüfen, ob KI-Musikdienste eigene Aufnahmen weiterverwenden, indem sie Nutzungsbedingungen lesen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Berechtigungs-Check",
+    "ablauf": "Paare erhalten die Berechtigungsliste einer fiktiven Anwendung. In 6 Min. streichen sie Unnötiges, begründen jede Entscheidung und vergleichen mit einem anderen Paar.",
+    "moderation": "Zweck zuerst, Einstellung danach. Unterschiede zwischen den Paaren als Diskussionsanlass nutzen.",
+    "leitfrage": "Welche Berechtigung würden Ihre Lernenden heute erteilen, ohne sie zu hinterfragen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Berechtigungen und Datensparsamkeit",
+    "muster": [
+      "Nenne drei Berechtigungen der Anwendung zu [Thema deines Fachs]. (3 P · AFB I)",
+      "Entscheide für jede Berechtigung, ob sie nötig ist. (4 P · AFB II)",
+      "Begründe, welche Daten der Dienst für seinen Zweck braucht. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei Berechtigungen korrekt aus der Vorlage benannt.",
+      "Entscheidung je Berechtigung mit Bezug zum Zweck.",
+      "Begründung trennt Pflichtdaten von Zusatzdaten."
+    ],
+    "stunden": [
+      ["Berechtigungs-Check", "Paare: Liste prüfen, Berechtigungen begrenzen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neue Anwendung, Entscheidungen begründen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "Datenschutz-Einstellungen des Betriebssystems",
+      "warum": "Zeigt je Anwendung alle Berechtigungen an einem Ort. Lernende sehen reale Zugriffe und gewinnen Kontrolle über ihr Gerät.",
+      "wie": "Im Einstellungsmenü eine Übungsanwendung öffnen, Zugriffe einzeln ein- oder ausschalten und die Wirkung auf die Funktion beobachten."
+    }
+  ],
+  "koennen": [
+    "wissen, dass Anwendungen nur die Zugriffe brauchen, die ihr Zweck verlangt.",
+    "öffnen die Datenschutz-Einstellungen eines Dienstes und begrenzen Berechtigungen.",
+    "stellen die Sichtbarkeit eines Profils ein und prüfen das Ergebnis aus Sicht Fremder.",
+    "unterscheiden nötige von bequemen Datenangaben.",
+    "nehmen Datensparsamkeit als eigene Schutzmaßnahme ernst.",
+    "beurteilen begründet, ob ein Dienst zu viele Daten verlangt.",
+    "prüfen, ob KI-Anwendungen Eingaben weiterverwenden."
+  ],
+  "kel": {
+    "titel": "Privatsphäre-Audit eines Dienstes",
+    "produkt": "Auditbericht zu einem Übungsdienst: Berechtigungen, Datenbedarf, Einstellungen vorher und nachher, Empfehlung.",
+    "prozess": "Lerntagebuch über drei Sitzungen: Screenshots der Einstellungen ohne Personendaten, Zwischenstand, Peer-Feedback.",
+    "summativ": "Bewertet wird das Lernprodukt: Bericht und Begründung der Empfehlung (z. B. 65 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung, Reflexion (z. B. 35 %).",
+    "eigenleistung": "Vorher-nachher-Dokumentation mit Datum; Kurzgespräch zu einer Berechtigungsentscheidung.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Menüführung des Betriebssystems variiert je Gerät und Version; vor Einsatz am Schulgerät prüfen.",
+    "Leitfach laut Votum Q4: Prüfung 4.2.2 liegt in BIO; Biologie fehlt in der vorgegebenen Fächerreihe."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "nr": "5.1.1",
+  "titel": "Anforderungen an digitale Umgebungen formulieren",
+  "satz": "Ich kann aufschreiben, was eine digitale Arbeitsumgebung für meine Aufgabe können muss.",
+  "erklaerung": "Wer eine Umgebung einrichtet, braucht zuerst eine Liste. Lernende klären Aufgabe, Zugänge, Dateiformate und Funktionen. Danach prüfen sie, ob die Umgebung die Liste erfüllt.",
+  "beispiel": "Für eine Gruppenarbeit notiert das Team: gemeinsamer Zugriff, Textformat für alle Geräte, Kommentarfunktion, Abgabe bis Freitag.",
+  "begriffe": [
+    ["Anforderungsliste", "Geordnete Liste dessen, was eine Umgebung leisten muss, getrennt nach Muss und Kann."],
+    ["Dateiformat", "Art, wie Inhalte gespeichert werden. Es entscheidet, wer die Datei öffnen und bearbeiten kann."],
+    ["Zugang", "Weg und Berechtigung, mit denen Personen auf eine Umgebung oder Datei zugreifen."]
+  ],
+  "indikatoren": [
+    "erstellen eine Anforderungsliste mit mindestens fünf Punkten zu ihrer Aufgabe.",
+    "unterscheiden Muss-Anforderungen von Wunsch-Anforderungen und begründen die Einordnung.",
+    "benennen Zugänge, Dateiformate und Funktionen, die ihre Gruppe braucht."
+  ],
+  "stolpersteine": [
+    ["Werkzeug zuerst", "Lernende wählen ein bekanntes Programm und leiten die Anforderungen erst danach ab."],
+    ["Alles ist wichtig", "Ohne Muss und Kann ist die Liste zu lang und nicht prüfbar."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Anforderungsliste gegenlesen lassen",
+    "erklaerung": "KI kann fehlende Punkte vorschlagen, etwa Barrierefreiheit oder Speicherort. Lernende prüfen jeden Vorschlag an ihrer Aufgabe und entscheiden selbst. Jg 5–7: Rolle der KI im Rollenspiel mit Karten.",
+    "beispiel": "Ein Kurs ab Jg 8 lässt den KI-Chat der Schule drei fehlende Punkte nennen. Die Gruppe übernimmt einen, streicht zwei und begründet das.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "kennzeichnen in ihrer Liste, welche Punkte von der KI stammen.",
+      "begründen, warum sie einen KI-Vorschlag gestrichen haben."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Anforderungen an Informatiksysteme beschreiben", "aktion": "Lernende formulieren Anforderungen, indem sie für eine Klassen-Dateiablage Muss- und Kann-Punkte sortieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben und Sprachmittlung", "aktion": "Lernende schreiben eine englische Anforderungsliste, indem sie für ein Austauschprojekt Funktionen und Formate benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Schreiben: Texte planen", "aktion": "Lernende planen ihren Textarbeitsplatz, indem sie Schreibumgebung, Speicherort und Format auflisten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Darstellen und Modellieren", "aktion": "Lernende legen Anforderungen fest, indem sie für eine Datenauswertung Tabellenstruktur und Diagrammtyp bestimmen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung: Messung planen", "aktion": "Lernende formulieren Anforderungen, indem sie für ein Experiment Datenerfassung, Format und Ablage festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Fragen entwickeln, Begriffe klären", "aktion": "Lernende klären den Begriff „brauchen“, indem sie Muss und Wunsch an Beispielen unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende leiten Anforderungen ab, indem sie für ein Schülerunternehmen Zugänge, Datenschutz und Kosten sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Verantwortung und Gemeinschaft", "aktion": "Lernende berücksichtigen Teilhabe, indem sie Anforderungen für eine Gruppenumgebung aus Sicht aller Mitglieder sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Gestaltungsprozesse planen", "aktion": "Lernende klären Anforderungen, indem sie für ein Gestaltungsprojekt Dateiformat, Auflösung und Ausgabe festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren und aufnehmen", "aktion": "Lernende formulieren Anforderungen, indem sie für eine Aufnahme Audioformat, Speicherplatz und Zugriffsrechte festlegen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme analysieren", "aktion": "Lernende prüfen KI-Vorschläge, indem sie eine KI-generierte Anforderungsliste gegen ihr Projekt abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Schreiben und Sprachmittlung", "aktion": "Lernende verbessern ihre englische Anforderungsliste, indem sie KI-Rückfragen auswerten und eigene Formulierungen wählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Schreiben: Überarbeiten", "aktion": "Lernende ergänzen ihr Anforderungsprofil, indem sie KI-Hinweise zu Lücken prüfen und begründet übernehmen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende vergleichen eigene Kriterien mit Kartenvorschlägen, indem sie im Rollenspiel „KI-Karte“ Anforderungen prüfen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnisgewinnung und Kommunikation", "aktion": "Lernende erweitern ihr Messkonzept, indem sie KI-Vorschläge zu Datenformaten und Auswertung kritisch prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Argumentieren und Begründen", "aktion": "Lernende begründen ihre Auswahl, indem sie KI-Vorschläge als Argumente prüfen und eigene Gründe dagegenhalten.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft und Verbraucher", "aktion": "Lernende ergänzen Anforderungen, indem sie KI-Hinweise zu Datenschutz und Kosten mit Verbraucherinfos abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung reflektieren", "aktion": "Lernende diskutieren, wer Anforderungen festlegt, indem sie KI-Vorschläge und Bedürfnisse der Gruppe vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende schärfen ihr Anforderungsprofil, indem sie KI-Vorschläge zu Barrierefreiheit prüfen und entscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende prüfen KI-Vorschläge, indem sie Anforderungen an Aufnahme und Notation gegen ihr Projekt abgleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Anforderungen vor dem Werkzeug",
+    "ablauf": "Gruppen (3–4) erhalten eine Aufgabe ohne Werkzeugnennung. In 8 Min. erstellen sie eine Liste mit Muss und Kann und stellen sie vor.",
+    "moderation": "Werkzeugnamen erst nach der Liste zulassen. Muss und Kann sichtbar trennen.",
+    "leitfrage": "Woran sehen Ihre Lernenden, dass die Aufgabe das Werkzeug bestimmt und nicht umgekehrt?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Anforderungsliste",
+    "muster": [
+      "Nenne fünf Anforderungen an eine Arbeitsumgebung für [Thema deines Fachs]. (4 P · AFB I)",
+      "Ordne die Anforderungen in Muss und Kann. (3 P · AFB II)",
+      "Begründe eine Muss-Anforderung mit der Aufgabe. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Fünf fachlich passende Anforderungen zu Zugang, Format, Funktion.",
+      "Einordnung nachvollziehbar; Muss betrifft das Erreichen der Aufgabe.",
+      "Begründung verknüpft Anforderung und Aufgabenziel."
+    ],
+    "stunden": [
+      ["Listen-Werkstatt", "Paar: Aufgabe → Anforderungsliste, Muss/Kann", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neue Aufgabe, Liste mit Begründung", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Anforderungen aus der Aufgabe folgen und nicht aus dem Werkzeug.",
+    "erstellen eine Anforderungsliste und trennen Muss von Kann.",
+    "prüfen Dateiformate darauf, ob alle Beteiligten sie öffnen und bearbeiten können.",
+    "öffnen die Freigabe-Einstellungen einer Ablage und legen Zugriffsrechte nach Bedarf fest.",
+    "unterscheiden notwendige Funktionen von bloß bequemen.",
+    "beurteilen begründet, ob eine Umgebung die Liste erfüllt."
+  ],
+  "kel": {
+    "titel": "Anforderungsmappe für eine Arbeitsumgebung",
+    "produkt": "Mappe mit Anforderungsliste, Prüfprotokoll und kurzer Empfehlung für eine Projektumgebung des laufenden Unterrichts.",
+    "prozess": "Lerntagebuch über drei Sitzungen, Zwischenstand mit Peer-Feedback, Überarbeitung mit Versionsverlauf.",
+    "summativ": "Bewertet wird das Lernprodukt: Liste, Prüfprotokoll, Empfehlung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zu einer Muss-Anforderung; Versionsverlauf der Mappe; handschriftliche Skizze in der ersten Sitzung.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Jahrgangszuordnung der Karten ist Empfehlung, nicht belegt."
+  ]
+}

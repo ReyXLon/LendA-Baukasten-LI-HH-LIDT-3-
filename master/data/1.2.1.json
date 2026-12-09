@@ -1,0 +1,104 @@
+{
+  "nr": "1.2.1",
+  "titel": "Informationen und Daten analysieren, interpretieren und kritisch bewerten, einschließlich der reflektierten Einordnung KI-generierter Ergebnisse sowie möglicher Verzerrungen",
+  "satz": "Ich kann Informationen und Daten prüfen und ihre Grenzen benennen.",
+  "erklaerung": "Lernende prüfen Herkunft, Autorenschaft, Aktualität und Belegbarkeit einer Information. Bei Daten fragen sie nach Stichprobe, Darstellung und Aussagekraft. Sie erkennen Verzerrungen und benennen, was eine Aussage nicht belegt.",
+  "beispiel": "Ein Diagramm zu „Handynutzung“ zeigt eine abgeschnittene Achse. Die Lernenden benennen die Wirkung und fordern die Datenquelle an.",
+  "begriffe": [
+    ["Quellenkriterien", "Herkunft, Autorenschaft, Aktualität, Belegbarkeit: Prüffragen an jede Information."],
+    ["Verzerrung (Bias)", "Systematische Schieflage in Auswahl, Darstellung oder Deutung von Informationen."],
+    ["Aussagekraft", "Grenze dessen, was Daten tatsächlich belegen, etwa durch Stichprobe oder Zeitraum."]
+  ],
+  "indikatoren": [
+    "prüfen eine Information an vier Quellenkriterien und halten das Ergebnis fest.",
+    "erläutern bei einem Diagramm mindestens eine Grenze der Aussagekraft.",
+    "benennen eine mögliche Verzerrung und ihre Wirkung auf die Aussage."
+  ],
+  "stolpersteine": [
+    ["Glatt heißt nicht richtig", "Gut formulierte Texte und saubere Diagramme wirken glaubwürdig, ohne es zu sein."],
+    ["Zahl ohne Kontext", "Prozentwerte ohne Bezugsgröße, Zeitraum oder Stichprobe täuschen Genauigkeit vor."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: KI-Ergebnisse prüfen, Verzerrungen erkennen",
+    "erklaerung": "KI-Antworten klingen sicher, enthalten aber Fehler, erfundene Belege und einseitige Darstellungen. Lernende prüfen Aussagen an Quellen und benennen Schieflagen.",
+    "beispiel": "Ein Kurs erhält eine KI-Antwort zu einer Streitfrage. Er markiert unbelegte Aussagen, fehlende Perspektiven und prüft zwei Fundstellen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "markieren in einer KI-Antwort belegte, unbelegte und einseitige Aussagen.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen und Daten bewerten", "aktion": "Lernende bewerten eine Webseite, indem sie Herkunft, Autorenschaft und Aktualität im Impressum prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte kritisch lesen und einordnen", "aktion": "Lernende prüfen einen englischen Nachrichtentext, indem sie Quelle, Ton und Belege markieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen aus Texten und Medien beurteilen", "aktion": "Lernende vergleichen zwei Berichte zum selben Ereignis, indem sie Wortwahl und Auslassungen untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Statistische Darstellungen kritisch lesen", "aktion": "Lernende beurteilen ein Diagramm, indem sie Achsen, Stichprobe und Bezugsgröße prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Messdaten und Aussagen bewerten", "aktion": "Lernende erläutern die Aussagekraft einer Messreihe, indem sie Streuung und Messfehler benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Argumente und Medien kritisch prüfen", "aktion": "Lernende prüfen einen Medienbeitrag, indem sie Behauptungen, Belege und Fehlschlüsse markieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medien und Statistiken politisch einordnen", "aktion": "Lernende bewerten eine Umfrage, indem sie Auftraggeber, Stichprobe und Fragestellung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Darstellungen von Religionen kritisch prüfen", "aktion": "Lernende prüfen eine Darstellung einer Religion, indem sie Absicht und fehlende Sichtweisen benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bilder und ihre Wirkung beurteilen", "aktion": "Lernende prüfen ein Pressebild, indem sie Ausschnitt, Bearbeitung und Bildunterschrift vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musikalische Aussagen und Quellen beurteilen", "aktion": "Lernende prüfen Angaben zu einem Hit, indem sie Chartdaten, Herkunft und Interessen der Anbieter vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Funktionsweise und Grenzen von KI-Systemen verstehen", "aktion": "Lernende untersuchen mit einer Beispiel-KI, wie Trainingsdaten Antworten verzerren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Texte kritisch lesen und einordnen", "aktion": "Lernende vergleichen einen englischen KI-Text mit einem Zeitungsartikel und markieren Verzerrungen und Lücken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen aus Texten und Medien beurteilen", "aktion": "Lernende prüfen eine KI-Antwort auf Fehler und Einseitigkeit, indem sie Aussagen an Quellen abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Statistische Darstellungen kritisch lesen", "aktion": "Lernende prüfen eine KI-Auswertung, indem sie Rechenwege nachvollziehen und Grenzen der Stichprobe benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Messdaten und Aussagen bewerten", "aktion": "Lernende prüfen eine KI-Erklärung eines Experiments, indem sie Aussagen mit eigenen Messdaten vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Erkenntnis- und Wissensansprüche prüfen", "aktion": "Lernende beurteilen, ob KI-Antworten Wissen oder bloß plausible Behauptungen darstellen, und begründen ihr Urteil.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medien und Statistiken politisch einordnen", "aktion": "Lernende prüfen eine KI-Zusammenfassung einer politischen Debatte auf fehlende Perspektiven.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Darstellungen von Religionen kritisch prüfen", "aktion": "Lernende prüfen KI-Texte zu Religionen auf Stereotype, indem sie sie mit Selbstdarstellungen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Bilder und ihre Wirkung beurteilen", "aktion": "Lernende untersuchen KI-Bilder auf Stereotype in Darstellung und Auswahl und dokumentieren ihre Befunde.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musikalische Aussagen und Quellen beurteilen", "aktion": "Lernende prüfen KI-Aussagen zu Stilen und Geschichte auf Verkürzung und Eurozentrismus.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Glaubwürdig oder glatt?",
+    "ablauf": "Gruppen prüfen drei Materialien: Text, Diagramm, KI-Antwort. Je zwei Prüffragen pro Material, Ergebnis als Ampel an die Wand.",
+    "moderation": "Nicht fragen, was stimmt. Fragen, woran sie es prüfen würden.",
+    "leitfrage": "Welche Prüffrage würden Ihre Lernenden bei einer KI-Antwort zuerst stellen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9/10 · Information und Daten bewerten",
+    "muster": [
+      "Prüfe die Quelle zu [Thema deines Fachs] an vier Kriterien. (4 P · AFB II)",
+      "Erläutere zwei Grenzen der Aussagekraft des Diagramms im Material. (3 P · AFB II)",
+      "Bewerte die vorgegebene KI-Antwort: Markiere Fehler und einseitige Aussagen. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Vier Kriterien angewendet, Urteil begründet.",
+      "Zwei zutreffende Grenzen, z. B. Stichprobe, Achse, Zeitraum.",
+      "Markiert belegbare Fehler und mindestens eine fehlende Perspektive."
+    ],
+    "stunden": [
+      ["Glaubwürdig oder glatt?", "Gruppe: Text, Diagramm und KI-Antwort prüfen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: neues Material bewerten", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Herkunft, Autorenschaft, Aktualität und Belegbarkeit die Prüfkriterien sind.",
+    "lesen Diagramme kritisch und benennen Achse, Stichprobe und Bezugsgröße.",
+    "unterscheiden Warnsignale von harmlosen Auffälligkeiten.",
+    "erkennen Verzerrungen in Auswahl, Darstellung und Deutung.",
+    "bleiben bei Aussagen skeptisch, die zu gut passen, und prüfen sie gerade dann.",
+    "beurteilen, ob KI-Ausgaben belegt, einseitig oder erfunden sind.",
+    "begründen ihr Urteil über eine Information mit Kriterien."
+  ],
+  "kel": {
+    "titel": "Prüfbericht zu Information und KI-Ergebnis",
+    "produkt": "Prüfbericht: eine Fachaussage, ein Diagramm und eine KI-Antwort nach Kriterien bewertet, Grenzen benannt.",
+    "prozess": "Prüfprotokoll mit Vorher/Nachher-Einschätzung; Zwischenstand im Peer-Review.",
+    "summativ": "Bewertet wird das Lernprodukt: Prüfbericht mit Begründungen (60 %).",
+    "formativ": "Prozessorientiert bewertet: Prüfprotokoll, Korrektur der Erstbewertung (40 %).",
+    "eigenleistung": "Kolloquium zu einer Bewertungsentscheidung. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Prüfung bzw. Änderung der KI-Aussagen; KI-Reflexion ist Teil der Aufgabe.",
+    "ampel": "GRÜN"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "Leitfach Geschichte fehlt in der Kartenreihe (Quellenkritik); über Deutsch, PGW, Philosophie abgebildet.",
+    "Leitfach Biologie fehlt für Datenbewertung (Studien); hier nicht ersetzt."
+  ]
+}

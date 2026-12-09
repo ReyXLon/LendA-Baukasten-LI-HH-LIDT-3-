@@ -1,0 +1,103 @@
+{
+  "nr": "4.3.1",
+  "titel": "Problematische Nutzungsmuster und Gefahren vermeiden, sich selbst und andere vor möglichen negativen Auswirkungen schützen",
+  "satz": "Ich kann problematische Nutzungsmuster erkennen und mich und andere davor schützen.",
+  "erklaerung": "Digitale Nutzung kann überfordern: ständige Erreichbarkeit, endloses Scrollen, Vergleichsdruck, Ausgrenzung. Lernende erkennen Muster an Anzeichen, bewerten Folgen und entwickeln Gegenmaßnahmen. Sie achten auch auf andere und kennen Beratungsangebote der Schule.",
+  "beispiel": "Ein fiktiver Fall: Mia antwortet nachts auf Gruppenchats und schläft zu wenig. Lernende benennen das Muster und entwerfen einen Handlungsplan mit drei Schritten.",
+  "begriffe": [
+    ["Nutzungsmuster", "Wiederkehrende Art, wann, wie lange und wozu jemand digitale Angebote nutzt."],
+    ["Digitale Überforderung", "Zustand, in dem Nachrichten, Erreichbarkeit und Reize Konzentration und Erholung stören."],
+    ["Handlungsplan", "Konkrete Schritte mit Zeitpunkt, die ein Muster verändern."]
+  ],
+  "indikatoren": [
+    "analysieren ein fiktives Nutzungsmuster und benennen mindestens zwei Anzeichen.",
+    "unterscheiden belastende Muster von normaler Nutzung.",
+    "entwickeln einen Handlungsplan mit drei Schritten gegen Überforderung."
+  ],
+  "stolpersteine": [
+    ["Selbstdiagnose", "Muster beschreiben, nicht Personen etikettieren. Der Fall bleibt ein Fall, keine Diagnose."],
+    ["Verbote statt Regeln", "Pauschales Verzichten scheitert oft. Konkrete, selbst gewählte Regeln halten länger."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Empfehlungslogik und Dauerbindung verstehen",
+    "erklaerung": "Empfehlungssysteme und KI-Begleiter sind darauf ausgelegt, Nutzung zu verlängern. Lernende erkennen solche Mechanismen und prüfen, ob ihr Handlungsplan sie berücksichtigt. Jg 5–7 erarbeiten das ohne digitale KI.",
+    "beispiel": "Auf Papierkarten spielt die Klasse ein Empfehlungssystem nach: Wer lange schaut, bekommt mehr vom Gleichen. Danach ergänzen alle ihren Plan um eine Gegenmaßnahme.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "erklären, wie Empfehlungen Nutzungsdauer erhöhen können.",
+      "ergänzen ihren Handlungsplan um eine Maßnahme gegen automatisch verlängerte Nutzung."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende werten Nutzungsdaten aus, indem sie Bildschirmzeiten erfassen und Muster beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Sprechen", "aktion": "Lernende beraten sich auf Englisch zu einem Fall, indem sie Anzeichen und Tipps formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Literarische Texte verstehen", "aktion": "Lernende deuten einen Erzähltext über Dauernutzung, indem sie Motive und Folgen herausarbeiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten darstellen", "aktion": "Lernende stellen Wochennutzungszeiten im Diagramm dar, indem sie Mittelwert und Ausreißer bestimmen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende messen Lichtbelastung am Abend, indem sie Helligkeit mit und ohne Dimmung vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gedankenexperimente", "aktion": "Lernende fragen im Gedankenexperiment, wann Freiheit zur Gewohnheit wird, und begründen Regeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Jugendschutz", "aktion": "Lernende vergleichen gesellschaftliche Regeln zu Nutzungszeiten, indem sie Argumente ordnen und gewichten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Fürsorge für Freunde, indem sie Gesprächsanlässe in einem Fall planen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten ein Plakat zum Handlungsplan, indem sie Schritte als Bildfolge darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Gesundheit", "aktion": "Lernende planen Hörpausen, indem sie Lautstärke und Dauer bewusst begrenzen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende erklären ein Empfehlungssystem, indem sie dessen Regeln als Ablaufdiagramm nachbauen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprechen", "aktion": "Lernende diskutieren auf Englisch, wie Empfehlungen Nutzung verlängern, und nennen Gegenmaßnahmen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Medien reflektieren", "aktion": "Lernende untersuchen Sprache von Weiterschauen-Hinweisen, indem sie Wirkungsabsichten benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende vergleichen Nutzungszeiten mit und ohne Empfehlungsfunktion anhand von Klassendaten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende deuten Messdaten zu Nutzungsdauer, indem sie Auswirkungen auf Schlafenszeiten ableiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Fragen und Argumente", "aktion": "Lernende spielen auf Papier ein Empfehlungssystem nach und fragen, wer hier entscheidet.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Jugendschutz", "aktion": "Lernende bewerten Regeln für Empfehlungsdienste, indem sie Interessen von Anbietern und Nutzern abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Verantwortung von Anbietern für Dauerbindung, indem sie ethische Positionen anwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Bildwirkung untersuchen", "aktion": "Lernende analysieren Gestaltungsmittel von Dauerscroll-Oberflächen und entwerfen eine ruhigere Variante.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Gesundheit", "aktion": "Lernende prüfen automatische Wiedergabelisten, indem sie Dauer und Pausen der Nutzung auswerten.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Muster erkennen, Plan schreiben",
+    "ablauf": "Kleingruppen erhalten einen fiktiven Fall. In 8 Min. benennen sie Anzeichen, Folgen und drei Planschritte. Pläne werden ausgetauscht und mit Feedback zurückgegeben.",
+    "moderation": "Fälle bleiben fiktiv. Keine Selbstoffenbarung einfordern. Auf Beratungsangebote der Schule hinweisen.",
+    "leitfrage": "Welche Regel würden Ihre Lernenden freiwillig einhalten, weil sie sie selbst gewählt haben?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Nutzungsmuster analysieren",
+    "muster": [
+      "Nenne im Fall zu [Thema deines Fachs] zwei Anzeichen eines belastenden Musters. (3 P · AFB I)",
+      "Erkläre mögliche Folgen für die Person. (3 P · AFB II)",
+      "Entwickle einen Handlungsplan mit drei Schritten und begründe ihn. (4 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei konkrete Anzeichen aus dem Fall benannt.",
+      "Folgen sachlich erklärt, etwa Schlaf, Konzentration, Stimmung.",
+      "Plan konkret, zeitlich verankert, mit Begründung."
+    ],
+    "stunden": [
+      ["Fallarbeit", "Gruppen: fiktiver Fall, Anzeichen, Plan", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Analyse und Plan", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Dauernutzung durch Gestaltung und Empfehlungen gefördert werden kann.",
+    "erkennen Anzeichen belastender Muster wie Schlafmangel, Rückzug oder ständiges Prüfen.",
+    "unterscheiden belastende Muster von normaler, sinnvoller Nutzung.",
+    "entwickeln einen Handlungsplan mit konkreten Schritten gegen Überforderung.",
+    "nehmen Fürsorge für andere ernst und kennen Beratungsangebote der Schule.",
+    "beurteilen begründet, ob ein Fall Unterstützung braucht.",
+    "erkennen, dass Empfehlungssysteme Nutzungsdauer beeinflussen."
+  ],
+  "kel": {
+    "titel": "Handlungsplan gegen digitale Überforderung",
+    "produkt": "Mappe: Analyse eines fiktiven Falls, Handlungsplan mit Begründung, Merkblatt für Gleichaltrige.",
+    "prozess": "Lerntagebuch über vier Wochen: Planschritte erprobt (freiwillig, ohne Offenlegung), Zwischenstand, Peer-Feedback.",
+    "summativ": "Bewertet wird das Lernprodukt: Analyse, Plan, Merkblatt (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch zum Fall, Überarbeitung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Schriftliche Begründungen in eigenen Worten; Kurzgespräch zur Planwahl; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Konkrete Beratungsangebote der Schule nicht bekannt; nur allgemein verwiesen. Tagebuch darf keine persönlichen Daten erzwingen."
+  ]
+}

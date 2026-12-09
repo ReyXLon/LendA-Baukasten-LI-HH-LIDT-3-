@@ -1,0 +1,102 @@
+{
+  "nr": "5.2.2",
+  "titel": "Anforderungen an digitale Technologien formulieren und begründen",
+  "satz": "Ich kann Kriterien für ein passendes Werkzeug aufstellen und aus der Aufgabe begründen.",
+  "erklaerung": "Kriterien machen die Werkzeugwahl nachprüfbar. Lernende leiten sie aus der Aufgabe ab: Funktion, Datenschutz, Kosten, Barrierefreiheit, Zusammenarbeit. Jedes Kriterium braucht eine Begründung.",
+  "beispiel": "Für ein Interview-Projekt fordert das Team: Aufnahme offline, Daten bleiben beim Team, Transkript möglich, keine Kosten.",
+  "begriffe": [
+    ["Kriterium", "Prüfbare Anforderung, an der ein Werkzeug gemessen wird."],
+    ["Gewichtung", "Festlegung, welche Kriterien wichtiger sind, etwa Datenschutz vor Komfort."],
+    ["Barrierefreiheit", "Nutzbarkeit für Menschen mit unterschiedlichen Voraussetzungen, etwa Vorlesen oder Kontrast."]
+  ],
+  "indikatoren": [
+    "formulieren mindestens vier Kriterien zu einer konkreten Aufgabe.",
+    "begründen jedes Kriterium aus der Aufgabenstellung.",
+    "gewichten die Kriterien und erläutern die Reihenfolge."
+  ],
+  "stolpersteine": [
+    ["Vorlieben als Kriterien", "„Gefällt mir“ ist kein prüfbares Kriterium."],
+    ["Datenschutz vergessen", "Funktionen werden gesammelt, Daten- und Rechtefragen bleiben offen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Kriterien ergänzen und prüfen",
+    "erklaerung": "KI kann Kriterien vorschlagen, die Lernende übersehen. Sie prüfen jeden Vorschlag an der Aufgabe und gewichten selbst. Jg 5–7: Kriterienkarten statt KI-Chat.",
+    "beispiel": "Ab Jg 8 ergänzt ein Kurs seine Kriterienliste um zwei KI-Vorschläge, streicht einen und begründet die Wahl.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "kennzeichnen KI-Vorschläge in ihrer Kriterienliste.",
+      "begründen, welche Kriterien sie übernommen oder gestrichen haben."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme bewerten", "aktion": "Lernende formulieren Kriterien, indem sie für eine Programmierumgebung Aufgabe, Alter und Datenschutz bedenken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Argumentieren und Schreiben", "aktion": "Lernende begründen Kriterien auf Englisch, indem sie eine kurze Empfehlung für ein Werkzeug schreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Begründen", "aktion": "Lernende begründen ihre Kriterien, indem sie Aussagen mit Beleg aus der Aufgabe formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Modellieren", "aktion": "Lernende gewichten Kriterien, indem sie eine Nutzwertmatrix mit Punkten aufstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung: Messmittel wählen", "aktion": "Lernende fordern Eigenschaften für Messwerkzeuge, indem sie Genauigkeit, Datenexport und Kosten festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Normen begründen", "aktion": "Lernende unterscheiden Sach- und Wertkriterien, indem sie Anforderungen an Technik ethisch begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Verbraucher und Wirtschaft", "aktion": "Lernende formulieren Kaufkriterien, indem sie Preis, Datenschutz und Nutzen eines Dienstes ordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Gerechtigkeit", "aktion": "Lernende ergänzen Kriterien zu Teilhabe, indem sie fragen, wer ausgeschlossen werden könnte.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Gestaltung und Zugänglichkeit", "aktion": "Lernende formulieren Anforderungen an ein Gestaltungswerkzeug, indem sie Kontrast und Lesbarkeit festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren und Rechte", "aktion": "Lernende fordern Eigenschaften für Aufnahmewerkzeuge, indem sie Qualität, Exportformat und Rechte festlegen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme bewerten", "aktion": "Lernende prüfen KI-Kriterienvorschläge, indem sie diese gegen Aufgabe und Datenschutz abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Argumentieren und Schreiben", "aktion": "Lernende vergleichen eigene und KI-Kriterien, indem sie in englischer Sprache eine Auswahl begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Argumentieren", "aktion": "Lernende begründen ihre Kriterien, indem sie KI-Argumente prüfen und eigene Belege ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Modellieren und Bewerten", "aktion": "Lernende prüfen die Gewichtung einer KI-Nutzwertmatrix, indem sie Punkte variieren und Folgen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Bewertung und Kommunikation", "aktion": "Lernende ergänzen Anforderungen an Messwerkzeuge, indem sie KI-Hinweise zur Genauigkeit prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Begründen und Urteilen", "aktion": "Lernende wägen Gründe ab, indem sie im Rollenspiel „Ratgeber“ Kriterien mit Karten vorschlagen und prüfen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende prüfen KI-Kriterien zu Datenschutz, indem sie diese mit Verbraucherinfos abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung reflektieren", "aktion": "Lernende diskutieren Fairness der Kriterien, indem sie KI-Vorschläge auf ausgeschlossene Gruppen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestaltung und Zugänglichkeit", "aktion": "Lernende ergänzen Anforderungen, indem sie KI-Hinweise zur Barrierefreiheit an einem Entwurf prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende prüfen KI-Hinweise zu Werkzeugkriterien, indem sie Klangqualität und Rechte selbst testen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Kriterien-Duell",
+    "ablauf": "Gruppen erhalten eine Aufgabe und stellen 6 Min. Kriterien auf. Dann tauschen sie Listen und streichen unbegründete Punkte.",
+    "moderation": "Jedes Kriterium braucht „weil“. Gewichtung durch Punktvergabe sichtbar machen.",
+    "leitfrage": "Welche Kriterien nennen Ihre Lernenden zuerst, und welche fehlen meist?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Kriterien begründen",
+    "muster": [
+      "Nenne vier Kriterien für ein Werkzeug zu [Thema deines Fachs]. (3 P · AFB I)",
+      "Begründe zwei Kriterien aus der Aufgabe. (4 P · AFB II)",
+      "Gewichte die Kriterien und rechtfertige deine Reihenfolge. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Vier prüfbare, fachlich passende Kriterien.",
+      "Begründungen beziehen sich konkret auf die Aufgabe.",
+      "Gewichtung nachvollziehbar, Datenschutz berücksichtigt."
+    ],
+    "stunden": [
+      ["Kriterien-Duell", "Gruppe: Kriterien aufstellen und gegenlesen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neue Aufgabe, Kriterien mit Begründung", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Kriterien aus der Aufgabe folgen und prüfbar sein müssen.",
+    "formulieren Kriterien zu Funktion, Datenschutz, Kosten, Barrierefreiheit und Zusammenarbeit.",
+    "öffnen die Zugänglichkeits-Einstellungen eines Geräts und beschreiben deren Wirkung.",
+    "nehmen Datenschutz als eigenes Auswahlkriterium ernst.",
+    "unterscheiden notwendige Kriterien von persönlichen Vorlieben.",
+    "begründen ihre Gewichtung gegenüber anderen."
+  ],
+  "kel": {
+    "titel": "Kriterienkatalog für ein Fachprojekt",
+    "produkt": "Kriterienkatalog mit Begründungen und Gewichtung für ein Werkzeug im laufenden Fachprojekt.",
+    "prozess": "Lerntagebuch, Zwischenstand mit Peer-Feedback, Überarbeitung nach Rückmeldung, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Katalog, Begründungen, Gewichtung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zur Gewichtung; eigenes Fachprojekt je Person; Versionsverlauf.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Philosophie Jg 7 (mit KI) bewusst unplugged."
+  ]
+}

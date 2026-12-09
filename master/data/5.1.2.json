@@ -1,0 +1,102 @@
+{
+  "nr": "5.1.2",
+  "titel": "Technische Probleme identifizieren",
+  "satz": "Ich kann einen technischen Fehler eingrenzen und so beschreiben, dass andere ihn nachstellen können.",
+  "erklaerung": "Technische Fehler haben Ursachen auf verschiedenen Ebenen: Datei, Programm, Gerät, Netz. Lernende verändern immer nur eine Sache und beobachten. Ihre Schritte halten sie so fest, dass der Fehler reproduzierbar ist.",
+  "beispiel": "Ein Dokument lässt sich nicht öffnen. Die Gruppe testet auf einem zweiten Gerät, dann in einem anderen Programm, und notiert jeden Schritt.",
+  "begriffe": [
+    ["Reproduzierbar", "Ein Fehler tritt mit denselben Schritten wieder auf und lässt sich so nachweisen."],
+    ["Eingrenzen", "Ursachen schrittweise ausschließen, indem jeweils nur eine Bedingung verändert wird."],
+    ["Fehlerprotokoll", "Notiz mit Ausgangslage, Schritten, erwartetem und tatsächlichem Ergebnis."]
+  ],
+  "indikatoren": [
+    "beschreiben einen Fehler mit erwartetem und tatsächlichem Ergebnis.",
+    "verändern beim Testen nur eine Bedingung und notieren das Ergebnis.",
+    "schreiben ein Fehlerprotokoll, das eine andere Person nachvollzieht."
+  ],
+  "stolpersteine": [
+    ["Alles auf einmal ändern", "Wer mehrere Dinge gleichzeitig ändert, weiß nicht, was den Fehler behoben hat."],
+    ["„Geht nicht“ als Meldung", "Ohne Schritte und Fehlermeldung kann niemand helfen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Diagnose prüfen, nicht blind folgen",
+    "erklaerung": "KI kann mögliche Ursachen nennen. Lernende testen jede Vermutung selbst und notieren, was zutraf. Eine KI-Antwort ersetzt keinen Test. Jg 5–7: Rollenspiel mit Ursachen-Karten.",
+    "beispiel": "Ab Jg 8 beschreibt ein Kurs den Fehler im KI-Chat der Schule ohne persönliche Daten. Er testet die drei genannten Ursachen der Reihe nach.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "testen KI-Vermutungen einzeln und halten fest, welche zutrafen.",
+      "entfernen persönliche Daten aus der Fehlerbeschreibung vor der Eingabe."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Fehler in Informatiksystemen finden", "aktion": "Lernende grenzen Fehler ein, indem sie ein fehlerhaftes Programm schrittweise testen und dokumentieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Schreiben: Sachtexte", "aktion": "Lernende schreiben ein englisches Fehlerprotokoll, indem sie Schritte, erwartetes und tatsächliches Ergebnis benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Beschreiben", "aktion": "Lernende beschreiben einen Fehler präzise, indem sie Abläufe in vollständigen Schritten verfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Problemlösen", "aktion": "Lernende suchen den Fehler in einer Tabellenkalkulation, indem sie Formeln Zelle für Zelle prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung: Messung auswerten", "aktion": "Lernende klären einen Messausreißer, indem sie Sensor, Verbindung und Einstellung nacheinander prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Argumentieren und Schlussfolgern", "aktion": "Lernende prüfen Schlüsse, indem sie bei einer Fehlerdiagnose Beobachtung und Vermutung trennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Alltagshandeln und Verbraucher", "aktion": "Lernende beschreiben eine Störung, indem sie für einen Kundendienst ein Fehlerprotokoll verfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Wahrnehmen und Beschreiben", "aktion": "Lernende trennen Beobachtung und Deutung, indem sie Fehlerbeschreibungen auf Vermutungen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestaltungsprozesse", "aktion": "Lernende klären Darstellungsfehler, indem sie Bilddatei, Format und Ausgabegerät nacheinander prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende grenzen Tonprobleme ein, indem sie Kabel, Einstellung und Datei einzeln testen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Fehler in Informatiksystemen finden", "aktion": "Lernende testen KI-Diagnosen, indem sie jede genannte Ursache einzeln prüfen und bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben und Sprachmittlung", "aktion": "Lernende vergleichen eine KI-Fehlerbeschreibung mit ihrer eigenen, indem sie Genauigkeit und Vollständigkeit prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Schreiben: Überarbeiten", "aktion": "Lernende überarbeiten ihr Fehlerprotokoll, indem sie KI-Rückmeldungen auf Genauigkeit prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Argumentieren", "aktion": "Lernende suchen einen Rechenfehler, indem sie eine Kartenspielmaschine („Fehler-Maschine“) Schritt für Schritt prüfen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnisgewinnung: Messabweichungen", "aktion": "Lernende prüfen KI-Erklärungen zu Messfehlern, indem sie diese mit eigenen Kontrollmessungen abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien und Technik reflektieren", "aktion": "Lernende diskutieren Vertrauen in Diagnosen, indem sie KI-Vermutungen als begründbare oder unbegründete Aussagen einordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende beurteilen Datenschutz, indem sie prüfen, welche Fehlerangaben in einen KI-Chat dürfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung reflektieren", "aktion": "Lernende erörtern Verantwortung, indem sie fragen, wer für eine falsche KI-Diagnose einsteht.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Gestaltungsprozesse", "aktion": "Lernende prüfen KI-Hinweise zu Darstellungsfehlern, indem sie jeden Tipp an ihrer Datei ausprobieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende testen KI-Tipps zu Tonproblemen, indem sie jeden Tipp einzeln anwenden und das Ergebnis hören.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Fehler-Detektive",
+    "ablauf": "Paare erhalten eine Fehlerbeschreibung („Datei lässt sich nicht öffnen“). In 8 Min. grenzen sie ein und schreiben ein Protokoll.",
+    "moderation": "Auf einer Veränderung pro Test bestehen. Protokolle tauschen und nachstellen lassen.",
+    "leitfrage": "Welche Fehlerprotokolle verlangen Sie, bevor Lernende Hilfe holen dürfen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Fehlerprotokoll",
+    "muster": [
+      "Beschreibe einen technischen Fehler bei [Thema deines Fachs]. (3 P · AFB I)",
+      "Plane drei Testschritte, die jeweils nur eine Bedingung ändern. (4 P · AFB II)",
+      "Begründe, warum dein Protokoll den Fehler reproduzierbar macht. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Erwartetes und tatsächliches Ergebnis benannt.",
+      "Drei Tests, je eine Veränderung; Reihenfolge sinnvoll.",
+      "Begründung nennt Schritte, Bedingungen und Nachprüfbarkeit."
+    ],
+    "stunden": [
+      ["Fehler-Detektive", "Paar: Fehler eingrenzen und protokollieren", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fehlerfall, Protokoll", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Fehler auf Datei-, Programm-, Geräte- oder Netzebene liegen können.",
+    "grenzen Ursachen ein, indem sie jeweils nur eine Bedingung verändern.",
+    "bedienen die Systeminfo und lesen Fehlermeldungen zur Ursachenklärung aus.",
+    "erstellen ein Fehlerprotokoll, das andere nachstellen können.",
+    "unterscheiden einen Bedienfehler von einem technischen Defekt.",
+    "beurteilen begründet, wann sie Hilfe holen und was sie dabei mitliefern."
+  ],
+  "kel": {
+    "titel": "Fehlerdokumentation mit Lösungsweg",
+    "produkt": "Fehlerhandbuch mit drei dokumentierten Fehlerfällen, Protokoll und Eingrenzung je Fall.",
+    "prozess": "Lerntagebuch je Sitzung, Zwischenstand mit Peer-Test („Kann ich den Fehler nachstellen?“), Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Fehlerhandbuch (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Peer-Test, Überarbeitung (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zu einem Testschritt; eigene Fehlerfälle je Person; Versionsverlauf.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Mathe Jg 6 „Fehler-Maschine“ ist Vorschlag, kein belegtes Format."
+  ]
+}

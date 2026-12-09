@@ -1,0 +1,110 @@
+{
+  "nr": "1.3.3",
+  "titel": "Versionsverwaltungspraxis beherrschen (Arbeitsprozesse dokumentieren und Publikationen aktuell halten)",
+  "satz": "Ich kann Änderungen festhalten und Veröffentlichtes aktuell halten.",
+  "erklaerung": "Arbeitsprozesse werden nachvollziehbar, wenn Lernende Versionen benennen und Änderungen notieren. Veröffentlichte Dokumente halten sie aktuell: prüfen, ändern, Änderungsvermerk setzen. Alte Fassungen bleiben wiederherstellbar.",
+  "beispiel": "Ein Klassenplakat erscheint als „v1“. Nach einer Korrektur entsteht „v2“ mit Vermerk: „Zahl 2025 ersetzt, Quelle ergänzt, 08.12.“.",
+  "begriffe": [
+    ["Version", "Gespeicherter Stand einer Datei, eindeutig benannt (Datum oder Nummer)."],
+    ["Änderungsvermerk", "Kurze Notiz: Was wurde wann und warum geändert?"],
+    ["Aktualisierung", "Prüfen, ob eine veröffentlichte Information noch stimmt, und sie bei Bedarf korrigieren."]
+  ],
+  "indikatoren": [
+    "vergleichen zwei Dateiversionen und benennen die Änderungen.",
+    "dokumentieren ihre Arbeitsschritte in einem Änderungsprotokoll.",
+    "aktualisieren ein veröffentlichtes Dokument und setzen einen Änderungsvermerk."
+  ],
+  "stolpersteine": [
+    ["Datei_final_final2", "Unklare Namen machen den aktuellen Stand unauffindbar."],
+    ["Veröffentlicht heißt abgeschlossen", "Ohne Prüfung bleiben überholte Angaben jahrelang im Umlauf."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Prompts, Versionen und Aktualisierung nachvollziehbar halten",
+    "erklaerung": "Wer KI nutzt, dokumentiert Prompt, Ergebnis und eigene Änderung als eigene Version. Bei der Aktualisierung von Publikationen prüfen Lernende KI-Vorschläge an aktuellen Quellen. Veraltete KI-Angaben bleiben sonst unbemerkt.",
+    "beispiel": "Der Kurs führt ein Protokoll: Prompt, KI-Ausgabe, eigene Änderung, Entscheidung (übernommen / angepasst / nicht verwendet). Daraus entsteht Version 2.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "führen ein Prompt-Quellenprotokoll mit Entscheidung übernommen, angepasst oder nicht verwendet.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Versionen verwalten und Änderungen dokumentieren", "aktion": "Lernende vergleichen zwei Programmversionen, indem sie Unterschiede markieren und einen Änderungsvermerk schreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreibprozesse dokumentieren und überarbeiten", "aktion": "Lernende dokumentieren ihre Textüberarbeitung, indem sie je Version Änderungen auf Englisch notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte überarbeiten und Fassungen vergleichen", "aktion": "Lernende vergleichen Entwurf und Endfassung und begründen jede wesentliche Änderung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Rechen- und Auswertungsschritte dokumentieren", "aktion": "Lernende dokumentieren eine Auswertung in Versionen, indem sie Annahmen und Korrekturen notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Versuchsprotokolle führen und aktualisieren", "aktion": "Lernende aktualisieren ein Protokoll nach einer Wiederholungsmessung und vermerken, was sich geändert hat.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Argumentationen überarbeiten und Positionswandel dokumentieren", "aktion": "Lernende dokumentieren die Überarbeitung ihrer Argumentation, indem sie Positionswechsel mit Grund vermerken.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen zu Politik aktuell halten", "aktion": "Lernende aktualisieren ein Merkblatt zu einer Rechtslage, indem sie Änderungen prüfen und vermerken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Positionen und Deutungen im Wandel dokumentieren", "aktion": "Lernende dokumentieren, wie sich ihre Position zu einer Streitfrage durch Quellen verändert, in Versionen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestaltungsprozesse dokumentieren", "aktion": "Lernende speichern Entwurfsstufen eines Plakats als Versionen und notieren, was sich wodurch änderte.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kompositions- und Probenprozesse dokumentieren", "aktion": "Lernende halten Fassungen eines Arrangements als Versionen fest und vermerken Änderungen je Probe.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Versionen verwalten und Änderungen dokumentieren", "aktion": "Lernende dokumentieren KI-erzeugten und eigenen Code getrennt, indem sie jede Änderung mit Grund vermerken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreibprozesse dokumentieren und überarbeiten", "aktion": "Lernende führen ein Protokoll zu KI-Korrekturvorschlägen für englische Texte und entscheiden je Vorschlag.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Texte überarbeiten und Fassungen vergleichen", "aktion": "Lernende führen ein Prompt-Protokoll zur Textüberarbeitung und kennzeichnen übernommene KI-Passagen in Version 2.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Rechen- und Auswertungsschritte dokumentieren", "aktion": "Lernende dokumentieren, welche Rechenschritte KI vorschlug und welche sie nachgerechnet und verbessert haben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Versuchsprotokolle führen und aktualisieren", "aktion": "Lernende halten fest, welche KI-Hinweise sie ins Protokoll übernahmen, und prüfen sie an eigenen Daten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S4", "stufe": 3, "bp": "Fachkompetenz: Argumentationen überarbeiten und Positionswandel dokumentieren", "aktion": "Lernende protokollieren, wie KI-Einwände ihre These veränderten, und begründen Übernahme oder Ablehnung.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Informationen zu Politik aktuell halten", "aktion": "Lernende prüfen KI-Aktualisierungsvorschläge für ein Merkblatt an amtlichen Quellen und vermerken Abweichungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Positionen und Deutungen im Wandel dokumentieren", "aktion": "Lernende protokollieren KI-Anregungen zu ihrer Stellungnahme und begründen, was sie ablehnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gestaltungsprozesse dokumentieren", "aktion": "Lernende kennzeichnen in Entwurfsversionen, welche Teile KI-unterstützt und welche eigen gestaltet sind.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kompositions- und Probenprozesse dokumentieren", "aktion": "Lernende dokumentieren KI-Ideen für ein Arrangement und vermerken, was sie änderten oder verwarfen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Von v1 zu v2",
+    "ablauf": "Teilnehmende erhalten ein veröffentlichtes Merkblatt mit zwei überholten Angaben. Sie prüfen, korrigieren, speichern v2 und schreiben den Änderungsvermerk.",
+    "moderation": "Vermerke vergleichen: Was, wann, warum? Dateinamen der Versionen mitprüfen.",
+    "leitfrage": "Wie machen Ihre Lernenden sichtbar, was KI und was sie selbst geändert haben?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9/10 · Versionen und Änderungsvermerk",
+    "muster": [
+      "Vergleiche die beiden Versionen zu [Thema deines Fachs] und liste die Änderungen. (4 P · AFB II)",
+      "Schreibe einen Änderungsvermerk für die aktualisierte Version. (3 P · AFB II)",
+      "Beurteile das vorgegebene KI-Änderungsprotokoll auf Nachvollziehbarkeit. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Änderungen vollständig und richtig benannt.",
+      "Vermerk nennt Was, Wann und Warum.",
+      "Erkennt fehlende Angaben, z. B. Prompt, eigene Änderung, Entscheidung."
+    ],
+    "stunden": [
+      ["Von v1 zu v2", "Paar: Merkblatt prüfen, aktualisieren, vermerken", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: Versionen vergleichen, Vermerk schreiben", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "Hamburger Lernplattform (Dateiablage, z. B. iServ/Moodle)",
+      "warum": "Zeitstempel, Dateiverlauf und gemeinsame Ablage machen Arbeitsstände für Lehrkraft und Gruppe nachvollziehbar.",
+      "wie": "Lernende laden jede Fassung mit Versionsnummer und Änderungsvermerk hoch und vergleichen später zwei Stände."
+    }
+  ],
+  "koennen": [
+    "wissen, dass Versionen Nachvollziehbarkeit schaffen und alte Stände wiederherstellbar halten.",
+    "benennen Dateien mit Version oder Datum und speichern jeden wichtigen Stand.",
+    "vergleichen zwei Versionen und benennen die Änderungen.",
+    "schreiben einen Änderungsvermerk mit Was, Wann und Warum.",
+    "prüfen Veröffentlichtes regelmäßig auf Aktualität und sehen Korrekturen als Zeichen von Sorgfalt, nicht von Schwäche.",
+    "unterscheiden kleine Korrekturen von inhaltlichen Änderungen, die einen Vermerk brauchen.",
+    "beurteilen begründet, ob ein Dokument noch aktuell ist oder aktualisiert werden muss."
+  ],
+  "kel": {
+    "titel": "Versionsdossier mit Aktualisierung",
+    "produkt": "Dossier: Fachprodukt (Merkblatt oder Plakat) in drei Versionen mit Änderungsprotokoll und aktualisierter Endfassung.",
+    "prozess": "Änderungsprotokoll je Sitzung; Vorher/Nachher-Version und Peer-Review der Vermerke.",
+    "summativ": "Bewertet wird das Lernprodukt: Endfassung und Protokollqualität (50 %).",
+    "formativ": "Prozessorientiert bewertet: Versionsverlauf, Vermerke, Reaktion auf Feedback (50 %).",
+    "eigenleistung": "Versionsverlauf mit Zeitstempeln; Kurzgespräch zu einer Änderung. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Änderung je KI-Vorschlag.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "tool_mehrwert: Ob die Schulplattform einen echten Versionsverlauf bietet, je Ausstattung prüfen.",
+    "Leitfach Geschichte fehlt in der Kartenreihe; nicht ersetzt."
+  ]
+}

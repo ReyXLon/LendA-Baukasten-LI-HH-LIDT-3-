@@ -1,0 +1,109 @@
+{
+  "nr": "4.2.1",
+  "titel": "Maßnahmen für Datensicherheit und gegen Datenmissbrauch, auch im Sinne einer reflektierten Dateneingabe, berücksichtigen",
+  "satz": "Ich kann meine Daten sichern, schützen und vor jeder Eingabe prüfen, was ich preisgebe.",
+  "erklaerung": "Datensicherheit heißt: Daten sichern, Zugriff begrenzen, Missbrauch erschweren. Reflektierte Dateneingabe heißt: vor dem Tippen prüfen, wer die Angabe sieht und ob sie nötig ist. Lernende planen beides für eigene Arbeitsdateien.",
+  "beispiel": "Eine Lerngruppe sichert ihr Projektportfolio an zwei getrennten Orten. Im Anmeldeformular streichen sie freiwillige Angaben, die der Dienst nicht braucht.",
+  "begriffe": [
+    ["Datensicherung", "Kopie wichtiger Dateien an getrenntem Ort, damit Verlust oder Defekt nicht alles zerstört."],
+    ["Datenmissbrauch", "Nutzung von Daten für Zwecke, denen die Betroffenen nicht zugestimmt haben."],
+    ["Reflektierte Dateneingabe", "Vor jeder Eingabe prüfen: Wer sieht das? Ist es nötig? Ist es sensibel?"]
+  ],
+  "indikatoren": [
+    "entwickeln einen Sicherungsplan für eigene Arbeitsdateien mit zwei Speicherorten.",
+    "kennzeichnen in einem Formular Pflicht- und freiwillige Angaben.",
+    "begründen, welche Angaben sie bewusst nicht eingeben."
+  ],
+  "stolpersteine": [
+    ["Cloud gleich Sicherung", "Synchronisierte Dateien löschen sich mit. Eine echte Kopie liegt getrennt und unveränderbar."],
+    ["Alles ausfüllen", "Formularfelder wirken wie Pflicht. Freiwillige Felder bleiben oft besser leer."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Eingaben bereinigen, bevor sie den Chat erreichen",
+    "erklaerung": "Eingaben in KI-Chats können gespeichert und ausgewertet werden. Lernende entfernen sensible Angaben aus einem Beispielprompt und ersetzen sie durch Platzhalter. Die Aufgabe bleibt lösbar, die Person bleibt unerkennbar.",
+    "beispiel": "Ein fiktiver Prompt enthält Name, Adresse und Krankheitsangabe. Lernende streichen alles Personenbezogene, setzen Platzhalter ein und prüfen, ob die Frage noch trägt.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "entfernen aus einem Beispielprompt alle personenbezogenen und sensiblen Angaben.",
+      "begründen, warum eine Eingabe in einen KI-Chat Folgen über den Chat hinaus haben kann."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende entwickeln einen Sicherungsplan, indem sie Speicherorte, Rhythmus und Wiederherstellung festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Funktionale Kommunikation", "aktion": "Lernende füllen ein englisches Anmeldeformular aus, indem sie nur nötige Angaben wählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Texte verfassen", "aktion": "Lernende verfassen ein Merkblatt zur Dateneingabe, indem sie Fragen vor dem Absenden formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende prüfen, wie wenige Merkmale eine Person identifizieren, indem sie Gruppen schrittweise eingrenzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende sichern Messreihen, indem sie Originaldaten und Arbeitskopie getrennt speichern.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik und Gesellschaft", "aktion": "Lernende erörtern Privatheit als Wert, indem sie Interessen von Nutzern und Anbietern abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende klären Betroffenenrechte, indem sie Einwilligung und Zweckbindung an Beispielen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende diskutieren Schutz der Würde, indem sie Weitergabe privater Bilder in Fällen bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende veröffentlichen Werkfotos datensparsam, indem sie Gesichter, Orte und Metadaten entfernen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende sichern eigene Aufnahmen und klären, wer Zugriff auf Mitschnitte haben darf.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende prüfen, was ein KI-Dienst speichert, indem sie Datenschutzhinweise nach Eingabedaten auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende bereinigen einen englischen Prompt, indem sie Personenangaben durch Platzhalter ersetzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende überarbeiten eine Textvorlage für den KI-Chat, indem sie sensible Angaben anonymisieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende anonymisieren Klassendaten vor der KI-Auswertung und prüfen, ob Rückschlüsse bleiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende geben nur Messwerte ohne Personenbezug in die KI ein und begründen ihre Auswahl.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik und Medien", "aktion": "Lernende erörtern, ob Bequemlichkeit die Preisgabe von Daten an KI rechtfertigt, und begründen Positionen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende bewerten Einwilligungen bei KI-Diensten, indem sie Zweckbindung und Speicherdauer prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende beurteilen die Eingabe fremder Daten in KI-Dienste, indem sie Verantwortung für Dritte abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende laden keine Porträts in Bild-KI hoch und gestalten stattdessen mit fiktiven Vorlagen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende klären, welche eigenen Aufnahmen sie in KI-Werkzeuge laden dürfen, und begründen ihre Wahl.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Prompt-Bereinigung",
+    "ablauf": "Gruppen (3–4) erhalten einen fiktiven Prompt mit versteckten Personenangaben. In 6 Min. streichen sie alles Sensible, setzen Platzhalter und prüfen, ob die Aufgabe lösbar bleibt.",
+    "moderation": "Erst Angaben markieren, dann streichen. Auch indirekte Hinweise (Ort, Klasse, Hobby) besprechen.",
+    "leitfrage": "Welche Angaben geben Ihre Lernenden heute schon routiniert preis, ohne sie zu hinterfragen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Sicherungsplan und Dateneingabe",
+    "muster": [
+      "Erstelle für Dateien zu [Thema deines Fachs] einen Sicherungsplan. (4 P · AFB II)",
+      "Kennzeichne im Formular Pflicht- und freiwillige Angaben. (3 P · AFB I)",
+      "Begründe, welche Angabe du nicht eingibst. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei getrennte Orte, Rhythmus und Wiederherstellung genannt.",
+      "Pflichtangaben korrekt von freiwilligen Angaben getrennt.",
+      "Begründung nennt Sensibilität, Zweck und Empfänger der Angabe."
+    ],
+    "stunden": [
+      ["Sicherungsplan entwerfen", "Paare: Plan für Projektdateien", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Plan und Formular", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "AiS.chat (Hamburg)",
+      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: Lernende üben bereinigte Eingaben, ohne personenbezogene Daten an kommerzielle Dienste zu geben.",
+      "wie": "Aufgabe mit Platzhaltern („[Name]“, „[Ort]“) formulieren, absenden und im Verlauf prüfen, ob Personenbezug in der Eingabe geblieben ist."
+    }
+  ],
+  "koennen": [
+    "wissen, dass eine Datensicherung getrennt vom Original liegen muss.",
+    "richten für ihre Arbeitsdateien eine Sicherung an einem zweiten Ort ein und prüfen die Wiederherstellung.",
+    "schützen vertrauliche Dateien durch Zugriffsbegrenzung oder Passwortschutz.",
+    "unterscheiden Pflichtangaben von freiwilligen Angaben in Formularen.",
+    "nehmen Zurückhaltung bei der Dateneingabe als eigene Schutzmaßnahme ernst.",
+    "beurteilen begründet, ob eine Angabe für den Zweck nötig ist.",
+    "entfernen sensible Angaben aus einem Beispielprompt für einen KI-Chat."
+  ],
+  "kel": {
+    "titel": "Datensicherheits-Mappe",
+    "produkt": "Mappe mit Sicherungsplan für eigene Arbeitsdateien, Formularanalyse und Checkliste zur reflektierten Eingabe.",
+    "prozess": "Lerntagebuch über drei Wochen: Sicherung erprobt, Wiederherstellung getestet, Fehler dokumentiert; Peer-Feedback.",
+    "summativ": "Bewertet wird das Lernprodukt: Plan, Formularanalyse, Checkliste (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Testprotokoll, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Testprotokoll der Wiederherstellung mit Datum; Kurzgespräch zur Auswahl der Angaben.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Speicherung von Eingaben variiert je Dienst; im Unterricht Datenschutzhinweis des genutzten Dienstes lesen."
+  ]
+}

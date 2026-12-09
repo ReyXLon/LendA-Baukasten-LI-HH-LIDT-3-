@@ -1,0 +1,271 @@
+{
+  "nr": "2.2.1",
+  "titel": "Dateien, Informationen und Links teilen",
+  "satz": "Ich kann Dateien und Links gezielt an die richtigen Personen freigeben.",
+  "erklaerung": "Teilen heißt: Inhalt, Empfängerkreis und Rechte bewusst festlegen. Lernende wählen Leserechte oder Bearbeitungsrechte, benennen Dateien eindeutig und kommentieren Links kurz. So finden andere den Inhalt und wissen, wozu er dient.",
+  "beispiel": "Eine Gruppe legt im Dateimanager der Lernplattform einen Ordner an und gibt ihn der Klasse nur zum Lesen frei. Jeder Link trägt einen Kurzkommentar.",
+  "begriffe": [
+    [
+      "Zugriffsrecht",
+      "Festlegung, wer eine Datei nur lesen oder auch ändern darf."
+    ],
+    [
+      "Kommentierter Link",
+      "Verweis mit einem Satz zu Inhalt, Quelle und Nutzen."
+    ],
+    [
+      "Dateiname",
+      "Eindeutiger Titel mit Thema, Datum oder Version."
+    ]
+  ],
+  "indikatoren": [
+    "teilen eine Datei mit Leserechten für die richtige Personengruppe.",
+    "benennen Dateien eindeutig nach vereinbartem Muster.",
+    "ergänzen jeden Link um einen Satz zu Inhalt und Quelle."
+  ],
+  "stolpersteine": [
+    [
+      "Alle dürfen alles",
+      "Bearbeitungsrechte für alle führen zu überschriebenen oder gelöschten Inhalten."
+    ],
+    [
+      "Link ohne Kontext",
+      "Eine nackte URL sagt nichts über Inhalt oder Verlässlichkeit. Andere öffnen sie nicht."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Was darf in ein KI-Tool?",
+    "erklaerung": "Wer eine Datei in ein KI-Tool lädt, gibt sie weiter. Lernende prüfen vorher, ob Inhalt und Dienst freigegeben sind. Personendaten und fremde Rechte bleiben draußen. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Vor dem Hochladen prüft ein Kurs eine Checkliste: Personendaten enthalten? Dienst freigegeben? Fremdes Material? Dann entscheidet er.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen vor dem Hochladen mit Checkliste, ob Personendaten oder fremde Inhalte enthalten sind.",
+      "nutzen nur von der Schule freigegebene KI-Dienste für Dateien.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Daten verwalten",
+      "aktion": "Lernende teilen Dateien gezielt, indem sie im Dateimanager der Lernplattform einen Ordner mit Leserechten freigeben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Text- und Medienkompetenz",
+      "aktion": "Lernende teilen Quellen, indem sie englische Webseiten mit einem Satz Kurzkommentar in der Linkliste der Lernplattform bereitstellen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Schreiben und Medien",
+      "aktion": "Lernende geben Texte weiter, indem sie ihre Datei eindeutig benennen und in einem Abgabeordner ablegen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Darstellen und Kommunizieren",
+      "aktion": "Lernende teilen Lösungswege, indem sie Foto oder Datei mit Lesezugriff im Kurskanal bereitstellen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunikation",
+      "aktion": "Lernende teilen Messdaten, indem sie Tabellen mit Datum und Versuchsname in der Kursablage speichern.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Texte erschließen",
+      "aktion": "Lernende bauen eine Textsammlung auf, indem sie Primärtexte mit Quellenangabe und Leitfrage im Kurswiki teilen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Informationen beschaffen und teilen",
+      "aktion": "Lernende legen eine Linksammlung an, indem sie Nachrichtenquellen mit Einordnung im Wiki der Lernplattform eintragen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Texte und Quellen erschließen",
+      "aktion": "Lernende stellen Textquellen bereit, indem sie Link, Autor und Kurzinhalt in einer gemeinsamen Liste notieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Präsentieren und Dokumentieren",
+      "aktion": "Lernende legen ein Portfolio an, indem sie Werkfotos beschriftet in einem freigegebenen Ordner ablegen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musik dokumentieren",
+      "aktion": "Lernende teilen Aufnahmen, indem sie Audiodateien benennen und mit Leserechten für die Gruppe freigeben.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Daten und Datenschutz",
+      "aktion": "Lernende klären Datenfluss, indem sie in einer Skizze verfolgen, wohin eine hochgeladene Datei bei einem KI-Dienst gelangt.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Text- und Medienkompetenz",
+      "aktion": "Lernende teilen KI-Ergebnisse, indem sie einen KI-Text im Kursordner ablegen und mit Hinweis zum Prompt versehen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende diskutieren Weitergabe, indem sie an Fallkarten klären, welche Texte nie in ein Tool gehören.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende teilen KI-Lösungen, indem sie diese als KI-Entwurf benennen und in der Kursablage kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Bewerten und Kommunizieren",
+      "aktion": "Lernende teilen Daten verantwortlich, indem sie prüfen, ob eine Messreihe in ein KI-Tool geladen werden darf.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren und Urteilen",
+      "aktion": "Lernende erörtern Weitergabe, indem sie Eigentum und Datenhoheit beim Hochladen in KI-Dienste diskutieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende bewerten Datenschutz, indem sie Nutzungsbedingungen eines KI-Dienstes auf Datenweitergabe prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende diskutieren Privatsphäre, indem sie an Fällen klären, welche persönlichen Inhalte nicht weitergegeben werden.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Reflexion über Gestaltung",
+      "aktion": "Lernende klären Rechte, indem sie prüfen, ob eigene Werkfotos mit Personen in KI-Tools hochgeladen werden dürfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende klären Urheberrechte, indem sie prüfen, ob fremde Aufnahmen an KI-Dienste weitergegeben werden dürfen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Freigabe-Werkstatt",
+    "ablauf": "Gruppen (3–4) erhalten drei Dateitypen. In 6 Min. legen sie Empfängerkreis, Rechte und Dateinamen fest. Pitch: 60 Sek. zu der riskantesten Freigabe.",
+    "moderation": "Zugriffsrechte am Beispiel des eigenen LMS zeigen. Auf Personendaten in Dateien hinweisen.",
+    "leitfrage": "Wie machen Sie in einer Prüfung sichtbar, dass Lernende Freigaben selbst bewusst gewählt haben?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Freigabe und Linkkommentar",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei Rechte, die du beim Teilen einer Datei festlegst. (3 P · AFB I)",
+      "Lege für das Beispiel Dateiname, Empfängerkreis und Recht fest. (4 P · AFB II)",
+      "Prüfe die vorgegebene Eingabe für ein KI-Werkzeug: Markiere, was nicht hochgeladen werden darf, und begründe. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Lese- und Bearbeitungsrecht korrekt benannt.",
+      "Dateiname eindeutig; Empfängerkreis und Recht passen zum Zweck.",
+      "Personendaten und fremdes Material markiert; Begründung nennt Datenweitergabe und Rechte."
+    ],
+    "stunden": [
+      [
+        "Freigabe üben",
+        "Paar: Ordner in der Lernplattform anlegen und Rechte setzen",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Freigabe an Szenario planen",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Freigaben den Zugriff regeln: lesen, kommentieren oder bearbeiten.",
+    "bedienen Freigabeoptionen für Datei und Ordner und prüfen, wer Zugriff hat.",
+    "erkennen einen zu offen geteilten Link.",
+    "unterscheiden Lese- von Bearbeitungsrechten und wählen das engste passende Recht.",
+    "geben nur frei, was anderen nützt, und schützen fremde Dateien wie die eigenen.",
+    "beurteilen vor dem Teilen Inhalt, Empfängerkreis und Datenschutz.",
+    "begründen, ob eine Datei in ein KI-Werkzeug geladen wird oder nicht."
+  ],
+  "kel": {
+    "titel": "Freigabeplan für ein Kursprojekt",
+    "produkt": "Geteilter Ordner mit Namensschema, Rechtekonzept und kommentierter Linkliste zu einem Fachthema.",
+    "prozess": "Freigabeprotokoll mit begründeten Rechteänderungen; Peer-Review der Freigaben.",
+    "summativ": "Bewertet wird das Lernprodukt: Ordner, Rechtekonzept und Linkliste (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Freigabeprotokoll, Peer-Review, Reflexion (40 %).",
+    "eigenleistung": "KI-frei bewertet, weil die Freigabe live am Gerät vorgeführt und im Kurzgespräch (5 Min.) erklärt wird. KI-Nutzungsnachweis: keine KI-Nutzung vorgesehen; sonst Tool-Art, Zweck, Eingabe, Änderung vermerken.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
+    "Rechtemodell je LMS nur allgemein beschrieben; Schulkonfiguration kann abweichen."
+  ]
+}

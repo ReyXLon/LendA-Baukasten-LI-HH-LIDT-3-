@@ -1,0 +1,102 @@
+{
+  "nr": "5.3.1",
+  "titel": "Eigene Entwicklungspotenziale bei der Nutzung digitaler Werkzeuge erkennen und Strategien erarbeiten, um Kompetenzen mit digitalen Technologien aufzubauen",
+  "satz": "Ich kann benennen, was ich im Umgang mit digitalen Werkzeugen noch lernen will, und eine Übung planen.",
+  "erklaerung": "Lernende schätzen ihr Können ehrlich ein und benennen eine konkrete Hürde. Sie planen eine kleine Übung mit Ziel und Zeitraum. Danach prüfen sie, was sie nun selbstständig können.",
+  "beispiel": "Ein Schüler merkt: „Ich finde meine Dateien nicht.“ Er plant zwei Wochen lang fünf Minuten Ablage-Übung und prüft danach mit einer Suchaufgabe.",
+  "begriffe": [
+    ["Entwicklungsbereich", "Konkreter Punkt, an dem man im Umgang mit digitalen Werkzeugen noch Hilfe oder Übung braucht."],
+    ["Übungsplan", "Kurzer Plan mit Ziel, Schritten, Zeit und Kontrolle, woran man den Fortschritt erkennt."],
+    ["Selbsteinschätzung", "Begründete Einschätzung des eigenen Könnens an beobachtbaren Handlungen."]
+  ],
+  "indikatoren": [
+    "benennen eine konkrete Anwendungshürde statt „Ich bin schlecht in Technik“.",
+    "planen eine Übung mit Ziel, Schritten und Zeitraum.",
+    "prüfen nach der Übung mit einer Aufgabe, was sie selbstständig können."
+  ],
+  "stolpersteine": [
+    ["Zu allgemeine Ziele", "„Besser werden“ lässt sich nicht prüfen. Ein Ziel braucht eine Handlung."],
+    ["Tutorial gleich Können", "Nachmachen eines Videos beweist nicht, dass man es allein kann."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Übungsplan gegenlesen und Rückmeldung holen",
+    "erklaerung": "KI kann Übungsschritte vorschlagen und Aufgaben stellen. Lernende prüfen, ob der Plan zu ihrer Hürde passt, und bewerten ihr Können selbst. Jg 5–7: Übungskarten und Lernpartner statt KI-Chat.",
+    "beispiel": "Ab Jg 8 lässt ein Schüler sich drei Übungsaufgaben zur Dateiablage stellen. Er löst sie allein und notiert, was ihm noch schwerfällt.",
+    "tools": [],
+    "ampel": "GRÜN",
+    "indikatoren_ki": [
+      "wählen aus KI-Übungsvorschlägen begründet einen Plan aus.",
+      "schätzen ihr Können vor und nach der Übung selbst ein."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende planen eine Übung, indem sie eine Hürde in der Programmierung benennen und Übungsschritte festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Selbstständiges Sprachenlernen", "aktion": "Lernende planen Übungen zur Nutzung digitaler Wörterbücher, indem sie ihre Hürde benennen und ein Wochenziel setzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Lernstrategien", "aktion": "Lernende planen eine Schreibübung, indem sie eine Hürde beim digitalen Schreiben benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Werkzeuge nutzen und Lernen reflektieren", "aktion": "Lernende planen eine Übung zur Tabellenkalkulation, indem sie Hürde, Beispiele und Kontrollaufgabe festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Datenauswertung", "aktion": "Lernende planen Übungen zur Datenauswertung, indem sie benennen, welchen Schritt sie noch nicht sicher beherrschen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Selbstreflexion", "aktion": "Lernende prüfen ihre Selbsteinschätzung, indem sie Stärken und Hürden begründet voneinander unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Alltagskompetenz", "aktion": "Lernende planen Übungen für Online-Formulare, indem sie Hürden bei Anträgen und Verträgen benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Selbstwahrnehmung", "aktion": "Lernende beschreiben ihre Stärken im digitalen Alltag, indem sie diese mit einem Beispiel belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Lernprozess", "aktion": "Lernende planen eine Übung zum digitalen Gestalten, indem sie eine Technik wählen und wiederholt üben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende planen Übungen zur Aufnahmetechnik, indem sie Hürde, Übungszeit und Kontrollaufnahme festlegen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende nutzen KI als Übungspartner, indem sie sich Aufgaben stellen lassen und ihre Lösungen selbst prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Selbstständiges Sprachenlernen", "aktion": "Lernende üben mit KI-Aufgaben auf Englisch, indem sie eine Hürde benennen und ihr Können danach selbst einschätzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Lernstrategien", "aktion": "Lernende prüfen KI-Übungsvorschläge, indem sie auswählen, was zu ihrer Schreibhürde passt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Lernen reflektieren", "aktion": "Lernende klären ihren Übungsbedarf, indem sie Aufgabenkarten eines „Lerncoaches“ wählen und selbst lösen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnisgewinnung und Reflexion", "aktion": "Lernende üben Auswertungsmethoden, indem sie KI-Aufgaben lösen und Lücken am Ergebnis erkennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Selbstbestimmung und Technik", "aktion": "Lernende erörtern, wann KI-Übungshilfe Lernen stützt oder ersetzt, indem sie eigene Erfahrungen begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Alltagskompetenz", "aktion": "Lernende prüfen KI-Hinweise zu Online-Formularen, indem sie diese an einem Beispiel nachvollziehen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Selbstwahrnehmung und Verantwortung", "aktion": "Lernende reflektieren, wie KI-Rückmeldungen ihr Selbstbild beeinflussen, indem sie diese mit eigener Einschätzung vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Lernprozess", "aktion": "Lernende üben eine Technik, indem sie KI-Rückmeldungen zu ihrem Entwurf prüfen und selbst entscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende üben mit KI-Übungsvorschlägen, indem sie eine Aufnahme vergleichen und selbst bewerten.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Meine Lernhürde",
+    "ablauf": "Teilnehmende benennen in 3 Min. eine eigene digitale Hürde und planen im Paar eine Übung mit Ziel, Zeit und Kontrollaufgabe.",
+    "moderation": "Konkrete Handlung statt Gefühl verlangen. Kontrollaufgabe vorab festlegen.",
+    "leitfrage": "Wie geben Sie Lernenden Raum, Hürden offen zu benennen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Hürde und Übungsplan",
+    "muster": [
+      "Beschreibe eine Hürde bei der Arbeit mit [Thema deines Fachs] digital. (3 P · AFB I)",
+      "Plane eine Übung mit Ziel, Schritten und Zeitraum. (4 P · AFB II)",
+      "Begründe, woran du erkennst, dass du die Hürde überwunden hast. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Hürde konkret als Handlung beschrieben.",
+      "Plan enthält Ziel, Schritte, Zeitraum.",
+      "Kontrollaufgabe oder Kriterium nachvollziehbar."
+    ],
+    "stunden": [
+      ["Meine Lernhürde", "Paar: Hürde benennen, Übung planen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Hürde, Plan, Kontrollkriterium", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Können sich an Handlungen zeigt und nicht am Gefühl.",
+    "benennen eine konkrete Anwendungshürde bei einem digitalen Werkzeug.",
+    "planen eine Übung mit Ziel, Zeitraum und Kontrollaufgabe.",
+    "nutzen ein Tutorial und lösen danach eine Aufgabe ohne Anleitung.",
+    "nehmen Rückmeldungen als Hinweis auf Entwicklungsbereiche ernst.",
+    "beurteilen begründet, ob eine Übung ihre Hürde verkleinert hat."
+  ],
+  "kel": {
+    "titel": "Lern- und Übungsportfolio",
+    "produkt": "Portfolio: Selbsteinschätzung, benannte Hürde, Übungsplan, Kontrollaufgabe, Schlussbilanz.",
+    "prozess": "Lerntagebuch über zwei bis drei Wochen, Zwischenstand mit Peer-Feedback, Reflexion zur Wirkung.",
+    "summativ": "Bewertet wird das Lernprodukt: Portfolio mit Plan und Bilanz (z. B. 50 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Zwischenstand, Reflexion (z. B. 50 %).",
+    "eigenleistung": "Kurzgespräch zur Kontrollaufgabe; individuelle Hürde; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Mathe Jg 7 „Lerncoach“-Aufgabenkarten ist Vorschlag, kein belegtes Format."
+  ]
+}

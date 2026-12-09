@@ -1,0 +1,104 @@
+{
+  "nr": "4.4.1",
+  "titel": "Umweltauswirkungen digitaler Technologien berücksichtigen",
+  "satz": "Ich kann Umweltfolgen digitaler Technik einschätzen und mein Nutzungsverhalten darauf ausrichten.",
+  "erklaerung": "Digitale Technik braucht Rohstoffe, Energie und Platz für Daten. Herstellung, Nutzung und Entsorgung belasten die Umwelt. Lernende vergleichen Handlungsoptionen wie Reparatur, längere Nutzung und weniger Speicher und entscheiden begründet.",
+  "beispiel": "Ein fiktives Tablet hat einen defekten Akku. Lernende vergleichen Reparatur und Neukauf anhand von Umweltdaten und treffen eine begründete Empfehlung.",
+  "begriffe": [
+    ["Lebenszyklus", "Weg eines Geräts von Rohstoffabbau über Herstellung und Nutzung bis zur Entsorgung."],
+    ["Rechenzentrum", "Anlage mit Servern, die Daten speichern und verarbeiten und dafür Strom und Kühlung brauchen."],
+    ["Elektroschrott", "Ausgediente Geräte, die Schadstoffe und wertvolle Rohstoffe enthalten."]
+  ],
+  "indikatoren": [
+    "beschreiben drei Stationen im Lebenszyklus eines Geräts mit Umweltfolgen.",
+    "vergleichen Reparatur und Neukauf anhand vorgegebener Umweltdaten.",
+    "nennen und begründen zwei Maßnahmen zur Verringerung digitaler Ressourcennutzung."
+  ],
+  "stolpersteine": [
+    ["Digital gleich sauber", "Daten wirken unsichtbar, brauchen aber Geräte, Netze und Strom. Folgen entstehen an anderen Orten."],
+    ["Einzelmaßnahme als Lösung", "Ein ausgeschaltetes Gerät rettet wenig. Länger nutzen, reparieren und weniger anschaffen wirkt stärker."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Nutzung als Ressourcenfrage prüfen",
+    "erklaerung": "KI-Anwendungen brauchen Rechenleistung und damit Energie, Kühlung und Hardware. Lernende fragen, ob eine KI-Nutzung nötig ist oder ob eine einfachere Lösung genügt. Zahlen bleiben qualitativ oder stammen aus belegten Quellen.",
+    "beispiel": "Eine Klasse sammelt Aufgaben, die sie bisher mit KI lösten. Gemeinsam entscheiden sie, welche auch mit Suche, Nachschlagen oder eigenem Denken gelingen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "begründen, warum KI-Nutzung Ressourcen verbraucht, auch wenn der Verbrauch unsichtbar bleibt.",
+      "entscheiden für drei Aufgaben begründet, ob KI nötig ist."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende prüfen Speichernutzung, indem sie doppelte und unnötige Dateien finden und löschen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende werten einen englischen Sachtext zu Elektroschrott aus, indem sie Ursachen und Maßnahmen herausarbeiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Erörtern", "aktion": "Lernende erörtern die Frage Reparatur oder Neukauf, indem sie Argumente ordnen und gewichten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Rechnen mit Größen", "aktion": "Lernende vergleichen Nutzungsdauern von Geräten, indem sie Kosten pro Jahr berechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Energie und Leistung", "aktion": "Lernende messen den Stromverbrauch von Geräten, indem sie Leistung und Betriebsdauer erfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik und Gesellschaft", "aktion": "Lernende erörtern Verantwortung für künftige Generationen, indem sie Konsum und Nachhaltigkeit gegeneinander abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft und Verbraucher", "aktion": "Lernende klären Rechte auf Reparatur, indem sie Garantie und Ersatzteilangebote an Fällen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Verantwortung für die Schöpfung", "aktion": "Lernende erörtern Verantwortung für Umwelt, indem sie Konsumgewohnheiten an Wertvorstellungen messen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten aus Elektroschrott ein Objekt, indem sie Bauteile gezielt umnutzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Technik", "aktion": "Lernende reparieren oder pflegen Kopfhörer und Kabel, indem sie Defekte benennen und beheben.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende erklären Ressourcenbedarf von KI-Anwendungen, indem sie Rechenschritte und Rechenzentren in einem Schema darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende vergleichen zwei englische Texte zu KI und Umwelt und prüfen Quellen auf Belege.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Erörtern", "aktion": "Lernende erörtern, ob KI-Nutzung für Hausaufgaben vertretbar ist, und gewichten Umweltargumente.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Rechnen mit Größen", "aktion": "Lernende rechnen mit selbst gesetzten Annahmen den Aufwand von KI-Abfragen durch und kennzeichnen Unsicherheiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Energie und Leistung", "aktion": "Lernende vergleichen Energiebedarf von Geräten und Diensten, indem sie Messdaten der Klasse auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik und Medien", "aktion": "Lernende erörtern, ob Bequemlichkeit durch KI Umweltkosten rechtfertigt, und begründen Positionen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft und Verbraucher", "aktion": "Lernende prüfen Umweltversprechen von KI-Anbietern, indem sie Behauptungen und Belege gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Verantwortung für die Schöpfung", "aktion": "Lernende beurteilen Technikeinsatz im Licht von Bewahrung der Schöpfung und wägen Nutzen und Kosten ab.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende entscheiden, ob ein Bild per KI oder von Hand entsteht, und begründen Ressourceneinsatz.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Technik", "aktion": "Lernende beurteilen KI-Musikerzeugung gegenüber eigenem Spiel, indem sie Aufwand und Ressourcen abwägen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Reparatur oder Neukauf?",
+    "ablauf": "Kleingruppen erhalten einen fiktiven Gerätedefekt mit Kosten- und Umweltangaben. In 8 Min. entscheiden sie und begründen im Plenum. Danach Frage: Wo spielt KI-Nutzung hinein?",
+    "moderation": "Nur belegte Angaben nutzen. Fehlende Zahlen als offene Frage markieren, nicht schätzen.",
+    "leitfrage": "Für welche Aufgaben in Ihrem Fach ist KI wirklich nötig, und für welche reicht ein einfacheres Mittel?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Reparatur oder Neukauf",
+    "muster": [
+      "Beschreibe drei Stationen im Lebenszyklus eines Geräts zu [Thema deines Fachs]. (3 P · AFB I)",
+      "Vergleiche Reparatur und Neukauf anhand der Angaben. (4 P · AFB II)",
+      "Beurteile begründet, welche Maßnahme die Umwelt am meisten entlastet. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Rohstoffe, Herstellung, Nutzung, Entsorgung korrekt zugeordnet.",
+      "Vergleich nutzt die Angaben und nennt Vor- und Nachteile.",
+      "Urteil begründet, mit Bezug auf Nutzungsdauer und Ressourcen."
+    ],
+    "stunden": [
+      ["Reparatur oder Neukauf?", "Gruppen vergleichen anhand von Angaben", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Vergleich und Urteil", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Herstellung, Nutzung und Entsorgung digitaler Geräte die Umwelt belasten.",
+    "ordnen Speicher- und Datennutzung als Energie- und Ressourcenfrage ein.",
+    "räumen Speicher auf, löschen doppelte Dateien und wählen sparsame Einstellungen.",
+    "unterscheiden belegte Umweltdaten von unbelegten Behauptungen.",
+    "nehmen längere Nutzung und Reparatur als eigene Umweltmaßnahme ernst.",
+    "beurteilen begründet, ob Reparatur oder Neukauf sinnvoller ist.",
+    "beurteilen, ob die Nutzung von KI für eine Aufgabe nötig ist."
+  ],
+  "kel": {
+    "titel": "Digitaler Fußabdruck der Klasse",
+    "produkt": "Projektbericht: Messdaten der Klasse, Lebenszyklus eines Geräts, Handlungsempfehlungen für die Schule.",
+    "prozess": "Projektjournal über mehrere Wochen: Messungen, Quellenprüfung, Zwischenstand mit Peer-Feedback, Reflexion zur KI-Nutzung.",
+    "summativ": "Bewertet wird das Lernprodukt: Bericht, Datenauswertung, Empfehlungen (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Journal, Quellenprüfung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Messreihe mit Datum; Kurzgespräch zu einer Empfehlung; Versionsverlauf; Quellen markiert.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Keine Zahlen zu Energie- oder Rohstoffbedarf genannt; belegte Quellen vor Einsatz im Unterricht ergänzen.",
+    "Biologie fehlt in der vorgegebenen Fächerreihe; Umweltbezug der Prüfung ggf. mit BIO abstimmen."
+  ]
+}

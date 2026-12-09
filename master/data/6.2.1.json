@@ -1,0 +1,110 @@
+{
+  "nr": "6.2.1",
+  "titel": "Vorteile und Risiken digitaler Geschäftsaktivitäten und Services kennen und beurteilen",
+  "satz": "Ich kann Nutzen, Kosten und Datenverwendung digitaler Dienste vergleichen und begründet beurteilen.",
+  "erklaerung": "Viele digitale Dienste sind „kostenlos“ und finanzieren sich über Werbung, Abos oder Datenhandel. Lernende fragen: Was bekomme ich, was zahle ich, welche Daten gebe ich? Sie beurteilen ein Geschäftsmodell aus Nutzersicht.",
+  "beispiel": "Eine Klasse vergleicht einen werbefinanzierten Dienst mit einem Abo-Dienst. Sie listet Nutzen, Kosten und genutzte Daten in einer Tabelle.",
+  "begriffe": [
+    ["Geschäftsmodell", "Art, wie ein Dienst Einnahmen erzielt, z. B. Werbung, Abo oder Datenverwertung."],
+    ["Datenverwendung", "Wofür ein Anbieter erhobene Daten nutzt: Dienst verbessern, Werbung, Weitergabe."],
+    ["Nutzen-Kosten-Abwägung", "Vergleich von Vorteilen mit Preis, Daten, Zeit und Abhängigkeit."]
+  ],
+  "indikatoren": [
+    "ordnen einen Dienst einem Geschäftsmodell zu und begründen die Zuordnung.",
+    "vergleichen Nutzen, Kosten und Datenverwendung zweier Dienste in einer Tabelle.",
+    "beurteilen begründet, ob sie den Dienst nutzen würden, und nennen Bedingungen."
+  ],
+  "stolpersteine": [
+    ["Kostenlos heißt gratis", "Bezahlt wird oft mit Daten und Aufmerksamkeit. Gegenleistung ausdrücklich benennen."],
+    ["Nur Risiken sehen", "Dienste haben echten Nutzen. Ein Urteil wägt beides ab und bleibt begründet."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Geschäftsmodelle KI-gestützter Dienste prüfen",
+    "erklaerung": "KI-Dienste brauchen Daten und Rechenleistung. Lernende fragen, wer zahlt, welche Eingaben gespeichert werden und wozu. Unplugged: Fallkarten zu fiktiven Diensten. Das Urteil bleibt bei den Lernenden.",
+    "beispiel": "Lernende lesen die Nutzungsbedingungen eines fiktiven KI-Dienstes als Auszug. Sie markieren Datenverwendung und entscheiden, welche Eingaben sie nie machen würden.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "benennen, welche Eingaben bei KI-Diensten sensibel sind und warum.",
+      "begründen, wie sich ein KI-Dienst finanziert und was das für Nutzende bedeutet."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Datenerhebung und Datenschutz", "aktion": "Lernende untersuchen, welche Daten ein Dienst benötigt, indem sie Berechtigungen einer App auflisten und bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informationen in Medien beurteilen", "aktion": "Lernende vergleichen englischsprachige Angebote zweier Dienste, indem sie Preis- und Datenhinweise herausarbeiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sachtexte verstehen und beurteilen", "aktion": "Lernende analysieren Werbetexte eines Dienstes, indem sie Versprechen und Kleingedrucktes gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Funktionen und Prozentrechnung", "aktion": "Lernende berechnen Gesamtkosten von Abo-Modellen, indem sie Monats- und Jahrespreise vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Energie und Technik bewerten", "aktion": "Lernende schätzen den Energiebedarf eines Streamingdienstes, indem sie Datenmengen und Verbrauchswerte rechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik, Medien und Gesellschaft", "aktion": "Lernende erörtern, ob Daten als Bezahlung fair sind, indem sie Argumente nach Freiheit und Fairness gewichten.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verbraucherrechte und Märkte", "aktion": "Lernende beurteilen ein Geschäftsmodell, indem sie Kosten, Datenverwendung und Verbraucherrechte vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Gerechtigkeit", "aktion": "Lernende erörtern, wann Datenhandel Menschen schadet, indem sie Fallbeispiele nach Würde und Gerechtigkeit prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung und Werbung", "aktion": "Lernende analysieren, wie ein Dienst Kaufanreize gestaltet, indem sie Farben, Schaltflächen und Hinweise untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musikmarkt und Urheberrecht", "aktion": "Lernende vergleichen Einnahmen für Künstler bei Abo, Kauf und Werbung, indem sie Beispielrechnungen auswerten.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Datenverarbeitung und Maschinelles Lernen", "aktion": "Lernende erklären, wozu KI-Dienste Eingaben nutzen, indem sie Datenflüsse in einem Schaubild nachzeichnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informationen in Medien beurteilen", "aktion": "Lernende lesen englische Nutzungsbedingungen eines KI-Dienstes, indem sie Aussagen zu Daten markieren und zusammenfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Sachtexte verstehen und beurteilen", "aktion": "Lernende vergleichen Werbeversprechen eines KI-Dienstes mit dessen Bedingungen, indem sie Widersprüche belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Funktionen und Prozentrechnung", "aktion": "Lernende vergleichen Preismodelle von KI-Diensten, indem sie Kosten je Nutzung und im Jahr berechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Energie und Technik bewerten", "aktion": "Lernende schätzen den Energiebedarf von KI-Anfragen, indem sie veröffentlichte Näherungswerte kritisch einordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Fragen stellen und Argumente prüfen", "aktion": "Lernende diskutieren „Ist ein Geschenk wirklich gratis?“, indem sie auf Papier ein Dienst-Szenario mit Gegenleistung durchspielen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verbraucherrechte und Märkte", "aktion": "Lernende beurteilen ein KI-Abo-Modell, indem sie Datenschutz, Kosten und Verbraucherrechte abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Gerechtigkeit", "aktion": "Lernende erörtern, wer vom Geschäft mit KI profitiert, indem sie Interessen verschiedener Gruppen benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Urheberschaft und Gestaltung", "aktion": "Lernende diskutieren, wer an KI-generierten Bildern verdient, indem sie Urheberschaft und Trainingsdaten gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musikmarkt und Urheberrecht", "aktion": "Lernende bewerten KI-erzeugte Musik im Geschäftsmodell, indem sie Rechte und Vergütung für Musizierende abwägen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Was kostet „kostenlos“?",
+    "ablauf": "Gruppen (3–4) erhalten Steckbriefe fiktiver Dienste. In 8 Min. füllen sie eine Nutzen-Kosten-Daten-Tabelle aus und entscheiden: nutzen, begrenzen oder meiden. Entscheidung in 60 Sek. begründen.",
+    "moderation": "Nicht moralisieren. Abwägung mit Kriterien statt „gut“ und „böse“ einfordern.",
+    "leitfrage": "Welche Daten würden Ihre Lernenden für welchen Nutzen abgeben – und wer entscheidet das bei Ihnen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Geschäftsmodell beurteilen",
+    "muster": [
+      "Ordne einen Dienst in [Thema deines Fachs] einem Geschäftsmodell zu. (3 P · AFB I)",
+      "Vergleiche Nutzen, Kosten und Datenverwendung zweier Dienste. (4 P · AFB II)",
+      "Beurteile begründet, unter welchen Bedingungen du den Dienst nutzt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Geschäftsmodell richtig benannt und begründet.",
+      "Mindestens drei Vergleichskriterien sachlich und am Material belegt.",
+      "Urteil wägt Nutzen und Risiken ab und nennt klare Bedingungen."
+    ],
+    "stunden": [
+      ["Was kostet „kostenlos“?", "Gruppe: Steckbriefe vergleichen, Entscheidung treffen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Dienst, Vergleich und Urteil", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "Datenschutz- und Berechtigungsmenü des Betriebssystems",
+      "warum": "Lernende sehen konkret, welche Daten eine App anfragt, und beurteilen Datenverwendung am eigenen Gerät statt nur theoretisch.",
+      "wie": "Berechtigungsliste einer Beispiel-App öffnen, jede Anfrage dem Dienstnutzen zuordnen und überflüssige Rechte begründet abschalten."
+    }
+  ],
+  "koennen": [
+    "wissen, dass digitale Dienste sich über Werbung, Abos oder Datenverwertung finanzieren.",
+    "öffnen das Datenschutzmenü des Geräts und prüfen, welche Berechtigungen eine App besitzt.",
+    "begrenzen Berechtigungen auf das, was der Dienst für seine Funktion braucht.",
+    "unterscheiden Nutzen, Kosten und Datenverwendung eines Dienstes in einer Tabelle.",
+    "nehmen Datensparsamkeit als eigene Schutzmaßnahme ernst.",
+    "beurteilen begründet, ob ein Geschäftsmodell aus Nutzersicht fair ist.",
+    "beurteilen, welche Eingaben sie KI-Diensten nicht anvertrauen."
+  ],
+  "kel": {
+    "titel": "Dienste-Check mit Entscheidungsmerkblatt",
+    "produkt": "Merkblatt zu zwei Diensten: Geschäftsmodell, Nutzen-Kosten-Daten-Vergleich und begründete Nutzungsempfehlung für Mitschüler.",
+    "prozess": "Arbeitsprotokoll je Sitzung, Zwischenstand mit Peer-Feedback, überarbeitete Fassung mit Änderungsnotiz.",
+    "summativ": "Bewertet wird das Lernprodukt: Merkblatt und Empfehlung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Protokoll, Überarbeitung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Dienstauswahl mit Begründung; Kurzgespräch zur Empfehlung; Versionsverlauf der Abgabe.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Energiebedarf KI-Anfragen: Näherungswerte schwanken stark; nur mit Quellenkritik im Unterricht verwenden.",
+    "Rechtslage Urheberschaft bei KI-Bildern im Fluss; vor Unterrichtseinsatz aktuell prüfen."
+  ]
+}

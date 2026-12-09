@@ -1,0 +1,109 @@
+{
+  "nr": "4.2.3",
+  "titel": "Sicherheitseinstellungen von Systemen aktuell halten",
+  "satz": "Ich kann Sicherheitseinstellungen meiner Geräte und Konten prüfen und aktuell halten.",
+  "erklaerung": "Updates schließen bekannte Sicherheitslücken. Freigaben und Kontoschutz veralten, wenn niemand sie prüft. Lernende kontrollieren regelmäßig Updates, Freigaben und Anmeldeschutz und dokumentieren Änderungen.",
+  "beispiel": "Lernende prüfen auf einem Übungsgerät den Update-Stand, widerrufen eine alte Freigabe und notieren beides im Änderungsprotokoll.",
+  "begriffe": [
+    ["Update", "Aktualisierung, die Fehler und bekannte Sicherheitslücken in Software schließt."],
+    ["Freigabe", "Erlaubnis, dass andere Personen oder Dienste auf Dateien oder Konten zugreifen."],
+    ["Änderungsprotokoll", "Notiz: Datum, geänderte Einstellung, Grund, Ergebnis."]
+  ],
+  "indikatoren": [
+    "prüfen den Update-Stand eines Übungsgeräts und stoßen fehlende Updates an.",
+    "überprüfen Freigaben und widerrufen nicht mehr benötigte.",
+    "dokumentieren Änderungen mit Datum und Grund."
+  ],
+  "stolpersteine": [
+    ["Update später", "Verschobene Updates bleiben liegen. Feste Prüftermine helfen mehr als guter Wille."],
+    ["Einmal eingestellt", "Freigaben und Kontoschutz verändern sich mit der Nutzung. Regelmäßig prüfen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Als Tutor beim Prüfen der Einstellungen",
+    "erklaerung": "Nach erarbeiteten Grundlagen kann ein KI-Chat der Schule als Übungstutor dienen: Er stellt Prüffragen zu Einstellungen und erklärt Begriffe. Lernende prüfen die Aussagen am echten Menü, denn Menüwege ändern sich.",
+    "beispiel": "Eine Schülerin lässt sich eine Prüfliste für Kontoschutz erstellen und gleicht jeden Punkt mit dem tatsächlichen Einstellungsmenü ab.",
+    "tools": [],
+    "ampel": "GRÜN",
+    "indikatoren_ki": [
+      "prüfen KI-Hinweise zu Menüwegen am echten Einstellungsmenü.",
+      "kennzeichnen in ihrem Protokoll, welche Schritte aus KI-Hinweisen stammen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende prüfen Update-Stand und Freigaben, indem sie ein Wartungsprotokoll für ein Übungsgerät führen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende deuten englische Update-Meldungen, indem sie Warnung, Nutzen und nächsten Schritt benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende verfassen eine Prüfanleitung zu Updates, indem sie Schritte klar und knapp formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten darstellen", "aktion": "Lernende planen Prüftermine, indem sie Abstände berechnen und in einer Zeitleiste eintragen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Messgeräte und Daten", "aktion": "Lernende halten Messsoftware aktuell, indem sie Version, Update und Auswirkung auf Messwerte dokumentieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Ethik und Texte", "aktion": "Lernende erörtern Pflicht zur Selbstsicherung, indem sie Texte zu Verantwortung und Fürsorge auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende klären Herstellerpflichten bei Updates, indem sie Verbraucherrechte an Fällen anwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Verantwortung für geteilte Geräte, indem sie Pflichten in der Gemeinschaft aushandeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten eine Prüfkarte zum Gerätecheck, indem sie Symbole und Kurztexte kombinieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Technik", "aktion": "Lernende halten Aufnahmesoftware aktuell, indem sie Update-Stand und Projektkompatibilität vor Änderungen prüfen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende erstellen mit dem KI-Chat eine Prüfliste und gleichen sie am Gerät ab.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprachmittlung", "aktion": "Lernende lassen englische Systemmeldungen vom KI-Chat erklären und prüfen die Erklärung am Menü.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende verbessern eine Prüfanleitung mit KI-Feedback und kennzeichnen übernommene Änderungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten darstellen", "aktion": "Lernende lassen Prüftermine vom KI-Chat vorschlagen und rechnen die Abstände nach.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Messgeräte und Daten", "aktion": "Lernende klären mit dem KI-Chat Update-Folgen für Messsoftware und prüfen Aussagen im Handbuch.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Ethik und Texte", "aktion": "Lernende prüfen KI-Ratschläge zur Sicherheitspflege, indem sie Begründungen auf Stichhaltigkeit untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende vergleichen KI-Auskünfte zu Herstellerpflichten mit geprüften Quellen und bewerten Abweichungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern, ob automatische Updates Eigenverantwortung ersetzen, und begründen Positionen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende vergleichen KI-Entwürfe für eine Prüfkarte mit eigenen und wählen begründet.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Technik", "aktion": "Lernende lassen sich Prüffragen zu Aufnahmesoftware stellen und beantworten sie am eigenen Gerät.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Gerätecheck im Stationenlauf",
+    "ablauf": "Drei Stationen: Updates, Freigaben, Kontoschutz. Kleingruppen prüfen je ein Übungsgerät 5 Min. und tragen Befunde ins Änderungsprotokoll ein. Auswertung im Plenum.",
+    "moderation": "Nur Übungsgeräte ohne echte Konten nutzen. Protokoll als Ergebnis sichern, nicht die Einstellung allein.",
+    "leitfrage": "Wann prüfen Ihre Lernenden ihre Einstellungen zum letzten Mal, und wer erinnert sie daran?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Einstellungen prüfen und dokumentieren",
+    "muster": [
+      "Nenne drei Einstellungen, die bei [Thema deines Fachs] aktuell bleiben müssen. (3 P · AFB I)",
+      "Erstelle ein Änderungsprotokoll für zwei Einstellungen. (4 P · AFB II)",
+      "Begründe einen festen Prüfrhythmus. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Updates, Freigaben, Kontoschutz oder Berechtigungen genannt.",
+      "Datum, Änderung, Grund und Ergebnis je Eintrag vorhanden.",
+      "Begründung nennt Veralten von Schutz und Zuständigkeit."
+    ],
+    "stunden": [
+      ["Gerätecheck", "Stationenlauf mit Übungsgerät und Protokoll", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Fall mit Protokollvorlage", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "Sicherheits- und Update-Einstellungen des Betriebssystems",
+      "warum": "Zeigt Update-Stand und Kontoschutz an einem Ort. Lernende prüfen selbst, statt Zustand zu vermuten.",
+      "wie": "Am Übungsgerät Update-Verlauf öffnen, automatische Updates einschalten und Ergebnis mit Datum im Protokoll eintragen."
+    }
+  ],
+  "koennen": [
+    "wissen, dass Updates bekannte Sicherheitslücken schließen.",
+    "prüfen den Update-Stand ihres Geräts und stoßen fehlende Updates an.",
+    "überprüfen Freigaben und widerrufen nicht mehr benötigte.",
+    "schalten Zwei-Faktor-Anmeldung und automatische Updates in einem Übungskonto ein.",
+    "dokumentieren Änderungen mit Datum, Grund und Ergebnis.",
+    "nehmen regelmäßiges Prüfen als eigene Schutzmaßnahme ernst.",
+    "beurteilen begründet, wann eine Einstellung veraltet ist."
+  ],
+  "kel": {
+    "titel": "Wartungsprotokoll über vier Wochen",
+    "produkt": "Wartungsmappe: Prüfplan, wöchentliche Protokolle, Änderungen an Freigaben und Kontoschutz, Abschlussbericht.",
+    "prozess": "Wöchentlicher Protokolleintrag, Zwischenstand mit Peer-Feedback, Reflexion zur Wirkung der Prüfroutine.",
+    "summativ": "Bewertet wird das Lernprodukt: Prüfplan, Protokolle, Abschlussbericht (z. B. 55 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Regelmäßigkeit, Überarbeitung, Reflexion (z. B. 45 %).",
+    "eigenleistung": "Datierte Protokolleinträge; Kurzgespräch zu einer Änderung; Versionsverlauf der Mappe.",
+    "ampel": "GRÜN"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Menüwege der Betriebssysteme ändern sich; Schulgeräte-Richtlinie (Updates durch Administration) vorab klären."
+  ]
+}

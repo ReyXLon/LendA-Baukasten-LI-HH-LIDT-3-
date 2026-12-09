@@ -1,0 +1,106 @@
+{
+  "nr": "3.3.3",
+  "titel": "Persönlichkeitsrechte beachten",
+  "satz": "Ich kann Bild, Stimme und Daten anderer schützen und vor dem Teilen fragen.",
+  "erklaerung": "Persönlichkeitsrechte schützen Menschen vor ungewollter Veröffentlichung von Bild, Stimme und Daten. Vor dem Teilen klären Lernende: Wer ist erkennbar? Wer hat eingewilligt? Bei Minderjährigen entscheiden oft auch die Sorgeberechtigten mit. Das sind Grundlagen, keine Rechtsberatung.",
+  "beispiel": "Für ein Klassenvideo klärt die Gruppe vorab, wer zu sehen und zu hören ist. Wer nicht zustimmt, wird gefilmt von hinten oder gar nicht.",
+  "begriffe": [
+    ["Recht am eigenen Bild", "Jeder Mensch entscheidet grundsätzlich selbst, ob Bilder von ihm veröffentlicht werden."],
+    ["Einwilligung", "Freiwillige, informierte Zustimmung, die man widerrufen kann."],
+    ["Personenbezogene Daten", "Angaben, die eine Person erkennbar machen, z. B. Name, Foto, Stimme, Adresse (DSGVO)."]
+  ],
+  "indikatoren": [
+    "prüfen vor dem Teilen, welche Personen erkennbar sind.",
+    "holen Einwilligungen ein oder verändern das Produkt, damit niemand erkennbar bleibt.",
+    "begründen, warum eine Veröffentlichung trotz Klassenwitz verletzend sein kann."
+  ],
+  "stolpersteine": [
+    ["Im Klassenchat teilen = privat", "Weitergeleitete Bilder und Aufnahmen sind schwer zurückzuholen. Die Kontrolle ist weg."],
+    ["Einmal erlaubt = immer erlaubt", "Eine Einwilligung gilt für einen Zweck und kann widerrufen werden."]
+  ],
+  "tool_mehrwert": [],
+  "ki_block": {
+    "titel": "Mit KI: Persönlichkeitsrechte bei KI-Bildern und -Stimmen",
+    "erklaerung": "KI kann Bilder und Stimmen echter Menschen nachbilden, auch Deepfakes. Auch diese Nachbildungen berühren Persönlichkeitsrechte. Lernende geben keine Fotos oder Daten echter Personen in KI-Werkzeuge ein und ordnen Fälle ein. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Die Klasse bespricht einen erfundenen Fall: Ein täuschend echtes KI-Bild zeigt eine fiktive Mitschülerin. Sie sammelt Folgen für die Betroffene und mögliche Schritte.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "nennen, warum Fotos und Stimmen echter Personen nicht in KI-Werkzeuge gehören.",
+      "ordnen einen Deepfake-Fall nach Betroffenen, Folgen und möglichen Schritten.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Daten und Datenschutz", "aktion": "Lernende prüfen ein Schulprojekt, indem sie personenbezogene Daten auflisten und sparsamer gestalten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende diskutieren auf Englisch ein Foto-Fallbeispiel, indem sie Einwilligung und Folgen für Betroffene abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Sprechen und Zuhören", "aktion": "Lernende gestalten ein Interview, indem sie vorab Einwilligung und Verwendungszweck mündlich klären und notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Mit Daten arbeiten", "aktion": "Lernende werten eine Umfrage aus, indem sie Angaben anonymisieren, damit keine Person erkennbar bleibt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende dokumentieren einen Versuch mit Foto, indem sie Personen unkenntlich halten und Einwilligungen klären.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende erörtern Privatsphäre und Würde, indem sie Fälle von ungewollter Veröffentlichung ethisch bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gesellschaft und Recht", "aktion": "Lernende vertreten in einem Rollenspiel Persönlichkeitsrecht und Meinungsfreiheit, indem sie einen Fall abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende erörtern Würde des Menschen, indem sie Fälle bloßstellender Veröffentlichung bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Fotografie gestalten", "aktion": "Lernende gestalten eine Porträtserie, indem sie Einwilligungen einholen und Zweck der Veröffentlichung festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende nehmen ein Klassenlied auf, indem sie vorab klären, wer zu hören ist und wo die Aufnahme geteilt wird.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Daten und Datenschutz", "aktion": "Lernende prüfen, wie Bilderkennung Gesichter verarbeitet, und bewerten Risiken für Persönlichkeitsrechte.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende analysieren einen Deepfake-Fall in einem englischen Beitrag und benennen Folgen für Betroffene.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medien analysieren", "aktion": "Lernende vergleichen echte und KI-erzeugte Aufnahmen, indem sie Täuschungshinweise sammeln und Folgen erörtern.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Mit Daten arbeiten", "aktion": "Lernende bewerten, wie sich Personen aus scheinbar anonymen Daten wieder erkennen lassen, anhand eines Fallbeispiels.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bewerten", "aktion": "Lernende erörtern Sensor- und Kameradaten im Alltag und bewerten, welche Daten Personen verraten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Philosophische Fragen entwickeln", "aktion": "Lernende fragen „Wann ist ein Bild von mir noch meins?“, indem sie Autonomie und Würde auf Fälle mit KI-Bildern anwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Recht", "aktion": "Lernende analysieren einen Deepfake-Fall im Rollenspiel und ordnen Betroffene, Plattform und Verursacher ein.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende besprechen Fallkarten zu Fälschungen von Bild und Stimme und bewerten sie nach Würde.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung analysieren", "aktion": "Lernende analysieren manipulierte Porträts und erörtern, wann Gestaltung die Person verletzt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musik reflektieren", "aktion": "Lernende erörtern Stimmnachahmung durch KI und bewerten Folgen für Künstler und Persönlichkeitsrechte.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Darf das ins Netz?",
+    "ablauf": "Kleingruppen (3–4) erhalten sechs Fallkarten zu Foto, Video und Ton. In 8 Min. entscheiden sie: teilen, fragen oder lassen. Plenum vergleicht Begründungen.",
+    "moderation": "Keine Rechtsberatung, keine echten Schülerbeispiele. Fälle erfinden, Perspektive der Betroffenen betonen.",
+    "leitfrage": "Wie verankern Sie die Einwilligungsfrage als feste Gewohnheit in jedem Medienprojekt?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Erlaubnis und Schutz",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei Daten oder Bilder, die Personen erkennbar machen. (3 P · AFB I)",
+      "Material: ein vorgegebenes KI-Bild, das eine erfundene Person täuschend echt zeigt. Entscheide, ob eine Veröffentlichung zulässig ist, und nenne Folgen für die Betroffene. (4 P · AFB II)",
+      "Begründe, wie du ein eigenes Produkt datensparsam gestaltest. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei passende Beispiele, Personenbezug erklärt.",
+      "Entscheidung nennt Einwilligung oder deren Fehlen; Folgen für die Betroffene konkret benannt; KI-Herkunft kein Freibrief.",
+      "Begründung nennt Maßnahmen wie Weglassen, Verfremden oder Fragen."
+    ],
+    "stunden": [
+      ["Darf das ins Netz?", "Gruppe: Fallkarten entscheiden und begründen; erfundenes KI-Bild als Fall", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Entscheidung und Begründung", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Bild, Stimme und Daten einer Person geschützt sind und nur mit Einwilligung geteilt werden.",
+    "prüfen vor dem Teilen, wer erkennbar ist, und notieren Zweck und Ort der Veröffentlichung.",
+    "bedienen Funktionen zum Verfremden, Zuschneiden und Entfernen von Metadaten.",
+    "unterscheiden Einwilligung, Widerruf und Zweckbindung.",
+    "stellen die Sicht der Betroffenen vor den Spaß der Gruppe und lassen Aufnahmen weg, wenn jemand nicht zustimmt.",
+    "beurteilen begründet, ob eine Veröffentlichung zulässig und verantwortbar ist.",
+    "wissen, dass auch erfundene Bilder und Stimmen echter Personen deren Rechte berühren."
+  ],
+  "kel": {
+    "titel": "Einwilligungs-Mappe zu einem Medienprojekt",
+    "produkt": "Medienprojekt (Foto, Audio oder Video) mit Einwilligungsübersicht, datensparsamer Gestaltung und Veröffentlichungsentscheidung.",
+    "prozess": "Klärungsprotokoll: Wer ist erkennbar, wer hat zugestimmt, was wurde verändert; Kolloquium als Abschluss.",
+    "summativ": "Bewertet wird das Lernprodukt: Medienprojekt und Einwilligungsübersicht (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Klärungsprotokoll, Entscheidungen, Kolloquium (40 %).",
+    "eigenleistung": "KI-frei bewertet: Das Kolloquium sichert die Eigenleistung, weil Fotos und Stimmen echter Personen nicht in KI-Werkzeuge gehören. KI-Nutzungsnachweis: Erklärung, dass keine KI genutzt wurde; sonst Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "Einwilligung Minderjähriger: Altersgrenzen und Schulregeln nicht ausgeführt, nur allgemein formuliert; Schulrecht und Datenschutzbeauftragte prüfen.",
+    "Keine Rechtsberatung; Rechtsstand vor Veröffentlichung gegenprüfen.",
+    "KEL-Ampel ROT bei KI-Block GELB bewusst gewählt; Begründung in kel.eigenleistung.",
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "nr": "5.5.2",
+  "titel": "Algorithmische Strukturen in genutzten digitalen Anwendungen erkennen",
+  "satz": "Ich kann in Apps und Programmen Regeln, Bedingungen und Wiederholungen erkennen und beschreiben.",
+  "erklaerung": "Hinter jeder Anwendung stehen Abläufe aus Schritten, Bedingungen und Wiederholungen. Lernende beobachten eine Funktion, etwa Sortieren, und beschreiben deren Regeln. Sie formulieren sie in Worten oder als Ablaufplan.",
+  "beispiel": "Beim Sortieren einer Liste nach Datum beschreibt die Gruppe: Vergleiche zwei Einträge; wenn der erste später ist, tausche; wiederhole bis fertig.",
+  "begriffe": [
+    ["Bedingung", "Wenn-dann-Regel: Ein Schritt wird nur ausgeführt, wenn eine Aussage zutrifft."],
+    ["Wiederholung (Schleife)", "Abfolge von Schritten, die mehrfach oder bis zu einer Bedingung ausgeführt wird."],
+    ["Variable", "Benannter Speicherplatz für einen Wert, der sich im Ablauf ändern kann."]
+  ],
+  "indikatoren": [
+    "beschreiben die Regeln einer Sortierfunktion in eigenen Worten.",
+    "erkennen eine Bedingung und eine Wiederholung in einer Anwendung.",
+    "stellen das Beobachtete als Ablaufplan oder in Wenn-dann-Sätzen dar."
+  ],
+  "stolpersteine": [
+    ["Ergebnis statt Ablauf", "Lernende beschreiben, was erscheint, nicht, wie es entsteht."],
+    ["Zufall vermuten", "Feste Regeln wirken wie Zufall, wenn Eingaben und Reihenfolge nicht beachtet werden."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Regeln von Empfehlungen und Vorhersagen untersuchen",
+    "erklaerung": "Manche Anwendungen leiten Regeln aus Daten ab, etwa Empfehlungen. Lernende vergleichen feste Regeln mit gelernten Mustern und prüfen, was sich von außen beobachten lässt. Jg 5–7: Rollenspiel mit Regelkarten. Digitale KI ab Jg 8.",
+    "beispiel": "Ab Jg 8 testet ein Kurs, wie sich Vorschläge eines Dienstes durch andere Eingaben ändern. Er notiert, welche Regel erkennbar ist und welche nicht.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "unterscheiden feste Regeln von gelernten Mustern an einem Beispiel.",
+      "benennen, was sich von außen nicht erkennen lässt."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Algorithmen erkennen und beschreiben", "aktion": "Lernende beschreiben die Regeln einer Sortierfunktion, indem sie diese in Wenn-dann-Sätzen und als Ablaufplan notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Sprachmittlung und Beschreiben", "aktion": "Lernende beschreiben auf Englisch einen Ablauf in einer Anwendung, indem sie if-then-Sätze verfassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Beschreiben und Erklären", "aktion": "Lernende beschreiben Rechtschreibhilfen, indem sie Auslöser und Folge als Regel formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Algorithmen und Zahlen", "aktion": "Lernende erkennen Algorithmen, indem sie das Vorgehen einer Rechenfunktion in Schritten notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Messdaten und Steuerung", "aktion": "Lernende erkennen Bedingungen, indem sie bei einem Sensor-Schalter Wenn-dann-Regeln aufschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Logik und Argumentieren", "aktion": "Lernende prüfen Wenn-dann-Aussagen, indem sie diese an Beispielen und Gegenbeispielen testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft und Verbraucher", "aktion": "Lernende erkennen Regeln einer Preisanzeige, indem sie Eingaben ändern und die Reaktion dokumentieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Regeln und Verantwortung", "aktion": "Lernende vergleichen Regeln in Anwendungen mit ethischen Regeln, indem sie Unterschiede beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Gestalten mit Regeln", "aktion": "Lernende erkunden regelbasierte Gestaltung, indem sie ein Muster mit Wiederholungsregel zeichnen oder erzeugen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik und Strukturen", "aktion": "Lernende erkennen Wiederholungen in Musik-Software, indem sie Loop- und Bedingungsfunktionen beschreiben.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Algorithmen und Maschinelles Lernen", "aktion": "Lernende vergleichen feste Regeln mit gelernten Mustern, indem sie ein Empfehlungsbeispiel testen und beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Medien und Sprache", "aktion": "Lernende beobachten Vorschläge eines Dienstes, indem sie Eingaben auf Englisch ändern und Muster notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Medien analysieren", "aktion": "Lernende untersuchen Vorschlagsregeln, indem sie im Rollenspiel mit Regelkarten den Ablauf nachspielen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Zufall und Muster", "aktion": "Lernende prüfen Vorhersagen, indem sie mit Beispieldaten Trefferquoten qualitativ vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Datenauswertung", "aktion": "Lernende untersuchen eine automatische Mustererkennung, indem sie Messreihen und erkannte Muster vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Technik und Gesellschaft", "aktion": "Lernende erörtern Transparenz, indem sie fragen, ob unsichtbare Regeln Entscheidungen legitimieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medien und Gesellschaft", "aktion": "Lernende untersuchen Vorschlagsregeln eines Dienstes, indem sie Eingaben ändern und Interessen dahinter benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Verantwortung und Medien", "aktion": "Lernende erörtern, wer Regeln festlegt, indem sie Beispiele für Vorschläge und Folgen diskutieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Bild und Algorithmus", "aktion": "Lernende reflektieren generative Bildverfahren, indem sie Regeln und Datenbasis von Ergebnissen untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik und Technik", "aktion": "Lernende untersuchen Musikempfehlungen, indem sie Eingaben ändern und Vorschlagsmuster beschreiben.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Regeln erraten",
+    "ablauf": "Paare erhalten eine Funktion als Black Box. In 8 Min. testen sie Eingaben, vermuten Regeln und zeichnen einen Ablaufplan.",
+    "moderation": "Erst beobachten, dann vermuten. Bedingung und Wiederholung farbig markieren.",
+    "leitfrage": "Wo können Ihre Lernenden Regeln in genutzten Anwendungen sichtbar machen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Regeln einer Funktion",
+    "muster": [
+      "Beschreibe die Regeln einer Funktion in [Thema deines Fachs]. (3 P · AFB I)",
+      "Zeichne dazu einen Ablaufplan mit Bedingung und Wiederholung. (4 P · AFB II)",
+      "Beurteile, ob der Ablaufplan alle Fälle abdeckt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Regeln vollständig und eindeutig formuliert.",
+      "Plan mit Start, Bedingung, Wiederholung und Ende.",
+      "Beurteilung nennt mindestens einen Grenzfall."
+    ],
+    "stunden": [
+      ["Regeln erraten", "Paar: Funktion testen, Regeln notieren", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Funktion beschreiben, Ablaufplan", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Anwendungen nach Abläufen aus Schritten, Bedingungen und Wiederholungen arbeiten.",
+    "beschreiben die Regeln einer Sortierfunktion in eigenen Worten.",
+    "ändern gezielt Eingaben und beobachten, wie sich die Ausgabe ändert.",
+    "stellen einen beobachteten Ablauf als Ablaufplan oder Wenn-dann-Sätze dar.",
+    "unterscheiden feste Regeln von Zufall.",
+    "beurteilen begründet, ob eine Regelbeschreibung alle beobachteten Fälle erklärt."
+  ],
+  "kel": {
+    "titel": "Algorithmen-Tagebuch einer Anwendung",
+    "produkt": "Dokumentation: drei beobachtete Funktionen, Regelbeschreibung, Ablaufplan, Grenzfälle.",
+    "prozess": "Beobachtungsjournal über mehrere Sitzungen, Zwischenstand mit Peer-Feedback, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Regelbeschreibung und Ablaufpläne (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Journal, Testschritte, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zu einem Ablaufplan; eigene Beobachtungsfälle; Versionsverlauf.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Deutsch Jg 7 (mit KI) ist unplugged-Rollenspiel, Vorschlag."
+  ]
+}

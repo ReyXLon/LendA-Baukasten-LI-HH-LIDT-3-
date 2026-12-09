@@ -1,0 +1,105 @@
+{
+  "nr": "3.3.1",
+  "titel": "Bedeutung von Urheberrecht und geistigem Eigentum kennen",
+  "satz": "Ich kann erklären, was das Urheberrecht schützt, und eigene von fremden Beiträgen unterscheiden.",
+  "erklaerung": "Das Urheberrecht schützt persönliche geistige Schöpfungen wie Texte, Bilder, Musik und Videos. Der Schutz entsteht mit der Schöpfung, ohne Anmeldung. Fremde Werke nutzt man mit Erlaubnis oder einer gesetzlichen Ausnahme. Das sind Grundlagen, keine Rechtsberatung.",
+  "beispiel": "In einer Präsentation sind Foto, Grafik und Text von drei Quellen. Die Gruppe markiert eigene und fremde Teile und klärt, was sie nutzen darf.",
+  "begriffe": [
+    ["Urheberrecht", "Recht der Schöpferin oder des Schöpfers an ihrem Werk, entsteht mit der Schöpfung."],
+    ["Geistiges Eigentum", "Oberbegriff für Rechte an Ideen und Werken, z. B. Urheberrecht, Marken, Patente."],
+    ["Zitat", "Kleiner Ausschnitt eines Werks, gekennzeichnet und mit Quelle, zum Belegen eigener Aussagen."]
+  ],
+  "indikatoren": [
+    "unterscheiden in einem Produkt eigene und fremde Beiträge und kennzeichnen sie.",
+    "erklären an einem Fall, warum ein fremdes Werk nicht frei nutzbar ist.",
+    "nennen zwei Wege, ein fremdes Werk zulässig zu verwenden."
+  ],
+  "stolpersteine": [
+    ["Im Netz = frei", "Was ohne Bezahlschranke abrufbar ist, gilt als frei nutzbar. Das stimmt nicht."],
+    ["Quelle genannt = erlaubt", "Eine Quellenangabe ersetzt keine Erlaubnis. Nutzungsbedingungen müssen zusätzlich passen."]
+  ],
+  "tool_mehrwert": [],
+  "ki_block": {
+    "titel": "Mit KI: Urheberschaft bei KI-Ergebnissen einordnen",
+    "erklaerung": "Wer hat ein KI-Bild oder einen KI-Text geschaffen? Nach verbreiteter Auffassung braucht Urheberschaft menschliche Gestaltung; die Rechtslage entwickelt sich. Lernende diskutieren Fälle, kennzeichnen KI-Anteile und holen für Rechtsfragen verlässliche Quellen. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Die Klasse erhält zwei ausgedruckte Bilder, eines von Hand, eines per KI. Sie sammelt Argumente, wer Urheber sein könnte, und markiert offene Fragen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "begründen, warum KI-Ergebnisse nicht automatisch frei nutzbar sind.",
+      "kennzeichnen KI-Anteile und nennen eine verlässliche Quelle für Rechtsfragen.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gesellschaftliche Auswirkungen bewerten", "aktion": "Lernende klären Urheberrechte an Software, indem sie eigenen und fremden Code in einem Projekt unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende erklären Urheberschaft, indem sie in einem englischen Songtext-Fall Original und Kopie unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Schreiben – Quellen angeben", "aktion": "Lernende trennen eigene von fremden Sätzen, indem sie Zitate kennzeichnen und die Quelle nennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende kennzeichnen übernommene Formeln und Grafiken, indem sie eine Quellenliste zu ihrem Beitrag führen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende trennen eigene Messdiagramme von übernommenen Abbildungen, indem sie jede Abbildung beschriften und belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gesellschaft und Ethik", "aktion": "Lernende erörtern „Wem gehört eine Idee?“, indem sie Argumente zu geistigem Eigentum an Fällen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gesellschaft und Recht", "aktion": "Lernende debattieren eine Urheberrechtsreform, indem sie Interessen von Urhebern und Nutzenden gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte und Traditionen", "aktion": "Lernende klären den Umgang mit alten Texten und neuen Übersetzungen, indem sie Urheberschaft und Gemeinfreiheit unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende vergleichen Zitat, Inspiration und Kopie, indem sie Werke gegenüberstellen und Grenzen begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik reflektieren", "aktion": "Lernende klären Urheberschaft an einem Cover, indem sie Komposition, Text und Aufnahme getrennt betrachten.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gesellschaftliche Auswirkungen bewerten", "aktion": "Lernende diskutieren Trainingsdaten und Urheberrecht, indem sie Fälle von KI-Ausgaben nach Herkunft prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende vergleichen einen KI-Text mit bekannten Quellen und diskutieren, ob er Originale zu stark nachahmt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben – Quellen angeben", "aktion": "Lernende kennzeichnen in ihren Texten KI-Anteile und begründen, warum das Offenlegen wichtig ist.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende prüfen KI-erzeugte Beweisskizzen auf Herkunft und kennzeichnen übernommene Gedanken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende prüfen KI-erzeugte Abbildungen auf Herkunft und Kennzeichnung, bevor sie sie nutzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Philosophische Fragen entwickeln", "aktion": "Lernende fragen „Wer hat das gemacht?“, indem sie ausgedruckte KI- und Handbilder vergleichen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Recht", "aktion": "Lernende analysieren eine Rechtsstreit-Meldung zu KI-Training und ordnen Positionen der Beteiligten ein.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende erörtern, ob KI-Texte im Stil religiöser Texte Respekt wahren, indem sie Beispiele prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende vergleichen KI-Bilder im Stil bekannter Künstler mit Originalen und erörtern Grenzen von Stilnachahmung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik reflektieren", "aktion": "Lernende hören KI-erzeugte Musik und erörtern, wer Rechte an Melodie und Stil hat.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Wem gehört das?",
+    "ablauf": "Gruppen (3–4) erhalten ein Produkt mit zehn Elementen. In 8 Min. sortieren sie: eigen, fremd mit Erlaubnis, fremd ohne Klärung. Plenum klärt Streitfälle.",
+    "moderation": "Keine Rechtsberatung. Grundbegriffe sichern, Grenzfälle als offen benennen.",
+    "leitfrage": "Welche Fälle aus Ihrem Fachalltag eignen sich, damit Lernende Urheberschaft selbst entscheiden?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Eigen oder fremd?",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei Werke, die urheberrechtlich geschützt sein können. (3 P · AFB I)",
+      "Ordne in einem Produkt vier Elemente nach eigen und fremd; eines ist ein vorgegebenes KI-Bild. Kennzeichne es und nenne eine offene Frage. (4 P · AFB II)",
+      "Begründe, warum eine Quellenangabe allein nicht genügt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei passende Werke, Schöpfung durch Menschen erkennbar.",
+      "Vier Elemente richtig eingeordnet; KI-Bild gekennzeichnet; offene Frage (Urheberschaft oder Nutzung) benannt.",
+      "Begründung nennt: Erlaubnis oder Ausnahme ist zusätzlich nötig."
+    ],
+    "stunden": [
+      ["Wem gehört das?", "Gruppe: Elemente sortieren, Streitfälle klären; KI-Bild als Grenzfall", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Elemente einordnen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Urheberrecht mit der Schöpfung entsteht und keine Anmeldung braucht.",
+    "unterscheiden Urheberrecht, geistiges Eigentum und Zitat.",
+    "unterscheiden in einem Produkt eigene und fremde Beiträge und beschriften sie.",
+    "nennen zwei zulässige Wege, ein fremdes Werk zu verwenden.",
+    "achten die Leistung anderer: Sie nutzen fremde Werke nicht, weil sie im Netz leicht erreichbar sind.",
+    "begründen, warum eine Quellenangabe allein keine Erlaubnis ersetzt.",
+    "beurteilen, dass die Urheberschaft bei KI-Ergebnissen offen und im Fluss ist."
+  ],
+  "kel": {
+    "titel": "Rechte-Fallmappe zu einem eigenen Produkt",
+    "produkt": "Fallmappe: Produkt mit Elementliste (eigen, fremd mit Erlaubnis, fremd ohne Klärung), Rechteklärung und Kennzeichnung von KI-Anteilen.",
+    "prozess": "Klärungsnotizen je Element, Rückfragen und Entscheidungen im Lerntagebuch.",
+    "summativ": "Bewertet wird das Lernprodukt: Fallmappe und Einordnung (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Lerntagebuch, Klärungsnotizen, Begründungen (40 %).",
+    "eigenleistung": "Kurzgespräch zu einem Streitfall der Mappe. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Urheberschaft bei KI-Ergebnissen: Rechtslage im Fluss; nur allgemein formuliert, keine Rechtsberatung.",
+    "Gesetzliche Ausnahmen (Zitatrecht, schulische Nutzung) nur genannt, nicht ausgeführt; Details vor Veröffentlichung prüfen.",
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate."
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "nr": "3.2.1",
+  "titel": "Inhalte in verschiedenen Formaten bearbeiten, zusammenführen, präsentieren und veröffentlichen oder teilen",
+  "satz": "Ich kann Texte, Bilder, Daten und Ton zu einem stimmigen Produkt zusammenführen.",
+  "erklaerung": "Zusammenführen heißt auswählen, anpassen und ordnen. Einheitliche Schrift, Bildformate, Lautstärke und Reihenfolge machen aus Teilen ein Ganzes. Quellen und Beteiligte werden mitgeführt.",
+  "beispiel": "Aus Interviewton, Fotos und einer Tabelle entsteht eine fünfminütige Präsentation. Sie hat durchgehende Struktur und eine Quellenfolie.",
+  "begriffe": [
+    ["Dateiformat", "Bestimmt Qualität, Größe und Bearbeitbarkeit, z. B. Bild, Ton oder PDF."],
+    ["Layoutvorlage", "Feste Gestaltungsregeln für Schrift, Farbe und Raster im ganzen Produkt."],
+    ["Export", "Fertige, weitergebbare Fassung, getrennt von der bearbeitbaren Arbeitsdatei."]
+  ],
+  "indikatoren": [
+    "führen mindestens drei Inhaltsarten (Text, Bild, Ton, Daten) in einem Produkt zusammen.",
+    "vereinheitlichen Schrift, Bildformat oder Lautstärke nachvollziehbar.",
+    "legen Arbeitsdatei und Export getrennt ab und nennen die Quellen."
+  ],
+  "stolpersteine": [
+    ["Collage statt Produkt", "Teile werden nur untereinandergesetzt. Struktur, roter Faden und einheitliche Gestaltung fehlen."],
+    ["Verlust durch Export", "Nur die Exportdatei existiert. Spätere Änderungen sind kaum möglich."]
+  ],
+  "tool_mehrwert": [
+    {
+      "tool": "Schul-Lernplattform (je Schule iServ, Moodle oder Teams)",
+      "warum": "Gemeinsame Dateien mit Rechten und Versionsverlauf zeigen, wer was beigetragen hat. Das erleichtert Zusammenführen und Rückfragen zu Beiträgen.",
+      "wie": "Ein gemeinsames Dokument mit klaren Teilaufgaben anlegen, Rechte auf die Gruppe begrenzen und vor dem Export den Versionsverlauf prüfen."
+    }
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Feedback zum Zusammenführen einholen",
+    "erklaerung": "Nach dem eigenen Zusammenführen kann KI als Coach Rückmeldung zu Aufbau und Lesbarkeit geben. Lernende entscheiden, welche Hinweise sie umsetzen. Die Zusammenführung selbst bleibt Eigenleistung. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Team fragt den KI-Chat der Schule, wo der rote Faden seiner Präsentation bricht. Es ändert zwei Folien und vermerkt die Anregung.",
+    "tools": [],
+    "ampel": "GRÜN",
+    "indikatoren_ki": [
+      "holen KI-Feedback erst nach eigener Fassung ein.",
+      "benennen, welche KI-Hinweise sie umgesetzt haben und warum.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen darstellen", "aktion": "Lernende führen Texte, Bilder und Tabelle zusammen, indem sie eine Seite mit einheitlichem Layout bauen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Präsentieren", "aktion": "Lernende verbinden Interviewton, Bilder und englischen Text, indem sie eine Präsentation mit Quellenfolie erstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben und Präsentieren", "aktion": "Lernende erstellen eine Reportage, indem sie Text, Fotos und Tonausschnitte zusammenführen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Darstellen und Kommunizieren", "aktion": "Lernende verbinden Tabelle, Diagramm und Erklärtext, indem sie eine Datenpräsentation erstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende erstellen ein Versuchsprotokoll, indem sie Messdaten, Diagramm, Foto und Auswertung zusammenführen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Philosophisch darstellen", "aktion": "Lernende erstellen ein Argumentationsplakat, indem sie Zitate, Bilder und eigene Thesen zusammenführen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Handeln und Darstellen", "aktion": "Lernende erstellen eine Wahlanalyse, indem sie Daten, Diagramme und Text zu einer Präsentation verbinden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Dialog und Darstellen", "aktion": "Lernende erstellen ein Porträt eines Glaubensortes, indem sie Fotos, Text und Interviewton zusammenführen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestalten und Präsentieren", "aktion": "Lernende erstellen eine digitale Ausstellung, indem sie Bilder, Titel und Texte zu einem Rundgang ordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende fügen eigene Tonaufnahmen zu einem Hörstück zusammen, indem sie Spuren schneiden und Lautstärken angleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen darstellen", "aktion": "Lernende lassen sich Rückmeldung zu Aufbau und Lesbarkeit ihrer Seite geben und setzen zwei Hinweise um.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Präsentieren", "aktion": "Lernende lassen ihre englische Präsentation auf roten Faden prüfen und entscheiden begründet über Änderungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreiben und Präsentieren", "aktion": "Lernende lassen sich Übergänge für ihre Reportage vorschlagen und bewerten Wirkung und Stimmigkeit.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Darstellen und Kommunizieren", "aktion": "Lernende lassen eine Datenpräsentation auf irreführende Darstellung prüfen und korrigieren Achsen und Titel.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende lassen ein Protokoll auf Vollständigkeit prüfen und kontrollieren jeden Hinweis an den Messdaten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Philosophisch darstellen", "aktion": "Lernende lassen ihr Argumentationsplakat auf logische Lücken prüfen und entscheiden selbst über Änderungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Urteilen und Darstellen", "aktion": "Lernende lassen eine Präsentation auf Einseitigkeit prüfen und ergänzen eine Gegenposition mit Quelle.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Dialog und Darstellen", "aktion": "Lernende vergleichen ihr Porträt mit einer ausgedruckten KI-Rückmeldung und markieren, was sie übernehmen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Präsentieren", "aktion": "Lernende lassen die Reihenfolge ihrer Ausstellung begründet kommentieren und ändern sie nach eigener Abwägung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende lassen sich Hinweise zu Lautstärke und Übergängen ihres Hörstücks geben und prüfen sie am Gehör.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Bausteine zum Ganzen",
+    "ablauf": "Gruppen (3–4) erhalten je Mitglied einen Baustein (Text, Bild, Ton, Daten). In 10 Min. führen sie ihn zu einem Produkt zusammen. Rundgang: Wo bricht der rote Faden?",
+    "moderation": "Auf Vereinheitlichung achten: Schrift, Bildformat, Lautstärke. Quellenfolie einfordern.",
+    "leitfrage": "Woran erkennen Ihre Lernenden, ob aus Teilen ein Produkt geworden ist?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Inhalte zusammenführen",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] drei Inhaltsarten für ein Produkt. (3 P · AFB I)",
+      "Lege Reihenfolge und einheitliche Gestaltung des Produkts fest. (4 P · AFB II)",
+      "Material: eine vorgegebene KI-Rückmeldung zu einem Beispielprodukt. Wähle zwei Hinweise, kennzeichne sie und begründe, wie sie den roten Faden sichern. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei passende Inhaltsarten, fachlich sinnvoll.",
+      "Logische Reihenfolge; mindestens zwei Gestaltungsregeln.",
+      "Zwei Hinweise sinnvoll gewählt und als KI-Anteil gekennzeichnet; Begründung nennt Struktur, Übergänge oder Überschriften."
+    ],
+    "stunden": [
+      ["Bausteine zum Ganzen", "Gruppe: Teile zusammenführen, Rundgang; KI-Feedback erst nach eigener Fassung", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Thema, Plan und Begründung", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Zusammenführen auswählen, anpassen und ordnen heißt und nicht aneinanderreihen.",
+    "bedienen Funktionen für Layoutvorlage, Bildformat und Lautstärkeangleichung.",
+    "unterscheiden Arbeitsdatei und Export und legen beide getrennt ab.",
+    "führen Quellen und Beteiligte im Produkt mit und klären Rechte, bevor sie teilen.",
+    "achten auf Lesende und Hörende: Sie kürzen Eigenes, wenn es den roten Faden stört.",
+    "beurteilen begründet, ob ein Produkt als Ganzes stimmig ist.",
+    "wissen, dass Rückmeldungen auch von KI nur Anregungen sind und die Entscheidung bei ihnen bleibt."
+  ],
+  "kel": {
+    "titel": "Zusammenführungs-Portfolio: Bausteine, Produkt, Versionen",
+    "produkt": "Produkt aus mindestens drei Inhaltsarten mit Quellenfolie und Rechtevermerk sowie getrennter Arbeitsdatei und Export.",
+    "prozess": "Versionsverlauf mit Teilaufgaben, Peer-Review am Zwischenstand und Überarbeitungsnotiz.",
+    "summativ": "Bewertet wird das Lernprodukt: Produkt, Quellenfolie, Rechtevermerk (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Versionsverlauf, Peer-Review, Überarbeitung (40 %).",
+    "eigenleistung": "Kurzgespräch zu einer Zusammenführungsentscheidung; Beiträge je Mitglied im Versionsverlauf. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Lernplattform: Funktionen Versionsverlauf und Rechte unterscheiden sich je System und Schule; vor Einsatz prüfen.",
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate.",
+    "Rechteklärung beim Teilen nur als Grundlage benannt, keine Rechtsberatung."
+  ]
+}

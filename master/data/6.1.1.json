@@ -1,0 +1,103 @@
+{
+  "nr": "6.1.1",
+  "titel": "Gestaltungsmittel und Darstellungsformen digitaler Medienangebote erkennen, analysieren und bewerten",
+  "satz": "Ich kann Gestaltungsmittel digitaler Medien benennen, ihre Wirkung beschreiben und begründet bewerten.",
+  "erklaerung": "Digitale Medien wirken durch Gestaltung: Bildausschnitt, Schnitt, Ton, Farbe, Schrift, Diagrammachsen. Lernende benennen diese Mittel und beschreiben die Wirkung auf Betrachtende. Sie bewerten, ob Gestaltung informiert, lenkt oder überredet.",
+  "beispiel": "Zwei Ausschnitte desselben Fotos zeigen eine Menschenmenge: einmal leer, einmal dicht. Lernende vergleichen die Wirkung und nennen die Absicht.",
+  "begriffe": [
+    ["Gestaltungsmittel", "Bewusst gewählte Mittel wie Ausschnitt, Perspektive, Schnitt, Ton, Farbe oder Typografie."],
+    ["Darstellungsform", "Art der Präsentation, z. B. Kurzvideo, Infografik, Beitrag, Diagramm oder Podcast."],
+    ["Wirkungsabsicht", "Das Ziel der Gestaltung: informieren, unterhalten, überzeugen oder verkaufen."]
+  ],
+  "indikatoren": [
+    "benennen mindestens drei Gestaltungsmittel an einem Medienbeitrag mit Fachbegriffen.",
+    "beschreiben die Wirkung eines Mittels und belegen sie am Beispiel.",
+    "begründen ein Urteil, ob die Gestaltung sachgerecht oder lenkend ist."
+  ],
+  "stolpersteine": [
+    ["Eindruck statt Analyse", "„Wirkt cool“ nennt keine Mittel. Erst benennen, dann deuten, dann bewerten."],
+    ["Gestaltung gleich Manipulation", "Jede Gestaltung wirkt. Nicht jede Wirkung ist täuschend. Absicht und Belege prüfen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Gestaltung KI-erzeugter Medien analysieren",
+    "erklaerung": "KI-generierte Bilder und Texte folgen oft glatten, typischen Mustern. Lernende wenden ihre Analysemittel darauf an und vergleichen mit menschlicher Gestaltung. Die Bewertung bleibt bei den Lernenden.",
+    "beispiel": "Lernende vergleichen ein KI-generiertes Plakat mit einem selbst gestalteten Plakat. Sie benennen Gestaltungsmittel und prüfen, wessen Absicht sichtbar wird.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "benennen Gestaltungsmittel an einem KI-generierten Medium und deren Wirkung.",
+      "begründen, warum eine glatte Gestaltung kein Qualitäts- oder Echtheitsbeleg ist."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Darstellung digitaler Informationen", "aktion": "Lernende vergleichen die Wirkung zweier Oberflächen, indem sie Layout, Farbe und Anordnung beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Medien und Texte analysieren", "aktion": "Lernende analysieren ein englischsprachiges Kurzvideo, indem sie Schnitt, Musik und Sprechweise benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medienangebote analysieren und bewerten", "aktion": "Lernende analysieren einen Nachrichtenbeitrag, indem sie Überschrift, Bildauswahl und Tonfall deuten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Daten darstellen und interpretieren", "aktion": "Lernende bewerten Diagramme, indem sie Achsenbeginn und Skalierung prüfen und neu zeichnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Daten visualisieren und bewerten", "aktion": "Lernende beurteilen eine Messdaten-Grafik, indem sie Skala, Farbwahl und Ausschnitt auf Wirkung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Medien und Wirklichkeit befragen", "aktion": "Lernende fragen „Was zeigt das Bild, was nicht?“, indem sie zwei Ausschnitte begründet vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien und Werbung beurteilen", "aktion": "Lernende beurteilen eine Werbeanzeige, indem sie Gestaltungsmittel und Verkaufsabsicht gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Darstellung von Glaube und Religion in Medien deuten", "aktion": "Lernende deuten eine mediale Darstellung religiösen Lebens, indem sie Bild, Ton und Auswahl befragen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung und Gestaltungsmittel", "aktion": "Lernende analysieren Bildwirkung, indem sie Ausschnitt, Perspektive und Farbe an einem Foto variieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Wirkung von Musik in Medien", "aktion": "Lernende beschreiben die Wirkung von Filmmusik, indem sie dieselbe Szene mit zwei Klangfarben vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Funktionsweise und Grenzen von KI-Systemen", "aktion": "Lernende analysieren typische Muster KI-generierter Bilder, indem sie Merkmale sammeln und Grenzen dieser Merkmale benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien und Texte analysieren", "aktion": "Lernende vergleichen einen KI-generierten mit einem menschlichen englischen Text, indem sie Stil und Perspektive analysieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medienangebote analysieren und bewerten", "aktion": "Lernende prüfen einen KI-generierten Sachtext, indem sie Gliederung, Tonfall und fehlende Belege bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Daten darstellen und interpretieren", "aktion": "Lernende prüfen ein von KI erstelltes Diagramm, indem sie Skalierung und Datenbezug mit den Rohdaten abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Daten visualisieren und bewerten", "aktion": "Lernende bewerten eine KI-erzeugte Datenvisualisierung, indem sie Messwerte und Darstellung nachrechnen und vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien, Wahrheit und Wirklichkeit reflektieren", "aktion": "Lernende erörtern, was ein KI-Bild über Wirklichkeit aussagt, indem sie Argumente für und gegen sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Werbung und Beeinflussung beurteilen", "aktion": "Lernende beurteilen KI-gestaltete Werbung, indem sie Zielgruppenansprache und Verkaufsabsicht belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Bilder und Menschenbilder deuten", "aktion": "Lernende deuten, welches Menschenbild ein KI-generiertes Porträt zeigt, indem sie Merkmale benennen und hinterfragen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung und Gestaltungsmittel", "aktion": "Lernende vergleichen ein Bildgenerator-Bild mit eigener Zeichnung, indem sie Gestaltungsmittel und Wirkung gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Wirkung von Musik in Medien", "aktion": "Lernende beurteilen KI-erzeugte Hintergrundmusik, indem sie Stimmung, Wiederholung und Eignung für eine Szene begründen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Ausschnitt-Labor",
+    "ablauf": "Gruppen (3–4) erhalten ein Foto mit zwei Ausschnitten und eine Diagrammvariante mit gekappter Achse. In 8 Min. benennen sie Mittel, Wirkung und Absicht und stellen ihr Ergebnis in 60 Sek. vor.",
+    "moderation": "Erst benennen, dann deuten, dann bewerten. Auf Fachbegriffe statt Eindrücke bestehen.",
+    "leitfrage": "Welches Gestaltungsmittel bewerten Ihre Lernenden bisher nur nach Gefühl – und wie machen Sie es benennbar?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Gestaltungsmittel analysieren",
+    "muster": [
+      "Benenne drei Gestaltungsmittel in [Medienbeispiel deines Fachs]. (3 P · AFB I)",
+      "Beschreibe die Wirkung von zwei Mitteln mit Belegen. (4 P · AFB II)",
+      "Bewerte begründet, ob die Gestaltung informiert oder lenkt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Mittel korrekt mit Fachbegriff benannt und im Beispiel verortet.",
+      "Wirkung plausibel beschrieben und am Material belegt.",
+      "Urteil bezieht Absicht und Belege ein und ist eigenständig begründet."
+    ],
+    "stunden": [
+      ["Ausschnitt-Labor", "Paar: zwei Ausschnitte vergleichen, Mittel benennen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Beispiel, Mittel – Wirkung – Urteil", "ROT"],
+      ["Transparenz", "Bewertungsraster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass jedes Medienangebot durch Auswahl und Gestaltung eine Wirkung erzeugt.",
+    "unterscheiden Gestaltungsmittel wie Ausschnitt, Schnitt, Ton und Skalierung mit Fachbegriffen.",
+    "vergleichen zwei Fassungen desselben Inhalts und beschreiben die unterschiedliche Wirkung.",
+    "prüfen Diagramme auf Achsenbeginn, Skalierung und Ausschnitt.",
+    "erkennen die Wirkungsabsicht hinter einem Beitrag und belegen sie am Material.",
+    "beurteilen begründet, ob eine Gestaltung informiert, lenkt oder überredet.",
+    "nehmen die eigene Wahrnehmung als beeinflussbar ernst."
+  ],
+  "kel": {
+    "titel": "Medienanalyse-Mappe über mehrere Wochen",
+    "produkt": "Analysemappe zu zwei Medienbeiträgen: Mittel-Wirkung-Absicht-Tabelle, Vergleich und eigene Bewertung mit Begründung.",
+    "prozess": "Lerntagebuch je Sitzung, Zwischenstand mit Peer-Feedback, überarbeitete Fassung mit Änderungsnotiz.",
+    "summativ": "Bewertet wird das Lernprodukt: Analysemappe und Bewertung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Beispielauswahl mit Begründung; kurzes Gespräch zur Analyse; Versionsverlauf der Abgabe.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Jahrgangszuordnung der Karten ist Empfehlung, nicht aus Fachplänen belegt."
+  ]
+}

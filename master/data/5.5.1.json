@@ -1,0 +1,103 @@
+{
+  "nr": "5.5.1",
+  "titel": "Funktionsweisen und grundlegende Prinzipien der digitalen Welt kennen und verstehen, einschließlich zentraler Konzepte maschinellen Lernens sowie deren Grenzen",
+  "satz": "Ich kann erklären, wie digitale Systeme Daten verarbeiten und wo ihre Grenzen liegen.",
+  "erklaerung": "Digitale Systeme folgen dem Prinzip Eingabe, Verarbeitung, Ausgabe. Daten werden codiert, gespeichert und über Netze übertragen. Regeln legen fest, was passiert. Lernende erklären diese Prinzipien an Alltagsbeispielen und benennen Grenzen.",
+  "beispiel": "Eine Klasse verfolgt den Weg einer Nachricht: Eingabe, Codierung, Übertragung, Speicherung, Anzeige. Sie benennt, wo Fehler entstehen können.",
+  "begriffe": [
+    ["Daten", "Zeichen, Zahlen oder Signale, die ein System speichert und verarbeitet."],
+    ["Codierung", "Darstellung von Informationen als Folge von Zeichen oder Zahlen, die ein System lesen kann."],
+    ["Regelbasiertes System", "System, das Entscheidungen nach festen, von Menschen formulierten Regeln trifft."]
+  ],
+  "indikatoren": [
+    "beschreiben den Weg von Eingabe über Verarbeitung zur Ausgabe an einem Beispiel.",
+    "erklären, wie Informationen als Daten codiert werden.",
+    "benennen eine Grenze digitaler Systeme, etwa fehlende Daten oder feste Regeln."
+  ],
+  "stolpersteine": [
+    ["Computer „wissen“ etwas", "Systeme verarbeiten Zeichen nach Regeln. Sie verstehen nicht wie Menschen."],
+    ["Gleiche Ausgabe gleich richtig", "Eine klare Ausgabe ist nicht automatisch korrekt. Eingaben und Regeln prägen sie."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Training, Anwendung und Verzerrung verstehen",
+    "erklaerung": "Maschinelles Lernen leitet Regeln aus Beispieldaten ab (Training) und wendet sie auf neue Fälle an (Anwendung). Unausgewogene oder fehlerhafte Beispieldaten verzerren Ergebnisse. Jg 5–7 unplugged mit Karten, ab Jg 8 digital an kleinen Datensätzen, Sek II formal mit qualitativer Bewertung. Die Beurteilung bleibt bei den Lernenden.",
+    "beispiel": "Jg 6: Die Klasse sortiert Tierkarten nach Merkmalen und baut daraus einen Entscheidungsbaum. Eine Gruppe erhält fast nur Katzenkarten und scheitert bei Hunden.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "erklären an Beispieldaten, was beim Training und was bei der Anwendung geschieht.",
+      "beschreiben, wie unausgewogene Trainingsdaten Ergebnisse verzerren können."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Daten, Codierung und Informatiksysteme", "aktion": "Lernende erklären Codierung, indem sie Zeichen in Binärzahlen übersetzen und zurück.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprachmittlung und Texterklärung", "aktion": "Lernende erklären ein digitales Prinzip auf Englisch, indem sie Input, Process und Output eines Dienstes beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Erklären und Beschreiben", "aktion": "Lernende beschreiben, wie eine Suchmaschine Treffer ordnet, indem sie den Ablauf mit Karten nachspielen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Zahlen, Daten und Zufall", "aktion": "Lernende erklären Datenverarbeitung, indem sie Zahlen in Tabellen auswerten und Ergebnisse mit Regeln begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Sensoren, Messdaten und Energie", "aktion": "Lernende erklären den Weg eines Messwerts, indem sie Sensor, Umwandlung, Speicherung und Anzeige verfolgen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Mensch und Technik", "aktion": "Lernende unterscheiden Rechnen von Verstehen, indem sie ein Gedankenexperiment zu regelbefolgenden Systemen erörtern.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Daten, Wirtschaft und Gesellschaft", "aktion": "Lernende erklären Datenflüsse, indem sie den Weg persönlicher Daten bei einem Online-Kauf nachzeichnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Mensch und Verantwortung", "aktion": "Lernende vergleichen Rechnen und Verstehen, indem sie fragen, was Systeme nicht können.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Bilder und digitale Darstellung", "aktion": "Lernende erklären digitale Bilder, indem sie Pixelraster zeichnen und Farbwerte als Zahlen notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Klang und Digitalisierung", "aktion": "Lernende erklären digitalen Klang, indem sie Abtastung und Wiedergabe an einer Wellenform zeichnen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Maschinelles Lernen verstehen", "aktion": "Lernende trainieren ein einfaches Klassifikationsmodell mit kleinem Datensatz, indem sie Trainings- und Testdaten trennen und Fehler analysieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medien und Sprache reflektieren", "aktion": "Lernende diskutieren auf Englisch, wie Trainingsdaten sprachliche Ausgaben prägen, indem sie Beispiele vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Texte und Merkmale erkennen", "aktion": "Lernende klassifizieren Textkarten nach Merkmalen, indem sie Regeln aufstellen und an neuen Karten testen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Zuordnen und Muster erkennen", "aktion": "Lernende erkennen Muster in Kartenserien, indem sie eine Trainingsgruppe nutzen und eine Testgruppe prüfen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Datenauswertung und Modellbildung", "aktion": "Lernende bewerten ein Modell an Messdaten, indem sie Trainings- und Testdaten trennen und Abweichungen qualitativ beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnistheorie und Technikethik", "aktion": "Lernende erörtern, was Lernen aus Daten leisten kann, indem sie Datenbasis, Verzerrung und Verantwortung gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Gleichbehandlung", "aktion": "Lernende untersuchen Verzerrung, indem sie an einem Bewerbungsbeispiel unausgewogene Trainingsdaten und Folgen diskutieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Gerechtigkeit und Fairness", "aktion": "Lernende erforschen Fairness, indem sie mit Fallkarten prüfen, warum eine Regel Personen unterschiedlich behandelt (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Bilder und ihre Wirkung", "aktion": "Lernende erkunden Bildklassifikation, indem sie Beispielbilder sortieren und erklären, welche Merkmale ein System nutzt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik und Technik", "aktion": "Lernende erforschen Genre-Zuordnung, indem sie Hörbeispiele nach Merkmalen sortieren und Fehlzuordnungen erklären.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Sortierspiel: Wie lernt eine Maschine?",
+    "ablauf": "Gruppen sortieren Kartensätze nach Merkmalen und erstellen einen Entscheidungsbaum. Dann prüfen sie ihn an neuen Karten und an einem unausgewogenen Satz.",
+    "moderation": "Erst Spiel, dann Begriffe Training, Test, Verzerrung. Keine Zahlen zu Genauigkeit nennen.",
+    "leitfrage": "Welche Rolle spielen Beispieldaten, wenn Ihre Lernenden einem System vertrauen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Datenverarbeitung erklären",
+    "muster": [
+      "Beschreibe Eingabe, Verarbeitung und Ausgabe an einem Beispiel aus [Thema deines Fachs]. (4 P · AFB I)",
+      "Erkläre, wie Informationen als Daten codiert werden. (3 P · AFB II)",
+      "Beurteile eine Grenze des Systems an deinem Beispiel. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei Schritte korrekt benannt und dem Beispiel zugeordnet.",
+      "Codierung mit passendem Beispiel erklärt.",
+      "Grenze fachlich plausibel begründet."
+    ],
+    "stunden": [
+      ["Sortierspiel", "Gruppe: Karten sortieren, Regeln ableiten", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Beispiel erklären, Grenze benennen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass digitale Systeme Daten nach Regeln verarbeiten.",
+    "beschreiben den Weg einer Information von Eingabe bis Ausgabe.",
+    "erklären Codierung an einem Beispiel und übersetzen eine kurze Nachricht.",
+    "unterscheiden regelbasierte Entscheidungen von Entscheidungen, die auf Beispieldaten beruhen.",
+    "nehmen Grenzen digitaler Systeme ernst und prüfen Ausgaben statt ihnen zu vertrauen.",
+    "beurteilen begründet, ob die Daten eines Systems die Aufgabe tragen."
+  ],
+  "kel": {
+    "titel": "Erklärmappe: Wie funktioniert dieses System?",
+    "produkt": "Erklärmappe mit Skizze, Datenweg und Grenzen eines digitalen Systems aus dem Fachunterricht.",
+    "prozess": "Lerntagebuch, Zwischenstand mit Peer-Test (Erklärung vor Mitlernenden), Überarbeitung, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Mappe, Skizze, Grenzenanalyse (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Peer-Test, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zur Erklärung; eigenes System je Person; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Fachkarten zu Trainings-/Testdaten (Jg 9 Informatik, Sek II Physik) fachlich auf Machbarkeit im Unterricht prüfen.",
+    "Hauptteil bewusst auf Prinzipien digitaler Systeme begrenzt; ML liegt im ki_block."
+  ]
+}

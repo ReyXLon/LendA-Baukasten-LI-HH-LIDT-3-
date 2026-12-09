@@ -1,0 +1,102 @@
+{
+  "nr": "5.2.4",
+  "titel": "Digitale Umgebungen und Anwendungen für den persönlichen Gebrauch anpassen",
+  "satz": "Ich kann Ansicht und Bedienung so einstellen, dass ich damit gut arbeiten kann.",
+  "erklaerung": "Einstellungen, Vorlagen und Kurzbefehle sparen Zeit und senken Hürden. Lernende passen Anzeige, Bedienung und Abläufe an ihren Bedarf an. Dabei prüfen sie, was die Anpassung bewirkt, und halten Datenschutz-Einstellungen im Blick.",
+  "beispiel": "Eine Schülerin vergrößert die Schrift, richtet eine Vorlage für Arbeitsblätter ein und legt einen Tastaturbefehl für das Einfügen von Quellen an.",
+  "begriffe": [
+    ["Vorlage", "Vorbereitete Datei mit festem Aufbau, die für wiederkehrende Aufgaben genutzt wird."],
+    ["Kurzbefehl", "Tastenkombination oder Aktion, die mehrere Schritte zu einem zusammenfasst."],
+    ["Personalisierung", "Anpassung von Ansicht, Bedienung und Abläufen an eigene Bedürfnisse."]
+  ],
+  "indikatoren": [
+    "passen Ansicht oder Bedienung an und erklären den Nutzen.",
+    "richten eine Vorlage oder einen Kurzbefehl für einen wiederkehrenden Ablauf ein.",
+    "setzen eine Anpassung zurück und stellen den Ausgangszustand wieder her."
+  ],
+  "stolpersteine": [
+    ["Zu viele Änderungen", "Wer vieles gleichzeitig ändert, findet Standardfunktionen nicht mehr."],
+    ["Fremde Geräte", "Persönliche Anpassungen fehlen auf Schulgeräten, und die Arbeit stockt."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Anpassungsvorschläge einordnen",
+    "erklaerung": "KI kann Einstellungen oder Automatisierungen vorschlagen. Lernende prüfen jeden Schritt vor der Umsetzung, besonders bei Berechtigungen und Daten. Jg 5–7: Einstellungs-Karten statt KI-Chat.",
+    "beispiel": "Ab Jg 8 lässt ein Kurs sich Kurzbefehle vorschlagen. Er setzt einen um, verwirft zwei und notiert den Grund.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen vor der Umsetzung, welche Berechtigungen eine Anpassung verlangt.",
+      "erklären, warum sie einen KI-Vorschlag nicht umsetzen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende passen ihre Arbeitsumgebung an, indem sie Ansicht und Kurzbefehle einrichten und die Wirkung testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben und Sprachlernen", "aktion": "Lernende richten Sprachhilfen ein, indem sie Wörterbuch und Rechtschreibhilfe an ihren Bedarf anpassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende richten eine Schreibvorlage ein, indem sie Schrift, Absätze und Ränder festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Werkzeuge nutzen", "aktion": "Lernende richten eine Tabellenvorlage ein, indem sie Formeln, Formate und Diagramm vorbereiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung", "aktion": "Lernende richten eine Messprotokoll-Vorlage ein, indem sie Spalten, Einheiten und Diagramm festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Reflektieren eigener Gewohnheiten", "aktion": "Lernende reflektieren Gewohnheiten, indem sie begründen, warum sie eine Einstellung ändern oder lassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende passen Privatsphäre-Einstellungen eines Dienstes an, indem sie Voreinstellungen prüfen und begrenzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Verantwortung für sich selbst", "aktion": "Lernende gestalten ihren Arbeitsplatz achtsam, indem sie Benachrichtigungen begrenzen und die Wirkung beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten und Zugänglichkeit", "aktion": "Lernende richten ihre Gestaltungsumgebung ein, indem sie Arbeitsfläche, Werkzeuge und Kontrast anpassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren und Gehör schützen", "aktion": "Lernende richten ihre Aufnahmeumgebung ein, indem sie Lautstärkegrenzen und Vorlagen festlegen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende prüfen KI-Vorschläge zu Automatisierungen, indem sie Berechtigungen und Nebenwirkungen kontrollieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Schreiben und Sprachlernen", "aktion": "Lernende passen Sprachhilfen an, indem sie KI-Einstellungsvorschläge testen und begründet auswählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende richten Textvorlagen ein, indem sie KI-Vorschläge zu Aufbau und Format prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Werkzeuge nutzen", "aktion": "Lernende prüfen KI-Vorschläge zu Tabellenvorlagen, indem sie Formeln einzeln nachvollziehen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Datenauswertung", "aktion": "Lernende automatisieren eine Auswertung, indem sie KI-Skriptvorschläge prüfen und gegen Handrechnung testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Technik und Selbstbestimmung reflektieren", "aktion": "Lernende erörtern Selbstbestimmung, indem sie prüfen, wann KI-Voreinstellungen Entscheidungen lenken.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende prüfen KI-Funktionen eines Dienstes, indem sie Datenfreigaben in den Einstellungen kontrollieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Verantwortung für sich selbst", "aktion": "Lernende klären, was sie selbst entscheiden, indem sie im Rollenspiel Vorschläge einer „Maschine“ annehmen oder ablehnen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende prüfen KI-Vorschläge für Arbeitsabläufe, indem sie Eingriffe in ihren Gestaltungsprozess bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende testen KI-Vorschläge für Aufnahmeeinstellungen, indem sie Ergebnisse hören und vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Mein Arbeitsplatz in fünf Minuten",
+    "ablauf": "Teilnehmende passen in 5 Min. drei Einstellungen ihres Geräts an. Danach berichten sie im Paar, was Zeit spart und was sie zurücksetzen.",
+    "moderation": "Zurücksetzen mitdenken. Auf Datenschutz-Einstellungen gezielt hinweisen.",
+    "leitfrage": "Welche Anpassung würde Ihre Lernenden am meisten entlasten?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Umgebung anpassen",
+    "muster": [
+      "Nenne zwei Einstellungen, die die Arbeit mit [Thema deines Fachs] erleichtern. (3 P · AFB I)",
+      "Beschreibe, wie du eine Vorlage für eine wiederkehrende Aufgabe einrichtest. (4 P · AFB II)",
+      "Begründe, welche Anpassung für dich den größten Nutzen hat. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei Einstellungen mit nachvollziehbarem Nutzen.",
+      "Schritte der Vorlage vollständig und geordnet.",
+      "Begründung bezieht sich auf eigenen Bedarf."
+    ],
+    "stunden": [
+      ["Arbeitsplatz einrichten", "Paar: Einstellungen und Vorlage anpassen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Anpassung planen und begründen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Einstellungen und Vorlagen Hürden senken und Zeit sparen.",
+    "öffnen die Anzeige- und Zugänglichkeits-Einstellungen und passen Schriftgröße und Kontrast an.",
+    "richten eine Vorlage für einen wiederkehrenden Ablauf ein.",
+    "legen einen Kurzbefehl an und testen ihn.",
+    "begrenzen Benachrichtigungen, um konzentriert zu arbeiten.",
+    "beurteilen begründet, welche Anpassung ihnen nützt und welche nicht."
+  ],
+  "kel": {
+    "titel": "Persönliche Arbeitsumgebung dokumentieren",
+    "produkt": "Dokumentation mit drei Anpassungen, Vorher-Nachher-Vergleich und einer eingerichteten Vorlage.",
+    "prozess": "Lerntagebuch über mehrere Wochen mit Nutzenbewertung, Peer-Feedback, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Dokumentation und Vorlage (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Vergleich, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch mit Vorführung einer Anpassung; eigener Arbeitsablauf je Person.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Religion Jg 6 (mit KI) ist unplugged-Rollenspiel, Vorschlag."
+  ]
+}

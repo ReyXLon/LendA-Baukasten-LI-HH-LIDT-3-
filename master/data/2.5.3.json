@@ -1,0 +1,271 @@
+{
+  "nr": "2.5.3",
+  "titel": "Als selbstbestimmte Bürgerinnen und Bürger aktiv an der Gesellschaft teilhaben",
+  "satz": "Ich kann digitale Wege nutzen, um meine Anliegen begründet in Schule und Gesellschaft einzubringen.",
+  "erklaerung": "Teilhabe heißt: Anliegen erkennen, begründen und an die richtige Stelle bringen. Lernende nutzen Online-Beteiligung, Umfragen oder Vorschläge an die Schülervertretung. Sie belegen Argumente und achten auf Datenschutz.",
+  "beispiel": "Eine Klasse schlägt der SV per digitalem Formular eine Handyregel vor. Der Vorschlag nennt Problem, Lösung und zwei Belege.",
+  "begriffe": [
+    [
+      "Online-Beteiligung",
+      "Digitale Möglichkeit, Meinung oder Vorschlag in Entscheidungen einzubringen."
+    ],
+    [
+      "Begründeter Beitrag",
+      "Beitrag mit Position, Argument und Beleg."
+    ],
+    [
+      "Selbstbestimmung",
+      "Entscheiden und handeln auf Grundlage eigener Information und Urteilsbildung."
+    ]
+  ],
+  "indikatoren": [
+    "formulieren einen Beitrag mit Position, Argument und Beleg.",
+    "wählen den passenden Weg, etwa SV-Formular oder Beteiligungsportal.",
+    "geben nur nötige persönliche Daten an."
+  ],
+  "stolpersteine": [
+    [
+      "Meinung ohne Beleg",
+      "Beiträge ohne Begründung werden nicht ernst genommen und bleiben folgenlos."
+    ],
+    [
+      "Falscher Adressat",
+      "Das Anliegen erreicht nicht die Stelle, die entscheiden kann."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Teilhabe zwischen Unterstützung und Manipulation",
+    "erklaerung": "KI kann Beiträge strukturieren und Argumente vorschlagen. Sie kann auch Meinungen verzerren oder Massenbeiträge erzeugen. Lernende prüfen, wessen Meinung ein Beitrag ausdrückt, und bleiben Urheber ihrer Position. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Kurs lässt im KI-Chat Gegenargumente zu seinem SV-Vorschlag sammeln. Er wählt aus und bearbeitet sie in eigenen Worten.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "nutzen KI für Gegenargumente und entscheiden selbst über die Auswahl.",
+      "erklären, warum massenhaft KI-erzeugte Beiträge Beteiligung verfälschen.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Informatik und Gesellschaft",
+      "aktion": "Lernende formulieren einen Vorschlag zur Schul-IT, indem sie Problem, Lösung und Nutzen für die SV beschreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Funktionale kommunikative Kompetenz",
+      "aktion": "Lernende beteiligen sich an Debatten, indem sie einen englischen Leserkommentar mit Position und Beleg verfassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Schreiben und Argumentieren",
+      "aktion": "Lernende verfassen einen Leserbrief, indem sie Position und Argumente begründen und online einreichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Daten und Zufall",
+      "aktion": "Lernende unterstützen einen Vorschlag, indem sie eine Umfrage auswerten und das Ergebnis der SV vorlegen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Bewerten",
+      "aktion": "Lernende bringen Fachwissen ein, indem sie Messdaten zur Raumluft oder Energie als Vorschlag an die Schule senden.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S4",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Urteilen und Handeln",
+      "aktion": "Lernende vertreten eine Position, indem sie einen begründeten Beitrag in einer Online-Beteiligung formulieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Politische Handlungskompetenz",
+      "aktion": "Lernende nutzen eine Online-Beteiligung, indem sie einen Beitrag zu einem kommunalen Anliegen verfassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Gesellschaft und Ethik",
+      "aktion": "Lernende engagieren sich, indem sie einen digitalen Aufruf zu einem sozialen Projekt begründet gestalten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kunst im öffentlichen Raum",
+      "aktion": "Lernende bringen Ideen ein, indem sie einen Gestaltungsvorschlag für das Schulgelände digital als Skizze einreichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musikleben mitgestalten",
+      "aktion": "Lernende schlagen ein Schulkonzert vor, indem sie Konzept und Nutzen in einem digitalen Formular begründen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Informatik und Gesellschaft",
+      "aktion": "Lernende untersuchen Bots in Beteiligung, indem sie prüfen, wie automatisch erzeugte Beiträge Abstimmungen verzerren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Schreiben",
+      "aktion": "Lernende bearbeiten KI-Gegenargumente, indem sie im KI-Chat Einwände sammeln und in eigenen Worten antworten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Argumentieren und Medien reflektieren",
+      "aktion": "Lernende prüfen KI-Leserbriefe, indem sie Argumentqualität und Authentizität einer KI-Fassung beurteilen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Daten und Zufall",
+      "aktion": "Lernende prüfen KI-Umfrageauswertung, indem sie Stichprobe und Schlussfolgerung kritisch nachrechnen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Bewerten",
+      "aktion": "Lernende prüfen KI-Behauptungen zu Energiefragen, indem sie diese mit Messdaten und Quellen belegen oder widerlegen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S4",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren und Urteilen",
+      "aktion": "Lernende erörtern Selbstbestimmung, indem sie prüfen, ob KI-gestützte Meinungsbildung Autonomie stärkt oder gefährdet.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende analysieren Desinformation, indem sie KI-erzeugte Beiträge in Beteiligungsverfahren auf Folgen untersuchen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende beurteilen KI-Appelle, indem sie prüfen, welche Werte ein KI-Aufruf vertritt.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Gestaltung reflektieren",
+      "aktion": "Lernende prüfen KI-Bilder in Kampagnen, indem sie Wirkung und Täuschungspotenzial beschreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende beurteilen KI-Musik in Kampagnen, indem sie prüfen, wie Klang Zustimmung beeinflusst.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Vorschlag an die SV",
+    "ablauf": "Gruppen (3–4) wählen ein Schulanliegen. In 6 Min. formulieren sie einen begründeten Vorschlag mit Beleg. Pitch: 60 Sek. an eine fiktive SV.",
+    "moderation": "Echte Anliegen nutzen, keine Namen. Auf Belege und passenden Adressaten bestehen.",
+    "leitfrage": "Wie machen Sie in Prüfungen sichtbar, dass die Position der Lernenden eigenes Urteil ist?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 9/10 · Begründeter Beitrag",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei digitale Beteiligungswege und den Adressaten. (3 P · AFB I)",
+      "Verfasse einen begründeten Beitrag mit Position und Beleg. (4 P · AFB II)",
+      "Beurteile den vorgegebenen KI-Beitrag zum Anliegen: Prüfe Argument und Beleg und nenne, was fehlt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei Wege und Adressat passend benannt.",
+      "Position klar, Argument und Beleg vorhanden.",
+      "Argument und Beleg des KI-Beitrags geprüft; fehlender Beleg oder fehlende Eigenposition benannt."
+    ],
+    "stunden": [
+      [
+        "Vorschlag formulieren",
+        "Gruppen: SV-Vorschlag im Forum der Lernplattform entwickeln",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: begründeter Beitrag zu neuem Anliegen",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, welche digitalen Wege es gibt, Anliegen in Schule und Gemeinde einzubringen.",
+    "bedienen Formular oder Beteiligungsportal und geben nur nötige Daten an.",
+    "erkennen den passenden Adressaten für ein Anliegen.",
+    "unterscheiden Meinung, Argument und Beleg.",
+    "bringen ihre Position ein und achten andere Positionen, auch wenn diese sich durchsetzen.",
+    "beurteilen die Wirkung eines Beitrags auf die Entscheidenden.",
+    "begründen, warum massenhaft erzeugte Beiträge Beteiligung verfälschen können."
+  ],
+  "kel": {
+    "titel": "Beteiligungsprojekt: Vorschlag an die SV",
+    "produkt": "Begründeter Vorschlag mit Problem, Lösung, zwei Belegen und Adressat, digital eingereicht.",
+    "prozess": "Entwurf, Peer-Review nach Raster, Überarbeitung und Reflexion der Rückmeldung.",
+    "summativ": "Bewertet wird das Lernprodukt: Vorschlag mit Belegen (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Entwurf, Peer-Review, Überarbeitung, Reflexion (40 %).",
+    "eigenleistung": "Kolloquium (5 Min.): Position ohne Unterlagen vertreten. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
+    "Konkrete Hamburger Beteiligungsportale nicht benannt; nicht sicher belegbar."
+  ]
+}

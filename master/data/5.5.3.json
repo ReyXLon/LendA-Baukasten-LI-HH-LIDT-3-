@@ -1,0 +1,102 @@
+{
+  "nr": "5.5.3",
+  "titel": "Eine strukturierte, algorithmische Sequenz zur Lösung eines Problems planen und verwenden",
+  "satz": "Ich kann für ein Problem einen Ablauf planen, testen und umsetzen.",
+  "erklaerung": "Lernende zerlegen ein Problem in Schritte, Bedingungen und Wiederholungen. Sie planen den Ablauf als Flussdiagramm oder in Pseudocode. Dann testen sie ihn mit Eingaben, auch mit Grenzfällen, und setzen ihn um.",
+  "beispiel": "Für „Welche Note brauche ich für ein bestimmtes Zeugnis?“ planen Lernende einen Ablauf mit Eingabe, Bedingung und Ausgabe. Sie testen ihn mit drei Fällen.",
+  "begriffe": [
+    ["Flussdiagramm", "Zeichnung eines Ablaufs mit Start, Schritten, Entscheidungen und Ende."],
+    ["Pseudocode", "Schrittfolge in knappen, genau formulierten Sätzen, noch nicht an eine Programmiersprache gebunden."],
+    ["Grenzfall", "Eingabe am Rand des erlaubten Bereichs oder ungewöhnliche Eingabe, bei der Abläufe oft scheitern."]
+  ],
+  "indikatoren": [
+    "planen einen Ablauf mit Eingabe, Bedingung und Wiederholung.",
+    "testen den Ablauf mit mindestens drei Eingaben, darunter ein Grenzfall.",
+    "setzen den Ablauf mit Blockprogrammierung oder einer textbasierten Programmiersprache um."
+  ],
+  "stolpersteine": [
+    ["Sofort codieren", "Wer ohne Plan programmiert, verliert den Überblick und findet Fehler schwer."],
+    ["Nur den Normalfall testen", "Grenzfälle bleiben ungetestet, und der Ablauf versagt bei besonderen Eingaben."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Entwurf prüfen, Ablauf selbst verantworten",
+    "erklaerung": "KI kann Code oder Ablaufideen vorschlagen. Lernende erklären jeden Schritt, testen mit eigenen Eingaben und finden Fehler selbst. Wer den Ablauf nicht erklären kann, übernimmt ihn nicht. Jg 5–7: Ablauf mit Karten, Partner als „Ratgeber“. Digitale KI ab Jg 8.",
+    "beispiel": "Ab Jg 8 lassen Lernende eine KI einen Ablauf vorschlagen. Sie testen ihn mit drei Eingaben, finden einen Fehler im Grenzfall und korrigieren ihn selbst.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "erklären jeden Schritt eines KI-Vorschlags in eigenen Worten.",
+      "testen KI-Vorschläge mit Grenzfällen und dokumentieren Fehler."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Algorithmen planen und umsetzen", "aktion": "Lernende lösen ein Problem, indem sie ein Flussdiagramm planen und in Blockprogrammierung umsetzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Schreiben und Sprachmittlung", "aktion": "Lernende schreiben einen Ablauf als englischen Pseudocode, indem sie if-then-else-Sätze formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Anleiten und Beschreiben", "aktion": "Lernende planen eine Schrittfolge, indem sie eine Spielanleitung mit Bedingungen und Wiederholungen aufschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Problemlösen und Algorithmen", "aktion": "Lernende planen einen Algorithmus, indem sie ein Rechenverfahren als Flussdiagramm darstellen und testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Messen und Steuern", "aktion": "Lernende planen eine Messsteuerung, indem sie Bedingungen und Wiederholungen für einen Sensor entwerfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Logik und Entscheiden", "aktion": "Lernende planen einen Entscheidungsablauf für ein ethisches Dilemma, indem sie Bedingungen formulieren und Grenzfälle prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft und Entscheiden", "aktion": "Lernende planen eine Kaufentscheidung als Ablauf, indem sie Bedingungen für Preis und Datenschutz festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Entscheiden und Verantwortung", "aktion": "Lernende planen einen Entscheidungsablauf zu einer Konfliktsituation, indem sie Bedingungen benennen und deren Grenzen diskutieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten mit Regeln", "aktion": "Lernende erzeugen ein Muster, indem sie einen Ablauf mit Wiederholung planen und umsetzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik und Struktur", "aktion": "Lernende erzeugen eine Melodiefolge, indem sie einen Ablauf mit Wiederholung planen und umsetzen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Algorithmen planen und umsetzen", "aktion": "Lernende testen KI-Codevorschläge, indem sie diese mit Grenzfällen prüfen und Fehler selbst beheben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Schreiben und Sprachmittlung", "aktion": "Lernende prüfen einen KI-Pseudocode auf Englisch, indem sie jeden Schritt erklären und Lücken ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Anleiten und Beschreiben", "aktion": "Lernende prüfen KI-Ablaufbeschreibungen, indem sie Schritte nachspielen und Unklarheiten kennzeichnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Problemlösen und Algorithmen", "aktion": "Lernende prüfen KI-Algorithmen, indem sie diese mit Zahlenbeispielen und Grenzfällen testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Modellbildung und Simulation", "aktion": "Lernende prüfen KI-Simulationscode, indem sie ihn mit bekannten Messwerten abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Logik und Begründen", "aktion": "Lernende prüfen einen Ablauf, indem sie im Rollenspiel „Ratgeber“ Wenn-dann-Karten ziehen und auf Fehler testen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Entscheiden und Verbraucher", "aktion": "Lernende prüfen KI-Entscheidungsabläufe, indem sie Bedingungen und Datenschutzfolgen bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Entscheiden", "aktion": "Lernende diskutieren, wer Verantwortung für KI-Ablaufvorschläge trägt, indem sie ein Fallbeispiel analysieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestalten mit Regeln", "aktion": "Lernende prüfen KI-Vorschläge für Gestaltungsregeln, indem sie diese testen und verändern.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik und Struktur", "aktion": "Lernende prüfen KI-Vorschläge für Musikabläufe, indem sie diese hören, ändern und begründen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Ablauf planen, testen, brechen",
+    "ablauf": "Paare planen in 8 Min. einen Ablauf als Flussdiagramm. Das andere Paar sucht Grenzfälle, die ihn zum Scheitern bringen.",
+    "moderation": "Erst planen, dann umsetzen. Grenzfälle als Teil der Aufgabe fordern.",
+    "leitfrage": "Woran erkennen Sie, dass Ihre Lernenden den Ablauf verstanden haben und nicht nur Code besitzen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Ablaufplan",
+    "muster": [
+      "Plane einen Ablauf für ein Problem aus [Thema deines Fachs] als Flussdiagramm. (4 P · AFB I–II)",
+      "Teste ihn mit zwei Eingaben und notiere die Ergebnisse. (3 P · AFB II)",
+      "Beurteile, ob dein Ablauf einen Grenzfall abdeckt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Start, Entscheidung, Wiederholung und Ende korrekt.",
+      "Testfälle nachvollziehbar durchgespielt.",
+      "Grenzfall benannt und Ablauf angepasst."
+    ],
+    "stunden": [
+      ["Ablauf planen", "Paar: Flussdiagramm für Alltagsproblem", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Ablauf planen, testen, Grenzfall", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass ein Ablauf aus Eingabe, Verarbeitung und Ausgabe besteht.",
+    "planen eine Lösung als Flussdiagramm oder Pseudocode, bevor sie programmieren.",
+    "bedienen eine Programmierumgebung und setzen den Ablauf um.",
+    "testen mit mehreren Eingaben und prüfen Grenzfälle.",
+    "beheben Fehler schrittweise, ohne den ganzen Ablauf zu verwerfen.",
+    "beurteilen begründet, ob ein Ablauf das Problem vollständig löst."
+  ],
+  "kel": {
+    "titel": "Ablaufprojekt mit Testprotokoll",
+    "produkt": "Projektmappe: Problem, Flussdiagramm, Pseudocode, Umsetzung, Testprotokoll mit Grenzfällen.",
+    "prozess": "Entwicklungstagebuch, Zwischenstand mit Peer-Test, dokumentierte Fehlerkorrekturen, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Mappe, Umsetzung, Testprotokoll (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Korrekturen, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zu einem Ablaufschritt; Versionsverlauf; handschriftlicher Erstentwurf.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Kunst/Musik-Karten mit Programmierbezug fachlich auf Machbarkeit prüfen."
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "nr": "2.4.4",
+  "titel": "Kulturelle Vielfalt in digitalen Umgebungen berücksichtigen",
+  "satz": "Ich kann Beiträge für unterschiedliche Sprachen und Deutungen verständlich gestalten.",
+  "erklaerung": "Digitale Gruppen sind vielfältig. Dieselbe Formulierung, Geste oder Bildsprache wird verschieden verstanden. Lernende prüfen Beiträge auf Missverständnisse, erklären Deutungen und formulieren inklusiver.",
+  "beispiel": "Der Daumen-hoch-Emoji gilt vielen als Zustimmung, in manchen Kulturen als Beleidigung. Die Gruppe ersetzt ihn durch ein Wort.",
+  "begriffe": [
+    [
+      "Kulturelle Vielfalt",
+      "Nebeneinander verschiedener Sprachen, Werte, Bräuche und Sichtweisen."
+    ],
+    [
+      "Mehrdeutigkeit",
+      "Möglichkeit, dass ein Beitrag je nach Hintergrund verschieden verstanden wird."
+    ]
+  ],
+  "indikatoren": [
+    "erklären zwei mögliche Deutungen eines digitalen Beitrags.",
+    "überarbeiten eine missverständliche Formulierung für eine vielfältige Gruppe.",
+    "nutzen einfache, klare Sprache und vermeiden idiomatische Wendungen."
+  ],
+  "stolpersteine": [
+    [
+      "Eigene Deutung als Norm",
+      "Der Beitrag wird nur aus der eigenen Sicht gelesen. Andere fühlen sich ausgeschlossen."
+    ],
+    [
+      "Ironie und Slang",
+      "Mehrdeutige Sprache und Redewendungen bleiben für Mehrsprachige unverständlich."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Vielfalt in KI-Texten und Übersetzungen prüfen",
+    "erklaerung": "KI-Systeme spiegeln vor allem häufige Sichtweisen der Trainingsdaten. Übersetzungen treffen Ton und Kontext nicht immer. Lernende prüfen KI-Antworten auf Einseitigkeit und Missverständlichkeit. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Kurs lässt im KI-Chat eine Begrüßung für eine mehrsprachige Elternmail übersetzen. Mehrsprachige Lernende prüfen Ton und Wortwahl.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen KI-Texte und Übersetzungen auf Einseitigkeit und Missverständnisse.",
+      "korrigieren KI-Formulierungen mit Hilfe mehrsprachiger Mitlernender oder Quellen.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Informatik und Gesellschaft",
+      "aktion": "Lernende prüfen Oberflächen, indem sie Symbole und Begriffe einer App auf kulturelle Missverständnisse untersuchen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Interkulturelle kommunikative Kompetenz",
+      "aktion": "Lernende erklären Deutungen, indem sie englische Online-Posts aus zwei Ländern vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Sprachbewusstheit",
+      "aktion": "Lernende überarbeiten Nachrichten, indem sie Redewendungen durch klare Sprache für mehrsprachige Mitschüler ersetzen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende erklären Rechenwege, indem sie Schreibweisen und Zahlzeichen verschiedener Länder im Forum vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunikation",
+      "aktion": "Lernende klären Einheiten, indem sie Maßeinheiten verschiedener Länder in der Tabelle umrechnen und erklären.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Perspektiven wechseln",
+      "aktion": "Lernende vergleichen Begriffe, indem sie Moral- und Gerechtigkeitsvorstellungen aus verschiedenen Kulturen in einem Forum diskutieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Perspektiven wechseln",
+      "aktion": "Lernende analysieren Meinungsvielfalt, indem sie Posts aus verschiedenen Gruppen zu einem Thema vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Dialogfähigkeit",
+      "aktion": "Lernende erklären Feste, indem sie im Kursforum Bräuche verschiedener Religionen sachlich und ohne Wertung vorstellen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Bildwirkung deuten",
+      "aktion": "Lernende deuten Symbole, indem sie ein Bild aus verschiedenen kulturellen Sichtweisen kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musik in Kontexten",
+      "aktion": "Lernende hören Musik anderer Kulturen, indem sie Klangwirkungen beschreiben und im Kommentar ohne Wertung deuten.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Maschinelles Lernen",
+      "aktion": "Lernende untersuchen Vielfalt in Trainingsdaten, indem sie prüfen, welche Gruppen ein Datensatz kaum abbildet.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Sprachmittlung",
+      "aktion": "Lernende prüfen Übersetzungen, indem sie im KI-Chat Sätze übersetzen lassen und kulturelle Missverständnisse markieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende prüfen ausgedruckte KI-Antworten, indem sie Idiome und Einseitigkeit markieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Statistik und Argumentieren",
+      "aktion": "Lernende prüfen KI-Beispiele, indem sie bewerten, ob Textaufgaben vielfältige Lebenswelten abbilden.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Bewerten",
+      "aktion": "Lernende prüfen KI-Texte zur Wissenschaftsgeschichte, indem sie fehlende Beiträge anderer Kulturen recherchieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Perspektiven wechseln",
+      "aktion": "Lernende prüfen KI-Antworten zu Ethikfragen, indem sie erkennen, welche kulturellen Positionen fehlen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende prüfen Empfehlungsalgorithmen, indem sie untersuchen, welche Sichtweisen ein Feed bevorzugt.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende prüfen KI-Beschreibungen von Religionen, indem sie diese mit Selbstdarstellungen der Gemeinschaften vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Gestaltung reflektieren",
+      "aktion": "Lernende prüfen KI-Bildergebnisse, indem sie untersuchen, welche Kulturen im Ergebnis fehlen oder verzerrt sind.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende prüfen KI-Beschreibungen weltmusikalischer Stile, indem sie diese mit Hörbeispielen und Quellen abgleichen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Wer versteht das wie?",
+    "ablauf": "Gruppen (3–4) erhalten drei mehrdeutige Beiträge. In 6 Min. sammeln sie Deutungen und formulieren inklusiver. Pitch: 60 Sek. mit einer Faustregel.",
+    "moderation": "Mehrsprachige Erfahrung der Teilnehmenden einbeziehen. Keine Zuschreibungen zu Kulturen, nur Mehrdeutigkeit zeigen.",
+    "leitfrage": "Wie bewerten Sie in Prüfungen Perspektivenvielfalt, ohne Lernende auf Herkunft festzulegen?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Mehrdeutige Beiträge",
+    "muster": [
+      "Beschreibe zu [Thema deines Fachs] zwei Deutungen des Beitrags. (3 P · AFB I)",
+      "Überarbeite die vorgegebene KI-Übersetzung der Mitteilung für eine vielfältige Zielgruppe und markiere eine Stelle, die Ton oder Kontext verfehlt. (4 P · AFB II)",
+      "Begründe, welche Missverständnisse du damit vermeidest. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei plausible, verschiedene Deutungen.",
+      "Klare, idiomfreie Fassung; Kerninhalt erhalten; verfehlte Stelle der KI-Übersetzung markiert.",
+      "Begründung bezieht Sprache, Symbol oder Kontext ein."
+    ],
+    "stunden": [
+      [
+        "Deutungen sammeln",
+        "Gruppen: Beitrag im Forum der Lernplattform oder Forum der Lernplattform kommentieren",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Beitrag deuten und überarbeiten",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass dieselbe Formulierung oder Geste je nach Hintergrund verschieden verstanden wird.",
+    "bedienen einfache, klare Sprache ohne Redewendungen und Kürzel.",
+    "erkennen mehrdeutige Symbole, Emojis und Redewendungen.",
+    "unterscheiden mögliche Deutungen, ohne Menschen auf eine Herkunft festzulegen.",
+    "fragen bei Unklarheit nach, statt die eigene Deutung zur Norm zu erklären.",
+    "beurteilen Beiträge nach Verständlichkeit für Mehrsprachige.",
+    "begründen, warum maschinelle Übersetzung Ton und Kontext verfehlen kann."
+  ],
+  "kel": {
+    "titel": "Vielfalts-Check für eine Mitteilung",
+    "produkt": "Mitteilung an eine mehrsprachige Zielgruppe in klarer Sprache, mit Erläuterung der Änderungen.",
+    "prozess": "Vorher/Nachher-Version, Rückmeldungen von Mitlernenden mit anderem Sprachhintergrund, Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Mitteilung und Erläuterung (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Vorher/Nachher-Version, Rückmeldungen, Reflexion (40 %).",
+    "eigenleistung": "Kurzgespräch (5 Min.) zu drei Änderungsentscheidungen. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende, besonders bei Übersetzungen.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
+    "Emoji-Beispiel (Daumen hoch) beruht auf Allgemeinwissen, nicht auf Quelle.",
+    "Leitfach-Hinweis: Geographie und Geschichte fehlen in der Fächerreihe; keine Karte ersetzt."
+  ]
+}

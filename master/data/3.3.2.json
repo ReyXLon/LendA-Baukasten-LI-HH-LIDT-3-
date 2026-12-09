@@ -1,0 +1,106 @@
+{
+  "nr": "3.3.2",
+  "titel": "Urheber- und Nutzungsrechte (Lizenzen) bei eigenen und fremden Werken berücksichtigen",
+  "satz": "Ich kann Lizenzen erkennen, ihre Bedingungen einhalten und eigene Werke passend kennzeichnen.",
+  "erklaerung": "Ein Nutzungsrecht erlaubt, ein Werk in bestimmter Weise zu verwenden. Lizenzen wie Creative Commons nennen Bedingungen, etwa Namensnennung oder Bearbeitungsverbot. Lernende prüfen die Lizenz, erfüllen die Bedingungen und vermerken die Quelle. Das sind Grundlagen, keine Rechtsberatung.",
+  "beispiel": "Ein Foto trägt eine Lizenz mit Namensnennung. Die Gruppe nennt Titel, Urheber, Lizenz und Fundort unter dem Bild im Produkt.",
+  "begriffe": [
+    ["Nutzungsrecht", "Erlaubnis der Urheberin oder des Urhebers, ein Werk in bestimmter Weise zu verwenden."],
+    ["Creative-Commons-Lizenz", "Standardlizenz mit Bausteinen: BY Namensnennung, NC nicht kommerziell, ND keine Bearbeitung, SA Weitergabe unter gleichen Bedingungen."],
+    ["Gemeinfrei", "Werk ohne Urheberschutz, etwa nach Ablauf der Schutzfrist; frei nutzbar."]
+  ],
+  "indikatoren": [
+    "erkennen die Lizenz eines Werks und benennen die zugehörigen Bedingungen.",
+    "geben Titel, Urheber, Lizenz und Fundort korrekt an.",
+    "wählen für ein eigenes Werk eine Lizenz und begründen die Wahl."
+  ],
+  "stolpersteine": [
+    ["Lizenzbaustein übersehen", "„Frei nutzbar“ wird angenommen, obwohl Bearbeitung oder kommerzielle Nutzung ausgeschlossen ist."],
+    ["Unklare Herkunft", "Ein Bild ohne Fundort und Lizenz kann nicht sicher genutzt werden. Dann besser verzichten."]
+  ],
+  "tool_mehrwert": [],
+  "ki_block": {
+    "titel": "Mit KI: Lizenzfragen nur gegenprüfen, nicht abgeben",
+    "erklaerung": "KI kann Lizenzbegriffe erklären und Quellenangaben formatieren. Für konkrete Lizenzfragen ist sie unzuverlässig und erfindet gern Angaben. Lernende prüfen immer an der Originalquelle der Lizenz. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Eine Gruppe lässt sich Lizenzbausteine erklären und eine Quellenangabe vorschlagen. Danach gleicht sie jede Angabe mit der Seite des Werks ab.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "gleichen KI-Angaben zu Lizenzen mit der Originalquelle ab.",
+      "benennen eine KI-Angabe, die falsch oder nicht prüfbar war.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gesellschaftliche Auswirkungen bewerten", "aktion": "Lernende wählen eine Lizenz für ein eigenes Projekt, indem sie Bedingungen vergleichen und begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende wählen lizenzierte Bilder für ein Poster, indem sie Lizenzhinweise lesen und korrekt belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben – Quellen angeben", "aktion": "Lernende erstellen ein Quellenverzeichnis für Text, Bild und Ton, indem sie Urheber und Lizenz je Eintrag notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende veröffentlichen ein eigenes Aufgabenblatt, indem sie eine passende offene Lizenz auswählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende belegen Abbildungen in einem Protokoll, indem sie Urheber, Lizenz und Fundort angeben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Philosophische Fragen entwickeln", "aktion": "Lernende diskutieren „Sollte Wissen frei sein?“, indem sie Lizenzmodelle mit Vor- und Nachteilen und Gemeingut-Argumenten vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gesellschaft und Recht", "aktion": "Lernende vergleichen Lizenzmodelle, indem sie Interessen von Urhebern und Nutzenden in einer Debatte vertreten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Texte und Darstellung", "aktion": "Lernende belegen Bilder in einer Präsentation, indem sie gemeinfreie und lizenzierte Werke unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende gestalten eine Collage aus Fremdbildern, indem sie Lizenzen prüfen und jede Quelle angeben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende wählen Musik für ein Video, indem sie Lizenzen prüfen und nur erlaubte Stücke verwenden.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gesellschaftliche Auswirkungen bewerten", "aktion": "Lernende prüfen KI-Antworten zu Softwarelizenzen an der Lizenzbeschreibung und markieren Fehler.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende lassen sich englische Quellenangaben formatieren und gleichen sie mit den Originalseiten ab.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreiben – Quellen angeben", "aktion": "Lernende prüfen ein KI-erstelltes Quellenverzeichnis auf erfundene Einträge und korrigieren es.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende prüfen KI-Hinweise zur Lizenzwahl für ein Aufgabenblatt und entscheiden begründet selbst.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende prüfen Herkunft und Lizenz einer KI-erzeugten Abbildung und dokumentieren, was sich belegen lässt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S4", "stufe": 3, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende erörtern, wem KI-Ergebnisse gehören sollten, indem sie Eigentumstheorien auf Fälle anwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Recht", "aktion": "Lernende vergleichen Positionen zu Nutzungsrechten an KI-Trainingsdaten und bewerten Argumente.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte und Darstellung", "aktion": "Lernende vergleichen ausgedruckte KI-Quellenangaben mit echten Fundstellen und markieren Fehler (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende dokumentieren für KI-gestützte Bilder, welche Teile eigen, KI oder fremd sind, und kennzeichnen sie.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende prüfen die Nutzungsbedingungen KI-erzeugter Musik und entscheiden, ob sie das Stück veröffentlichen dürfen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Lizenz-Detektive",
+    "ablauf": "Paare erhalten fünf Werke mit Lizenzhinweisen. In 8 Min. entscheiden sie je Werk: nutzbar, mit Bedingung, nicht nutzbar. Danach schreiben sie die Quellenangabe.",
+    "moderation": "Keine Rechtsberatung. Bedingungen wörtlich lesen lassen, nicht raten.",
+    "leitfrage": "Wie machen Sie Lizenzprüfung zur Routine, ohne dass sie zur Pflichtübung wird?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Lizenz prüfen und belegen",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei Bausteine einer Lizenz und ihre Bedeutung. (3 P · AFB I)",
+      "Entscheide für einen Beispielfall, ob die Nutzung erlaubt ist. (4 P · AFB II)",
+      "Material: eine vorgegebene KI-Quellenangabe zu einem Bild mit Originalangabe. Kennzeichne Fehler und verfasse die korrekte Quellenangabe mit Lizenz. (3 P · AFB II–III)"
+    ],
+    "eh": [
+      "Zwei Bausteine korrekt erklärt (z. B. BY, NC, ND, SA).",
+      "Entscheidung folgt den genannten Bedingungen, Begründung passt.",
+      "Abweichungen zur Originalangabe gekennzeichnet; Titel, Urheber, Lizenz und Fundort vollständig."
+    ],
+    "stunden": [
+      ["Lizenz-Detektive", "Paar: Werke prüfen, Quellenangabe schreiben; KI-Angabe gegenprüfen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Lizenz prüfen und belegen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass ein Nutzungsrecht die Verwendung eines Werks an Bedingungen knüpft.",
+    "erkennen Lizenzbausteine wie BY, NC, ND und SA und erklären ihre Wirkung.",
+    "bedienen Suchfilter und Lizenzangaben, um nutzbare Werke zu finden.",
+    "geben Titel, Urheber, Lizenz und Fundort vollständig an.",
+    "verzichten auf Werke ohne klare Herkunft, statt zu raten, ob sie nutzbar sind.",
+    "beurteilen begründet, welche Lizenz zu einem eigenen Werk passt.",
+    "begründen, warum Lizenzangaben stets an der Originalquelle zu prüfen sind."
+  ],
+  "kel": {
+    "titel": "Lizenz-Dossier zu einem Medienprodukt",
+    "produkt": "Medienprodukt mit vollständigem Quellenverzeichnis (Urheber, Lizenz, Fundort), Lizenzwahl für das eigene Werk und Begründung.",
+    "prozess": "Prüfprotokoll je fremdem Werk (Lizenzseite, Bedingungen, Entscheidung) und Korrekturen nach Peer-Review.",
+    "summativ": "Bewertet wird das Lernprodukt: Quellenverzeichnis und Lizenzwahl (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Prüfprotokoll, Peer-Review, Korrekturen (40 %).",
+    "eigenleistung": "Kurzgespräch zu zwei Lizenzentscheidungen am Original. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Creative-Commons-Bausteine (BY, NC, ND, SA) allgemein bekannt; Versionsdetails und Schul-Sonderregeln nicht ausgeführt.",
+    "Schutzfrist bei „gemeinfrei“ bewusst nicht beziffert; keine Paragrafennummern genannt.",
+    "Keine Rechtsberatung; Rechtsstand vor Veröffentlichung gegenprüfen.",
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate."
+  ]
+}

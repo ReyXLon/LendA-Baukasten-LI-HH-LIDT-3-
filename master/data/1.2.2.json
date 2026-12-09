@@ -1,0 +1,103 @@
+{
+  "nr": "1.2.2",
+  "titel": "Informationsquellen auch im Abgleich mit Primärquellen analysieren und kritisch bewerten",
+  "satz": "Ich kann Aussagen mit der Primärquelle abgleichen.",
+  "erklaerung": "Sekundärquellen fassen zusammen, deuten und kürzen. Lernende suchen das Original, lesen die Stelle selbst und vergleichen sie mit der Aussage. Abweichungen halten sie fest und bewerten die Quelle neu.",
+  "beispiel": "Eine Webseite behauptet: „Studie belegt: Kaffee schadet.“ Die Lernenden lesen die Originalstudie und prüfen, was sie wirklich aussagt.",
+  "begriffe": [
+    ["Primärquelle", "Original aus der Zeit oder vom Urheber: Studie, Urkunde, Rohdaten, Rede."],
+    ["Sekundärquelle", "Darstellung oder Auswertung anderer Quellen: Zeitungsbericht, Lexikon, Lehrbuch."],
+    ["Abgleich", "Aussage und Originalstelle nebeneinanderlegen und Abweichungen benennen."]
+  ],
+  "indikatoren": [
+    "ordnen vorgelegte Quellen als Primär- oder Sekundärquelle ein.",
+    "finden zu einer Behauptung die Originalstelle und zitieren sie.",
+    "benennen Abweichungen zwischen Behauptung und Original."
+  ],
+  "stolpersteine": [
+    ["Zitat aus zweiter Hand", "Wer nur Berichte über die Studie liest, übernimmt deren Verkürzungen."],
+    ["Original ohne Einordnung", "Auch Primärquellen haben Absicht und Perspektive und brauchen Kontext."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: KI-Quellenangaben am Original prüfen",
+    "erklaerung": "KI nennt Quellen, die falsch, verkürzt oder erfunden sein können. Lernende suchen das Original und gleichen Aussage und Angabe ab.",
+    "beispiel": "Ein Kurs erhält eine KI-Antwort mit drei Quellenangaben. Er sucht jedes Original und vermerkt: auffindbar, abweichend oder erfunden.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen KI-Quellenangaben am Originaldokument und halten das Ergebnis fest.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationsquellen und Originaldaten prüfen", "aktion": "Lernende prüfen eine Behauptung zu einem Dienst, indem sie die Datenschutzerklärung im Original lesen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Originaltexte erschließen und vergleichen", "aktion": "Lernende vergleichen eine englische Rede mit einem Zeitungsbericht darüber und benennen Verkürzungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Textquellen analysieren und beurteilen", "aktion": "Lernende gleichen ein Zitat mit dem Originaltext ab, indem sie die Stelle im Kontext lesen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Statistische Aussagen an Rohdaten prüfen", "aktion": "Lernende prüfen eine Prozentangabe, indem sie die Rohdaten der Erhebung selbst auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Aussagen an Messdaten und Originalquellen prüfen", "aktion": "Lernende prüfen eine Zeitungsmeldung zu einer Entdeckung am Originalbericht und notieren Abweichungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Primärtexte gegen Sekundärliteratur prüfen", "aktion": "Lernende gleichen eine Deutung in der Sekundärliteratur mit der Textstelle des Philosophen ab.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Politische Aussagen an Primärquellen prüfen", "aktion": "Lernende prüfen eine politische Behauptung am Gesetzestext oder Protokoll und halten Abweichungen fest.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Heilige Schriften und Deutungen unterscheiden", "aktion": "Lernende gleichen eine Deutung mit der Textstelle in der Schrift ab und beschreiben die Differenz.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Werke und Aussagen über Werke prüfen", "aktion": "Lernende prüfen eine Werkbeschreibung am digitalisierten Original und benennen, was die Beschreibung auslässt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Aussagen über Werke an Noten und Aufnahme prüfen", "aktion": "Lernende prüfen eine Aussage über ein Werk an Notentext und Originalaufnahme.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Informationsquellen und Originaldaten prüfen", "aktion": "Lernende prüfen KI-Quellenangaben zu Normen und Standards am Originaldokument und protokollieren die Abweichung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Originaltexte erschließen und vergleichen", "aktion": "Lernende suchen zu KI-Zitaten das englische Original und dokumentieren falsche oder fehlende Stellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Textquellen analysieren und beurteilen", "aktion": "Lernende prüfen KI-Literaturangaben im Katalog und vermerken, welche nicht auffindbar sind.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Statistische Aussagen an Rohdaten prüfen", "aktion": "Lernende prüfen eine KI-Behauptung zu einer Statistik an den Rohdaten und halten Abweichungen fest.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Aussagen an Messdaten und Originalquellen prüfen", "aktion": "Lernende suchen zu einer KI-genannten Studie das Original und prüfen, ob die Aussage dort steht.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Primärtexte gegen Sekundärliteratur prüfen", "aktion": "Lernende prüfen KI-Zitate eines Philosophen am Primärtext und benennen Verfälschungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Politische Aussagen an Primärquellen prüfen", "aktion": "Lernende prüfen KI-Auskünfte zu Gesetzen am Gesetzestext und kennzeichnen Fehler.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Heilige Schriften und Deutungen unterscheiden", "aktion": "Lernende prüfen KI-Schriftzitate an der Textausgabe und vermerken sinnentstellende Abweichungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Werke und Aussagen über Werke prüfen", "aktion": "Lernende prüfen KI-Angaben zu Entstehung und Besitz eines Werks am Museumseintrag.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Aussagen über Werke an Noten und Aufnahme prüfen", "aktion": "Lernende prüfen KI-Angaben zu Besetzung und Entstehung eines Werks an Notenausgabe und Archiv.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Original gegen Behauptung",
+    "ablauf": "Gruppen erhalten eine Behauptung und die Originalquelle. Sie markieren in 8 Min. Übereinstimmungen und Abweichungen und tragen sie vor.",
+    "moderation": "Abweichungen nach Art sortieren: gekürzt, verändert, erfunden. Kontext des Originals mitlesen.",
+    "leitfrage": "Wann lassen Sie Ihre Lernenden das Original lesen, statt eine Zusammenfassung zu geben?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9/10 · Behauptung und Primärquelle abgleichen",
+    "muster": [
+      "Ordne vier Quellen zu [Thema deines Fachs] als primär oder sekundär ein. (3 P · AFB I)",
+      "Gleiche die Behauptung mit dem Auszug der Primärquelle ab. (4 P · AFB II)",
+      "Prüfe die vorgegebene KI-Quellenangabe und bewerte ihre Verlässlichkeit. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Vier Einordnungen korrekt, Merkmal genannt.",
+      "Übereinstimmungen und Abweichungen am Text belegt.",
+      "Urteil stützt sich auf Auffindbarkeit und Abweichungen."
+    ],
+    "stunden": [
+      ["Original gegen Behauptung", "Gruppe: Behauptung am Original prüfen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: neue Behauptung, Auszug, Abgleich", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Primärquellen Originale sind und Sekundärquellen sie deuten oder kürzen.",
+    "finden zu einer Behauptung die Originalquelle und die genaue Stelle.",
+    "gleichen Aussage und Originalstelle ab und dokumentieren Abweichungen.",
+    "unterscheiden Kürzung, Umdeutung und Erfindung.",
+    "halten das Prüfen am Original für selbstverständlich, bevor sie eine Aussage weitergeben.",
+    "beurteilen begründet, ob eine Quellenangabe das Original wirklich stützt."
+  ],
+  "kel": {
+    "titel": "Abgleichsdossier Original und Darstellung",
+    "produkt": "Dossier: drei Behauptungen zu einem Fachthema mit Originalstelle, Abgleich und Gesamturteil.",
+    "prozess": "Prüfjournal: Suchweg zum Original, Hürden, Strategiewechsel; Zwischenstand im Peer-Review.",
+    "summativ": "Bewertet wird das Lernprodukt: Dossier und Gesamturteil (60 %).",
+    "formativ": "Prozessorientiert bewertet: Prüfjournal und Überarbeitung (40 %).",
+    "eigenleistung": "Kolloquium: Lernende führen einen Abgleich live an einer neuen Stelle vor. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Prüfung der KI-Quellenangaben.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "Leitfach Geschichte fehlt in der Kartenreihe (Primärquellen); über Deutsch, PGW, Religion, Philosophie abgebildet.",
+    "Leitfach Biologie fehlt für Originalstudien; hier nicht ersetzt."
+  ]
+}

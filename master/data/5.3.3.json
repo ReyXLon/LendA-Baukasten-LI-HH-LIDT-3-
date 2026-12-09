@@ -1,0 +1,109 @@
+{
+  "nr": "5.3.3",
+  "titel": "Assistive KI-Funktionen gezielt zur Unterstützung individueller Lern- und Arbeitsprozesse sowie zur Erweiterung eigener Handlungsmöglichkeiten nutzen",
+  "satz": "Ich kann Hilfsfunktionen gezielt für mein Lernen einsetzen und erkläre meine Entscheidung dazu selbst.",
+  "erklaerung": "Assistive Funktionen stützen individuelles Lernen: Vorlesen, Diktieren, Gliedern, Zusammenfassen, Rückmeldung. Ohne KI nutzen Lernende Basisfunktionen und Methoden bewusst und prüfen den Nutzen. Die Entscheidung, was sie übernehmen, bleibt bei ihnen.",
+  "beispiel": "Ein Schüler mit Leseschwäche testet Vorlesefunktion, Schriftanpassung und Kapitelgliederung an einem Fachtext. Er notiert, was ihm hilft.",
+  "begriffe": [
+    ["Assistive Funktion", "Hilfsfunktion, die Lernen oder Arbeiten unterstützt, etwa Vorlesen, Diktat oder Gliederungshilfe."],
+    ["Individueller Nutzen", "Wirkung einer Funktion auf das eigene Lernen, geprüft an einer konkreten Aufgabe."],
+    ["Eigene Entscheidung", "Lernende bestimmen, welche Hilfe sie annehmen, ändern oder ablehnen, und begründen das."]
+  ],
+  "indikatoren": [
+    "erproben zwei Hilfsfunktionen an einer Aufgabe und notieren den Nutzen.",
+    "entscheiden begründet, welche Funktion sie dauerhaft nutzen und welche nicht.",
+    "erklären an einem Beispiel, was sie selbst geleistet haben und was die Funktion beitrug."
+  ],
+  "stolpersteine": [
+    ["Hilfe ersetzt Lernen", "Eine Funktion erledigt die Aufgabe. Der eigene Lernschritt fällt weg."],
+    ["Eine Lösung für alle", "Was einer Person nützt, hilft einer anderen nicht. Der Nutzen ist individuell."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Rückmeldung nutzen, Entscheidung behalten",
+    "erklaerung": "KI-gestützte Funktionen wie Zusammenfassen, Strukturieren, Vorlesen oder Rückmeldung können Prozesse erweitern. Lernende erproben sie, prüfen den Nutzen und erklären jede Übernahme oder Ablehnung selbst. Die Entscheidung bleibt bei ihnen. Jg 5–7: unplugged mit Partner als „Assistent“. Digitale KI ab Jg 8.",
+    "beispiel": "Ab Jg 8 lässt eine Schülerin ihren Textentwurf auf Struktur prüfen. Sie übernimmt zwei Hinweise, lehnt einen ab und schreibt jeweils den Grund auf.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "begründen jede Übernahme oder Ablehnung von KI-Hinweisen in einem Satz.",
+      "prüfen, ob die Funktion ihren Lernprozess stützt oder die eigene Leistung ersetzt."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende erproben Hilfsfunktionen, indem sie Vorlesen, Diktat und Zugänglichkeits-Einstellungen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Hör-/Sehverstehen und Sprachlernen", "aktion": "Lernende nutzen Untertitel und Vorlesefunktion, indem sie Verstehen mit und ohne Hilfe vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Lesen und Schreiben", "aktion": "Lernende testen Diktat und Lesehilfen, indem sie Texte damit bearbeiten und Wirkung beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Werkzeuge nutzen", "aktion": "Lernende prüfen Rechen- und Visualisierungshilfen, indem sie Ergebnisse selbst nachvollziehen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung", "aktion": "Lernende nutzen Simulationen als Hilfe, indem sie ihre Aussagen anschließend am Experiment prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Anthropologie und Technik", "aktion": "Lernende erörtern, wie Hilfsmittel Handlungsmöglichkeiten erweitern, indem sie Autonomie und Abhängigkeit abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Teilhabe und Alltagskompetenz", "aktion": "Lernende prüfen Hilfsfunktionen für Teilhabe, indem sie deren Nutzen für verschiedene Nutzergruppen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Würde und Gemeinschaft", "aktion": "Lernende diskutieren Hilfe und Selbstständigkeit, indem sie Beispiele für unterstützende Technik bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten und Zugänglichkeit", "aktion": "Lernende testen Hilfsfunktionen, indem sie Kontrast, Vorlesen und Alternativtexte an einem Entwurf prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik wahrnehmen und produzieren", "aktion": "Lernende nutzen Hilfen beim Notensatz, indem sie Ergebnisse hören und selbst korrigieren.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende prüfen KI-Hilfsfunktionen, indem sie Nutzen und Grenzen an einer eigenen Aufgabe testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben und Sprachlernen", "aktion": "Lernende nutzen KI-Rückmeldung auf englische Texte, indem sie Hinweise einzeln annehmen oder ablehnen und begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Schreiben: Überarbeiten", "aktion": "Lernende überarbeiten Texte mit KI-Hinweisen, indem sie jede Änderung selbst entscheiden und kennzeichnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Lernen reflektieren", "aktion": "Lernende erproben Hilfe, indem ein Partner im Rollenspiel „Assistent“ nur Hinweise gibt, ohne die Lösung zu nennen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnisgewinnung und Reflexion", "aktion": "Lernende nutzen KI zur Strukturierung von Auswertungen, indem sie Ergebnisse selbst nachrechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Autonomie und Technikethik", "aktion": "Lernende erörtern Autonomie, indem sie fragen, wann KI-Hilfe Handlungsmöglichkeiten erweitert oder Entscheidungen verdrängt.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Teilhabe und Verbraucher", "aktion": "Lernende bewerten assistive KI-Funktionen, indem sie Nutzen, Datennutzung und Teilhabewirkung abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende diskutieren Selbstbestimmung, indem sie beurteilen, wann KI-Hilfe Würde stärkt oder Abhängigkeit schafft.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende nutzen KI-Rückmeldung zu Entwürfen, indem sie Hinweise prüfen und eigene Gestaltung begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende nutzen KI-Hilfe bei Übung und Notation, indem sie Vorschläge hören und eigene Entscheidung begründen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Hilfe mit eigener Entscheidung",
+    "ablauf": "Teilnehmende erhalten einen kurzen Text und testen 8 Min. zwei assistive Funktionen. Sie notieren Nutzen und was sie übernehmen.",
+    "moderation": "Entscheidung und Begründung sichtbar machen. Nicht „Was kann die Funktion?“, sondern „Was brauche ich?“ fragen.",
+    "leitfrage": "Woran erkennen Sie, dass Ihre Lernenden entscheiden und nicht nur übernehmen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Hilfsfunktionen und eigene Entscheidung",
+    "muster": [
+      "Nenne zwei Hilfsfunktionen, die beim Lernen mit [Thema deines Fachs] helfen. (3 P · AFB I)",
+      "Beschreibe, wie du eine davon an einer Aufgabe einsetzt. (4 P · AFB II)",
+      "Begründe, was du selbst entscheidest und was die Funktion übernimmt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei Funktionen mit passendem Nutzen.",
+      "Einsatz konkret an der Aufgabe beschrieben.",
+      "Begründung trennt eigene Leistung und Hilfe."
+    ],
+    "stunden": [
+      ["Hilfe ausprobieren", "Paar: zwei Funktionen testen, Nutzen notieren", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Einsatz und Entscheidung begründen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "AiS.chat (Hamburg)",
+      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: Lernende erproben Rückmeldung und Strukturierung, ohne Daten an kommerzielle Dienste zu geben.",
+      "wie": "Text mit klarem Auftrag eingeben („Nenne drei Hinweise zur Gliederung“) und jeden Hinweis in einer Tabelle mit „übernommen / abgelehnt“ und Grund festhalten."
+    }
+  ],
+  "koennen": [
+    "wissen, dass Hilfsfunktionen individuell unterschiedlich nützen.",
+    "aktivieren Vorlesen, Diktat und Anzeigehilfen in den Einstellungen und testen sie.",
+    "prüfen an einer Aufgabe, ob eine Funktion ihren Lernprozess stützt.",
+    "nehmen die eigene Entscheidung über Hilfen ernst und begründen sie.",
+    "unterscheiden Unterstützung vom Abnehmen der eigenen Denkarbeit.",
+    "beurteilen, ob KI-Rückmeldungen zu ihrem Text passen und was sie daran ändern."
+  ],
+  "kel": {
+    "titel": "Mein Unterstützungsprofil",
+    "produkt": "Profil mit drei getesteten Hilfsfunktionen, Nutzenbewertung und Entscheidungsbegründung an einer Fachaufgabe.",
+    "prozess": "Lerntagebuch mit Vorher-Nachher-Einträgen, Zwischenstand mit Peer-Feedback, Reflexion zur eigenen Entscheidung.",
+    "summativ": "Bewertet wird das Lernprodukt: Profil und Begründung (z. B. 50 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Entscheidungen, Reflexion (z. B. 50 %).",
+    "eigenleistung": "Kurzgespräch zu einer Entscheidung; Kennzeichnung der Übernahmen; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Funktionen des Hamburger KI-Chats (Einsehbarkeit durch Lehrkraft) laut Auftrag angenommen, nicht geprüft.",
+    "Ampel GELB statt GRÜN gewählt, weil Lernstoff geprüft wird."
+  ]
+}

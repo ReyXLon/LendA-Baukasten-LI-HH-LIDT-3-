@@ -1,0 +1,102 @@
+{
+  "nr": "1.1.4",
+  "titel": "Relevante Quellen identifizieren und zusammenführen",
+  "satz": "Ich kann passende Quellen auswählen und ihre Aussagen zusammenführen.",
+  "erklaerung": "Nicht jeder Treffer hilft. Lernende wählen Quellen nach Relevanz zur Leitfrage aus und halten Aussagen mit Fundstellen fest. Eine Tabelle führt die Aussagen zusammen und zeigt Lücken.",
+  "beispiel": "Zu „Wohnungsnot in Hamburg“ wählen sie fünf Quellen. Die Tabelle nennt Aussage, Fundstelle und Bezug zur Leitfrage.",
+  "begriffe": [
+    ["Relevanz", "Eine Quelle ist relevant, wenn sie die Leitfrage direkt beantwortet oder belegt."],
+    ["Fundstelle", "Genauer Ort einer Aussage: Quelle, Datum, Seite oder Abschnitt, Link."],
+    ["Synthese", "Aussagen mehrerer Quellen zu einem Ergebnis verbinden, Widersprüche benennen."]
+  ],
+  "indikatoren": [
+    "wählen mindestens drei Quellen aus und begründen ihre Relevanz.",
+    "führen Aussagen mit Fundstellen in einer Tabelle zusammen.",
+    "benennen Widersprüche oder Lücken zwischen den Quellen."
+  ],
+  "stolpersteine": [
+    ["Sammeln statt Auswählen", "Zehn Links ohne Begründung ersetzen keine Auswahl."],
+    ["Fundstelle fehlt", "Ohne Ort der Aussage lässt sich später nichts prüfen oder zitieren."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Quellenvorschläge nur mit Prüfung",
+    "erklaerung": "KI schlägt Quellen oder Zusammenfassungen vor. Lernende prüfen jede Quelle am Original und entscheiden, was sie übernehmen, anpassen oder verwerfen.",
+    "beispiel": "Ein Kurs lässt vom KI-Chat der Schule fünf Quellen nennen. Er prüft sie einzeln und markiert „übernommen / angepasst / nicht verwendet“.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "markieren je KI-Vorschlag: übernommen, angepasst oder nicht verwendet.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen auswählen und strukturiert zusammenführen", "aktion": "Lernende führen Aussagen aus drei Quellen in einer Tabelle zusammen, indem sie Fundstellen eintragen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen aus Texten vergleichen und bündeln", "aktion": "Lernende wählen englische Quellen aus, indem sie Relevanz zur Leitfrage notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Recherchemappe anlegen", "aktion": "Lernende legen eine Recherchemappe an, indem sie Quellen mit Aussage und Fundstelle ordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Daten aus mehreren Quellen zusammenführen", "aktion": "Lernende führen Datensätze verschiedener Quellen zusammen, indem sie Einheiten und Zeiträume angleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen zu Phänomenen beschaffen und bündeln", "aktion": "Lernende bündeln Messwerte aus drei Quellen, indem sie Messbedingungen und Fundstellen notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Argumente aus Quellen herausarbeiten", "aktion": "Lernende stellen Pro- und Contra-Argumente aus drei Quellen gegenüber und nennen die Fundstelle.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Quellen zu gesellschaftlichen Fragen auswählen", "aktion": "Lernende wählen Quellen verschiedener Interessengruppen aus und begründen deren Relevanz in einer Tabelle.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Quellen zu religiösen Positionen vergleichen", "aktion": "Lernende führen Positionen aus drei Quellen zusammen, indem sie Aussage und Fundstelle gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bild- und Textquellen auswählen", "aktion": "Lernende stellen ein Material-Board aus Bildquellen zusammen und notieren Herkunft und Eignung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musikalische Quellen auswählen und zusammenführen", "aktion": "Lernende ordnen Aufnahmen, Noten und Texte zu einem Werk in einer Tabelle mit Fundstellen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen auswählen und strukturiert zusammenführen", "aktion": "Lernende lassen KI Quellen vorschlagen und prüfen jede am Original, bevor sie sie eintragen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen aus Texten vergleichen und bündeln", "aktion": "Lernende markieren in einer englischen KI-Zusammenfassung belegte und unbelegte Aussagen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Recherchemappe anlegen", "aktion": "Lernende ergänzen ihre Mappe um KI-Vorschläge, indem sie je Vorschlag übernommen oder verworfen vermerken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Daten aus mehreren Quellen zusammenführen", "aktion": "Lernende prüfen eine KI-Datenzusammenstellung, indem sie Zahlen mit den Originaltabellen abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Informationen zu Phänomenen beschaffen und bündeln", "aktion": "Lernende prüfen KI-Zusammenfassungen von Studien am Originalartikel und markieren Verkürzungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Argumente aus Quellen herausarbeiten", "aktion": "Lernende vergleichen KI-gelistete Argumente mit ihrer Tabelle und streichen unbelegte, geführt im Kurs.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Quellen zu gesellschaftlichen Fragen auswählen", "aktion": "Lernende prüfen, welche Interessengruppen eine KI-Quellenliste ausblendet, und ergänzen fehlende Perspektiven.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Quellen zu religiösen Positionen vergleichen", "aktion": "Lernende prüfen KI-Darstellungen mehrerer Religionen auf Einseitigkeit und gleichen sie mit Quellen ab.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bild- und Textquellen auswählen", "aktion": "Lernende prüfen KI-vorgeschlagene Bildquellen auf Herkunft und Rechte und sortieren nicht verwendbare aus.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musikalische Quellen auswählen und zusammenführen", "aktion": "Lernende prüfen eine KI-Werkübersicht anhand von Noten und Archivangaben und halten Fehler fest.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Quellen-Tabelle in 10 Minuten",
+    "ablauf": "Gruppen erhalten fünf Quellen zu einer Frage. Sie wählen drei aus, tragen Aussage und Fundstelle ein und markieren einen Widerspruch.",
+    "moderation": "Auf Begründung der Auswahl bestehen. Nicht-Verwendetes sichtbar lassen.",
+    "leitfrage": "Wie zeigen Ihre Lernenden, warum sie eine Quelle ausgewählt haben und eine andere nicht?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Quellen auswählen und zusammenführen",
+    "muster": [
+      "Wähle aus vier Quellen zu [Thema deines Fachs] zwei aus und begründe. (4 P · AFB II)",
+      "Führe die Aussagen in einer Tabelle mit Fundstellen zusammen. (4 P · AFB II)",
+      "Prüfe die vorgegebene KI-Quellenliste: Welche Angaben sind nicht belegt? (2 P · AFB III)"
+    ],
+    "eh": [
+      "Auswahl passt zur Leitfrage; Begründung nennt Relevanz.",
+      "Aussagen korrekt zugeordnet, Fundstellen vollständig.",
+      "Benennt mindestens eine nicht nachprüfbare Angabe."
+    ],
+    "stunden": [
+      ["Quellen-Tabelle", "Gruppe: Quellen auswählen, Aussagen mit Fundstellen eintragen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: neues Thema, Auswahl und Tabelle", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Relevanz sich an der Leitfrage entscheidet und nicht an der Trefferposition.",
+    "erstellen eine Quellentabelle mit Aussage, Fundstelle und Relevanz.",
+    "führen Aussagen mehrerer Quellen zusammen und benennen Widersprüche.",
+    "unterscheiden Quellen, die die Frage beantworten, von bloß verwandten Quellen.",
+    "halten auch unbequeme Quellen fest, weil sie ein vollständiges Bild für wichtiger halten als eine glatte These.",
+    "beurteilen begründet, ob ihre Quellenauswahl die Leitfrage ausgewogen abdeckt."
+  ],
+  "kel": {
+    "titel": "Quellenmappe mit Synthese",
+    "produkt": "Quellenmappe (Aussage – Fundstelle – Relevanz) mit kurzer Synthese zu einer eigenen Fachfrage.",
+    "prozess": "Auswahlprotokoll: verworfene Quellen mit Begründung; Zwischenstand im Peer-Review.",
+    "summativ": "Bewertet wird das Lernprodukt: Mappe und Synthese (60 %).",
+    "formativ": "Prozessorientiert bewertet: Auswahlprotokoll, Überarbeitung nach Feedback (40 %).",
+    "eigenleistung": "Kurzgespräch zu einer Auswahlentscheidung; Versionsverlauf der Mappe. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Änderung je KI-Quellenvorschlag.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "Leitfach Geschichte fehlt in der Kartenreihe (Quellenarbeit); über Deutsch, PGW und Religion abgebildet."
+  ]
+}

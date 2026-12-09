@@ -1,0 +1,104 @@
+{
+  "nr": "1.1.3",
+  "titel": "In verschiedenen digitalen Umgebungen suchen",
+  "satz": "Ich kann je nach Frage die passende Suchumgebung wählen.",
+  "erklaerung": "Suchmaschine, Katalog, Fachdatenbank und Archiv liefern Unterschiedliches. Lernende vergleichen Umgebungen nach Umfang, Geprüftheit und Zugang. Danach wählen sie die passende für ihre Frage.",
+  "beispiel": "Für „Lärm und Lernen“ suchen sie in Suchmaschine, Bibliothekskatalog und Fachportal. Eine Tabelle hält Treffer und Eignung fest.",
+  "begriffe": [
+    ["Suchumgebung", "Ort der Suche mit eigenen Regeln: Suchmaschine, Katalog, Datenbank, Archiv."],
+    ["Fachdatenbank", "Geprüfte Sammlung zu einem Fachgebiet, oft mit eigener Abfragesprache."],
+    ["Katalog", "Verzeichnis eines Bestands, z. B. einer Bibliothek, mit festen Suchfeldern."]
+  ],
+  "indikatoren": [
+    "recherchieren dieselbe Frage in mindestens zwei verschiedenen Umgebungen.",
+    "vergleichen die Umgebungen in einer Tabelle nach Treffern, Geprüftheit und Aufwand.",
+    "begründen die Wahl einer Umgebung für ihre Frage."
+  ],
+  "stolpersteine": [
+    ["Eine Umgebung für alles", "Die Suchmaschine ist bequem, liefert aber ungeprüfte Mischung."],
+    ["Zugang fehlt", "Bezahlte oder lizenzierte Bestände bleiben unsichtbar, wenn man sie nicht kennt."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: KI-Suche neben Katalog und Suchmaschine",
+    "erklaerung": "Lernende stellen dieselbe Frage einer KI-Suche und einer klassischen Umgebung. Sie vergleichen Belege, Aktualität und Nachprüfbarkeit der Antworten.",
+    "beispiel": "Ein Kurs fragt den KI-Chat der Schule und den Bibliothekskatalog dasselbe. Er prüft, welche Fundstellen der KI tatsächlich existieren.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen KI-genannte Fundstellen im Katalog und markieren Nichtauffindbares.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationssysteme und Datenbanken nutzen", "aktion": "Lernende vergleichen Katalog und Suchmaschine, indem sie dieselbe Anfrage stellen und Treffer auszählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Texte aus verschiedenen Medien erschließen", "aktion": "Lernende suchen englische Quellen in Nachrichtenarchiv und Suchmaschine und vergleichen Tiefe und Tonfall.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen aus Medien beschaffen", "aktion": "Lernende recherchieren in Bibliothekskatalog und Suchmaschine und erklären den Unterschied der Fundstücke.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Daten aus Datenbanken beschaffen", "aktion": "Lernende holen Daten aus einem amtlichen Statistikportal und vergleichen sie mit Suchmaschinen-Zahlen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Fachliteratur und Messdaten recherchieren", "aktion": "Lernende suchen Fachartikel in einer Fachdatenbank und vergleichen sie mit Lexikonartikeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Philosophische Texte recherchieren", "aktion": "Lernende suchen Primärtexte in Fachbibliografie und Volltextarchiv und begründen die Wahl.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Politische und rechtliche Informationen beschaffen", "aktion": "Lernende suchen ein Gesetz im Rechtsportal und Meinungen in Nachrichtenseiten und trennen beides.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Religiöse Quellen in Archiven und Portalen finden", "aktion": "Lernende suchen Textstellen in digitalen Bibliotheken und vergleichen sie mit Webseiten von Gemeinschaften.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bildarchive und Sammlungen nutzen", "aktion": "Lernende suchen ein Werk im Museumsarchiv und in der Bildsuche und vergleichen Herkunftsangaben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musikalische Quellen und Archive nutzen", "aktion": "Lernende suchen eine Aufnahme in Klangarchiv und Streamingsuche und vergleichen Angaben zu Herkunft und Rechten.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationssysteme und Datenbanken nutzen", "aktion": "Lernende vergleichen KI-Suche, Suchmaschine und Katalog nach Treffern, Belegen und Nachprüfbarkeit.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Texte aus verschiedenen Medien erschließen", "aktion": "Lernende vergleichen englische KI-Antworten mit Archivquellen und markieren nicht belegte Aussagen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen aus Medien beschaffen", "aktion": "Lernende vergleichen eine KI-Antwort mit einer Bibliotheksrecherche und prüfen genannte Quellen auf Existenz.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Daten aus Datenbanken beschaffen", "aktion": "Lernende prüfen KI-genannte Zahlen am amtlichen Statistikportal und dokumentieren Abweichungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Fachliteratur und Messdaten recherchieren", "aktion": "Lernende vergleichen eine KI-Zusammenfassung mit dem Fachartikel und markieren Ungenauigkeiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Philosophische Texte recherchieren", "aktion": "Lernende lassen sich Literatur zu einer These nennen und prüfen jeden Titel in der Bibliografie.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Politische und rechtliche Informationen beschaffen", "aktion": "Lernende gleichen KI-Rechtsauskünfte mit dem Rechtsportal ab und kennzeichnen Fehler.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Religiöse Quellen in Archiven und Portalen finden", "aktion": "Lernende prüfen KI-Zitate aus Heiligen Schriften an der digitalen Textausgabe.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildarchive und Sammlungen nutzen", "aktion": "Lernende vergleichen KI-Werkangaben mit dem Museumsarchiv und notieren falsche Zuschreibungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musikalische Quellen und Archive nutzen", "aktion": "Lernende prüfen KI-Angaben zu Entstehung und Urheberschaft eines Stücks in Klangarchiv und Lexikon.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Drei Umgebungen, eine Frage",
+    "ablauf": "Gruppen suchen dieselbe Frage in Suchmaschine, Katalog und Fachportal. Sie füllen eine Vergleichstabelle und stellen die beste Umgebung vor.",
+    "moderation": "Vergleich an Kriterien führen, nicht an Geschmack. Zugangsprobleme offen benennen.",
+    "leitfrage": "Welche Suchumgebungen kennen Ihre Lernenden in Ihrem Fach tatsächlich?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Suchumgebungen vergleichen",
+    "muster": [
+      "Nenne drei Suchumgebungen und je eine Stärke. (3 P · AFB I)",
+      "Wähle zu [Thema deines Fachs] eine Umgebung und begründe die Wahl. (4 P · AFB II)",
+      "Bewerte die vorgegebene KI-Antwort anhand der Suchergebnisse im Material. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei Umgebungen, Stärken fachlich zutreffend.",
+      "Wahl passt zur Frage; Begründung nennt Geprüftheit oder Umfang.",
+      "Benennt fehlende oder nicht belegte Aussagen der KI-Antwort."
+    ],
+    "stunden": [
+      ["Umgebungen vergleichen", "Gruppe: eine Frage, drei Umgebungen, Tabelle", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: Umgebung wählen und begründen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Suchmaschine, Katalog und Fachdatenbank unterschiedlich geprüft und gegliedert sind.",
+    "bedienen die Suchmaske eines Katalogs und einer Fachdatenbank.",
+    "vergleichen Umgebungen in einer Tabelle nach Umfang, Geprüftheit und Aufwand.",
+    "unterscheiden frei zugängliche von lizenzierten Beständen.",
+    "wählen bewusst die Umgebung, die zur Frage passt, statt bei der gewohnten zu bleiben.",
+    "beurteilen, ob KI-Ausgaben nur Treffer vermitteln oder Fundstellen nachprüfbar machen.",
+    "begründen die Wahl ihrer Suchumgebung schriftlich."
+  ],
+  "kel": {
+    "titel": "Umgebungsvergleich als Recherchebericht",
+    "produkt": "Recherchebericht: eine Fachfrage in drei Umgebungen bearbeitet, Vergleichstabelle und begründete Empfehlung.",
+    "prozess": "Lerntagebuch je Sitzung: Umgebung, Treffer, Hürden; Zwischenstand im Peer-Review.",
+    "summativ": "Bewertet wird das Lernprodukt: Bericht, Tabelle, Empfehlung (60 %).",
+    "formativ": "Prozessorientiert bewertet: Lerntagebuch, Hürdenreflexion, Peer-Review (40 %).",
+    "eigenleistung": "Kolloquium: Lernende zeigen eine Suche in einer ausgewählten Umgebung live. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Prüfung der KI-Fundstellen.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "Verfügbarkeit von Fachdatenbanken und Archivzugängen hängt von Schule und Bibliothek ab.",
+    "Leitfach Geschichte fehlt in der Kartenreihe (Archive, Quellen); über Deutsch, PGW, Religion abgebildet."
+  ]
+}

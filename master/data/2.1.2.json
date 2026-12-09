@@ -1,0 +1,266 @@
+{
+  "nr": "2.1.2",
+  "titel": "Digitale Kommunikationsmöglichkeiten zielgerichtet und situationsgerecht auswählen, auch im Hinblick auf Chancen und Grenzen KI-gestützter Interaktionsformen",
+  "satz": "Ich kann für mein Anliegen den passenden digitalen Kanal auswählen und die Wahl begründen.",
+  "erklaerung": "Nicht jedes Anliegen passt in jeden Kanal. Lernende prüfen Zweck, Zielgruppe, Dringlichkeit und Vertraulichkeit. Danach wählen sie Messenger, E-Mail, Forum oder Videogespräch und begründen die Wahl.",
+  "beispiel": "Eine Schülerin braucht eine Fristverlängerung. Sie wählt die E-Mail an die Lehrkraft, nicht den Klassenchat, und begründet das mit Vertraulichkeit.",
+  "begriffe": [
+    [
+      "Kanalwahl",
+      "Entscheidung für ein Kommunikationsmittel nach Zweck, Zielgruppe und Dringlichkeit."
+    ],
+    [
+      "Vertraulichkeit",
+      "Schutz persönlicher Inhalte vor unbeteiligten Mitlesenden."
+    ]
+  ],
+  "indikatoren": [
+    "nennen für ein Anliegen zwei geeignete Kanäle und wählen einen aus.",
+    "begründen die Wahl mit Zweck, Zielgruppe und Vertraulichkeit.",
+    "erkennen, wann ein persönliches Gespräch besser ist als ein digitaler Kanal."
+  ],
+  "stolpersteine": [
+    [
+      "Immer derselbe Kanal",
+      "Alles läuft über den Klassenchat. Wichtiges geht unter, Privates wird öffentlich."
+    ],
+    [
+      "Schnell statt passend",
+      "Der schnellste Kanal gilt als der beste. Ton und Verbindlichkeit leiden."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Wann Chatbot, wann Mensch?",
+    "erklaerung": "KI-Chats antworten sofort und jederzeit. Sie kennen aber weder Person noch Situation. Lernende entscheiden begründet, wann KI-Hilfe genügt und wann sie Lehrkraft, Beratung oder Mitschüler fragen. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Eine Gruppe sammelt Fälle: Vokabelhilfe per KI, Streit im Team nur im Gespräch. Sie begründet jede Zuordnung in einem Satz.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "ordnen Anliegen begründet zu: KI-Hilfe oder menschliche Beratung.",
+      "benennen eine Chance (sofortige Antwort) und zwei Grenzen (fehlender Kontext, Fehler) von KI-Interaktion.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Informatiksysteme im Alltag",
+      "aktion": "Lernende vergleichen Kanäle, indem sie Messenger, E-Mail und Forum nach Eigenschaften in einer Tabelle einordnen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Funktionale kommunikative Kompetenz",
+      "aktion": "Lernende wählen das passende Register, indem sie dieselbe Bitte als Chat und als formelle E-Mail schreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Situationsgerecht schreiben",
+      "aktion": "Lernende wählen Kanal und Anrede, indem sie für drei Anlässe passende Nachrichtenformen zuordnen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende wählen Darstellung und Kanal, indem sie eine Rückfrage zum Lösungsweg als Foto, Text oder Video begründen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kommunikation",
+      "aktion": "Lernende wählen ein Format, indem sie Messdaten als Tabelle in der Kursablage oder per Nachricht teilen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Argumentieren und Diskutieren",
+      "aktion": "Lernende begründen die Kanalwahl, indem sie prüfen, welches Format für eine Streitfrage Tiefe zulässt.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Politische Handlungskompetenz",
+      "aktion": "Lernende wählen Kanäle, indem sie für ein Anliegen an Schulleitung oder Schülervertretung den Weg begründen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Dialogfähigkeit",
+      "aktion": "Lernende erörtern Kanäle, indem sie klären, welche sensiblen Themen ein persönliches Gespräch brauchen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Präsentieren und Kommunizieren",
+      "aktion": "Lernende wählen ein Format, indem sie Skizze, Foto oder Video für Feedback zum Werk begründen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musik präsentieren",
+      "aktion": "Lernende wählen ein Format, indem sie Audioaufnahme oder Videoclip für Rückmeldungen begründen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Informatiksysteme verstehen",
+      "aktion": "Lernende erkunden Grenzen von Bots, indem sie einem Chatbot geführt Fragen stellen und unbeantwortbare sortieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Sprachlernkompetenz",
+      "aktion": "Lernende entscheiden, wann KI-Übung hilft, indem sie Schreibübung mit KI und Peer-Feedback vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende ordnen Anliegen zu, indem sie Fallkarten nach Bot, Lehrkraft oder Freundin sortieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Mathematisch kommunizieren",
+      "aktion": "Lernende wägen Hilfen ab, indem sie KI-Tutor und Mitschülererklärung zu einem Verfahren vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Bewerten",
+      "aktion": "Lernende entscheiden, wann KI genügt, indem sie Fragen zu Experimenten nach Prüfbarkeit sortieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren und Urteilen",
+      "aktion": "Lernende erörtern Grenzen, indem sie fragen, ob KI-Beratung bei Lebensfragen menschlichen Dialog ersetzen kann.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende bewerten Beratungsformen, indem sie KI-Chat und Bürgersprechstunde nach Chancen und Grenzen vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "S1/S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende diskutieren Seelsorge und Chatbot, indem sie Anliegen sammeln, die menschliche Nähe verlangen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Reflexion über Gestaltung",
+      "aktion": "Lernende wägen Feedback ab, indem sie KI-Bildkritik und Lehrkraftrückmeldung zu ihrem Werk vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Über Musik reflektieren",
+      "aktion": "Lernende wägen Rückmeldungen ab, indem sie KI-Kommentar und Gruppenfeedback zu einer Aufnahme vergleichen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Kanal-Entscheidung",
+    "ablauf": "Gruppen (3–4) erhalten fünf Anliegen auf Karten. In 6 Min. ordnen sie Kanal oder KI oder Mensch zu und begründen. Pitch: 60 Sek. zu dem strittigsten Fall.",
+    "moderation": "Streitfälle ausdrücklich zulassen. Begründungen einfordern, nicht richtige Zuordnungen.",
+    "leitfrage": "Wie prüfen Sie, ob die Kanalwahl Ihrer Lernenden eigene Urteilsleistung ist?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Kanalwahl begründen",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei geeignete Kommunikationskanäle. (3 P · AFB I)",
+      "Wähle für das Anliegen einen Kanal und begründe die Wahl. (4 P · AFB II)",
+      "Beurteile die vorgegebene KI-Antwort zum Anliegen: Nenne Chance und Grenze, entscheide über menschliche Beratung. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei Kanäle passend zum Anliegen genannt.",
+      "Wahl mit Zweck, Zielgruppe und Vertraulichkeit begründet.",
+      "Chance (etwa Tempo) und Grenze (etwa fehlender Kontext) benannt; Urteil nennt konkretes Kriterium."
+    ],
+    "stunden": [
+      [
+        "Kanal-Entscheidung",
+        "Gruppen ordnen Fallkarten zu; Lernplattform als Beispiel",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Fall wählen, begründen, beurteilen",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Kanäle sich nach Zweck, Zielgruppe, Dringlichkeit und Vertraulichkeit unterscheiden.",
+    "bedienen mehrere Kanäle und wechseln begründet zwischen ihnen.",
+    "erkennen, wenn ein Anliegen ein persönliches Gespräch braucht.",
+    "unterscheiden die Auskunft eines KI-Chats von der Beratung durch einen Menschen.",
+    "halten Privates und Konflikte aus offenen Kanälen heraus und schützen so Mitlernende.",
+    "beurteilen eine Kanalwahl nach Kriterien statt nach Gewohnheit.",
+    "begründen eine Kanalwahl mit mindestens zwei Kriterien."
+  ],
+  "kel": {
+    "titel": "Kanal-Entscheidungsjournal über vier Wochen",
+    "produkt": "Fallsammlung mit zehn Anliegen, begründeter Kanalwahl und kurzem Leitfaden für die Klasse.",
+    "prozess": "Journal zu realen Kommunikationsanlässen mit Korrektur der eigenen Wahl; Kurzreflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Fallsammlung und Leitfaden (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Journal, Korrekturen, Reflexion (40 %).",
+    "eigenleistung": "Kolloquium (5 Min.) zu zwei Fällen. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und Änderung durch Lernende, falls KI-Rat eingeholt wurde.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest."
+  ]
+}

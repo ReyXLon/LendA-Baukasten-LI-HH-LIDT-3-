@@ -1,0 +1,102 @@
+{
+  "nr": "5.2.3",
+  "titel": "Geeignete digitale Technologien zur Problemlösung identifizieren und begründet auswählen",
+  "satz": "Ich kann Werkzeuge nach eigenen Kriterien vergleichen und meine Wahl begründen.",
+  "erklaerung": "Lernende vergleichen mindestens zwei Werkzeuge anhand ihrer Kriterien. Sie erproben das gewählte Werkzeug an der echten Aufgabe. Die Wahl begründen sie mit Beobachtungen, nicht mit Gewohnheit.",
+  "beispiel": "Zwei Werkzeuge für ein Gruppenplakat werden mit einer Probeaufgabe getestet. Die Gruppe wählt eines wegen gemeinsamer Bearbeitung und Datenschutz.",
+  "begriffe": [
+    ["Vergleichsmatrix", "Tabelle: Werkzeuge in Spalten, Kriterien in Zeilen, Bewertung je Feld."],
+    ["Probeaufgabe", "Kleine, echte Teilaufgabe, mit der ein Werkzeug vor der Entscheidung getestet wird."],
+    ["Begründete Wahl", "Entscheidung, die sich auf Kriterien und Testergebnisse stützt."]
+  ],
+  "indikatoren": [
+    "vergleichen zwei Werkzeuge in einer Matrix mit eigenen Kriterien.",
+    "erproben das gewählte Werkzeug an einer Probeaufgabe und notieren Ergebnisse.",
+    "begründen die Wahl in drei Sätzen mit Bezug auf Kriterien."
+  ],
+  "stolpersteine": [
+    ["Bekanntes gewinnt", "Das vertraute Werkzeug wird gewählt, ohne Vergleich."],
+    ["Werbung als Quelle", "Funktionslisten der Anbieter ersetzen den eigenen Test nicht."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Empfehlungen kritisch bewerten",
+    "erklaerung": "KI kann Werkzeuge empfehlen. Lernende prüfen, ob die Empfehlung zu ihren Kriterien passt, und testen selbst. Jg 5–7: Empfehlungskarten im Rollenspiel statt KI-Chat.",
+    "beispiel": "Ab Jg 8 vergleicht ein Kurs die KI-Empfehlung mit seiner Matrix. Er benennt zwei Abweichungen und begründet die eigene Wahl.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "gleichen KI-Empfehlungen mit der eigenen Kriterienmatrix ab.",
+      "benennen, wo die KI-Empfehlung nicht zur Aufgabe passt."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme bewerten", "aktion": "Lernende wählen eine Programmierumgebung, indem sie zwei Umgebungen mit Probeaufgabe und Matrix vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprachliche Produktion", "aktion": "Lernende wählen ein Aufnahmewerkzeug, indem sie zwei für einen englischen Podcast testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Texte überarbeiten", "aktion": "Lernende wählen ein Schreibwerkzeug, indem sie zwei an einem Textabschnitt erproben und begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Werkzeuge nutzen", "aktion": "Lernende wählen ein Werkzeug für Funktionsgraphen, indem sie zwei an derselben Aufgabe testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung", "aktion": "Lernende wählen ein Auswertungswerkzeug, indem sie Messdaten in zwei Werkzeugen darstellen und vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Begründen und Urteilen", "aktion": "Lernende begründen eine Wahl, indem sie Pro- und Contra-Argumente für zwei Werkzeuge ordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Wirtschaft", "aktion": "Lernende vergleichen Dienste, indem sie Kosten, Datennutzung und Nutzen für ein Schülerprojekt gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Urteilen", "aktion": "Lernende wählen verantwortungsvoll, indem sie Werkzeuge auf Fairness und Teilhabe prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Zugänglichkeit", "aktion": "Lernende wählen ein Gestaltungswerkzeug, indem sie zwei an einem Plakat testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende wählen ein Notensatz- oder Aufnahmewerkzeug, indem sie zwei mit einem Kurzstück erproben.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme bewerten", "aktion": "Lernende prüfen KI-Werkzeugempfehlungen, indem sie diese an Probeaufgabe und Matrix messen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Argumentieren und Schreiben", "aktion": "Lernende vergleichen eine KI-Empfehlung mit ihrer Wahl, indem sie beide auf Englisch begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Begründen", "aktion": "Lernende prüfen KI-Empfehlungen, indem sie Aussagen auf Belege und Passung zur Aufgabe kontrollieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Werkzeuge reflektiert nutzen", "aktion": "Lernende prüfen KI-Auswahlvorschläge, indem sie Ergebnisse zweier Werkzeuge rechnerisch gegeneinander prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Bewertung", "aktion": "Lernende bewerten KI-Hinweise zur Werkzeugwahl, indem sie Messdaten in beiden Wegen auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Argumentieren und Begründen", "aktion": "Lernende prüfen Empfehlungen als Argumente, indem sie Gründe und Interessen der Empfehlung benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende prüfen KI-Empfehlungen, indem sie Werbeabsicht, Datennutzung und Kosten recherchieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung reflektieren", "aktion": "Lernende diskutieren Empfehlungen, indem sie fragen, wessen Interessen eine KI-Auswahl bedient.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende prüfen KI-Werkzeugvorschläge, indem sie diese an einer eigenen Gestaltungsaufgabe testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende bewerten KI-Empfehlungen, indem sie zwei Werkzeuge mit einem Kurzstück erproben.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Werkzeug-Probe",
+    "ablauf": "Paare erhalten zwei Werkzeuge und eine Mini-Aufgabe. In 10 Min. testen sie beide, füllen die Matrix aus und entscheiden.",
+    "moderation": "Erst testen, dann entscheiden. Begründung mit Matrix und Beobachtung einfordern.",
+    "leitfrage": "Woran erkennen Ihre Lernenden, dass sie ein Werkzeug gewählt und nicht nur gewohnt sind?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Werkzeugwahl begründen",
+    "muster": [
+      "Nenne drei Kriterien für ein Werkzeug zu [Thema deines Fachs]. (3 P · AFB I)",
+      "Vergleiche zwei Werkzeuge anhand der Kriterien. (4 P · AFB II)",
+      "Begründe deine Wahl und nenne eine Einschränkung. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei prüfbare Kriterien, fachlich passend.",
+      "Vergleich nennt je Kriterium eine Beobachtung.",
+      "Begründung stützt sich auf Kriterien; Einschränkung realistisch."
+    ],
+    "stunden": [
+      ["Werkzeug-Probe", "Paar: zwei Werkzeuge testen, Matrix füllen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Matrix und Begründung zu neuer Aufgabe", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass eine Wahl auf Kriterien und Test beruht, nicht auf Gewohnheit.",
+    "erstellen eine Vergleichsmatrix mit eigenen Kriterien.",
+    "testen Werkzeuge an einer Probeaufgabe und halten Ergebnisse fest.",
+    "prüfen Datenschutz-Angaben eines Dienstes in den Einstellungen und der Datenschutzerklärung.",
+    "unterscheiden Anbieterwerbung von eigener Beobachtung.",
+    "beurteilen begründet, ob ihre Wahl für die Aufgabe geeignet war."
+  ],
+  "kel": {
+    "titel": "Werkzeugvergleich mit Entscheidung",
+    "produkt": "Vergleichsbericht: Kriterien, Matrix, Probeaufgabe, begründete Entscheidung zu einer Fachaufgabe.",
+    "prozess": "Lerntagebuch, Zwischenstand mit Peer-Feedback zur Matrix, Reflexion über die Entscheidung.",
+    "summativ": "Bewertet wird das Lernprodukt: Bericht und Entscheidung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Zwischenstand, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zur Entscheidung; eigene Probeaufgabe; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Jahrgangszuordnung der Karten ist Empfehlung, nicht belegt."
+  ]
+}

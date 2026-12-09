@@ -1,0 +1,111 @@
+{
+  "nr": "6.2.4",
+  "titel": "Sensibilität gegenüber Deepfakes und KI-verstärkter Desinformation entwickeln",
+  "satz": "Ich kann bei verdächtigen Medienbeiträgen Herkunft und Kontext prüfen, statt nur auf mein Auge zu vertrauen.",
+  "erklaerung": "Bilder, Töne und Videos können täuschend echt manipuliert oder künstlich erzeugt sein. Sichtbare Fehler zu suchen reicht nicht, denn Fälschungen werden besser. Lernende prüfen Herkunft, Quelle, Kontext und Plausibilität und halten Zweifel aus.",
+  "beispiel": "Eine Klasse erhält einen gedruckten Beitrag mit einem erfundenen Sprecher. Sie prüft Quelle, Veröffentlichungsweg, Kontext und Plausibilität und notiert Ergebnis und offene Fragen.",
+  "begriffe": [
+    ["Desinformation", "Absichtlich falsche oder irreführende Information, die Menschen täuschen oder beeinflussen soll."],
+    ["Deepfake", "Mit KI erzeugtes oder verändertes Bild, Video oder Audio, das echt wirken soll."],
+    ["Herkunftscheck", "Prüfung, wer einen Beitrag zuerst veröffentlichte, mit welchem Kontext und welcher Absicht."]
+  ],
+  "indikatoren": [
+    "führen einen Herkunfts- und Quellencheck an einem fiktiven Beitrag durch und protokollieren ihn.",
+    "begründen, warum „Fehler im Bild suchen“ als alleinige Methode nicht ausreicht.",
+    "formulieren ein Zwischenergebnis wie „unbestätigt“ und nennen den nächsten Prüfschritt."
+  ],
+  "stolpersteine": [
+    ["Auge als Prüfinstanz", "Wer nur nach Bildfehlern sucht, wird unsicher oder falsch sicher. Herkunft und Kontext zählen."],
+    ["Alles ist Fake", "Pauschales Misstrauen entwertet auch echte Belege. Prüfen statt abwinken."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: KI-verstärkte Desinformation einschätzen",
+    "erklaerung": "KI macht Täuschungen billiger und schneller. Lernende erkennen, dass auch KI-Erkennungswerkzeuge irren können. Sie prüfen Herkunft und Quellen und halten das Urteil offen, bis Belege vorliegen. Jg 5–7: unplugged mit Fallkarten.",
+    "beispiel": "Lernende erhalten fiktive Fallkarten: Text, Bild, Tonspur. Sie ordnen jede Karte nach Prüfschritten Herkunft, Kontext, Plausibilität und begründen ein Zwischenergebnis.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "erläutern, warum visuelle Deepfake-Erkennung unzuverlässig ist und Herkunftschecks zentral bleiben.",
+      "bewerten die Ausgabe eines KI-Erkennungswerkzeugs als Hinweis, nicht als Beweis."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sicherheit und Authentizität digitaler Informationen", "aktion": "Lernende prüfen die Herkunft einer Datei, indem sie Metadaten und Absender an einem Beispiel auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Medien und Informationsquellen beurteilen", "aktion": "Lernende prüfen einen englischen Beitrag mit erfundenem Sprecher, indem sie Quelle und Kontext checken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medienbeiträge analysieren und bewerten", "aktion": "Lernende prüfen einen fiktiven Nachrichtenbeitrag, indem sie Quelle, Belege und Veröffentlichungsweg dokumentieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Statistik und Daten beurteilen", "aktion": "Lernende prüfen eine erfundene Zahlenbehauptung, indem sie Quelle, Stichprobe und Rechenweg überprüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informationen beschaffen und bewerten", "aktion": "Lernende prüfen ein erfundenes Messergebnis, indem sie Plausibilität mit bekannten Größenordnungen abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Wahrheit, Wissen und Belege", "aktion": "Lernende erörtern „Woher weiß ich, dass etwas echt ist?“, indem sie Prüfschritte als Gedankenexperiment durchspielen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien, Öffentlichkeit und Verantwortung", "aktion": "Lernende beurteilen, wem eine Falschmeldung nützt, indem sie Interessen und Folgen eines fiktiven Falls untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Wahrhaftigkeit und Verantwortung im Umgang mit Anderen", "aktion": "Lernende besprechen Folgen von Lügen über Menschen, indem sie ein fiktives Fallbeispiel mit ausgedruckten Karten bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Bildmanipulation und Bildwirkung", "aktion": "Lernende vergleichen ausgedruckte, harmlos bearbeitete Fotos mit Originalen, indem sie Herkunft und Kontext prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien, Ton und Wirkung", "aktion": "Lernende prüfen einen fiktiven Audiobeitrag mit erfundener Stimme, indem sie Quelle, Kontext und Absicht festhalten.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Funktionsweise und Grenzen von KI-Systemen", "aktion": "Lernende erklären, warum automatische Erkennung Täuschungen übersieht, indem sie Treffer und Fehlalarme an Beispieldaten auszählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien und Informationsquellen beurteilen", "aktion": "Lernende prüfen einen KI-erzeugten englischen Text mit fiktiver Quelle, indem sie Belege nachsuchen und Lücken markieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medienbeiträge analysieren und bewerten", "aktion": "Lernende prüfen einen KI-erzeugten Nachrichtentext, indem sie Quelle, Belege und Plausibilität im Prüfprotokoll festhalten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Wahrscheinlichkeit und Daten beurteilen", "aktion": "Lernende bewerten die Trefferquote eines Erkennungswerkzeugs, indem sie Fehlalarme und Fehlurteile berechnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informationen beschaffen und bewerten", "aktion": "Lernende prüfen ein KI-erzeugtes Messdiagramm mit fiktiven Daten, indem sie Werte mit Größenordnungen abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnis, Wahrheit und Täuschung", "aktion": "Lernende erörtern, wie Wissen unter Täuschungsmöglichkeiten gesichert werden kann, indem sie einen erkenntnistheoretischen Text mit Fallbeispielen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medien, Öffentlichkeit und Verantwortung", "aktion": "Lernende beurteilen Folgen KI-verstärkter Desinformation für Wahlen und Vertrauen, indem sie fiktive Fälle aus Perspektiven abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Wahrhaftigkeit und Verantwortung im Umgang mit Anderen", "aktion": "Lernende prüfen unplugged Fallkarten mit erfundenen Aussagen, indem sie Quelle und Kontext klären und Betroffene benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Bildmanipulation und Bildwirkung", "aktion": "Lernende vergleichen unplugged ausgedruckte erfundene Bilder mit Herkunftsangaben, indem sie Kontext und Quelle prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien, Ton und Wirkung", "aktion": "Lernende diskutieren Echtheit von Stimmen in Audiobeiträgen, indem sie Herkunft und Kontext vor dem Hörurteil prüfen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Prüfkette statt Bauchgefühl",
+    "ablauf": "Gruppen (3–4) erhalten ausgedruckte, erfundene Beiträge ohne Auflösung. In 8 Min. arbeiten sie die Prüfkette Herkunft, Kontext, Plausibilität ab und notieren ein Zwischenergebnis. Danach Plenum: Was blieb unklar?",
+    "moderation": "Nie „Fehler suchen“ als Methode vorgeben. Zweifel aushalten; „unbestätigt“ ist ein gültiges Ergebnis. Keine realen Personen.",
+    "leitfrage": "Welche Prüfschritte beherrschen Ihre Lernenden, wenn kein Bildfehler zu sehen ist?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Herkunft und Kontext prüfen",
+    "muster": [
+      "Beschreibe, wie du die Herkunft eines Beitrags zu [Thema deines Fachs] prüfst. (3 P · AFB I)",
+      "Erkläre, warum Bildfehler als Prüfmethode nicht genügen. (4 P · AFB II)",
+      "Beurteile begründet, ob ein erfundener Beitrag glaubwürdig ist. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Nennt Quelle, Erstveröffentlichung, Kontext und Plausibilität als Schritte.",
+      "Begründet: Fälschungen verbessern sich; Herkunft und Kontext bleiben prüfbar.",
+      "Urteil stützt sich auf Prüfschritte; „unbestätigt“ bei offener Quellenlage zulässig."
+    ],
+    "stunden": [
+      ["Prüfkette statt Bauchgefühl", "Gruppe: erfundene Beiträge mit Prüfkette bearbeiten", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Beitrag, Prüfkette und Urteil", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "AiS.chat (Hamburg)",
+      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: Lernende erleben, dass KI-Antworten sicher klingen, aber belegt werden müssen.",
+      "wie": "Eine Sachfrage stellen, die KI-Aussagen einzeln mit Quellen abgleichen und unbelegte Aussagen markieren. Keine Bilder oder Stimmen echter Personen verwenden."
+    }
+  ],
+  "koennen": [
+    "wissen, dass Bilder, Töne und Videos täuschend echt künstlich erzeugt oder verändert sein können.",
+    "führen einen Herkunftscheck durch: Erstveröffentlichung, Urheber, Kontext, Veröffentlichungsweg.",
+    "gleichen Beiträge mit unabhängigen Quellen und Faktenprüfungen ab.",
+    "unterscheiden Warnsignale für Desinformation von harmlosen Auffälligkeiten.",
+    "halten Zweifel aus und teilen unbestätigte Inhalte nicht weiter.",
+    "beurteilen begründet, ob ein Beitrag glaubwürdig, unbestätigt oder widerlegt ist.",
+    "beurteilen, wie belastbar die Ausgabe eines KI-Erkennungswerkzeugs ist."
+  ],
+  "kel": {
+    "titel": "Prüfmappe: Herkunft und Kontext",
+    "produkt": "Prüfmappe zu drei fiktiven Beiträgen: Prüfprotokoll, Urteil mit Begründung und Handlungsempfehlung „Prüfen vor Teilen“.",
+    "prozess": "Lerntagebuch je Sitzung, Zwischenstand mit Peer-Feedback, Reflexion zu Grenzen von Erkennungswerkzeugen und eigenem Teilen.",
+    "summativ": "Bewertet wird das Lernprodukt: Prüfmappe und Handlungsempfehlung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Zwischenstand, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Fallbearbeitung mit individuellem Protokoll; Kurzgespräch zu einer Prüfentscheidung; Versionsverlauf; KI-Nutzung dokumentiert.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Aussage zur Unzuverlässigkeit visueller Deepfake-Erkennung folgt dem Auftrag; Stand der Technik aktuell prüfen.",
+    "Alle Beispielbeiträge müssen fiktiv und von der Lehrkraft erstellt sein; keine Herstellungsanleitung für Deepfakes im Unterricht.",
+    "AiS.chat-Funktionen (Einsicht der Lehrkraft) laut Auftrag; Konfiguration je Schule bestätigen."
+  ]
+}

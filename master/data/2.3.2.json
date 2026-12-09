@@ -1,0 +1,271 @@
+{
+  "nr": "2.3.2",
+  "titel": "Digitale Anwendungen bei der gemeinsamen Erarbeitung von Dokumenten nutzen",
+  "satz": "Ich kann mit anderen gemeinsam an einem Dokument arbeiten und Änderungen nachvollziehbar abstimmen.",
+  "erklaerung": "Gemeinsames Schreiben braucht Absprachen: wer bearbeitet welchen Abschnitt, wie wird kommentiert, wann gilt eine Fassung. Lernende nutzen Kommentarfunktion und Versionsverlauf. So bleibt sichtbar, wer was geändert hat.",
+  "beispiel": "Drei Lernende überarbeiten einen Text. Jede Änderung erhält einen Kommentar. Die Gruppe entscheidet vor der Abgabe über offene Kommentare.",
+  "begriffe": [
+    [
+      "Kommentarfunktion",
+      "Anmerkung am Textstück, ohne den Text selbst zu ändern."
+    ],
+    [
+      "Versionsverlauf",
+      "Liste früherer Fassungen mit Zeitpunkt und Bearbeiter."
+    ],
+    [
+      "Gleichzeitiges Bearbeiten",
+      "Mehrere Personen ändern dasselbe Dokument zur selben Zeit."
+    ]
+  ],
+  "indikatoren": [
+    "geben Rückmeldungen mit der Kommentarfunktion statt im Fließtext.",
+    "teilen Abschnitte vorab auf und halten sich daran.",
+    "klären offene Kommentare gemeinsam, bevor sie das Dokument abgeben."
+  ],
+  "stolpersteine": [
+    [
+      "Überschreiben statt kommentieren",
+      "Eine Person ändert fremde Sätze ohne Hinweis. Streit und Verlust sind die Folge."
+    ],
+    [
+      "Fassungen-Chaos",
+      "Mehrere Kopien kursieren. Niemand weiß, welche Fassung gilt."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Überarbeitungsvorschläge prüfen statt übernehmen",
+    "erklaerung": "KI schlägt Umformulierungen und Korrekturen vor. Im Team gilt: Vorschläge sind Kommentare, keine Beschlüsse. Die Gruppe entscheidet pro Vorschlag und dokumentiert Annahme oder Ablehnung. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Team lässt im KI-Chat drei Sätze glätten. Es markiert jede Änderung, entscheidet im Kommentar und behält eine Satzstruktur bewusst bei.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "entscheiden je KI-Vorschlag begründet über Annahme oder Ablehnung.",
+      "dokumentieren übernommene KI-Änderungen im Dokument.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kooperieren",
+      "aktion": "Lernende dokumentieren ein Projekt gemeinsam, indem sie ein Dokument aufteilen und Kommentare zum Quelltext schreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Schreiben",
+      "aktion": "Lernende überarbeiten einen englischen Text, indem sie sich per Kommentarfunktion Rückmeldungen zu Grammatik geben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Texte überarbeiten",
+      "aktion": "Lernende überarbeiten einen Aufsatz, indem sie Kommentare zu Aufbau und Stil setzen und abstimmen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende schreiben ein Lösungsprotokoll, indem sie Schritte gemeinsam erklären und Rückfragen kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Erkenntnisgewinnung",
+      "aktion": "Lernende erstellen ein Versuchsprotokoll gemeinsam, indem sie Abschnitte aufteilen und per Kommentar prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S3",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Argumentieren",
+      "aktion": "Lernende entwickeln eine Argumentation gemeinsam, indem sie Kommentare zu Prämissen setzen und Einwände klären.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende verfassen eine Stellungnahme gemeinsam, indem sie Positionen in einem Dokument abstimmen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Dialogfähigkeit",
+      "aktion": "Lernende erarbeiten ein Plakat-Dokument, indem sie Deutungen sammeln und respektvoll kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Präsentieren",
+      "aktion": "Lernende entwickeln eine Präsentation zu einem Werk, indem sie Folien aufteilen und Änderungen abstimmen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musik präsentieren",
+      "aktion": "Lernende erstellen ein Programmheft gemeinsam, indem sie Texte zu Stücken teilen und kommentieren.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Programmieren und Reflektieren",
+      "aktion": "Lernende prüfen KI-Codevorschläge, indem sie diese im Teamdokument kommentieren und Annahme begründen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Schreiben",
+      "aktion": "Lernende prüfen KI-Korrekturen, indem sie im KI-Chat einen Entwurf prüfen lassen und Änderungen kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Texte überarbeiten (unplugged)",
+      "aktion": "Lernende beurteilen Überarbeitungen, indem sie ausgedruckte KI-Fassungen mit dem Original per Randkommentar vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Argumentieren",
+      "aktion": "Lernende prüfen KI-Verbesserungen eines Lösungswegs, indem sie jede Änderung auf Richtigkeit kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Bewerten",
+      "aktion": "Lernende prüfen KI-Formulierungen im Protokoll, indem sie Fachaussagen am Experiment kontrollieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S4",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren und Urteilen",
+      "aktion": "Lernende beurteilen KI-Glättungen, indem sie klären, ob die Argumentstruktur nach der Überarbeitung erhalten bleibt.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende prüfen KI-Überarbeitung einer Stellungnahme, indem sie Neutralität und Kernaussage kommentieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende prüfen KI-Umformulierungen, indem sie kontrollieren, ob Aussagen zu Glaubensfragen verzerrt wurden.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Reflexion über Gestaltung",
+      "aktion": "Lernende prüfen KI-Vorschläge zu Bildkommentaren, indem sie diese am Werk belegen oder streichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende prüfen KI-Texte zum Konzertprogramm, indem sie Fachaussagen am Hörbeispiel kontrollieren.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Kommentieren statt überschreiben",
+    "ablauf": "Gruppen (3–4) überarbeiten einen Fehlertext im geteilten Dokument. In 6 Min. nur mit Kommentarfunktion. Pitch: 60 Sek. zu einer Regel für gutes Teamschreiben.",
+    "moderation": "Kommentieren statt Direktänderung erzwingen. Versionsverlauf zeigen.",
+    "leitfrage": "Wie prüfen Sie in Prüfungen individuelle Leistung, wenn Lernende sonst gemeinsam schreiben?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Gemeinsames Dokument überarbeiten",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei Funktionen für gemeinsames Schreiben. (3 P · AFB I)",
+      "Kommentiere im Beispieltext drei Stellen sachlich und konkret. (4 P · AFB II)",
+      "Entscheide über drei vorgegebene KI-Änderungsvorschläge: annehmen oder ablehnen, jeweils begründet. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Kommentarfunktion und Versionsverlauf genannt.",
+      "Kommentare konkret, höflich, am Text belegt.",
+      "Je Vorschlag Entscheidung mit fachlichem Grund; mindestens einer abgelehnt oder angepasst."
+    ],
+    "stunden": [
+      [
+        "Gemeinsam schreiben",
+        "Gruppen: Text in der Lernplattform gemeinsam kommentieren",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Textstellen kommentieren",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Kommentare Vorschläge sind und Versionen Änderungen nachvollziehbar machen.",
+    "bedienen Kommentarfunktion, Änderungsmodus und Versionsverlauf.",
+    "erkennen überschriebene Passagen und stellen frühere Fassungen wieder her.",
+    "unterscheiden Kommentieren, Vorschlagen und Direktändern.",
+    "lassen fremde Textteile unangetastet, bis die Verfasserin oder der Verfasser zustimmt.",
+    "beurteilen Rückmeldungen im Team nach Konkretheit und Respekt.",
+    "begründen, welche Änderung sie annehmen und welche nicht."
+  ],
+  "kel": {
+    "titel": "Gemeinsames Fachdokument mit Änderungsprotokoll",
+    "produkt": "Gemeinsam erarbeitetes Dokument oder Präsentation mit abgestimmter Endfassung.",
+    "prozess": "Versionsverlauf, Kommentarspur und Abstimmungsprotokoll; Peer-Review nach Kriterien.",
+    "summativ": "Bewertet wird das Lernprodukt: Dokument und Endfassung (50 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Versionsverlauf, Kommentarspur, Peer-Review (50 %).",
+    "eigenleistung": "Kurze Einzelaufgabe (20 Min.) zum eigenen Abschnitt; Kommentarspur zeigt Beitrag je Person. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
+    "Verfügbarkeit gemeinsamer Dokumente je Schule (Office-Anwendungen) ungeklärt."
+  ]
+}

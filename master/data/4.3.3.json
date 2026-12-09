@@ -1,0 +1,109 @@
+{
+  "nr": "4.3.3",
+  "titel": "Digitale Technologien für soziales Wohlergehen und Eingliederung nutzen",
+  "satz": "Ich kann digitale Hilfen nutzen und Materialien so gestalten, dass alle teilhaben können.",
+  "erklaerung": "Digitale Technik kann Teilhabe verbessern: Untertitel, Vorlesefunktion, Schriftgröße, Kontrast, Alternativtexte. Lernende erproben diese Funktionen und gestalten eigene Materialien zugänglicher. Sie verstehen Barrierefreiheit als Gewinn für alle.",
+  "beispiel": "Lernende schalten Untertitel und Vorlesefunktion ein, vergleichen die Wirkung und ergänzen ihr Plakat um Kontrast, Schriftgröße und Bildbeschreibung.",
+  "begriffe": [
+    ["Barrierefreiheit", "Angebote, die Menschen mit unterschiedlichen Voraussetzungen ohne fremde Hilfe nutzen können."],
+    ["Alternativtext", "Kurze Bildbeschreibung, die Vorlesefunktionen auslesen können."],
+    ["Inklusion", "Gemeinsame Teilhabe aller, unabhängig von Voraussetzungen."]
+  ],
+  "indikatoren": [
+    "erproben Untertitel oder Vorlesefunktion und beschreiben deren Nutzen.",
+    "ergänzen ein Material um Kontrast, Schriftgröße und Alternativtext.",
+    "begründen, wem eine Anpassung hilft."
+  ],
+  "stolpersteine": [
+    ["Nur für Betroffene", "Untertitel helfen auch im lauten Raum. Barrierefreiheit nützt vielen."],
+    ["Optik vor Zugang", "Schöne Gestaltung kann Kontrast und Lesbarkeit opfern. Zugang zuerst prüfen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Automatische Untertitel und Bildbeschreibungen prüfen",
+    "erklaerung": "KI erzeugt Untertitel, Vorlesestimmen und Bildbeschreibungen. Das erweitert Teilhabe, enthält aber Fehler. Lernende prüfen Ergebnisse auf Richtigkeit und überarbeiten sie, bevor andere sie nutzen.",
+    "beispiel": "Eine Klasse lässt Untertitel für ein Lernvideo automatisch erzeugen. Sie korrigieren Fachbegriffe und Namen und kennzeichnen den Text als geprüft.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "finden Fehler in automatischen Untertiteln oder Bildbeschreibungen und korrigieren sie.",
+      "kennzeichnen, welche Teile KI-erzeugt und welche geprüft sind."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende prüfen eine Oberfläche auf Barrierefreiheit, indem sie Kontrast, Schriftgröße und Tastaturbedienung testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Hör-Seh-Verstehen", "aktion": "Lernende nutzen Untertitel beim Hörverstehen, indem sie Wirkung mit und ohne Untertitel vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Adressatengerecht schreiben", "aktion": "Lernende schreiben einen Text in Leichter Sprache, indem sie Satzbau und Wortwahl vereinfachen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "5/6", "stufe": 1, "bp": "Fachkompetenz: Darstellen", "aktion": "Lernende gestalten ein Diagramm für alle, indem sie Farben, Muster und Beschriftung kontrastreich wählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende beschreiben ein Versuchsbild mit Alternativtext, indem sie Aufbau und Beobachtung präzise fassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik und Gesellschaft", "aktion": "Lernende erörtern Gerechtigkeit beim Zugang zu digitalen Angeboten, indem sie Gründe für Teilhabe abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Teilhabe", "aktion": "Lernende klären Rechte auf Barrierefreiheit, indem sie Regelungen an Beispielen anwenden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende erörtern Gemeinschaft ohne Ausgrenzung, indem sie Fürsorge an einem Fall durchdenken.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung und Zugänglichkeit", "aktion": "Lernende gestalten ein Plakat zugänglich, indem sie Kontrast, Lesbarkeit und Bildbeschreibung planen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Musik erleben", "aktion": "Lernende machen Musik sichtbar, indem sie Rhythmen als Farben oder Zeichen für Hörbeeinträchtigte darstellen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende testen automatische Untertitel, indem sie Fehlerquoten bei Fachwörtern zählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Hör-Seh-Verstehen", "aktion": "Lernende prüfen automatische englische Untertitel, indem sie diese mit dem Gehörten vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Adressatengerecht schreiben", "aktion": "Lernende vergleichen KI-Vereinfachungen mit eigener Leichter Sprache und bewerten Verständlichkeit.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Darstellen", "aktion": "Lernende prüfen KI-Beschreibungen eines Diagramms, indem sie Zahlen und Aussagen abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende korrigieren eine KI-Bildbeschreibung eines Versuchs, indem sie Aufbau und Messwerte ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik und Medien", "aktion": "Lernende erörtern, ob KI-Assistenz Teilhabe gerecht verteilt, und begründen Kriterien.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Teilhabe", "aktion": "Lernende bewerten KI-Assistenzfunktionen, indem sie Chancen und Risiken für Teilhabe abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende beurteilen digitale Assistenz im Blick auf Würde, indem sie Autonomie und Abhängigkeit abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung und Zugänglichkeit", "aktion": "Lernende erstellen Alternativtexte zu eigenen Bildern, vergleichen sie mit KI-Vorschlägen und überarbeiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik erleben", "aktion": "Lernende prüfen KI-Beschreibungen eines Musikstücks, indem sie Aussagen am Hörbeispiel kontrollieren.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Material barrierefrei machen",
+    "ablauf": "Teilnehmende erhalten ein typisches Arbeitsblatt als Datei. In 10 Min. verbessern sie Kontrast, Schriftgröße, Struktur und Bildbeschreibung. Vorher-nachher-Vergleich im Plenum.",
+    "moderation": "Mit Vorlesefunktion testen, nicht nur schätzen. Verbesserungen als Gewinn für alle rahmen.",
+    "leitfrage": "Welche Barriere in Ihrem Material bemerkt kein Lernender, weil er sie nicht erlebt?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Zugänglich gestalten",
+    "muster": [
+      "Nenne drei Funktionen, die Teilhabe an [Thema deines Fachs] erleichtern. (3 P · AFB I)",
+      "Verbessere das Material hinsichtlich Kontrast und Struktur. (4 P · AFB II)",
+      "Begründe, wem diese Anpassung hilft. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Untertitel, Vorlesefunktion, Schriftgröße, Kontrast oder Alternativtext genannt.",
+      "Änderungen konkret und wirksam, etwa Kontrast erhöht, Überschriften gesetzt.",
+      "Begründung nennt mehrere Gruppen, auch ohne Beeinträchtigung."
+    ],
+    "stunden": [
+      ["Material barrierefrei machen", "Paare überarbeiten Arbeitsblatt, testen Vorlesefunktion", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Material verbessern und begründen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "Barrierefreiheits-Einstellungen des Betriebssystems",
+      "warum": "Vorlesefunktion, Schriftgröße und Kontrast sind eingebaut. Lernende erleben Zugang selbst und bewerten ihr Material aus Nutzersicht.",
+      "wie": "Vorlesefunktion einschalten, das eigene Material vorlesen lassen und Stellen notieren, die unverständlich klingen. Dann Alternativtexte ergänzen."
+    }
+  ],
+  "koennen": [
+    "wissen, dass Barrierefreiheit vielen Menschen nützt, nicht nur wenigen.",
+    "schalten Untertitel, Vorlesefunktion, Schriftgröße und Kontrast ein und beschreiben die Wirkung.",
+    "ergänzen digitale Materialien um Alternativtexte und klare Struktur.",
+    "unterscheiden gute Zugänglichkeit von bloß schöner Gestaltung.",
+    "nehmen Zugänglichkeit als Teil guter Arbeit ernst.",
+    "beurteilen begründet, ob ein Material für alle nutzbar ist.",
+    "prüfen automatisch erzeugte Untertitel und Beschreibungen auf Fehler."
+  ],
+  "kel": {
+    "titel": "Zugänglichkeits-Projekt",
+    "produkt": "Überarbeitetes Lernmaterial (vorher/nachher) mit Prüfprotokoll, Alternativtexten und Begründung der Änderungen.",
+    "prozess": "Testprotokoll mit Vorlesefunktion je Sitzung, Zwischenstand, Peer-Feedback von Mitlernenden als Testnutzer.",
+    "summativ": "Bewertet wird das Lernprodukt: Material, Protokoll, Begründung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Testprotokoll, Überarbeitung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Versionsverlauf zeigt eigene Änderungen; Kurzgespräch zu einer Anpassung.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
+    "Rechte auf Barrierefreiheit nur allgemein genannt; PGW prüft Rechtsgrundlagen."
+  ]
+}

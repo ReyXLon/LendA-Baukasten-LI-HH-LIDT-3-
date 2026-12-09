@@ -1,0 +1,111 @@
+{
+  "nr": "3.1.3",
+  "titel": "Eigene KI-Assistenten (weiter-)entwickeln",
+  "satz": "Ich kann Auftrag, Grenzen und Prüffragen eines Assistenten planen, bevor ich ihn baue.",
+  "erklaerung": "Ein Assistent ist eine Aufgabenbeschreibung mit Rolle, Grenzen und Wissensquelle. Lernende planen ihn zuerst auf Papier: Wer nutzt ihn? Was darf er nicht? Woran erkennen wir Fehler? Das gelingt ohne KI.",
+  "beispiel": "Eine Karteikarte beschreibt einen Vokabeltrainer: Zielgruppe, Aufgabe, drei Verbote und fünf Prüffragen mit erwarteter Antwort.",
+  "begriffe": [
+    ["Auftrag", "Schriftliche Vorgabe: Rolle, Ziel, Format und Grenzen des Assistenten."],
+    ["Wissensmaterial", "Ausgewählte Quellen, an die sich der Assistent halten soll."],
+    ["Prüffrage", "Testfrage mit erwarteter Antwort, die Fehler und Grenzen sichtbar macht."]
+  ],
+  "indikatoren": [
+    "formulieren Auftrag, Zielgruppe und Grenzen eines Assistenten in eigenen Worten.",
+    "entwickeln fünf Prüffragen mit erwarteter Antwort.",
+    "wählen Wissensmaterial aus und begründen die Auswahl."
+  ],
+  "stolpersteine": [
+    ["Auftrag zu vage", "„Hilf bei Mathe“ lässt offen, was der Assistent tun und lassen soll."],
+    ["Nur freundliche Tests", "Wer nur leichte Fragen stellt, übersieht Fehler, Grenzüberschreitungen und erfundene Antworten."]
+  ],
+  "tool_mehrwert": [
+    {
+      "tool": "Fobizz-KI-Assistenten",
+      "warum": "Die Lehrkraft kann Assistenten mit Auftrag und Wissensmaterial in geschütztem Rahmen bereitstellen. Lernende sehen, wie Vorgaben das Verhalten steuern.",
+      "wie": "Auftrag in Rolle, Ziel und Grenzen gliedern. Nur freigegebenes Material ohne Personendaten hochladen. Prüffragen vor und nach jeder Änderung durchlaufen."
+    }
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Assistenten konfigurieren, testen, verbessern",
+    "erklaerung": "Lernende setzen ihre Spezifikation in einem Assistenten um und testen ihn mit den Prüffragen. Sie ändern den Auftrag schrittweise und dokumentieren Wirkung und Fehler. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8; Assistenten bauen sinnvoll ab 9/10.",
+    "beispiel": "Eine Gruppe konfiguriert einen Lernhelfer, der nur Hinweise statt Lösungen gibt. Zwei Prüffragen scheitern. Sie schärft den Auftrag und testet erneut.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "dokumentieren jede Änderung am Auftrag mit dem Testergebnis.",
+      "benennen mindestens einen Fehler des Assistenten und die Gegenmaßnahme.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Anforderungen analysieren", "aktion": "Lernende planen einen Assistenten, indem sie Anforderungen, Eingaben und Ausgaben als Spezifikation aufschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Sprachmittlung und Schreiben", "aktion": "Lernende entwerfen eine Rollenkarte für einen Sprachpartner, indem sie Regeln und Verbote auf Englisch festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben – adressatengerecht", "aktion": "Lernende planen einen Schreibhelfer, indem sie Auftrag, Zielgruppe und Prüffragen zu Textqualität formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Problemlösen und Kommunizieren", "aktion": "Lernende planen einen Lernhelfer, indem sie Hinweisstufen statt Lösungen und Prüfaufgaben festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Erkenntnisse gewinnen", "aktion": "Lernende entwickeln Prüffragen für einen Versuchsberater, indem sie erwartete Antworten mit Größen und Einheiten notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende planen einen Dialogpartner für Ethikfragen, indem sie Rolle, Grenzen und Prüffragen schriftlich festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Urteilen", "aktion": "Lernende planen einen Assistenten für Wahlinformationen, indem sie Neutralitätsregeln und Prüffragen formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Dialog und Urteilen", "aktion": "Lernende planen einen Gesprächspartner für interreligiöse Fragen, indem sie Respektregeln und Wissensquellen auswählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bildwirkung reflektieren", "aktion": "Lernende planen einen Feedback-Assistenten für Skizzen, indem sie Bewertungskriterien und Prüffragen festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musik analysieren und vermitteln", "aktion": "Lernende planen einen Hörberater, indem sie Fachbegriffe, Wissensquellen und Prüffragen zu Werkanalysen sammeln.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme gestalten", "aktion": "Lernende konfigurieren einen Assistenten nach ihrer Spezifikation und testen ihn mit Prüffragen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Sprechen und Schreiben", "aktion": "Lernende konfigurieren einen Sprachpartner mit Regeln und testen, ob er Fehler korrekt markiert.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreiben – überarbeiten", "aktion": "Lernende konfigurieren einen Schreibhelfer, der nur fragt, und prüfen, ob er keine Texte liefert.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Problemlösen", "aktion": "Lernende testen einen Lernhelfer mit fehlerhaften Rechenwegen und verbessern seine Vorgaben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisse gewinnen", "aktion": "Lernende konfigurieren einen Versuchsberater mit freigegebenem Wissensmaterial und prüfen seine Antworten an Messdaten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Texte erschließen und urteilen", "aktion": "Lernende konfigurieren einen Textassistenten mit einem Primärtext und prüfen, ob er belegt und nicht erfindet.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Urteilen", "aktion": "Lernende testen einen Informationsassistenten mit Fangfragen und prüfen Neutralität und Quellenbezug.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Dialog und Urteilen", "aktion": "Lernende konfigurieren einen Textassistenten mit Quellentexten und testen, ob er Positionen fair wiedergibt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung reflektieren", "aktion": "Lernende konfigurieren einen Feedback-Assistenten für Bildbesprechungen und prüfen seine Kriterien an eigenen Skizzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Musik analysieren und vermitteln", "aktion": "Lernende konfigurieren einen Hörberater mit Werkmaterial und testen ihn mit Fachfragen zur Analyse.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Assistenten-Steckbrief",
+    "ablauf": "Gruppen (3–4) schreiben in 10 Min. einen Steckbrief: Zielgruppe, Auftrag, drei Verbote, fünf Prüffragen. Tausch: Eine andere Gruppe sucht Lücken im Steckbrief.",
+    "moderation": "Erst planen, dann bauen. Prüffragen sind der Kern, nicht die Technik.",
+    "leitfrage": "Woran erkennen Ihre Lernenden, dass ein Assistent wirklich tut, was sie wollen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9/10 · Assistenten planen",
+    "muster": [
+      "Formuliere für einen Assistenten zu [Thema deines Fachs] Zielgruppe und Auftrag. (3 P · AFB I)",
+      "Entwickle vier Prüffragen mit erwarteter Antwort. (4 P · AFB II)",
+      "Material: Antwortprotokoll eines vorgegebenen Assistenten mit einem Fehler. Kennzeichne den Fehler und begründe, welche Grenze im Auftrag fehlt. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zielgruppe und Auftrag konkret, Rolle und Ziel erkennbar.",
+      "Vier Prüffragen, mindestens eine testet eine Grenze.",
+      "Fehler korrekt gekennzeichnet; Begründung nennt Risiko und passende Vorgabe im Auftrag."
+    ],
+    "stunden": [
+      ["Assistenten-Steckbrief", "Gruppe: Spezifikation auf Papier, Prüffragen tauschen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Auftrag und Prüffragen zu neuem Thema", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass ein Assistent eine Aufgabenbeschreibung mit Rolle, Grenzen und Wissensquelle ist.",
+    "formulieren Auftrag, Zielgruppe und Verbote schriftlich und eindeutig.",
+    "entwickeln Prüffragen mit erwarteter Antwort, die Fehler und Grenzen sichtbar machen.",
+    "wählen Wissensmaterial gezielt aus und lassen Personendaten weg.",
+    "testen auch unbequem und suchen Fehler, statt nur zu bestätigen, was funktioniert.",
+    "beurteilen begründet, ob ein Assistent seinen Auftrag erfüllt oder Grenzen überschreitet.",
+    "begründen, wann sie auf einen eigenen Assistenten verzichten und selbst arbeiten."
+  ],
+  "kel": {
+    "titel": "Assistenten-Dossier: Spezifikation, Test, Überarbeitung",
+    "produkt": "Dossier mit Auftrag, Grenzen, Wissensmaterial, Prüffragen und Testergebnissen; Assistent als Anlage.",
+    "prozess": "Testprotokoll je Änderung am Auftrag (Wirkung, Fehler, Gegenmaßnahme) als Versionsfolge.",
+    "summativ": "Bewertet wird das Lernprodukt: Spezifikation und Endfassung des Assistenten (50 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Testprotokolle, Versionen, Fehleranalyse (50 %).",
+    "eigenleistung": "Kolloquium: Lernende erklären Auftrag und Testergebnisse und führen einen Fehlertest live vor. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GRÜN"
+  },
+  "_unsicher": [
+    "Funktionsumfang, Verfügbarkeit und Schullizenz des im Feld tool_mehrwert genannten Assistenten-Dienstes vor Einsatz prüfen.",
+    "Ob der Hamburger Schul-KI-Chat eigene Assistenten mit Wissensmaterial erlaubt, ist nicht belegt; daher nicht genannt.",
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate."
+  ]
+}

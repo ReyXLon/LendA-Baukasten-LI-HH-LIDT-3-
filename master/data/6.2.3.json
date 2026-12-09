@@ -1,0 +1,104 @@
+{
+  "nr": "6.2.3",
+  "titel": "Die Auswirkungen digitaler Medien auf die politische Meinungsbildung und Entscheidungsfindung kennen und reflektieren",
+  "satz": "Ich kann erkennen, wie digitale Medien Meinungen beeinflussen, und Beteiligungswege vergleichen.",
+  "erklaerung": "Politische Aussagen verbreiten sich digital schnell, verkürzt und oft emotionalisiert. Lernende analysieren Herkunft, Absicht und Verbreitungsweg. Sie vergleichen Beteiligungswege und bilden ein eigenes, begründetes Urteil. Kontroverses bleibt kontrovers.",
+  "beispiel": "Eine Klasse verfolgt eine erfundene Aussage zu einem Schulthema durch drei Verbreitungsstationen. Sie vergleicht Petition, Umfrage und Schülervertretung als Beteiligungswege.",
+  "begriffe": [
+    ["Meinungsbildung", "Prozess, in dem Menschen sich anhand von Informationen und Austausch eine Haltung bilden."],
+    ["Beteiligungsweg", "Möglichkeit, Einfluss zu nehmen, z. B. Petition, Anhörung, Umfrage, Schülervertretung."],
+    ["Emotionalisierung", "Gestaltung, die Gefühle anspricht, damit Aussagen mehr Aufmerksamkeit bekommen."]
+  ],
+  "indikatoren": [
+    "verfolgen eine Aussage zu ihrer Quelle zurück und beschreiben den Verbreitungsweg.",
+    "unterscheiden Information, Meinung und Aufruf in einem Beitrag.",
+    "vergleichen zwei Beteiligungswege nach Aufwand und Einflussmöglichkeit."
+  ],
+  "stolpersteine": [
+    ["Eigene Meinung vorgeben", "Urteil bildet jeder selbst. Lehrkräfte stellen Kontroverses auch kontrovers dar."],
+    ["Viele Reaktionen gleich viele Menschen", "Hohe Reichweite sagt wenig über Mehrheiten. Stichprobe und Quelle prüfen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: KI-Inhalte und Meinungsbildung",
+    "erklaerung": "KI kann Texte schnell, überzeugend und massenhaft erzeugen. Das erschwert die Einschätzung, wer spricht und wie viele dahinterstehen. Lernende prüfen Aussagen weiter nach Herkunft und Belegen. Jg 5–7: Fallkarten ohne digitale KI.",
+    "beispiel": "Lernende vergleichen zwei Texte zu einem erfundenen Schulthema, einer von Menschen, einer KI-erzeugt. Sie diskutieren, woran sie Quelle und Absicht prüfen können.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "erklären, warum KI-erzeugte Texte Meinungsäußerungen größer erscheinen lassen können.",
+      "nennen zwei Prüfschritte für politische Aussagen, die unabhängig vom Schreibstil funktionieren."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme und Gesellschaft", "aktion": "Lernende beschreiben, wie Beiträge sich verbreiten, indem sie Weitergabe in einem Netzwerkmodell nachspielen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Meinungsbildung und Medien", "aktion": "Lernende analysieren einen englischsprachigen Meinungsbeitrag, indem sie Aussage, Beleg und Appell unterscheiden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Argumentation und Medienwirkung", "aktion": "Lernende unterscheiden Information, Meinung und Aufruf, indem sie Beiträge markieren und Überzeugungsmittel benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Statistik und Daten beurteilen", "aktion": "Lernende beurteilen Umfrageergebnisse, indem sie Stichprobe, Frageformulierung und Darstellung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Naturwissenschaft und Gesellschaft", "aktion": "Lernende prüfen eine politische Aussage mit Messdaten, indem sie Daten und Quelle der Behauptung abgleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Argumente prüfen und Positionen begründen", "aktion": "Lernende prüfen Argumente zu einer Schulfrage, indem sie Gründe von bloßen Behauptungen trennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Meinungsbildung und politische Beteiligung", "aktion": "Lernende vergleichen Beteiligungswege, indem sie Petition, Umfrage und Anhörung nach Wirkung beurteilen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung, Wahrheit und Gesellschaft", "aktion": "Lernende erörtern Verantwortung beim Teilen von Aussagen, indem sie Fallbeispiele nach Folgen für Betroffene prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Bildsprache und Plakatgestaltung", "aktion": "Lernende analysieren politische Plakate, indem sie Bildsprache, Farbe und Slogan auf Wirkung untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik und gesellschaftliche Wirkung", "aktion": "Lernende untersuchen Musik in politischen Kurzvideos, indem sie Stimmung und Wirkungsabsicht beschreiben.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: KI-Systeme und Gesellschaft", "aktion": "Lernende erklären, wie automatisierte Konten Reichweite vortäuschen, indem sie ein vereinfachtes Verbreitungsmodell auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Meinungsbildung und Medien", "aktion": "Lernende prüfen KI-erzeugte englische Meinungstexte, indem sie Belege, Quelle und Appellsprache untersuchen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Argumentation und Medienwirkung", "aktion": "Lernende vergleichen KI- und Menschentext zu einer Streitfrage, indem sie Argumentstruktur und Belege prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Statistik und Daten beurteilen", "aktion": "Lernende beurteilen KI-berechnete Umfragen, indem sie Stichprobe, Fehlerspielraum und Quelle prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Naturwissenschaft und Gesellschaft", "aktion": "Lernende prüfen KI-Aussagen zu Energiefragen, indem sie Messdaten und Fachquellen zum Gegencheck nutzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik, Medien und Demokratie", "aktion": "Lernende erörtern, ob KI-Texte den öffentlichen Diskurs verändern, indem sie Argumente nach Gewicht ordnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Meinungsbildung und politische Beteiligung", "aktion": "Lernende beurteilen Folgen KI-erzeugter Inhalte für Beteiligung, indem sie Fallbeispiele aus mehreren Perspektiven auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung, Wahrheit und Gesellschaft", "aktion": "Lernende erörtern, wer Verantwortung für KI-Texte trägt, indem sie Rollen von Herstellern und Nutzenden benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Bildsprache und Plakatgestaltung", "aktion": "Lernende vergleichen ein KI-gestaltetes mit einem selbst gestalteten Plakat zu einem Schulthema, indem sie Wirkung und Absicht deuten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik und gesellschaftliche Wirkung", "aktion": "Lernende reflektieren KI-erzeugte Musik in Kampagnenvideos, indem sie Stimmungsmittel und Wirkungsabsicht beschreiben.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Weg einer Aussage",
+    "ablauf": "Gruppen (3–4) erhalten Stationskarten einer erfundenen Aussage zu einem Schulthema. In 8 Min. rekonstruieren sie den Verbreitungsweg und vergleichen zwei Beteiligungswege.",
+    "moderation": "Neutral bleiben. Kontroverse Positionen gleichwertig darstellen. Keine Parteinamen, keine Meinungslenkung.",
+    "leitfrage": "Wie stellen Sie sicher, dass Ihre Lernenden urteilen und nicht Ihre Haltung übernehmen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Meinungsbildung und Beteiligung",
+    "muster": [
+      "Beschreibe den Verbreitungsweg einer Aussage zu [Thema deines Fachs]. (3 P · AFB I)",
+      "Unterscheide Information, Meinung und Aufruf im Beitrag. (4 P · AFB II)",
+      "Vergleiche zwei Beteiligungswege und beurteile ihre Einflussmöglichkeiten. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Verbreitungsweg vollständig und am Material nachvollziehbar.",
+      "Unterscheidung korrekt und mit Textbelegen begründet.",
+      "Vergleich nennt Kriterien; Urteil sachlich, ohne Parteinahme begründet."
+    ],
+    "stunden": [
+      ["Weg einer Aussage", "Gruppe: Stationen auswerten, Beteiligungswege vergleichen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neue Aussage, Weg – Unterscheidung – Urteil", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass sich politische Aussagen digital schnell, verkürzt und emotionalisiert verbreiten.",
+    "verfolgen eine Aussage mit Suchmaschine und Quellenvergleich zu ihrem Ursprung zurück.",
+    "unterscheiden Information, Meinung und Aufruf in einem Beitrag.",
+    "vergleichen Beteiligungswege wie Petition, Umfrage und Schülervertretung nach Einfluss und Aufwand.",
+    "nehmen Kontroverses als Anlass, mehrere Positionen zu prüfen.",
+    "beurteilen begründet, wie viel Reichweite über Zustimmung aussagt.",
+    "beurteilen, ob KI-erzeugte Inhalte die Einschätzung von Mehrheiten verzerren können."
+  ],
+  "kel": {
+    "titel": "Meinungsbildung und Beteiligung: Analysebericht",
+    "produkt": "Analysebericht zu einer erfundenen oder schulnahen Aussage: Verbreitungsweg, Beitragsanalyse, Vergleich von Beteiligungswegen, begründetes Urteil.",
+    "prozess": "Rechercheprotokoll, Zwischenstand mit Peer-Feedback, Reflexion zur eigenen Urteilsbildung.",
+    "summativ": "Bewertet wird das Lernprodukt: Analysebericht und Urteil (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Protokoll, Zwischenstand, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Beispielwahl; kurzes Gespräch zur Begründung des Urteils; Versionsverlauf. Bewertet wird Begründungsqualität, nicht die Position.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Parteipolitische Neutralität: Beispiele müssen schulnah und erfunden sein; Bewertung nie nach Position (Beutelsbacher Konsens).",
+    "Aussagen zu automatisierten Konten und Reichweite bewusst allgemein, ohne Zahlen."
+  ]
+}

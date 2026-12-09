@@ -1,0 +1,271 @@
+{
+  "nr": "2.5.1",
+  "titel": "Öffentliche und private Dienste nutzen",
+  "satz": "Ich kann digitale Dienste von Schule, Behörden und Unternehmen sicher und zielgerichtet nutzen.",
+  "erklaerung": "Bibliotheksportale, Behördenseiten, Terminbuchungen und Online-Anträge sind Alltag. Lernende suchen den richtigen Dienst, prüfen seine Echtheit und füllen Formulare sparsam mit Daten aus. Sie üben in Testumgebungen.",
+  "beispiel": "Eine Klasse recherchiert im Bibliotheksportal ein Buch und reserviert es. Dann füllt sie ein Übungsformular aus und nennt nur nötige Angaben.",
+  "begriffe": [
+    [
+      "Öffentlicher Dienst",
+      "Digitales Angebot von Behörden oder Einrichtungen, etwa Bibliothek oder Amt."
+    ],
+    [
+      "Datensparsamkeit",
+      "Nur die für den Zweck nötigen Angaben machen."
+    ],
+    [
+      "Echtheitsprüfung",
+      "Kontrolle von Adresse, Betreiber und Impressum eines Dienstes."
+    ]
+  ],
+  "indikatoren": [
+    "finden und nutzen einen Dienst, etwa Bibliotheksportal oder Terminbuchung.",
+    "füllen ein Übungsformular vollständig und datensparsam aus.",
+    "prüfen Adresse und Betreiber eines Dienstes auf Echtheit."
+  ],
+  "stolpersteine": [
+    [
+      "Fälschungen übersehen",
+      "Nachgebaute Seiten sehen echt aus. Daten gehen an Unbefugte."
+    ],
+    [
+      "Zu viele Angaben",
+      "Formulare werden vollständig ausgefüllt, auch bei freiwilligen Feldern."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Chatbots in Diensten verstehen und einordnen",
+    "erklaerung": "Viele Dienste nutzen Chatbots für Auskünfte. Lernende prüfen, ob eine Auskunft verbindlich ist, wo sie nachfragen können und welche Daten sie nennen dürfen. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Kurs testet einen Beispiel-Chatbot für Öffnungszeiten. Er prüft die Auskunft auf der Behördenseite und notiert Abweichungen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen Auskünfte eines Chatbots an der offiziellen Quelle.",
+      "nennen, welche persönlichen Daten sie keinem Chatbot mitteilen.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Informatiksysteme nutzen",
+      "aktion": "Lernende nutzen Dienste sicher, indem sie in einer Testumgebung ein Konto mit sicherem Passwort anlegen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Funktionale kommunikative Kompetenz",
+      "aktion": "Lernende nutzen englische Dienste, indem sie auf einer Reiseseite eine Buchung als Übung ausfüllen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Schreiben für Anlässe",
+      "aktion": "Lernende nutzen ein Bibliotheksportal, indem sie ein Buch zum Unterrichtsthema recherchieren und reservieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Mathematik im Alltag",
+      "aktion": "Lernende vergleichen Tarife, indem sie Online-Rechner nutzen und das Ergebnis selbst nachrechnen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Physik im Alltag",
+      "aktion": "Lernende nutzen öffentliche Daten, indem sie Wetter- oder Energiedaten eines Dienstes abrufen und auswerten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren",
+      "aktion": "Lernende erörtern digitale Dienste, indem sie prüfen, wie ein Online-Antrag Selbstbestimmung stärkt oder einschränkt.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Politische Handlungskompetenz",
+      "aktion": "Lernende erproben einen digitalen Antrag, indem sie ein Übungsformular einer Behörde ausfüllen und Datensparsamkeit prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Gesellschaft und Ethik",
+      "aktion": "Lernende recherchieren Beratungsangebote, indem sie digitale Hilfsdienste kirchlicher und öffentlicher Träger vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kunst im öffentlichen Raum",
+      "aktion": "Lernende nutzen digitale Museumsangebote, indem sie eine Online-Sammlung durchsuchen und Werke merken.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musikleben kennenlernen",
+      "aktion": "Lernende nutzen Kulturdienste, indem sie Konzertprogramm und Buchungsprozess einer Einrichtung als Übung durchgehen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Informatiksysteme verstehen (unplugged)",
+      "aktion": "Lernende klären Chatbots, indem sie an einem Papier-Frage-Antwort-Spiel sehen, wie ein Bot Auskünfte findet.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Sprachmittlung",
+      "aktion": "Lernende prüfen Auskünfte, indem sie eine KI-Antwort zu einem englischen Dienst an dessen Seite kontrollieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende vergleichen Auskünfte, indem sie eine ausgedruckte Chatbot-Antwort mit der Amtsseite abgleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Mathematik im Alltag",
+      "aktion": "Lernende prüfen KI-Berechnungen zu Tarifen, indem sie diese mit eigener Rechnung und Angebot abgleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Bewerten",
+      "aktion": "Lernende prüfen KI-Auskünfte zu Energiedaten, indem sie diese mit amtlichen Quellen vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S4",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren und Urteilen",
+      "aktion": "Lernende erörtern Verwaltung durch KI, indem sie Vor- und Nachteile automatisierter Entscheidungen abwägen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende bewerten Verwaltungs-Chatbots, indem sie Auskunft, Verbindlichkeit und Datenschutz an einem Beispiel prüfen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende diskutieren digitale Beratung, indem sie Grenzen von Bots in sensiblen Lebenslagen beschreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Gestaltung reflektieren",
+      "aktion": "Lernende prüfen KI-Auskünfte zu Museumswerken, indem sie diese mit der Online-Sammlung abgleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende prüfen KI-Angaben zu Konzerten, indem sie Termine und Programm am Veranstalterauftritt kontrollieren.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Dienst im Check",
+    "ablauf": "Gruppen (3–4) erhalten einen Beispieldienst. In 6 Min. prüfen sie Echtheit und Datensparsamkeit und füllen ein Übungsformular. Pitch: 60 Sek. mit Checkliste.",
+    "moderation": "Nur Übungs- oder Demoumgebungen nutzen, keine echten Daten. Checkliste gemeinsam entwickeln.",
+    "leitfrage": "Wie prüfen Sie Dienstnutzung in der Prüfung, ohne echte Konten oder Daten einzusetzen?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 9/10 · Dienst nutzen und prüfen",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei digitale Dienste, ihren Zweck und ein Echtheitsmerkmal. (3 P · AFB I)",
+      "Fülle das Übungsformular datensparsam aus. (4 P · AFB II)",
+      "Beurteile die vorgegebene Chatbot-Auskunft eines Dienstes: Nenne eine Prüfung an offizieller Quelle und entscheide über ihre Verbindlichkeit. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei passende Dienste mit Zweck; Echtheitsmerkmal wie Adresse, Impressum oder Betreiber.",
+      "Pflichtangaben vollständig; freiwillige Angaben weggelassen.",
+      "Prüfung an Behörden- oder Anbieterseite genannt; Auskunft gilt nur vorläufig, bis bestätigt."
+    ],
+    "stunden": [
+      [
+        "Dienst testen",
+        "Paar: Übungsportal, Bibliothek oder Lernplattform erkunden",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Übungsformular und Echtheitsprüfung",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, wie sich öffentliche und private Dienste in Zweck und Träger unterscheiden.",
+    "bedienen Suche, Konto, Terminbuchung und Formular in einer Übungsumgebung.",
+    "erkennen unechte Dienste an Adresse, Betreiber und Impressum.",
+    "unterscheiden Pflichtangaben von freiwilligen Angaben im Formular.",
+    "geben Daten sparsam preis und verlassen Dienste, die zu viel verlangen.",
+    "beurteilen, ob ein Dienst vertrauenswürdig ist.",
+    "begründen, warum sie einem Dienst-Chatbot keine persönlichen Daten nennen."
+  ],
+  "kel": {
+    "titel": "Dienste-Check mit Übungsformular",
+    "produkt": "Checkliste zur Echtheitsprüfung und ausgefülltes Übungsformular zu zwei Diensten.",
+    "prozess": "Prüfprotokoll mit Bildschirmfotos ohne echte Daten; Peer-Review der Checkliste.",
+    "summativ": "Bewertet wird das Lernprodukt: Checkliste und Übungsformular (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Prüfprotokoll, Peer-Review, Reflexion (40 %).",
+    "eigenleistung": "Kolloquium (5 Min.) zur Datensparsamkeit; echte Daten sind ausgeschlossen. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
+    "Konkrete Übungsumgebungen für Behördenformulare nicht benannt; Verfügbarkeit offen."
+  ]
+}

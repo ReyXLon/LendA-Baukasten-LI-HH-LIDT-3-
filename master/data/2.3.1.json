@@ -1,0 +1,270 @@
+{
+  "nr": "2.3.1",
+  "titel": "Digitale Anwendungen für die menschliche Zusammenarbeit sowie KI-gestützte Koaktivität bei der Zusammenführung von Informationen, Daten und Ressourcen nutzen",
+  "satz": "Ich kann mit anderen digital Ergebnisse sammeln, ordnen und zu einem gemeinsamen Ganzen zusammenführen.",
+  "erklaerung": "Gruppen sammeln Beiträge in einer gemeinsamen Tabelle, einem Board oder einem Wiki. Lernende legen Struktur und Zuständigkeiten fest und halten Stand und Version fest. So entsteht aus Einzelteilen ein gemeinsames Ergebnis.",
+  "beispiel": "Jede Gruppe trägt Messwerte in eine gemeinsame Tabelle ein. Spalten und Einheiten sind vorher vereinbart. Eine Person prüft die Gesamtliste.",
+  "begriffe": [
+    [
+      "Gemeinsame Tabelle",
+      "Datei, die mehrere Personen gleichzeitig bearbeiten, mit vereinbarter Struktur."
+    ],
+    [
+      "Zuständigkeit",
+      "Festlegung, wer welchen Teil einträgt, prüft und zusammenführt."
+    ]
+  ],
+  "indikatoren": [
+    "tragen Ergebnisse in vereinbarter Struktur in eine gemeinsame Tabelle ein.",
+    "legen vorab Zuständigkeiten und Spalten oder Abschnitte fest.",
+    "prüfen die zusammengeführten Daten auf Lücken und Doppelungen."
+  ],
+  "stolpersteine": [
+    [
+      "Jeder baut eigene Struktur",
+      "Uneinheitliche Spalten und Einheiten machen Daten unbrauchbar."
+    ],
+    [
+      "Niemand prüft das Ganze",
+      "Fehler und Lücken fallen erst bei der Abgabe auf."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Beiträge ordnen lassen, Zuordnung prüfen",
+    "erklaerung": "KI kann Beiträge sortieren, gruppieren und zusammenfassen. Sie verwechselt Inhalte oder lässt Beiträge weg. Im Team bleiben Rollen und Eigenleistung sichtbar: Wer hat welchen Beitrag geliefert, was hat die KI geordnet, wer verantwortet das Ergebnis? Lernende prüfen die Zuordnung und korrigieren sie. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Kurs lässt im KI-Chat anonymisierte Ideen nach Themen ordnen. Danach korrigiert die Gruppe zwei falsche Zuordnungen und notiert sie. Eine Spalte weist aus, wer den Beitrag lieferte und was die KI ordnete.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "korrigieren falsche oder fehlende KI-Zuordnungen und benennen den Fehler.",
+      "geben nur anonymisierte Inhalte ohne Personendaten in das KI-Tool.",
+      "Beitrag je Person und KI-Anteil bleiben sichtbar.",
+      "legen Rollen fest: wer die KI-Eingabe formuliert, wer prüft, wer das Ergebnis verantwortet.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kooperieren und Daten verwalten",
+      "aktion": "Lernende führen Teilaufgaben zusammen, indem sie Ergebnisse in eine gemeinsame Tabelle in einer Office-Anwendung eintragen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kooperatives Arbeiten",
+      "aktion": "Lernende sammeln Vokabeln, indem sie im Wiki der Lernplattform gemeinsam ein Glossar zu einem Themenfeld aufbauen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Schreiben und Zusammenarbeiten",
+      "aktion": "Lernende bündeln Recherchen, indem sie Stichpunkte in einem gemeinsamen Dokument nach Teilfragen ordnen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Daten erheben und darstellen",
+      "aktion": "Lernende führen Umfragedaten zusammen, indem sie Werte in einer gemeinsamen Tabelle auswerten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Erkenntnisgewinnung",
+      "aktion": "Lernende bündeln Messreihen, indem sie Gruppenwerte in einer Tabelle sammeln und Mittelwerte bilden.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Argumentieren",
+      "aktion": "Lernende ordnen Positionen, indem sie Thesen aus dem Kurs in einer gemeinsamen Pro-Contra-Tabelle sammeln.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Methodenkompetenz",
+      "aktion": "Lernende bündeln Befragungsergebnisse, indem sie Antworten in einer gemeinsamen Tabelle zusammenführen und auswerten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Sich mit Sichtweisen auseinandersetzen",
+      "aktion": "Lernende vergleichen Deutungen, indem sie Gruppenergebnisse auf einem gemeinsamen Board nach Gemeinsamkeiten ordnen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Präsentieren und Kooperieren",
+      "aktion": "Lernende bauen ein Moodboard, indem sie Bilder und Notizen gemeinsam auf einer Online-Fläche sammeln.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Gemeinsam musizieren und gestalten",
+      "aktion": "Lernende planen ein Stück, indem sie Rollen und Ablauf in einer gemeinsamen Tabelle festlegen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Daten und KI",
+      "aktion": "Lernende prüfen KI-Sortierung, indem sie anonymisierte Daten ordnen lassen und falsche Zuordnungen markieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kooperatives Arbeiten",
+      "aktion": "Lernende ordnen Ideen, indem sie im KI-Chat Stichpunkte gruppieren lassen und die Gruppierung korrigieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende ordnen Beiträge, indem sie auf Papierkarten wie ein Sortier-Bot Regeln anwenden und Fehler suchen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Daten auswerten",
+      "aktion": "Lernende prüfen KI-Auswertung, indem sie Mittelwerte einer KI mit eigener Rechnung vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Auswerten und Bewerten",
+      "aktion": "Lernende prüfen eine KI-Zusammenfassung, indem sie diese mit der Gruppentabelle der Messwerte abgleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Argumentationsanalyse",
+      "aktion": "Lernende prüfen KI-Clustering, indem sie Thesen des Kurses sortieren lassen und Zuordnungen begründet ändern.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Methodenkompetenz",
+      "aktion": "Lernende prüfen KI-Auswertung offener Antworten, indem sie Kategorien an Originalaussagen kontrollieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Urteilsfähigkeit",
+      "aktion": "Lernende reflektieren Gruppierungen, indem sie bewerten, ob eine KI-Sortierung Positionen fair erfasst.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Gestaltung reflektieren",
+      "aktion": "Lernende prüfen KI-Gruppierung von Bildideen, indem sie Kategorien mit eigener Wirkungsanalyse vergleichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende prüfen KI-Einordnung von Hörbeispielen, indem sie Genrezuordnungen am Klang belegen oder widerlegen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Zusammenführen und Gegenprüfen",
+    "ablauf": "Gruppen (3–4) führen Teilergebnisse in einer Tabelle zusammen. In 6 Min. prüfen sie eine vorgegebene KI-Zuordnung. Pitch: 60 Sek. mit drei gefundenen Fehlern.",
+    "moderation": "Struktur zuerst vereinbaren lassen. KI-Zuordnung bewusst fehlerhaft vorbereiten.",
+    "leitfrage": "Wie trennen Sie in der Bewertung Gruppenergebnis und individuelle Eigenleistung?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Gemeinsame Tabelle",
+    "muster": [
+      "Lege für [Thema deines Fachs] eine Tabellenstruktur mit Spalten fest. (3 P · AFB I)",
+      "Führe die drei Teilergebnisse in der Tabelle zusammen. (4 P · AFB II)",
+      "Prüfe die vorgegebene KI-Zuordnung der Beiträge: Markiere zwei Fehler und benenne eine Lücke. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Spalten sinnvoll, Einheiten festgelegt.",
+      "Teilergebnisse korrekt und einheitlich eingetragen.",
+      "Zwei falsche Zuordnungen markiert; Lücke oder Doppelung konkret benannt."
+    ],
+    "stunden": [
+      [
+        "Tabelle gemeinsam bauen",
+        "Gruppen: Daten in gemeinsamer Tabelle in der Lernplattform sammeln",
+        "GELB"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Teilergebnisse zusammenführen",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass eine gemeinsame Tabelle vorab Spalten, Einheiten und Zuständigkeiten braucht.",
+    "bedienen gemeinsame Tabelle oder Board und tragen Daten in vereinbarter Struktur ein.",
+    "erkennen Lücken, Doppelungen und uneinheitliche Einheiten in einer Gesamtliste.",
+    "unterscheiden den eigenen Beitrag vom Gruppenergebnis und machen ihn sichtbar.",
+    "übernehmen Verantwortung für ihren Teil und melden Fehler, bevor die Gruppe sie übernimmt.",
+    "beurteilen die Zusammenführung nach Vollständigkeit und Nachvollziehbarkeit.",
+    "begründen, ob sie KI zum Ordnen nutzen oder von Hand sortieren."
+  ],
+  "kel": {
+    "titel": "Gemeinsames Datenprojekt mit Beitragsnachweis",
+    "produkt": "Zusammengeführte Datentabelle der Gruppe mit Auswertung und Einzelbeitrag je Person.",
+    "prozess": "Rollenprotokoll, Versionsverlauf und Peer-Review der Zusammenführung.",
+    "summativ": "Bewertet wird das Lernprodukt: Datentabelle, Auswertung, Einzelbeitrag (50 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Rollenprotokoll, Versionsverlauf, Peer-Review (50 %).",
+    "eigenleistung": "Kurzgespräch (5 Min.) zum Einzelbeitrag; Versionsverlauf weist Beitrag je Person aus. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende; KI-Anteil je Spalte oder Zeile sichtbar.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
+    "Verfügbarkeit gemeinsamer Tabellen je Schule (Office-Anwendungen) ungeklärt.",
+    "KI-Block um Rollen, Eigenleistung und Beitragstransparenz ergänzt (Gutachten B-07); Reflexionskarte 2.3 liegt nur als Kurzfassung vor."
+  ]
+}

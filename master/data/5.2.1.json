@@ -1,0 +1,102 @@
+{
+  "nr": "5.2.1",
+  "titel": "Eine Vielzahl digitaler Technologien kennen und kreativ nutzen",
+  "satz": "Ich kenne verschiedene digitale Werkzeuge und kann sie für eine Aufgabe kreativ kombinieren.",
+  "erklaerung": "Digitale Werkzeuge lassen sich nach Funktion ordnen: schreiben, rechnen, gestalten, aufnehmen, ordnen, zusammenarbeiten. Lernende lösen dieselbe Aufgabe auf zwei Wegen und kombinieren Werkzeuge für ein besseres Ergebnis.",
+  "beispiel": "Messwerte werden in einer Tabellenkalkulation erfasst und in einem Diagramm dargestellt. Das Ergebnis erscheint danach in einem Plakat.",
+  "begriffe": [
+    ["Werkzeugkategorie", "Gruppe von Werkzeugen mit gleicher Funktion, etwa Textverarbeitung, Tabellenkalkulation, Audioschnitt."],
+    ["Kombinieren", "Ergebnisse eines Werkzeugs in einem anderen weiterverwenden, um ein Gesamtergebnis zu erreichen."],
+    ["Alternativweg", "Zweiter Weg zur selben Aufgabe mit anderem Werkzeug oder anderer Funktion."]
+  ],
+  "indikatoren": [
+    "lösen dieselbe Aufgabe mit zwei Werkzeugen und vergleichen das Ergebnis.",
+    "ordnen fünf Werkzeuge nach Funktion in Kategorien.",
+    "kombinieren zwei Werkzeuge für ein gemeinsames Ergebnis."
+  ],
+  "stolpersteine": [
+    ["Ein Werkzeug für alles", "Gewohnheit ersetzt die Frage, ob ein anderes Werkzeug besser passt."],
+    ["Technik statt Idee", "Effekte und Funktionen überlagern die inhaltliche Aufgabe."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Werkzeugideen als Anregung",
+    "erklaerung": "KI kann Werkzeugkategorien und Kombinationen vorschlagen. Lernende erproben die Ideen und entscheiden selbst. Jg 5–7: Werkzeugkarten ziehen statt KI-Chat.",
+    "beispiel": "Ab Jg 8 lässt ein Kurs im KI-Chat der Schule drei Wege für ein Erklärprodukt nennen. Er testet zwei und wählt einen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "erproben mindestens zwei KI-Vorschläge selbst, statt sie nur zu lesen.",
+      "begründen, warum sie einen Werkzeugvorschlag verwerfen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme kennen und nutzen", "aktion": "Lernende erkunden Werkzeuge, indem sie dieselbe Aufgabe mit Blockprogrammierung und Tabellenkalkulation lösen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprachliche Produktion", "aktion": "Lernende erstellen eine englische Präsentation, indem sie Audioaufnahme, Bild und Text kombinieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Schreiben und Präsentieren", "aktion": "Lernende gestalten eine Geschichte, indem sie Text und Bild mit zwei Werkzeugen verbinden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Darstellen und Werkzeuge nutzen", "aktion": "Lernende lösen ein Problem, indem sie Tabellenkalkulation und dynamische Geometrie kombinieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung: Daten auswerten", "aktion": "Lernende werten Messreihen aus, indem sie Datenerfassung, Tabelle und Diagramm verbinden.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medien und Technik reflektieren", "aktion": "Lernende erproben Ausdrucksformen, indem sie ein Gedankenexperiment als Text, Skizze oder Audio darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informationen aufbereiten", "aktion": "Lernende bereiten Umfragedaten auf, indem sie Formular, Tabelle und Diagramm kombinieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Darstellen", "aktion": "Lernende gestalten eine Erzählung, indem sie Bild, Ton und Text auf zwei Wegen umsetzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten mit digitalen Medien", "aktion": "Lernende gestalten ein Bild, indem sie Zeichen-, Foto- und Bearbeitungswerkzeug kombinieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Musik gestalten und produzieren", "aktion": "Lernende produzieren einen Song, indem sie Aufnahme, Notation und Schnitt verknüpfen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme kennen und nutzen", "aktion": "Lernende vergleichen KI-Werkzeugvorschläge, indem sie zwei davon an derselben Aufgabe erproben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Sprachliche Produktion", "aktion": "Lernende planen ein englisches Medienprodukt, indem sie KI-Werkzeugideen prüfen und eigene Wahl begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medienprodukte gestalten", "aktion": "Lernende erproben KI-Ideen für ein Medienprodukt, indem sie zwei Wege testen und bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Werkzeuge nutzen", "aktion": "Lernende sammeln Werkzeugideen, indem sie in einem Kartenspiel „Ratgeber“ Vorschläge prüfen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Daten auswerten und darstellen", "aktion": "Lernende prüfen KI-Vorschläge zur Darstellung von Messdaten, indem sie Alternativen testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnistheorie und Technikphilosophie", "aktion": "Lernende erörtern Werkzeugnutzung, indem sie fragen, wie KI-Anregungen die eigene Idee formen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informationen aufbereiten", "aktion": "Lernende bereiten Daten auf, indem sie KI-Darstellungsvorschläge auf Verzerrung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende reflektieren Kreativität, indem sie eigene und KI-Ideen für eine Gestaltung vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestalten mit digitalen Medien", "aktion": "Lernende erproben KI-Gestaltungsideen, indem sie eigene Skizze und KI-Vorschlag vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik gestalten und produzieren", "aktion": "Lernende vergleichen KI-Arrangementvorschläge, indem sie diese anhören und eigene Änderungen begründen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Ein Auftrag, zwei Werkzeuge",
+    "ablauf": "Paare lösen einen kurzen Auftrag zweimal mit unterschiedlichen Werkzeugen. Nach 10 Min. vergleichen sie Aufwand und Ergebnis.",
+    "moderation": "Werkzeugkategorien an der Tafel sammeln. Vergleich nach Aufwand, Ergebnis und Kontrolle.",
+    "leitfrage": "Wann lohnt es sich für Ihre Lernenden, ein zweites Werkzeug auszuprobieren?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 8 · Werkzeuge kombinieren",
+    "muster": [
+      "Nenne drei Werkzeugkategorien, die für [Thema deines Fachs] nützlich sind. (3 P · AFB I)",
+      "Beschreibe, wie du zwei Werkzeuge für ein Ergebnis kombinierst. (4 P · AFB II)",
+      "Beurteile, ob der zweite Weg besser war als der erste. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei Kategorien mit fachlicher Funktion.",
+      "Kombination mit Übergabe der Ergebnisse nachvollziehbar.",
+      "Urteil nennt Kriterien wie Aufwand, Genauigkeit, Wirkung."
+    ],
+    "stunden": [
+      ["Zwei Wege", "Paar: Aufgabe mit zwei Werkzeugen lösen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: Werkzeugkombination planen", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, welche Werkzeugkategorien es gibt und wofür sie geeignet sind.",
+    "bedienen für dieselbe Aufgabe zwei Werkzeuge und vergleichen die Ergebnisse.",
+    "exportieren Daten aus einem Werkzeug in ein Dateiformat, das ein anderes öffnen kann.",
+    "kombinieren Werkzeuge so, dass sich Übergaben nicht von Hand wiederholen.",
+    "unterscheiden Spielerei von Nutzen für die Aufgabe.",
+    "beurteilen begründet, ob eine Werkzeugkombination zur Aufgabe passt."
+  ],
+  "kel": {
+    "titel": "Werkzeug-Atlas mit Praxisprobe",
+    "produkt": "Atlas mit sechs Werkzeugkategorien, je einem Fachbeispiel und einer kombinierten Lösung zu einer Unterrichtsaufgabe.",
+    "prozess": "Lerntagebuch, Zwischenstand mit Peer-Feedback zur Kombination, Reflexion zu Alternativwegen.",
+    "summativ": "Bewertet wird das Lernprodukt: Atlas und kombinierte Lösung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Zwischenstand, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zu einer Kombination; eigenes Fachbeispiel; Versionsverlauf.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Mathe Jg 7 „Ratgeber“-Kartenspiel ist Vorschlag, kein belegtes Format."
+  ]
+}

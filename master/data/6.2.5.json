@@ -1,0 +1,104 @@
+{
+  "nr": "6.2.5",
+  "titel": "Potenziale der Digitalisierung im Sinne sozialer Integration und sozialer Teilhabe erkennen, analysieren und reflektieren",
+  "satz": "Ich kann erkennen, wo digitale Angebote Teilhabe ermöglichen oder verhindern, und Verbesserungen vorschlagen.",
+  "erklaerung": "Digitale Angebote können Teilhabe erleichtern, etwa durch Untertitel, Vorlesefunktion oder Online-Beteiligung. Barrieren entstehen durch Sprache, Technik, Kosten oder fehlende Barrierefreiheit. Lernende analysieren Angebote auf Barrieren und entwickeln Verbesserungen.",
+  "beispiel": "Eine Klasse prüft die Schulwebsite mit einer Checkliste: Schriftgröße, Kontrast, Sprache, Bedienung ohne Maus. Sie schlägt drei Verbesserungen vor.",
+  "begriffe": [
+    ["Teilhabe", "Möglichkeit, am gesellschaftlichen Leben gleichberechtigt mitzuwirken."],
+    ["Barrierefreiheit", "Angebote sind für Menschen mit unterschiedlichen Voraussetzungen ohne fremde Hilfe nutzbar."],
+    ["Digitale Kluft", "Unterschiede beim Zugang zu Geräten, Netz, Wissen und passenden Angeboten."]
+  ],
+  "indikatoren": [
+    "prüfen ein digitales Angebot mit einer Checkliste auf mindestens vier Barrieren.",
+    "unterscheiden Barrieren durch Sprache, Technik, Kosten und Gestaltung.",
+    "entwickeln zwei begründete Verbesserungen für zugänglichere Beteiligung."
+  ],
+  "stolpersteine": [
+    ["Nur eigene Perspektive", "Was für mich leicht ist, hindert andere. Perspektiven von Betroffenen einbeziehen."],
+    ["Digital gleich besser", "Digitale Wege schließen manche aus. Analoge Alternativen mitdenken."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Chancen und Ausschluss durch KI-Angebote",
+    "erklaerung": "KI kann Teilhabe fördern, etwa durch Übersetzung, Untertitel oder Vorlesen. Sie kann ausschließen, wenn Sprachen, Akzente oder Gruppen in Daten fehlen. Lernende wägen Chancen und Risiken ab. Jg 5–7: Fallkarten ohne digitale KI.",
+    "beispiel": "Lernende testen eine KI-Übersetzung eines kurzen, erfundenen Schulhinweises. Sie prüfen Verständlichkeit für verschiedene Lesende und nennen Grenzen.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "nennen eine Chance und eine Grenze KI-gestützter Hilfen für Teilhabe.",
+      "begründen, wen KI-Angebote bei fehlender Datenbasis benachteiligen können."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung von Benutzeroberflächen", "aktion": "Lernende verbessern eine Oberfläche, indem sie Kontrast, Schriftgröße und Bedienwege an Barrieren ausrichten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprachmittlung und Verständigung", "aktion": "Lernende vereinfachen einen englischen Hinweis in leichte Sprache, indem sie Satzbau und Wortwahl anpassen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Verständlich schreiben und adressatengerecht gestalten", "aktion": "Lernende überarbeiten einen Online-Text in leichte Sprache, indem sie Satzlänge und Fachwörter prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Daten erheben und auswerten", "aktion": "Lernende werten eine Umfrage zu Gerätezugang aus, indem sie Anteile berechnen und Unterschiede darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Technik und Alltag", "aktion": "Lernende untersuchen Hilfsmittel für Hör- oder Sehbeeinträchtigung, indem sie die physikalische Funktionsweise erklären.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik, Gerechtigkeit und Gesellschaft", "aktion": "Lernende erörtern „Ist Zugang zu Netz ein Grundrecht?“, indem sie Gerechtigkeitsargumente abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Teilhabe und gesellschaftliche Gerechtigkeit", "aktion": "Lernende untersuchen Teilhabechancen, indem sie Barrieren und Fördermöglichkeiten für Gruppen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Menschenwürde und Inklusion", "aktion": "Lernende erörtern Inklusion im digitalen Raum, indem sie Fallgeschichten aus Sicht Betroffener bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung und Zugänglichkeit", "aktion": "Lernende gestalten ein Plakat barrierearm, indem sie Kontrast, Schrift und Bildbeschreibung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Musik und Gesundheit, Teilhabe am Musikleben", "aktion": "Lernende untersuchen Zugänge zu Musik für Hörbeeinträchtigte, indem sie visuelle und fühlbare Darstellungen vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Maschinelles Lernen und Verzerrungen", "aktion": "Lernende erklären, wen Spracherkennung benachteiligt, indem sie Erkennungsraten für verschiedene Sprechweisen vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Sprachmittlung und Verständigung", "aktion": "Lernende beurteilen KI-Übersetzungen auf Englisch, indem sie Verständlichkeit und Fehler am Originaltext prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verständlich schreiben und adressatengerecht gestalten", "aktion": "Lernende prüfen KI-vereinfachte Texte, indem sie Sinn und Verständlichkeit mit dem Original vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Daten erheben und auswerten", "aktion": "Lernende vergleichen Erkennungsraten für Gruppen, indem sie Fehlerquoten berechnen und Unterschiede interpretieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Technik und Alltag", "aktion": "Lernende bewerten KI-gestützte Hilfsmittel, indem sie Sensorik, Datenverarbeitung und Grenzen beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Fragen, Argumente und Gedankenexperimente", "aktion": "Lernende erörtern „Wer darf bestimmen, was Maschinen für alle tun?“, indem sie ein Gedankenexperiment mit Argumenten prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Teilhabe und gesellschaftliche Gerechtigkeit", "aktion": "Lernende beurteilen KI-Einsatz in Bewerbungsverfahren, indem sie Chancen und Ausschlussrisiken abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Menschenwürde und Inklusion", "aktion": "Lernende erörtern, wem KI-Hilfen Würde stärken oder nehmen, indem sie Fallbeispiele aus mehreren Sichten bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestaltung und Zugänglichkeit", "aktion": "Lernende prüfen KI-erzeugte Bildbeschreibungen, indem sie Genauigkeit und Nutzen für Sehbeeinträchtigte bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik und Teilhabe am Musikleben", "aktion": "Lernende beurteilen KI-Untertitel für Liedtexte, indem sie Fehler und Verständlichkeit mit dem Original abgleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Barrieren-Check",
+    "ablauf": "Gruppen (3–4) prüfen ein Beispielangebot mit einer Barrieren-Checkliste. In 8 Min. markieren sie Barrieren nach Sprache, Technik, Kosten, Gestaltung und entwerfen zwei Verbesserungen.",
+    "moderation": "Betroffenenperspektiven einbeziehen, ohne Menschen vorzuführen. Digitale und analoge Wege nebeneinanderstellen.",
+    "leitfrage": "Wen erreicht Ihr digitales Angebot im Unterricht nicht – und woher wissen Sie das?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Barrieren und Teilhabe",
+    "muster": [
+      "Nenne drei Barrieren eines digitalen Angebots zu [Thema deines Fachs]. (3 P · AFB I)",
+      "Ordne die Barrieren Sprache, Technik, Kosten oder Gestaltung zu und erkläre. (4 P · AFB II)",
+      "Entwickle und begründe eine Verbesserung für mehr Teilhabe. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Drei Barrieren am Beispiel belegt.",
+      "Zuordnung korrekt; Erklärung nennt betroffene Gruppen.",
+      "Verbesserung konkret, umsetzbar und mit Wirkung auf Teilhabe begründet."
+    ],
+    "stunden": [
+      ["Barrieren-Check", "Gruppe: Beispielangebot prüfen, Barrieren ordnen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Angebot, Barrieren – Erklärung – Verbesserung", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass digitale Angebote Teilhabe erleichtern, aber auch Menschen ausschließen können.",
+    "aktivieren Zugänglichkeitseinstellungen wie Schriftgröße, Kontrast und Vorlesefunktion im Gerät.",
+    "prüfen ein Angebot mit einer Checkliste auf Barrieren durch Sprache, Technik, Kosten und Gestaltung.",
+    "unterscheiden Barrieren verschiedener Gruppen und beziehen deren Sicht ein.",
+    "nehmen Zugänglichkeit als gemeinsame Aufgabe ernst.",
+    "beurteilen begründet, ob eine Verbesserung wirklich mehr Teilhabe schafft.",
+    "beurteilen, ob KI-Hilfen für alle Gruppen zuverlässig funktionieren."
+  ],
+  "kel": {
+    "titel": "Teilhabe-Analyse mit Verbesserungsplan",
+    "produkt": "Analysebericht zu einem digitalen Angebot mit Barrierenliste, Betroffenenperspektiven und umsetzbarem Verbesserungsplan.",
+    "prozess": "Arbeitsprotokoll je Sitzung, Zwischenstand mit Peer-Feedback, Reflexion zur Machbarkeit der Vorschläge.",
+    "summativ": "Bewertet wird das Lernprodukt: Bericht und Verbesserungsplan (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Protokoll, Zwischenstand, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Eigene Angebotswahl und Prüfprotokoll; Kurzgespräch zu einem Vorschlag; Versionsverlauf der Abgabe.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Erkennungsraten Spracherkennung: Unterschiede zwischen Gruppen nur mit eigenen, fiktiven oder belegten Daten zeigen; keine Zahlen genannt.",
+    "Betroffenenperspektiven: keine personenbezogenen Daten von Lernenden mit Beeinträchtigung erheben."
+  ]
+}

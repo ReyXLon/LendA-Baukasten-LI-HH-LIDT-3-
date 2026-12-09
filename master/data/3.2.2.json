@@ -1,0 +1,111 @@
+{
+  "nr": "3.2.2",
+  "titel": "Informationen, Inhalte und vorhandene digitale Produkte weiterverarbeiten und in bestehendes Wissen integrieren, dabei auch KI-unterstützte Ergebnisse prüfen, anpassen und begründet in eigene Produkte einbinden",
+  "satz": "Ich kann Vorhandenes prüfen, überarbeiten und begründet in mein Produkt einbauen.",
+  "erklaerung": "Weiterverarbeiten heißt nicht kopieren. Lernende prüfen Quelle und Richtigkeit, passen Inhalt an Ziel und Vorwissen an und belegen ihn. Fachwissen verbessert das Produkt sichtbar.",
+  "beispiel": "Ein Infoblatt über Energiesparen wird mit Daten aus einer Statistik ergänzt. Eine veraltete Zahl wird ersetzt, die Änderung wird begründet.",
+  "begriffe": [
+    ["Prüfen", "Quelle, Aktualität und Richtigkeit mit mindestens einer zweiten Quelle kontrollieren."],
+    ["Anpassen", "Inhalt an Zielgruppe, Ziel und Fachsprache des eigenen Produkts angleichen."],
+    ["Integrieren", "Neues Wissen mit bekanntem verknüpfen und im Produkt belegt einbauen."]
+  ],
+  "indikatoren": [
+    "prüfen einen übernommenen Inhalt mit einer zweiten Quelle.",
+    "ändern ihn für ihr Ziel und vermerken die Änderung.",
+    "ergänzen Fachwissen und begründen, warum das Produkt dadurch besser wird."
+  ],
+  "stolpersteine": [
+    ["Glatt heißt nicht richtig", "Gut formulierte Vorlagen wirken verlässlich. Fehler bleiben unentdeckt, wenn niemand nachprüft."],
+    ["Stückwerk", "Übernommene Teile passen in Stil und Aussage nicht zusammen. Der Zusammenhang fehlt."]
+  ],
+  "tool_mehrwert": [
+    {
+      "tool": "AiS.chat (Hamburg)",
+      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: KI-Ergebnisse lassen sich nachvollziehbar prüfen, ohne personenbezogene Daten an kommerzielle Dienste zu geben.",
+      "wie": "KI-Ausgabe mit Fragestellung speichern, Satz für Satz mit Quellen prüfen und eine Änderungsliste (übernommen, geändert, verworfen) mit Begründung führen."
+    }
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Ergebnisse prüfen, anpassen, begründet einbinden",
+    "erklaerung": "KI-Ergebnisse sind Rohmaterial, keine Quelle. Lernende prüfen Aussagen an verlässlichen Quellen, korrigieren und kennzeichnen den KI-Anteil. Die Verantwortung für das Produkt bleibt bei ihnen. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Ein Schüler lässt sich einen Absatz zu einem Fachthema entwerfen. Er findet zwei Fehler, korrigiert sie mit Quelle und kennzeichnet den Absatz als KI-gestützt.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "dokumentieren Prüfschritt und Quelle für jede übernommene KI-Aussage.",
+      "benennen mindestens eine Korrektur und begründen sie fachlich.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen bewerten und nutzen", "aktion": "Lernende überarbeiten eine fremde Vorlage, indem sie Fehler suchen, Quellen prüfen und Änderungen dokumentieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben und Textkompetenz", "aktion": "Lernende überarbeiten einen englischen Zeitungsartikel, indem sie Fakten prüfen und eigene Belege ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben – Quellen nutzen", "aktion": "Lernende arbeiten Sachtexte in eigene Texte ein, indem sie prüfen, paraphrasieren und belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Argumentieren", "aktion": "Lernende prüfen eine fremde Lösung, indem sie Rechenschritte kontrollieren und Fehler begründet korrigieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bewerten", "aktion": "Lernende überarbeiten ein fremdes Versuchsprotokoll, indem sie Daten, Einheiten und Schlussfolgerung kontrollieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Texte erschließen und urteilen", "aktion": "Lernende arbeiten eine Primärtextstelle in ihre Argumentation ein, indem sie sie prüfen, einordnen und belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Urteilen", "aktion": "Lernende überarbeiten einen Medienbeitrag, indem sie Daten aktualisieren und eine Gegenposition ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Texte deuten", "aktion": "Lernende ergänzen ein Medienprodukt um Fachwissen, indem sie Aussagen mit Textstellen belegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestalten und Reflektieren", "aktion": "Lernende überarbeiten ein vorhandenes Bild, indem sie Änderungen planen, umsetzen und begründen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik gestalten und reflektieren", "aktion": "Lernende bearbeiten eine fremde Aufnahme, indem sie Schnitt und Mischung ändern und Änderungen dokumentieren.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen bewerten und nutzen", "aktion": "Lernende prüfen KI-Erklärungen zu einem Fachbegriff an Quellen und korrigieren sie begründet.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreiben und Textkompetenz", "aktion": "Lernende prüfen einen KI-generierten englischen Absatz auf Fakten und Stil und überarbeiten ihn mit Beleg.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreiben – überarbeiten", "aktion": "Lernende prüfen KI-Verbesserungsvorschläge zu ihrem Text und übernehmen nur begründete Änderungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Argumentieren", "aktion": "Lernende suchen in einer KI-Lösung den Rechenfehler und korrigieren sie schrittweise.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bewerten", "aktion": "Lernende prüfen KI-Erklärungen zu einem Versuch an Messdaten und Fachliteratur und kennzeichnen Fehler.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Argumentieren und urteilen", "aktion": "Lernende prüfen ein KI-Argument zu einer Ethikfrage auf Prämissen und Lücken und ergänzen Gegenargumente.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Urteilen", "aktion": "Lernende prüfen eine KI-Zusammenfassung zu einem politischen Thema auf Belege und Einseitigkeit.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte deuten", "aktion": "Lernende prüfen eine ausgedruckte KI-Deutung eines Textes an der Textstelle und markieren Abweichungen (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Bildwirkung analysieren", "aktion": "Lernende prüfen eine KI-Bildbeschreibung am Original und korrigieren Fehlurteile mit Fachbegriffen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik analysieren", "aktion": "Lernende prüfen eine KI-Werkanalyse am Hörbeispiel und belegen Korrekturen mit Fachbegriffen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Fehlersuche im Rohmaterial",
+    "ablauf": "Gruppen (3–4) erhalten einen Text mit drei versteckten Fehlern. In 10 Min. prüfen sie Aussagen mit Quellen, korrigieren und führen eine Änderungsliste.",
+    "moderation": "Prüfen vor Verbessern. Änderungsliste ist Pflicht: übernommen, geändert, verworfen.",
+    "leitfrage": "Welche Prüfschritte machen Ihre Lernenden sichtbar, bevor sie Fremdes übernehmen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9/10 · Vorlage prüfen und überarbeiten",
+    "muster": [
+      "Material: ein vorgegebener KI-Absatz zu [Thema deines Fachs]. Prüfe eine Aussage mit einer zweiten Quelle. (3 P · AFB II)",
+      "Überarbeite den Abschnitt und markiere deine Änderungen. (4 P · AFB II–III)",
+      "Begründe, warum du den Abschnitt so eingebunden und den KI-Anteil so gekennzeichnet hast. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zweite Quelle passend; Abweichung oder Bestätigung der KI-Aussage benannt.",
+      "Änderungen fachlich korrekt, nachvollziehbar markiert.",
+      "Begründung verbindet Ziel, Zielgruppe und Fachwissen; KI-Anteil gekennzeichnet."
+    ],
+    "stunden": [
+      ["Fehlersuche im Rohmaterial", "Gruppe: Fehler finden, Änderungsliste führen; KI-Text als Rohmaterial", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Abschnitt, prüfen und überarbeiten", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Weiterverarbeiten prüfen, anpassen und belegen heißt und nicht kopieren.",
+    "prüfen Aussagen mit mindestens einer zweiten Quelle und halten das Ergebnis fest.",
+    "führen eine Änderungsliste mit übernommen, geändert, verworfen und Begründung.",
+    "bedienen Funktionen für Versionen, Markierung und Kommentar, um Änderungen sichtbar zu machen.",
+    "misstrauen glatten Formulierungen und prüfen, bevor sie übernehmen.",
+    "beurteilen begründet, ob eine Vorlage Ziel, Zielgruppe und Fachwissen des Produkts trifft.",
+    "begründen, warum sie KI-Anteile kennzeichnen und die Verantwortung für das Produkt tragen."
+  ],
+  "kel": {
+    "titel": "Überarbeitungs-Dossier: Vorlage, Prüfung, Endfassung",
+    "produkt": "Überarbeitetes Produkt mit Quellenangaben, Rechteklärung der übernommenen Teile und markierten Änderungen.",
+    "prozess": "Änderungsliste (übernommen, geändert, verworfen) mit Prüfschritt und Begründung; Vorher-Nachher-Version.",
+    "summativ": "Bewertet wird das Lernprodukt: Endfassung und Quellenbelege (50 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Änderungsliste, Prüfschritte, Vorher-Nachher-Version (50 %).",
+    "eigenleistung": "Kolloquium: Lernende begründen drei Änderungen am Original. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GRÜN"
+  },
+  "_unsicher": [
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate.",
+    "Einsehbarkeit der Verläufe des im Feld tool_mehrwert genannten Schul-KI-Chats durch Lehrkräfte vor Einsatz bestätigen.",
+    "Rechteklärung übernommener Teile nur als Grundlage benannt, keine Rechtsberatung."
+  ]
+}

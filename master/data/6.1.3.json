@@ -1,0 +1,104 @@
+{
+  "nr": "6.1.3",
+  "titel": "Wirkungen digitaler Medien, medialer Darstellungsmuster und algorithmisch geprägter Informationsumgebungen analysieren, reflektieren und konstruktiv damit umgehen",
+  "satz": "Ich kann Wirkungen von Medien auf mich erkennen und bewusst entscheiden, wie ich damit umgehe.",
+  "erklaerung": "Medien zeigen Menschen und Themen in wiederkehrenden Mustern, etwa Rollenbilder oder Schönheitsideale. Einseitige Empfehlungen können diese Muster verstärken. Lernende analysieren Wirkungen, reflektieren die eigene Nutzung und planen konkrete Gegenmaßnahmen.",
+  "beispiel": "Eine Klasse zählt, wie Berufe und Geschlechter in Beiträgen vorkommen. Sie leitet daraus drei Regeln für ihre eigene Mediennutzung ab.",
+  "begriffe": [
+    ["Rollenbild", "Wiederkehrende Darstellung, wie bestimmte Gruppen angeblich sind oder sein sollen."],
+    ["Filterblase", "Informationsumgebung, in der Empfehlungen vor allem Bekanntes und Passendes zeigen."],
+    ["Darstellungsmuster", "Typische Art, ein Thema oder Menschen immer ähnlich zu zeigen."]
+  ],
+  "indikatoren": [
+    "beschreiben ein mediales Rollenbild und belegen es an mindestens drei Beispielen.",
+    "benennen eine mögliche Wirkung auf Selbstbild oder Meinung.",
+    "formulieren drei eigene Maßnahmen gegen einseitige Empfehlungen und begründen sie."
+  ],
+  "stolpersteine": [
+    ["Medien als Schuldige", "Wirkung ist nicht automatisch. Nutzung, Alter und Umfeld spielen mit. Differenziert urteilen."],
+    ["Maßnahmen ohne Plan", "„Ich schaue weniger“ ist unkonkret. Besser: Quelle, Zeit und Gegenprobe festlegen."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Rollenbilder in KI-Ausgaben und Empfehlungen",
+    "erklaerung": "KI-Systeme lernen aus vorhandenen Daten und können Rollenbilder wiederholen. Lernende prüfen KI-Ausgaben auf Muster und reflektieren, wie Empfehlungen ihre Informationsumgebung formen. Unplugged: Fallkarten genügen.",
+    "beispiel": "Lernende lassen Bildbeschreibungen zu „Pflegekraft“ und „Ingenieur“ im KI-Chat der Schule erzeugen. Sie zählen Rollenmuster und begründen, woher sie stammen könnten.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "benennen Rollenmuster in KI-Ausgaben und vermuten begründet deren Ursache.",
+      "formulieren eine Regel, wie sie KI-Ausgaben und Empfehlungen gegenprüfen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Auswirkungen digitaler Systeme auf Individuum und Gesellschaft", "aktion": "Lernende beschreiben Wirkungen von Empfehlungslogik, indem sie Regeln eines Feeds als Flussdiagramm darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Perspektiven und Rollenbilder in Medien", "aktion": "Lernende analysieren Rollenbilder in englischsprachiger Werbung, indem sie Sprache und Bildwelt gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medienwirkung analysieren und reflektieren", "aktion": "Lernende analysieren Darstellungsmuster in Beiträgen, indem sie Figuren und Sprache auswerten und eine Medienregel ableiten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Statistik und Wahrscheinlichkeit", "aktion": "Lernende ermitteln Anteile von Rollen in Beiträgen, indem sie eine Stichprobe auszählen und darstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Naturwissenschaft in den Medien beurteilen", "aktion": "Lernende analysieren, wie Forschende in Medien gezeigt werden, indem sie Bildauswahl und Zuschreibungen auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik, Medien und Selbstbild", "aktion": "Lernende erörtern, wie Medienbilder das Selbstbild prägen, indem sie ein Gedankenexperiment durchspielen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medien, Öffentlichkeit und Gesellschaft", "aktion": "Lernende untersuchen Darstellungsmuster zu Gruppen, indem sie Beiträge nach Häufigkeit und Tonfall vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Menschenwürde und Menschenbilder", "aktion": "Lernende prüfen Medienbilder auf Würde, indem sie Darstellungen mit eigenen Maßstäben beurteilen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung und Selbstdarstellung", "aktion": "Lernende analysieren Selbstdarstellung in Bildern, indem sie Inszenierungsmittel sammeln und mit einem Alltagsfoto vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Musik, Image und Rollenbilder", "aktion": "Lernende vergleichen Rollenbilder in Musikvideos, indem sie Kleidung, Bewegung und Text analysieren.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Maschinelles Lernen und Verzerrungen", "aktion": "Lernende erklären Verzerrung in Trainingsdaten, indem sie ein kleines Beispielmodell mit einseitigen Daten testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Perspektiven und Rollenbilder in Medien", "aktion": "Lernende prüfen KI-generierte englische Kurzgeschichten auf Rollenmuster, indem sie Figuren und Berufe auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medienwirkung analysieren und reflektieren", "aktion": "Lernende vergleichen KI-Texte mit Zeitungstexten, indem sie Darstellungsmuster von Personen belegen und bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Statistik und Wahrscheinlichkeit", "aktion": "Lernende zählen Rollenmuster in KI-erzeugten Bildbeschreibungen, indem sie Häufigkeiten auswerten und Stichprobengröße bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Naturwissenschaft in den Medien beurteilen", "aktion": "Lernende prüfen, wie ein Bildgenerator Forschende zeigt, indem sie Ausgaben sammeln und Muster auswerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Mensch, Maschine und Selbstverständnis", "aktion": "Lernende erörtern, ob algorithmische Empfehlungen Autonomie einschränken, indem sie einen Fachtext mit eigenen Beispielen prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Medien, Öffentlichkeit und Gesellschaft", "aktion": "Lernende analysieren Folgen personalisierter Empfehlungen für Gruppen, indem sie Fallbeispiele aus Perspektiven bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Menschenbilder erkennen und deuten", "aktion": "Lernende vergleichen auf Papier erdachte Empfehlungsregeln, indem sie im Rollenspiel „Wer bekommt was gezeigt?“ spielen und bewerten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Bildwirkung und Rollenbilder", "aktion": "Lernende analysieren Rollenbilder in Bildgenerator-Ergebnissen, indem sie Bildserien sammeln und mit eigenen Entwürfen kontrastieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik, Image und Rollenbilder", "aktion": "Lernende reflektieren, wie Empfehlungssysteme Hörgewohnheiten prägen, indem sie ihre Hörliste mit Vorschlägen vergleichen.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Rollenbild-Zählung",
+    "ablauf": "Gruppen (3–4) zählen in vorbereiteten Beitragskarten, wer welche Rolle bekommt. In 7 Min. werten sie aus und leiten eine Umgangsregel ab. Kurzes Plenum: Welche Regel trägt im Alltag?",
+    "moderation": "Zählen vor Deuten. Wirkungen als Möglichkeiten formulieren, nicht als Gewissheit.",
+    "leitfrage": "Woran erkennen Ihre Lernenden einen konstruktiven Umgang – und nicht nur Medienverzicht?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Darstellungsmuster analysieren",
+    "muster": [
+      "Beschreibe ein Rollenbild in [Medienbeispiel deines Fachs]. (3 P · AFB I)",
+      "Erkläre mögliche Wirkungen auf Betrachtende. (4 P · AFB II)",
+      "Entwickle begründet zwei Regeln für einen bewussten Umgang. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Rollenbild genau beschrieben und mit Belegen aus dem Material.",
+      "Wirkungen plausibel und als Möglichkeit formuliert.",
+      "Regeln konkret, umsetzbar und begründet."
+    ],
+    "stunden": [
+      ["Rollenbild-Zählung", "Gruppe: Beitragskarten auswerten, Muster benennen", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Beispiel, Muster – Wirkung – Regeln", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Medien Menschen in wiederkehrenden Mustern zeigen.",
+    "erkennen Rollenbilder und belegen sie durch Auszählen von Beispielen.",
+    "unterscheiden eine mögliche Wirkung von einer sicheren Wirkung.",
+    "begrenzen Empfehlungen, indem sie Interessen löschen oder Konten auf neutrale Einstellungen setzen.",
+    "nehmen die Wirkung von Medien auf das eigene Selbstbild ernst.",
+    "beurteilen begründet, ob ein Informationsumfeld vielfältig oder einseitig ist.",
+    "beurteilen, ob KI-Ausgaben Rollenbilder aus Trainingsdaten wiederholen."
+  ],
+  "kel": {
+    "titel": "Mein Medienumgang: Analyse und Handlungsplan",
+    "produkt": "Handlungsplan mit Analyse eines Rollenbilds, Wirkungseinschätzung und drei erprobten Umgangsregeln samt Auswertung.",
+    "prozess": "Lerntagebuch über zwei Wochen, Erprobung der Regeln, Peer-Feedback und Reflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Analyse und Handlungsplan (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Erprobung, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Persönliche Erprobung mit eigener Auswertung; Kurzgespräch; Versionsverlauf. Keine Offenlegung privater Daten nötig.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
+    "Wirkungsannahmen (Selbstbild, Filterblase) sind in der Forschung differenziert; Formulierungen bewusst vorsichtig.",
+    "Eigene Mediennutzung als Unterrichtsgegenstand: Freiwilligkeit und Datenschutz sicherstellen."
+  ]
+}

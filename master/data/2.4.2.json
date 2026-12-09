@@ -1,0 +1,266 @@
+{
+  "nr": "2.4.2",
+  "titel": "Kommunikation der jeweiligen Umgebung anpassen",
+  "satz": "Ich kann Ton, Umfang und Form meiner Nachricht an Kanal und Empfänger anpassen.",
+  "erklaerung": "Dieselbe Anfrage klingt im Klassenchat anders als in einer E-Mail an die Schulleitung. Lernende prüfen Empfänger, Anlass und Kanal. Danach passen sie Anrede, Ton, Länge und Aufbau an.",
+  "beispiel": "Die Bitte um einen Termin lautet im Chat: „Hast du morgen Zeit?“ In der E-Mail steht Anrede, Anlass, Terminvorschlag, Gruß.",
+  "begriffe": [
+    [
+      "Register",
+      "Sprachebene, die zu Empfänger und Situation passt, etwa informell oder formell."
+    ],
+    [
+      "Adressatenbezug",
+      "Ausrichtung von Inhalt und Ton auf Wissen und Erwartung der Empfänger."
+    ]
+  ],
+  "indikatoren": [
+    "formulieren dieselbe Anfrage für Chat und formelle E-Mail.",
+    "passen Anrede, Ton und Umfang an die Zielgruppe an.",
+    "benennen zwei Merkmale, die den Unterschied zwischen beiden Fassungen erklären."
+  ],
+  "stolpersteine": [
+    [
+      "Chat-Ton überall",
+      "Kürzel und Emojis wirken in formellen Nachrichten respektlos."
+    ],
+    [
+      "Zu viel Förmlichkeit",
+      "Steife Sprache im Teamchat bremst Zusammenarbeit und wirkt distanziert."
+    ]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Register anpassen lassen und selbst beurteilen",
+    "erklaerung": "KI kann einen Text formeller oder lockerer umschreiben. Sie kennt den Empfänger nicht. Lernende geben Empfänger und Anlass vor und prüfen, ob die Fassung passt. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Eine Schülerin schreibt die E-Mail selbst. Im KI-Chat lässt sie eine formellere Variante erzeugen und streicht zwei unpassende Formulierungen.",
+    "tools": [],
+    "ampel": "GRÜN",
+    "indikatoren_ki": [
+      "geben Empfänger, Anlass und Ton im Prompt an.",
+      "begründen, welche KI-Formulierungen nicht zum Empfänger passen.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende passen Nachrichten an, indem sie eine Fehlermeldung als Support-Ticket und als Chat an Mitschüler formulieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Funktionale kommunikative Kompetenz",
+      "aktion": "Lernende wechseln das Register, indem sie dieselbe Anfrage als informelle Nachricht und formal letter schreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "5/6",
+      "stufe": 0,
+      "bp": "Fachkompetenz: Schreiben für Adressaten",
+      "aktion": "Lernende schreiben adressatengerecht, indem sie eine Bitte als Chat und als E-Mail an die Schulleitung formulieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende erklären einen Lösungsweg, indem sie ihn für Mitschüler kurz und für die Lehrkraft vollständig im Chat schreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kommunikation",
+      "aktion": "Lernende fassen ein Experiment zusammen, indem sie es als Kurznachricht und als Protokollabsatz mit Fachsprache schreiben.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S1/S2",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Argumentieren",
+      "aktion": "Lernende formulieren dieselbe These, indem sie sie für ein Forum und für einen akademischen Essay anpassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Politische Handlungskompetenz",
+      "aktion": "Lernende schreiben ein Anliegen, indem sie es als Nachricht an die SV und als Brief an eine Behörde fassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Dialogfähigkeit",
+      "aktion": "Lernende passen Beiträge an, indem sie eine Frage zu einem sensiblen Thema für Forum und Gespräch unterschiedlich formulieren.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Präsentieren",
+      "aktion": "Lernende formulieren Werkbeschreibungen, indem sie dieselbe Information für Portfolio und für Galerie-Kommentar anpassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Musik präsentieren",
+      "aktion": "Lernende beschreiben eine Aufnahme, indem sie Ankündigung für Mitschüler und Programmtext für Eltern verfassen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "karten_mit_ki": [
+    {
+      "fach": "Informatik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Informatik und Gesellschaft",
+      "aktion": "Lernende prüfen KI-Texte, indem sie eine KI-Fassung einer technischen Erklärung an Zielgruppen testen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Englisch",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Sprachbewusstheit",
+      "aktion": "Lernende prüfen Register, indem sie im KI-Chat eine formelle Fassung erzeugen lassen und Floskeln streichen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Deutsch",
+      "jg": "7/8",
+      "stufe": 1,
+      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
+      "aktion": "Lernende vergleichen Bot-Antworten, indem sie auf Karten markieren, welche zum Empfänger passen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Mathematik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Kommunizieren",
+      "aktion": "Lernende prüfen KI-Erklärungen, indem sie bewerten, ob Niveau und Fachsprache zur Zielgruppe passen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Physik",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Kommunikation und Bewerten",
+      "aktion": "Lernende prüfen KI-Vereinfachungen, indem sie kontrollieren, ob eine Erklärung Fachlichkeit verliert.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Philosophie",
+      "jg": "S3",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Reflektieren und Urteilen",
+      "aktion": "Lernende beurteilen Sprachanpassung, indem sie diskutieren, wann KI-Glättung Aussagen verfälscht.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "PGW",
+      "jg": "S1",
+      "stufe": 3,
+      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
+      "aktion": "Lernende prüfen KI-Entwurf eines Bürgerbriefs, indem sie Ton, Sachgenauigkeit und Zielgruppe bewerten.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Religion",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Dialogfähigkeit (unplugged)",
+      "aktion": "Lernende bewerten ausgedruckte KI-Antworten zu Glaubensfragen, indem sie prüfen, welche Zielgruppe angesprochen wird.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Kunst",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Reflexion über Gestaltung",
+      "aktion": "Lernende prüfen KI-Werkbeschreibungen, indem sie diese für Ausstellung und Portfolio an Zielgruppen anpassen.",
+      "quelle": "Empfehlung Referat"
+    },
+    {
+      "fach": "Musik",
+      "jg": "9/10",
+      "stufe": 2,
+      "bp": "Fachkompetenz: Musik reflektieren",
+      "aktion": "Lernende prüfen KI-Konzerttexte, indem sie Ton und Fachbegriffe für Eltern und Fachpublikum vergleichen.",
+      "quelle": "Empfehlung Referat"
+    }
+  ],
+  "fobi": {
+    "titel": "Eine Bitte, drei Kanäle",
+    "ablauf": "Gruppen (3–4) erhalten eine Bitte. In 6 Min. formulieren sie sie für Klassenchat, Mail an Lehrkraft und Mail an Amt. Pitch: 60 Sek. zu den Unterschieden.",
+    "moderation": "Unterschiede an Anrede, Satzlänge, Gruß sichtbar machen. Erst dann KI-Fassung zeigen.",
+    "leitfrage": "Wie bewerten Sie Registerwechsel in Prüfungen, wenn eine KI ihn mühelos liefert?"
+  },
+  "pruefung": {
+    "muster_titel": "Beispiel 7/8 · Dieselbe Anfrage, zwei Umgebungen",
+    "muster": [
+      "Nenne zu [Thema deines Fachs] zwei Merkmale formeller Nachrichten. (3 P · AFB I)",
+      "Formuliere die Anfrage als Chat und als formelle E-Mail. (4 P · AFB II)",
+      "Beurteile die vorgegebene KI-Fassung der E-Mail: Nenne zwei unpassende Stellen und verbessere eine. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Merkmale: Anrede, vollständige Sätze, Gruß, Sachlichkeit.",
+      "Beide Fassungen passen zum Kanal; Kerninhalt gleich.",
+      "Zwei Stellen mit Bezug auf Empfänger und Anlass benannt; Verbesserung passt."
+    ],
+    "stunden": [
+      [
+        "Register üben",
+        "Paar: Anfrage für Messenger und Mail in der Lernplattform schreiben",
+        "GRÜN"
+      ],
+      [
+        "Im KA-Format üben",
+        "Einzeln, 20 Min: Anfrage in zwei Fassungen",
+        "ROT"
+      ],
+      [
+        "Transparenz",
+        "Raster am Beispiel anwenden; kein neuer Stoff",
+        "ROT"
+      ]
+    ]
+  },
+  "koennen": [
+    "wissen, dass Register, Anrede und Länge zu Empfänger und Anlass passen müssen.",
+    "bedienen Betreff, Anrede, Absatz und Gruß einer formellen Nachricht.",
+    "erkennen unpassenden Ton, etwa Kürzel in einer E-Mail an eine Behörde.",
+    "unterscheiden Chat-, Forum- und Mailstil.",
+    "versetzen sich in die Lesenden und passen die Form deren Erwartung an.",
+    "beurteilen eine Fassung danach, ob Empfänger sie ohne Rückfrage verstehen.",
+    "begründen, ob sie ein Register selbst formulieren oder per KI vorschlagen lassen."
+  ],
+  "kel": {
+    "titel": "Anfragenportfolio für drei Empfänger",
+    "produkt": "Portfolio mit einer Anfrage in drei Fassungen (Mitschüler, Lehrkraft, Behörde) samt Begründung.",
+    "prozess": "Vorher/Nachher-Fassungen, Peer-Review nach Raster, Kurzreflexion.",
+    "summativ": "Bewertet wird das Lernprodukt: Portfolio mit drei Fassungen (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Vorher/Nachher-Fassungen, Peer-Review, Reflexion (40 %).",
+    "eigenleistung": "Live-Schreibaufgabe (15 Min.) zu neuem Anlass, Abgleich mit dem Portfolio. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
+    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest."
+  ]
+}

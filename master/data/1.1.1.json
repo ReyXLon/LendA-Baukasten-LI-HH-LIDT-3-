@@ -1,0 +1,108 @@
+{
+  "nr": "1.1.1",
+  "titel": "Arbeits- und Suchinteressen klären und festlegen",
+  "satz": "Ich kann vor dem Suchen klären, was ich wissen will.",
+  "erklaerung": "Gute Suche beginnt vor dem Suchfeld. Lernende machen aus einem Thema eine eingegrenzte Leitfrage und notieren, welche Informationen fehlen. So entscheiden sie später, ob ein Treffer passt.",
+  "beispiel": "Aus „Plastik im Meer“ wird: „Wie gelangt Mikroplastik aus Haushalten in Flüsse?“ Die Suchliste nennt drei Teilfragen.",
+  "begriffe": [
+    ["Leitfrage", "Offene, eingegrenzte Frage (Zeit, Ort, Aspekt), die Quellen beantworten können."],
+    ["Suchliste", "Notiz vor der Suche: Teilfragen, benötigte Infos, erste Suchbegriffe."],
+    ["Suchinteresse", "Zweck der Suche: Wofür brauche ich die Information, in welcher Tiefe?"]
+  ],
+  "indikatoren": [
+    "formulieren eine Leitfrage, die eingegrenzt und mit Quellen beantwortbar ist.",
+    "notieren vor der Suche drei bis fünf Teilfragen.",
+    "begründen in einem Satz, wofür sie die Informationen brauchen."
+  ],
+  "stolpersteine": [
+    ["Thema statt Frage", "„Klimawandel“ als Suchauftrag führt zu endlosen, beliebigen Trefferlisten."],
+    ["Suche ohne Zweck", "Wer Ziel und Tiefe nicht klärt, sammelt viel und nutzt wenig."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Frage schärfen, ohne die Frage abzugeben",
+    "erklaerung": "KI kann als Sparringspartner Rückfragen stellen und Teilfragen vorschlagen. Die Entscheidung, welche Leitfrage gilt, bleibt bei den Lernenden.",
+    "beispiel": "Eine Schülerin lässt sich vom KI-Chat der Schule drei Rückfragen stellen. Sie wählt eine eigene Leitfrage und markiert Übernommenes.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "benennen, welche KI-Rückfrage ihre Frage verbessert hat und welche nicht.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Informationen suchen und ordnen", "aktion": "Lernende klären ihr Suchinteresse, indem sie vor der Abfrage drei Auswahlkriterien notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte recherchieren und auswerten", "aktion": "Lernende formulieren eine englische Leitfrage, indem sie Thema, Ort und Aspekt eingrenzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen beschaffen und für Texte nutzen", "aktion": "Lernende planen ein Referat, indem sie Teilfragen und gesuchte Textsorten notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Daten erheben und Fragestellungen präzisieren", "aktion": "Lernende formulieren eine statistische Fragestellung, indem sie Gruppe, Merkmal und Zeitraum festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Fragestellungen für Untersuchungen formulieren", "aktion": "Lernende klären vor der Messreihe fehlende Daten, indem sie eine Suchliste anlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Philosophische Fragen entwickeln", "aktion": "Lernende schärfen eine Alltagsfrage, indem sie Begriffe klären und eine Leitfrage formulieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen zu gesellschaftlichen Fragen beschaffen", "aktion": "Lernende grenzen ein Problem ein, indem sie Akteure, Region und Zeitraum festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Religiöse und ethische Fragen erschließen", "aktion": "Lernende formulieren eine Leitfrage zu einem Glaubensthema, indem sie Teilfragen je Quellenart sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kunstwerke und Gestaltungen recherchieren", "aktion": "Lernende klären ihr Bildinteresse, indem sie Epoche, Technik und Verwendungszweck vorab notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik und ihr Umfeld erschließen", "aktion": "Lernende klären ihr Suchinteresse, indem sie Epoche, Gattung und Hörzweck festhalten.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen suchen und ordnen", "aktion": "Lernende lassen sich vom KI-Chat der Schule Rückfragen stellen und kennzeichnen Übernommenes.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Texte recherchieren und auswerten", "aktion": "Lernende lassen sich englische Rückfragen zum Thema stellen und wählen die Leitfrage selbst.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen beschaffen und für Texte nutzen", "aktion": "Lernende vergleichen ihre Leitfrage mit KI-Vorschlägen, indem sie Unterschiede markieren und begründet wählen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Daten erheben und Fragestellungen präzisieren", "aktion": "Lernende prüfen KI-vorgeschlagene Fragestellungen, indem sie fehlende Merkmale und Grundgesamtheit ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Fragestellungen für Untersuchungen formulieren", "aktion": "Lernende lassen KI Messfragen vorschlagen und streichen jene, die kein Experiment beantwortet.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Philosophische Fragen entwickeln", "aktion": "Lernende prüfen KI-Rückfragen zu einer ethischen Frage, indem sie Begriffe und Annahmen offenlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Informationen zu gesellschaftlichen Fragen beschaffen", "aktion": "Lernende vergleichen eigene Suchfragen mit KI-Vorschlägen und markieren Verzerrungen in der Fragerichtung.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Religiöse und ethische Fragen erschließen", "aktion": "Lernende bewerten KI-Rückfragen zu einem Glaubensthema, indem sie Wertungen und Lücken kennzeichnen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kunstwerke und Gestaltungen recherchieren", "aktion": "Lernende lassen sich Rückfragen zum Bildthema stellen und notieren, was sie übernehmen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik und ihr Umfeld erschließen", "aktion": "Lernende nutzen KI-Rückfragen zur Hörfrage und dokumentieren übernommene und verworfene Vorschläge.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Frage-Werkstatt",
+    "ablauf": "Gruppen (3–4) erhalten ein breites Thema. In 6 Min. entwickeln sie drei eingegrenzte Leitfragen, wählen die beste und pitchen sie in 60 Sek.",
+    "moderation": "Erst Frage, dann Werkzeug. Auf den Unterschied zwischen Thema und Leitfrage bestehen.",
+    "leitfrage": "Woran erkennen Ihre Lernenden, dass sie selbst gefragt haben – und nicht eine KI für sie?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Leitfrage und Suchliste",
+    "muster": [
+      "Formuliere zu [Thema deines Fachs] eine recherchierbare Leitfrage. (3 P · AFB I)",
+      "Lege eine Suchliste mit vier Teilfragen an. (4 P · AFB I–II)",
+      "Begründe, warum deine Frage eingegrenzt genug ist. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Frage offen, eingegrenzt, mit Quellen beantwortbar.",
+      "Mindestens vier Teilfragen; Begriffe passen dazu.",
+      "Begründung benennt konkret, was die Frage ein- oder ausgrenzt."
+    ],
+    "stunden": [
+      ["Frage-Werkstatt", "Paar: Thema → drei Leitfragen, beste wählen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min.: neues Thema, Leitfrage und Suchliste", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [
+    {
+      "tool": "AiS.chat (Hamburg)",
+      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: Lernende üben Rückfragen, ohne personenbezogene Daten an kommerzielle Dienste zu geben.",
+      "wie": "Als Sparringspartner mit festem Auftrag nutzen („Stelle drei Rückfragen, antworte nicht selbst“) und die Rückfragen danach selbst bewerten."
+    }
+  ],
+  "koennen": [
+    "wissen, dass eine gute Suche mit der eigenen Frage beginnt.",
+    "unterscheiden ein Thema von einer recherchierbaren Leitfrage.",
+    "legen vor der Suche eine Suchliste mit Teilfragen und Zweck an.",
+    "grenzen Fragen nach Zeit, Ort und Aspekt ein und prüfen ihre Beantwortbarkeit.",
+    "halten ihre Frage gegen Abkürzungen aus, weil sie die eigene Fragehoheit als Teil des Denkens verstehen.",
+    "beurteilen begründet, ob eine Frage für den Auftrag eng oder weit genug ist."
+  ],
+  "kel": {
+    "titel": "Recherchejournal über drei Sitzungen",
+    "produkt": "Fragenmappe: Leitfrage, Teilfragen und Suchliste zu einem Thema des laufenden Unterrichts mit begründeter Eingrenzung.",
+    "prozess": "Journal je Sitzung: Ausgangsfrage, Überarbeitung, Grund der Änderung; Zwischenstand mit Peer-Feedback.",
+    "summativ": "Bewertet wird das Lernprodukt: Qualität von Leitfrage, Teilfragen und Begründung (60 %).",
+    "formativ": "Prozessorientiert bewertet: Journal, Überarbeitungen und Reflexion (40 %).",
+    "eigenleistung": "Kurzgespräch zur Eingrenzung der Leitfrage; Versionsverlauf der Mappe. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Änderung je KI-Rückfrage.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
+    "Leitfach Geschichte fehlt in der Kartenreihe (Quellenarbeit); über Deutsch und PGW abgebildet."
+  ]
+}

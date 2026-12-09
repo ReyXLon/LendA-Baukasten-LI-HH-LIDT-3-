@@ -1,0 +1,111 @@
+{
+  "nr": "3.1.2",
+  "titel": "Eine Produktion in verschiedenen Formaten planen, kontextbezogen anpassen, gestalten, präsentieren, veröffentlichen oder teilen, auch unter reflektierter Nutzung KI-gestützter Funktionen",
+  "satz": "Ich kann ein Produkt planen, im passenden Format gestalten und begründet teilen.",
+  "erklaerung": "Das Format folgt Ziel und Zielgruppe. Lernende planen mit Skript, Storyboard oder Skizze und gestalten danach Infografik, Audio, Video oder Webseite. Vor dem Teilen klären sie Rechte und Adressaten.",
+  "beispiel": "Eine Klasse erklärt Mülltrennung als Infografik für den Flur und als Audiobeitrag für den Schulfunk. Beide Formate haben einen schriftlichen Plan.",
+  "begriffe": [
+    ["Storyboard", "Skizzenfolge, die Bild, Ton und Text je Szene festlegt."],
+    ["Skript", "Geschriebener Sprechtext mit Zeitangaben und Regieanweisungen."],
+    ["Zielgruppe", "Menschen, für die das Produkt Form, Sprache und Länge bestimmt."]
+  ],
+  "indikatoren": [
+    "legen Ziel, Zielgruppe und Format vor der Produktion schriftlich fest.",
+    "erstellen Skript, Storyboard oder Skizze und setzen es um.",
+    "begründen Format und Veröffentlichungsweg für ihr Produkt."
+  ],
+  "stolpersteine": [
+    ["Format nach Gewohnheit", "Immer die Präsentation, obwohl ein Audiobeitrag die Aussage besser trägt."],
+    ["Teilen ohne Klärung", "Fremde Bilder oder erkennbare Personen werden veröffentlicht, ohne Rechte zu prüfen."]
+  ],
+  "tool_mehrwert": [
+    {
+      "tool": "Audacity",
+      "warum": "Kostenlos, lokal nutzbar, ohne Anmeldung. Die Mehrspuransicht macht Sprache, Pausen und Schnitte sichtbar. Lernende üben Planen und Schneiden ohne Cloud-Dienst.",
+      "wie": "Sprechtext und Musik auf getrennte Spuren legen, Schnitte an der Wellenform setzen, Projektdatei und Export getrennt speichern."
+    }
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Planung unterstützen, Entscheidungen behalten",
+    "erklaerung": "KI kann Gliederungen, Skriptentwürfe und Bildideen vorschlagen. Lernende entscheiden Format und Aussage, prüfen jeden Vorschlag und kennzeichnen KI-Anteile im Produkt. Die Begründung des KI-Einsatzes gehört zum Produkt. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
+    "beispiel": "Eine Gruppe lässt sich eine Skriptgliederung für ein Erklärvideo vorschlagen. Sie streicht zwei Szenen, ergänzt eine eigene und vermerkt den KI-Anteil.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "kennzeichnen im Produkt oder Begleittext, welche Teile KI-gestützt entstanden.",
+      "begründen, wofür sie KI genutzt haben und wofür bewusst nicht.",
+      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informatiksysteme gestalten", "aktion": "Lernende planen eine Webseite, indem sie Struktur und Navigation als Skizze entwerfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Sprechen und Schreiben", "aktion": "Lernende produzieren einen englischen Audiobeitrag, indem sie Skript, Aufnahme und Schnitt planen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Sprechen und Zuhören", "aktion": "Lernende gestalten ein Hörspiel, indem sie Szenen skripten, aufnehmen und mit Geräuschen ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende erstellen ein Erklärvideo, indem sie Storyboard, Rechenweg und Sprechtext planen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende dokumentieren einen Versuch, indem sie eine beschriftete Fotoserie mit Messwerten zusammenstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Philosophische Gespräche gestalten", "aktion": "Lernende planen einen Audiobeitrag zu einer philosophischen Frage, indem sie Skript und Gesprächsleitfaden schreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Handeln und Darstellen", "aktion": "Lernende gestalten eine Infografik zu Haushaltsdaten, indem sie Aussage, Diagrammtyp und Quellenhinweis festlegen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Dialog und Darstellen", "aktion": "Lernende präsentieren einen religiösen Feiertag, indem sie Zielgruppe, Format und Ablauf planen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestalten in bewegten Bildern", "aktion": "Lernende produzieren einen Trickfilm, indem sie Storyboard, Einzelbilder und Schnitt planen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik vermitteln", "aktion": "Lernende planen einen Audiobeitrag über ein Musikstück, indem sie Skript, Hörbeispiele und Schnitt abstimmen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme gestalten", "aktion": "Lernende lassen sich Seitenstruktur und Texte für eine Webseite vorschlagen und begründen ihre Änderungen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Sprechen und Schreiben", "aktion": "Lernende lassen sich ein englisches Skript prüfen, indem sie Aussprache- und Stilhinweise bewerten und übernehmen oder verwerfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben und Sprechen", "aktion": "Lernende vergleichen eine KI-Gliederung für einen Podcast mit ihrer eigenen und legen die Endfassung fest.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende prüfen ein KI-Skript für ein Erklärvideo auf mathematische Fehler und korrigieren es.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende lassen sich Versuchsbeschreibungen vereinfachen und prüfen, ob Messwerte und Einheiten korrekt bleiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Philosophische Gespräche gestalten", "aktion": "Lernende lassen sich Gliederungen für ein Erklärvideo zu einer Ethikfrage vorschlagen und ändern sie begründet.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Urteilen und Darstellen", "aktion": "Lernende prüfen KI-Textvorschläge für eine Infografik auf Quellen und Einseitigkeit und kennzeichnen sie.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Dialog und Darstellen", "aktion": "Lernende vergleichen ihren Präsentationsplan mit einem ausgedruckten KI-Vorschlag und begründen Unterschiede (unplugged).", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gestalten in bewegten Bildern", "aktion": "Lernende vergleichen KI-Storyboardideen mit eigenen Skizzen und entscheiden begründet über Bildfolge und Schnitt.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musik vermitteln", "aktion": "Lernende lassen sich Skriptideen für einen Musikpodcast vorschlagen und ergänzen eigene Hörbeispiele.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Ein Thema, drei Formate",
+    "ablauf": "Gruppen (3–4) erhalten ein Thema und eine Zielgruppe. In 10 Min. skizzieren sie Plan für Infografik, Audio und Video, wählen ein Format und begründen es in 60 Sek.",
+    "moderation": "Planung vor Produktion. Auf Begründung bestehen: Welches Format trägt die Aussage?",
+    "leitfrage": "Wann ist in Ihrem Fach das Format selbst Teil der Fachaussage?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 7/8 · Format planen und begründen",
+    "muster": [
+      "Lege zu [Thema deines Fachs] Ziel, Zielgruppe und Format eines Produkts fest. (3 P · AFB I)",
+      "Skizziere einen Plan (Storyboard oder Skript) mit mindestens drei Schritten, darunter ein Schritt zur Rechteklärung vor dem Teilen. (4 P · AFB II)",
+      "Material: eine vorgegebene KI-Skriptgliederung. Kennzeichne die KI-Anteile und begründe, was du änderst. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Ziel, Zielgruppe und Format konkret und zueinander passend.",
+      "Mindestens drei logisch geordnete Schritte, Aussage erkennbar; Rechteklärung (Bilder, erkennbare Personen, Erlaubnis) benannt.",
+      "KI-Anteile vollständig gekennzeichnet; Änderungen verbinden Zielgruppe mit Eigenschaften des Formats."
+    ],
+    "stunden": [
+      ["Ein Thema, drei Formate", "Gruppe: Plan skizzieren, Format wählen und begründen; KI-Gliederung als Material prüfen", "GELB"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Thema, Plan und Begründung", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "koennen": [
+    "wissen, dass das Format der Aussage folgt und nicht der Gewohnheit.",
+    "bedienen ein Werkzeug für Audio, Bild oder Layout so weit, dass sie ihren Plan umsetzen.",
+    "planen mit Skript, Storyboard oder Skizze, bevor sie produzieren.",
+    "unterscheiden Veröffentlichen und Teilen und wählen den Weg passend zur Zielgruppe.",
+    "klären Rechte und erkennbare Personen vor dem Teilen und verzichten im Zweifel auf Veröffentlichung.",
+    "beurteilen begründet, ob ein Format die Fachaussage trägt.",
+    "kennzeichnen KI-gestützte Teile eines Produkts."
+  ],
+  "kel": {
+    "titel": "Produktionsmappe: Plan, Produkt, Veröffentlichungsbegründung",
+    "produkt": "Fertiges Produkt im gewählten Format mit Rechte- und Kennzeichnungsvermerk und kurzer Begründung des Veröffentlichungswegs.",
+    "prozess": "Plan (Skript oder Storyboard), Zwischenfassung mit Peer-Review nach Kriterienraster, Überarbeitungsnotiz.",
+    "summativ": "Bewertet wird das Lernprodukt: Produkt, Begründung, Rechtevermerk (60 %).",
+    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Plan, Peer-Review, Überarbeitung (40 %).",
+    "eigenleistung": "Präsentation mit Rückfragen zum Produktionsweg. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
+    "ampel": "GELB"
+  },
+  "_unsicher": [
+    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate.",
+    "Im Feld tool_mehrwert genanntes Audiowerkzeug: Funktionen allgemein bekannt; Version und Schul-Installation vor Einsatz prüfen.",
+    "Rechteklärung beim Teilen nur als Grundlage benannt, keine Rechtsberatung."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "nr": "5.1.3",
+  "titel": "Bedarfe für Lösungen ermitteln und Lösungen finden bzw. Lösungsstrategien entwickeln",
+  "satz": "Ich kann Lösungsideen für ein technisches Problem testen und einen Ersatzweg planen.",
+  "erklaerung": "Nach der Fehleranalyse folgt die Lösung. Lernende formulieren Hypothesen, testen sie nacheinander und bewerten das Ergebnis. Für Ausfälle planen sie einen Ersatzweg.",
+  "beispiel": "Eine Datei ist zu groß zum Versenden. Die Gruppe testet Komprimieren, Teilen und Link-Freigabe und plant einen Weg ohne Netz.",
+  "begriffe": [
+    ["Hypothese", "Begründete Vermutung zur Ursache oder Lösung, die sich durch einen Test prüfen lässt."],
+    ["Ersatzweg", "Vorab geplanter Weg, mit dem die Aufgabe bei Ausfall von Gerät oder Netz dennoch gelingt."],
+    ["Bedarf", "Das, was Betroffene tatsächlich brauchen, damit das Problem gelöst ist."]
+  ],
+  "indikatoren": [
+    "formulieren zwei Lösungshypothesen und planen je einen Test.",
+    "bewerten nach dem Test, ob die Lösung das Problem behebt.",
+    "entwickeln einen Ersatzweg für den Ausfall von Gerät oder Netz."
+  ],
+  "stolpersteine": [
+    ["Erste Idee gilt", "Die erste Lösung wird übernommen, ohne Alternativen oder Nebenwirkungen zu prüfen."],
+    ["Kein Plan B", "Bei Ausfall fehlt ein Weg, und Arbeitszeit geht verloren."]
+  ],
+  "ki_block": {
+    "titel": "Mit KI: Lösungsvorschläge bewerten",
+    "erklaerung": "KI kann Lösungswege vorschlagen. Lernende prüfen Nebenwirkungen, testen den Weg und entscheiden selbst. Jg 5–7: Ideenkarten mit Rolle „Ratgeber“ statt KI-Chat.",
+    "beispiel": "Ab Jg 8 lässt ein Kurs drei Wege zur Dateiverkleinerung nennen, testet sie und notiert, welcher wirklich funktionierte.",
+    "tools": [],
+    "ampel": "GELB",
+    "indikatoren_ki": [
+      "prüfen jeden KI-Vorschlag auf Risiken, etwa Datenschutz oder Datenverlust.",
+      "dokumentieren, welcher Vorschlag funktionierte und welcher nicht."
+    ]
+  },
+  "karten_ohne_ki": [
+    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Probleme algorithmisch lösen", "aktion": "Lernende testen Lösungshypothesen, indem sie einen Programmfehler mit je einer Änderung prüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Sprechen und Schreiben", "aktion": "Lernende schreiben eine englische Hilfe-Anleitung, indem sie Lösungsschritte und Ersatzweg beschreiben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Anleiten", "aktion": "Lernende verfassen eine Lösungsanleitung, indem sie Schritte, Voraussetzungen und Ersatzweg festhalten.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Problemlösen", "aktion": "Lernende entwickeln Lösungsstrategien, indem sie Probieren, Vereinfachen und Rückwärtsarbeiten vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung", "aktion": "Lernende beheben eine fehlerhafte Messanordnung, indem sie Hypothesen einzeln testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Probleme analysieren und Lösungen abwägen", "aktion": "Lernende wägen Lösungen ab, indem sie Vor- und Nachteile von drei Wegen begründet gegenüberstellen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Wirtschaft: Entscheiden unter Bedingungen", "aktion": "Lernende planen einen Ersatzweg, indem sie für einen Schulbetrieb Netzausfall und Folgen durchspielen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Solidarität", "aktion": "Lernende klären, wer Hilfe braucht, indem sie Bedarfe bei einem Ausfall für verschiedene Personen sammeln.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltungsprozesse", "aktion": "Lernende lösen ein Darstellungsproblem, indem sie zwei Ausgabewege testen und vergleichen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Musik aufführen und aufnehmen", "aktion": "Lernende planen einen Ersatzweg, indem sie für einen Auftritt bei Technikausfall eine Alternative festlegen.", "quelle": "Empfehlung Referat"}
+  ],
+  "karten_mit_ki": [
+    {"fach": "Informatik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Probleme algorithmisch lösen", "aktion": "Lernende bewerten KI-Lösungsvorschläge, indem sie jeden Vorschlag testen und Nebenwirkungen notieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Sprachmittlung", "aktion": "Lernende vergleichen KI-Lösungsvorschläge in englischer Sprache, indem sie unklare Anweisungen selbst überprüfen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Anleiten", "aktion": "Lernende prüfen KI-Anleitungen, indem sie Schritte nachvollziehen und Lücken ergänzen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Problemlösen", "aktion": "Lernende prüfen KI-Lösungswege, indem sie Rechenschritte nachrechnen und Fehler benennen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnisgewinnung", "aktion": "Lernende bewerten KI-Erklärungen zu Störquellen, indem sie diese in einem Kontrollversuch testen.", "quelle": "Empfehlung Referat"},
+    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik: Handeln begründen", "aktion": "Lernende begründen ihre Wahl, indem sie KI-Ratschläge ethisch und praktisch gegeneinander abwägen.", "quelle": "Empfehlung Referat"},
+    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende prüfen KI-Lösungen auf Datenschutz, indem sie Freigaben und Speicherorte kontrollieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende erörtern, wer Folgen von KI-Ratschlägen trägt, indem sie ein Fallbeispiel analysieren.", "quelle": "Empfehlung Referat"},
+    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestaltungsprozesse", "aktion": "Lernende prüfen KI-Tipps zu Bildproblemen, indem sie jeden Tipp an ihrer Datei erproben.", "quelle": "Empfehlung Referat"},
+    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren", "aktion": "Lernende testen KI-Lösungen für Tonprobleme, indem sie jeden Tipp einzeln anhören und bewerten.", "quelle": "Empfehlung Referat"}
+  ],
+  "fobi": {
+    "titel": "Plan B",
+    "ablauf": "Gruppen erhalten ein Ausfallszenario („Netz weg, Abgabe in 30 Min.“). In 8 Min. planen sie Hypothesen, Test und Ersatzweg.",
+    "moderation": "Pro Szenario mindestens zwei Lösungswege erzwingen. Ersatzweg konkret benennen.",
+    "leitfrage": "Welchen Ersatzweg kennen Ihre Lernenden, wenn Gerät oder Netz ausfallen?"
+  },
+  "pruefung": {
+    "muster_titel": "Jg 9 · Lösungsstrategie und Ersatzweg",
+    "muster": [
+      "Nenne zwei Lösungshypothesen für ein Problem bei [Thema deines Fachs]. (3 P · AFB I)",
+      "Plane je einen Test und bewerte mögliche Ergebnisse. (4 P · AFB II)",
+      "Entwickle einen Ersatzweg bei Netzausfall und begründe ihn. (3 P · AFB III)"
+    ],
+    "eh": [
+      "Zwei prüfbare, fachlich plausible Hypothesen.",
+      "Tests ändern je eine Bedingung; Bewertung folgt dem Ergebnis.",
+      "Ersatzweg kommt ohne Netz aus und passt zur Aufgabe."
+    ],
+    "stunden": [
+      ["Plan B", "Gruppe: Ausfallszenario, Hypothesen und Ersatzweg", "GRÜN"],
+      ["Im KA-Format üben", "Einzeln, 20 Min: neues Problem, Strategie, Ersatzweg", "ROT"],
+      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
+    ]
+  },
+  "tool_mehrwert": [],
+  "koennen": [
+    "wissen, dass Lösungen als Hypothese beginnen und erst durch Tests gelten.",
+    "testen Lösungsideen nacheinander und bewerten das Ergebnis.",
+    "komprimieren oder teilen große Dateien über die Funktionen ihres Betriebssystems.",
+    "speichern Arbeitsstände lokal, sodass bei Netzausfall weitergearbeitet werden kann.",
+    "unterscheiden eine schnelle Notlösung von einer dauerhaften Lösung.",
+    "beurteilen begründet, ob ein Ersatzweg die Aufgabe tatsächlich erfüllt."
+  ],
+  "kel": {
+    "titel": "Lösungsstrategie-Mappe mit Ersatzweg",
+    "produkt": "Mappe zu einem Problemfall: Analyse, zwei getestete Lösungen, Ersatzweg, Empfehlung.",
+    "prozess": "Lerntagebuch mit Testergebnissen, Zwischenstand, Peer-Feedback, Reflexion zum Strategiewechsel.",
+    "summativ": "Bewertet wird das Lernprodukt: Mappe mit Test und Empfehlung (z. B. 60 %).",
+    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Zwischenstände, Reflexion (z. B. 40 %).",
+    "eigenleistung": "Kurzgespräch zu einem Testschritt; individuelle Problemfälle; Versionsverlauf.",
+    "ampel": "ROT"
+  },
+  "_unsicher": [
+    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
+    "Jahrgangszuordnung der Karten ist Empfehlung, nicht belegt."
+  ]
+}
