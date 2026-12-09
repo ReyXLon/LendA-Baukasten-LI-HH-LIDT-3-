@@ -35,7 +35,7 @@
   "tools": [],
   "ampel": "GRÜN",
   "indikatoren_ki": [
-   "vergleichen KI-Rückmeldung und Originaltext und vermerken übernommen, angepasst oder nicht verwendet.",
+   "vermerken KI-Hinweise als übernommen, angepasst oder verworfen.",
    "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
  },
@@ -62,7 +62,7 @@
   {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI kommentiert Kurzfassung", "aktion": "Lernende lassen eigene Kurzfassungen von KI kommentieren; Ergebnis: Entscheidungsliste mit Begründung je Änderung."},
   {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-bereinigte Datentabelle", "aktion": "Lernende prüfen eine KI-bereinigte Datentabelle auf Veränderungen, indem sie Originalwerte abgleichen; Ergebnis: Abweichungsprotokoll."},
   {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Zusammenfassung Protokoll", "aktion": "Lernende vergleichen KI-Zusammenfassungen ihres Versuchsprotokolls mit den Rohdaten, indem sie Werte prüfen; Ergebnis: Fehlerliste."},
-  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "KI-Zusammenfassung Gedankenexperiment", "aktion": "Lernende prüfen eine KI-Zusammenfassung eines Gedankenexperiments auf Verkürzung und ergänzen Fehlendes; Ergebnis: korrigierte Fassung."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "KI-Kurzfassung Gedankenexperiment", "aktion": "Lernende prüfen eine KI-Zusammenfassung eines Gedankenexperiments auf Verkürzung und ergänzen Fehlendes; Ergebnis: korrigierte Fassung."},
   {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Gewichtung der Akteure", "aktion": "PGW: KI-Kurzfassungen des Dossiers auf verschobene Gewichtung der Akteure prüfen; AuB: KI-Steckbrief eines Berufs mit Ausbildungsinformationen abgleichen."},
   {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Kurzfassung religiöser Texte", "aktion": "Lernende vergleichen KI-Kurzfassungen religiöser Texte mit dem Original, indem sie Wertungen markieren; Ergebnis: Korrekturliste."},
   {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Stichworte zu Bildern", "aktion": "Lernende prüfen KI-Stichworte zu ihrer Bildsammlung, indem sie sie am Bild abgleichen; Ergebnis: korrigierte Stichwortliste."},

@@ -1,110 +1,153 @@
 {
-  "nr": "4.3.2",
-  "titel": "Digitale Technologien gesundheitsbewusst nutzen",
-  "satz": "Ich kann digitale Geräte so nutzen, dass Körper, Augen und Konzentration geschont werden.",
-  "erklaerung": "Gesundheitsbewusste Nutzung verbindet Ergonomie, Pausen und Benachrichtigungssteuerung. Lernende stellen Sitzhaltung, Bildschirmabstand und Licht ein und planen Pausen. Sie begrenzen Benachrichtigungen, damit Lernphasen ungestört bleiben.",
-  "beispiel": "Lernende richten einen Übungsarbeitsplatz ein: Bildschirm auf Augenhöhe, Füße am Boden, Pause alle 30 Minuten. Sie testen eine Ruhezeit für Benachrichtigungen.",
-  "begriffe": [
-    ["Ergonomie", "Anpassung von Arbeitsplatz und Haltung an den Körper, um Beschwerden zu vermeiden."],
-    ["20-20-20-Regel", "Alle 20 Minuten 20 Sekunden auf etwa 6 Meter Entfernung schauen."],
-    ["Benachrichtigungssteuerung", "Einstellung, welche Meldungen wann Aufmerksamkeit erhalten."]
-  ],
-  "indikatoren": [
-    "gestalten einen Übungsarbeitsplatz ergonomisch und begründen drei Einstellungen.",
-    "planen einen Pausenrhythmus für eine Arbeitsphase.",
-    "stellen Benachrichtigungen so ein, dass Lernphasen ungestört bleiben."
-  ],
-  "stolpersteine": [
-    ["Haltung als Willenssache", "Falsche Sitzhaltung liegt oft am Arbeitsplatz. Zuerst Einstellung ändern, dann Disziplin fordern."],
-    ["Pause am Gerät", "Ein Wechsel zum Handy ist keine Pause. Pause heißt Blick und Körper lösen."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Als Coach für den Pausenplan",
-    "erklaerung": "Nach erarbeiteten Grundlagen kann ein KI-Chat der Schule als Coach dienen: Er schlägt Pausenübungen für ein fiktives Profil vor. Lernende prüfen die Vorschläge gegen ihre Kenntnisse und geben keine Gesundheitsdaten ein.",
-    "beispiel": "Ein Schüler lässt sich für ein erfundenes Profil drei Pausenübungen vorschlagen, streicht eine unpassende und begründet seine Auswahl.",
-    "tools": [],
-    "ampel": "GRÜN",
-    "indikatoren_ki": [
-      "geben nur fiktive Profile statt eigener Gesundheitsdaten ein.",
-      "begründen, welchen KI-Vorschlag sie übernehmen und welchen nicht."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "5/6", "stufe": 1, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende richten einen Übungsarbeitsplatz ein, indem sie Bildschirmhöhe, Abstand und Helligkeit anpassen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende schreiben englische Tipps für Pausen am Bildschirm, indem sie Imperative und Gründe nutzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informierende Texte", "aktion": "Lernende verfassen ein Merkblatt zu gesundem Arbeiten, indem sie Ratschläge geordnet und begründet darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten darstellen", "aktion": "Lernende werten Pausenprotokolle aus, indem sie Häufigkeiten und Mittelwerte im Diagramm darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Optik und Messung", "aktion": "Lernende messen Beleuchtung am Arbeitsplatz, indem sie Helligkeit mit Richtwerten vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Ethik und Gesellschaft", "aktion": "Lernende erörtern Verantwortung für die eigene Gesundheit, indem sie Positionen zu Selbstsorge abwägen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Arbeit und Gesundheit", "aktion": "Lernende prüfen Regeln zum Bildschirmarbeitsplatz, indem sie Arbeitsschutz mit Schulpraxis vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Ruhe und Pause als Wert, indem sie Texte zu Auszeit deuten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten ein Plakat für den Arbeitsplatz, indem sie Haltung und Abstand als Skizze darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gehörschutz und Lautstärke", "aktion": "Lernende schützen ihr Gehör, indem sie Lautstärke am Kopfhörer messen und begrenzen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende prüfen KI-Vorschläge für Pausenpläne, indem sie diese mit Ergonomie-Regeln abgleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende lassen englische Pausentipps vom KI-Chat entwerfen und korrigieren sie selbst.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informierende Texte", "aktion": "Lernende vergleichen KI-Entwurf und eigenes Merkblatt zu gesundem Arbeiten und markieren Unterschiede.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende prüfen KI-Aussagen zu Bildschirmzeiten, indem sie Klassendaten dagegen auswerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Optik und Messung", "aktion": "Lernende prüfen KI-Empfehlungen zur Beleuchtung, indem sie am Arbeitsplatz nachmessen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik und Medien", "aktion": "Lernende erörtern, ob Gesundheits-Coaches durch KI Selbstbestimmung stärken oder ersetzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Arbeit und Gesundheit", "aktion": "Lernende beurteilen KI-Gesundheitsempfehlungen, indem sie Quellen und Interessen des Anbieters prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Leistungsdruck und Selbstoptimierung, indem sie Menschenbilder auf KI-Coaching anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende vergleichen KI-erzeugte Arbeitsplatzskizzen mit eigenen und prüfen Haltung und Proportionen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gehörschutz und Lautstärke", "aktion": "Lernende prüfen automatische Lautstärkeempfehlungen, indem sie diese mit eigenen Messwerten abgleichen.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Arbeitsplatz-Check in 10 Minuten",
-    "ablauf": "Teilnehmende richten zu zweit einen Arbeitsplatz ein und prüfen Höhe, Abstand, Licht. Danach legen sie einen Pausenrhythmus und eine Ruhezeit für Meldungen fest.",
-    "moderation": "Erst Einstellung, dann Gewohnheit. Eigene Arbeitsplätze der Teilnehmenden als Beispiel nutzen.",
-    "leitfrage": "Welche Rahmenbedingung im Klassenraum fördert oder stört gesundes Arbeiten am Gerät?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 8 · Gesund arbeiten am Gerät",
-    "muster": [
-      "Nenne drei Merkmale eines ergonomischen Arbeitsplatzes bei [Thema deines Fachs]. (3 P · AFB I)",
-      "Plane einen Pausenrhythmus für 90 Minuten Arbeit. (4 P · AFB II)",
-      "Begründe, welche Benachrichtigungen du in Lernphasen abschaltest. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Bildschirmhöhe, Abstand, Sitzhaltung, Licht benannt.",
-      "Pausen mit Zeitpunkt, Dauer und Inhalt geplant.",
-      "Begründung nennt Ablenkung und Konzentration."
-    ],
-    "stunden": [
-      ["Arbeitsplatz-Check", "Paare richten Arbeitsplatz ein, planen Pausen", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Arbeitsplatz und Pausenplan", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [
-    {
-      "tool": "Benachrichtigungs- und Ruhezeit-Einstellungen des Betriebssystems",
-      "warum": "Lernende steuern selbst, was Aufmerksamkeit bekommt. Das macht Selbstregulation erfahrbar statt nur besprochen.",
-      "wie": "Im Einstellungsmenü eine Ruhezeit für Lernphasen anlegen, einzelne Meldungen stummschalten und nach einer Woche die Wirkung notieren."
-    }
-  ],
-  "koennen": [
-    "wissen, dass Ergonomie und Pausen Beschwerden vorbeugen.",
-    "stellen Bildschirmhöhe, Abstand und Helligkeit an einem Arbeitsplatz ein.",
-    "legen Ruhezeiten und Benachrichtigungen im Einstellungsmenü fest.",
-    "unterscheiden echte Pausen von Wechsel zu anderen Bildschirmen.",
-    "nehmen Pausen als eigene Gesundheitsmaßnahme ernst.",
-    "beurteilen begründet, ob ein Arbeitsplatz gesund gestaltet ist.",
-    "prüfen, ob KI-Ratschläge zur Gesundheit belegt sind."
-  ],
-  "kel": {
-    "titel": "Gesund-arbeiten-Projekt mit Selbsterprobung",
-    "produkt": "Arbeitsplatzmappe: Skizze und Begründung eines ergonomischen Arbeitsplatzes, Pausenplan, Einstellungsbelege.",
-    "prozess": "Wochenprotokoll zu Pausen und Ruhezeiten (freiwillig, ohne Gesundheitsdaten), Zwischenstand, Peer-Feedback.",
-    "summativ": "Bewertet wird das Lernprodukt: Arbeitsplatzkonzept und Pausenplan (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Protokoll, Überarbeitung, Reflexion (z. B. 40 %).",
-    "eigenleistung": "Eigene Skizze und Messwerte; Kurzgespräch zu einer Einstellung; Versionsverlauf.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
-    "20-20-20-Regel als verbreitete Empfehlung geführt; Beleg vor Einsatz aus fachlicher Quelle ergänzen.",
-    "Leitfach laut Votum: Prüfung 4.3.2 liegt in BIO; Biologie fehlt in der vorgegebenen Fächerreihe."
+ "nr": "4.3.2",
+ "titel": "Digitale Technologien gesundheitsbewusst nutzen",
+ "satz": "Ich kann Arbeitsplatz, Pausen und Meldungen so einstellen, dass ich gesund arbeite.",
+ "erklaerung": "Gesundheitsbewusste Nutzung verbindet Ergonomie, Pausen und Benachrichtigungssteuerung. Lernende stellen Arbeitsplatz und Meldungen ein und planen Pausen.",
+ "beispiel": "Lernende richten einen Übungsarbeitsplatz ein: Bildschirm auf Augenhöhe, Füße am Boden, Ruhezeit für Meldungen.",
+ "begriffe": [
+  ["Ergonomie", "Anpassung von Arbeitsplatz und Haltung an den Körper, um Beschwerden zu vermeiden."],
+  ["Mikropause", "Kurze Unterbrechung der Bildschirmarbeit, in der Blick und Körper sich lösen."],
+  ["Benachrichtigungssteuerung", "Einstellung, welche Meldungen wann Aufmerksamkeit erhalten."]
+ ],
+ "indikatoren": [
+  "richten einen Übungsarbeitsplatz ein und begründen drei Einstellungen.",
+  "planen für eine Arbeitsphase Pausen mit Zeitpunkt, Dauer und Inhalt.",
+  "stellen eine Ruhezeit für Meldungen ein und halten die Einstellung fest."
+ ],
+ "stolpersteine": [
+  ["Haltung als Willenssache", "Schlechte Haltung liegt oft am Arbeitsplatz. Erst einstellen, dann Disziplin fordern."],
+  ["Pause am Gerät", "Wechsel zum Handy ist keine Pause. Pause heißt Blick und Körper lösen."]
+ ],
+ "koennen": [
+  "wissen, dass Ergonomie und Pausen Beschwerden vorbeugen können.",
+  "stellen Bildschirmhöhe, Abstand und Helligkeit an einem Arbeitsplatz ein.",
+  "legen Ruhezeiten und Benachrichtigungen im Einstellungsmenü fest.",
+  "unterscheiden echte Pausen vom Wechsel zu anderen Bildschirmen.",
+  "nehmen Pausen als eigene Gesundheitsmaßnahme ernst.",
+  "beurteilen begründet, ob ein Arbeitsplatz gesund gestaltet ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Benachrichtigungs- und Ruhezeit-Einstellungen des Betriebssystems",
+   "warum": "Lernende steuern selbst, was Aufmerksamkeit bekommt. Selbstregulation wird erfahrbar.",
+   "wie": "Ruhezeit für Lernphasen anlegen, Meldungen stummschalten, nach einer Woche die Wirkung notieren."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Als Coach für den Pausenplan",
+  "erklaerung": "Nach erarbeiteten Grundlagen schlägt ein schulischer KI-Chat Pausenübungen für ein fiktives Profil vor. Lernende prüfen sie.",
+  "beispiel": "Lernende lassen für ein erfundenes Profil drei Pausenübungen vorschlagen, streichen eine unpassende und begründen.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "geben nur erfundene Profile statt eigener Gesundheitsdaten ein.",
+   "begründen, welchen KI-Vorschlag sie übernehmen und welchen nicht.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Übungsarbeitsplatz einrichten", "aktion": "Lernende richten einen Übungsarbeitsplatz ein, indem sie Bildschirmhöhe, Abstand und Helligkeit anpassen; Ergebnis: ausgefüllte Checkliste."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Pausentipps auf Englisch", "aktion": "Lernende schreiben englische Tipps für Pausen am Bildschirm, indem sie Imperative und Gründe nutzen; Ergebnis: Tippkarte."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Merkblatt zu gesundem Arbeiten", "aktion": "Lernende verfassen ein Merkblatt, indem sie Ratschläge ordnen und begründen; Ergebnis: Merkblatt mit Überschriften."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Pausenprotokolle auswerten", "aktion": "Lernende werten fiktive Pausenprotokolle aus, indem sie Häufigkeiten und Mittelwerte darstellen; Ergebnis: Diagramm mit Fazit."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Beleuchtung am Arbeitsplatz", "aktion": "Lernende messen die Beleuchtung am Arbeitsplatz, indem sie Messwerte mit vorgegebenen Richtwerten vergleichen; Ergebnis: Messprotokoll."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Verantwortung für Selbstsorge", "aktion": "Lernende wägen Positionen zur Verantwortung für die eigene Gesundheit ab, indem sie Argumente ordnen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Bildschirmarbeitsplatz", "aktion": "PGW: Regeln zum Bildschirmarbeitsplatz mit der Schulpraxis vergleichen; AuB: Arbeitsplatzgestaltung an einer Betriebsbeschreibung bewerten."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Ruhe als Wert", "aktion": "Lernende deuten Texte zu Auszeit und Ruhe, indem sie Kernaussagen notieren; Ergebnis: eigene Stellungnahme zu Pausen als Wert."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Plakat zum Arbeitsplatz", "aktion": "Lernende gestalten ein Plakat, indem sie Haltung und Abstand als Skizze darstellen; Ergebnis: Plakat mit Beschriftung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Kopfhörerlautstärke begrenzen", "aktion": "Lernende messen die Lautstärke am Kopfhörer mit einer Messhilfe und legen eine Grenze fest; Ergebnis: Protokoll mit begründeter Grenze."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Arbeitsschutz im Wandel", "aktion": "Lernende vergleichen Arbeitsbedingungen vor und nach Arbeitsschutzregeln, indem sie Quellen auswerten; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Lärm und Licht in der Stadt", "aktion": "Lernende kartieren Lärm- und Lichtquellen rund um die Schule, indem sie Beobachtungen eintragen; Ergebnis: Karte mit Ruheorten."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Auge und Naharbeit", "aktion": "Lernende beschriften das Auge und erklären die Naheinstellung am Lehrbuchmodell; Ergebnis: Schema mit Folgerung für den Bildschirmabstand."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Reiniger für Geräte", "aktion": "Lernende prüfen Hinweise zu Reinigungsmitteln für Geräte, indem sie Sicherheitsdatenblätter lesen; Ergebnis: Tabelle zur sicheren Anwendung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Studienlage zu Bildschirmzeit", "aktion": "Lernende ordnen eine Studie zu Bildschirmnutzung ein, indem sie Methode und Aussagegrenzen benennen; Ergebnis: Kurzprotokoll."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Pausenpläne prüfen", "aktion": "Lernende prüfen KI-Vorschläge für Pausenpläne, indem sie diese mit Ergonomie-Regeln abgleichen; Ergebnis: Prüfprotokoll."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "KI-Pausentipps überarbeiten", "aktion": "Lernende lassen englische Pausentipps vom KI-Chat entwerfen und korrigieren sie; Ergebnis: korrigierter Text mit Änderungsvermerk."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Merkblatt gegen eigenes", "aktion": "Lernende vergleichen einen KI-Entwurf mit ihrem Merkblatt, indem sie Unterschiede markieren; Ergebnis: Vergleichsliste und Überarbeitung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Aussagen zur Bildschirmzeit", "aktion": "Lernende prüfen KI-Aussagen zu Bildschirmzeiten, indem sie fiktive Klassendaten auswerten; Ergebnis: Protokoll mit Urteil."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Lichtempfehlungen prüfen", "aktion": "Lernende prüfen KI-Empfehlungen zur Beleuchtung, indem sie am Arbeitsplatz nachmessen; Ergebnis: Abgleichtabelle."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Coaching: Hilfe oder Ersatz?", "aktion": "Lernende erörtern, ob KI-Coaching Selbstbestimmung stärkt oder ersetzt, indem sie Argumente abwägen; Ergebnis: begründetes Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Gesundheitsratschläge", "aktion": "PGW: KI-Gesundheitsratschläge prüfen, Quellen und Anbieterinteressen klären; AuB: betriebliche Gesundheits-Apps nach Nutzen und Datenschutz beurteilen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Selbstoptimierung und Würde", "aktion": "Lernende erörtern Leistungsdruck und Selbstoptimierung, indem sie Menschenbilder auf KI-Coaching anwenden; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Skizze und Haltung", "aktion": "Lernende vergleichen KI-erzeugte Arbeitsplatzskizzen mit eigenen, indem sie Haltung und Proportionen prüfen; Ergebnis: Fehlerliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Lautstärkeempfehlungen prüfen", "aktion": "Lernende prüfen automatische Lautstärkeempfehlungen, indem sie diese mit eigenen Messwerten abgleichen; Ergebnis: Abgleichprotokoll."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Text zum Arbeitsschutz", "aktion": "Lernende prüfen eine KI-Zusammenfassung zur Geschichte des Arbeitsschutzes an einer Quelle; Ergebnis: gestützte und ungestützte Aussagen markiert."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu Ruheorten", "aktion": "Lernende prüfen eine KI-Auskunft zu Ruheorten im Stadtteil am Stadtplan, indem sie Angaben abgleichen; Ergebnis: Korrektur der Auskunft."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung zur Augenbelastung", "aktion": "Lernende prüfen eine KI-Erklärung zur Augenbelastung am Lehrbuch, indem sie Aussagen zuordnen; Ergebnis: Korrekturliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zu Reinigern", "aktion": "Lernende prüfen KI-Hinweise zu Reinigungsmitteln am Sicherheitsdatenblatt, indem sie Angaben abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Quellenliste zur Bildschirmzeit", "aktion": "Lernende prüfen eine KI-Quellenliste zu Bildschirmzeit im Katalog, indem sie jede Angabe suchen; Ergebnis: bereinigte Liste mit Fundprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Arbeitsplatz, Pausen und Meldungen gesundheitsbewusst einstellen und begründen.",
+  "sichtbar": {
+   "ergebnis": "Eingerichteter Arbeitsplatz, Pausenplan und Ruhezeit liegen mit Begründung vor.",
+   "merkmale": [
+    "Arbeitsplatz eingestellt: Höhe, Abstand, Licht, Haltung",
+    "Pausen geplant: Zeitpunkt, Dauer, Inhalt",
+    "Ruhezeit für Meldungen begründet: Ablenkung, Konzentration"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Merkmale eines ergonomischen Arbeitsplatzes.", "nachweis": "Drei Merkmale, je mit zugehöriger Einstellung"},
+   {"afb": "II", "auftrag": "Stelle einen Übungsarbeitsplatz ein, lege eine Ruhezeit für Meldungen fest und halte beides fest.", "nachweis": "Beobachtbare Einstellung und Einstellprotokoll"},
+   {"afb": "III", "auftrag": "Beurteile einen fiktiven Arbeitsplatz mit Pausenplan und begründe zwei Änderungen.", "nachweis": "Beurteilung mit zwei begründeten Änderungen"}
+  ],
+  "vorbereitung": [
+   {"titel": "Arbeitsplatz einstellen vormachen", "lernende": "Lernende stellen zu zweit Höhe, Abstand und Licht an einem Arbeitsplatz ein und notieren drei Einstellungen mit Grund.", "methodik": "Lehrkraft stellt einen Platz laut denkend ein und gibt eine Checkliste aus; Paare prüfen sich gegenseitig."},
+   {"titel": "Pausen und Ruhezeit einstellen", "lernende": "Lernende planen Pausen für eine Arbeitsphase, legen eine Ruhezeit für Meldungen an und halten die Einstellung fest.", "methodik": "Lehrkraft stellt Planvorlage bereit und gibt Rückmeldung am Raster. Keine Gesundheitsdaten der Lernenden erfragen."},
+   {"titel": "Transfer: fremden Platz einstellen", "lernende": "Lernende stellen einen neuen fiktiven Arbeitsplatz ein, begründen ihre Änderungen und vergleichen sie mit einem Gegenvorschlag.", "methodik": "Lehrkraft legt Skizzen fiktiver Plätze vor; Lernende prüfen zwei Lösungen am Raster und sichern das Ergebnis schriftlich."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Skizze eines fiktiven Arbeitsplatzes, Pausenplan-Raster, Antwortbogen",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Skizze prüfen, Änderungen eintragen, Pausenplan schreiben, Ruhezeit begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Einstellung, Pausen, Begründung",
+    "nachweis": "Antwortbogen belegt Planung und Begründung; das Einstellen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsgerät mit Einstellmenü; Einstellprotokoll als Vorlage",
+    "zugang": "Gerät mit Benachrichtigungs-Einstellungen; Vorlage in der schulischen Cloud",
+    "abfolge": "Arbeitsplatz einstellen, Ruhezeit am Gerät anlegen, Vorlage ausfüllen, abgeben",
+    "medium": "Gerät und digitale Vorlage; Abgabe im Abgabeordner",
+    "nachweis": "Einstellungen am Gerät beobachtbar; Vorlage belegt die Begründung"
+   },
+   "kel_hybrid": {
+    "material": "Arbeitsplatzkarte, Planvorlage und Anleitung zum Einstellmenü",
+    "zugang": "Vorlage in der Lernplattform; Einstellung am Schulgerät oder eigenen Gerät",
+    "abfolge": "Phase 1 einrichten und planen, Zwischenstand sichern, Phase 2 überarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Belege der Einstellungen",
+    "nachweis": "Vorlage mit Einstellbelegen; Eigenleistung im Kurzgespräch zu einer Einstellung"
+   }
+  },
+  "formatwahl": "Papier belegt Planung und Begründung. Soll auch das Einstellen am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Gesund-arbeiten-Projekt mit Einstellbelegen",
+  "ampel": "GELB",
+  "lernprodukt": "Arbeitsplatzmappe: Skizze und Begründung, Pausenplan, Belege der Geräteeinstellungen",
+  "formativ": "Rückmeldung zu Skizze und Pausenplan anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende stellen einen Punkt am Gerät live neu ein und begründen ihn",
+  "ki_regel": {
+   "uebung": "Schulischer KI-Chat darf Pausenübungen für ein fiktives Profil vorschlagen",
+   "material": "Keine",
+   "live": "Erlaubt: Vorschläge einholen, dann am Wissen prüfen und auswählen",
+   "ohne_live": "Einstellen am Gerät und Kurzgespräch ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Arbeitsplatz-Check in 10 Minuten",
+  "ablauf": "Teilnehmende richten zu zweit einen Arbeitsplatz ein und prüfen Höhe, Abstand, Licht. Danach legen sie einen Pausenrhythmus und eine Ruhezeit für Meldungen fest.",
+  "moderation": "Erst Einstellung, dann Gewohnheit. Eigene Arbeitsplätze der Teilnehmenden als Beispiel nutzen.",
+  "leitfrage": "Welche Rahmenbedingung im Klassenraum fördert oder stört gesundes Arbeiten am Gerät?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Gesundheitsaussagen ohne Zahlen geführt (20-20-20-Regel entfernt, unbelegt); Richtwerte vor Einsatz aus fachlicher Quelle ergänzen.",
+  "Biologie-/Chemie-/PGW-Karten (Augenbelastung, Reiniger, Bildschirmarbeitsplatz): Aussagen vor Einsatz belegen."
+ ]
 }

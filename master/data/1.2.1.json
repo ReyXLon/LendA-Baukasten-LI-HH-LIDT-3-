@@ -85,13 +85,13 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Nenne vier Prüfkriterien für eine Information und ordne jedem eine Prüffrage zu.", "nachweis": "Vier Kriterien mit Prüffrage"},
-   {"afb": "II", "auftrag": "Prüfe eine vorgelegte Quelle an den Kriterien und erläutere zwei Grenzen der Aussagekraft eines Diagramms.", "nachweis": "Prüfbefund mit zwei benannten Grenzen"},
+   {"afb": "II", "auftrag": "Prüfe eine vorgelegte Information an den Kriterien und erläutere zwei Grenzen der Aussagekraft eines Diagramms.", "nachweis": "Prüfbefund mit zwei benannten Grenzen"},
    {"afb": "III", "auftrag": "Beurteile die vorgelegte KI-Antwort: markiere unbelegte und einseitige Aussagen und begründe dein Urteil.", "nachweis": "Markierungen und Urteil mit Beleg"}
   ],
   "vorbereitung": [
    {
     "titel": "Prüfen vormachen",
-    "lernende": "Lernende prüfen mit der Lehrkraft eine Quelle und ein Diagramm und notieren Kriterium, Befund und Grenze.",
+    "lernende": "Lernende prüfen mit der Lehrkraft eine Information und ein Diagramm und notieren Kriterium, Befund und Grenze.",
     "methodik": "Lehrkraft denkt laut vor und stellt Material und Prüfbogen bereit: Herkunft, Aktualität, Belege, Stichprobe, Achse.",
     "zeit": "45 Min"
    },
@@ -136,7 +136,7 @@
  "kel": {
   "titel": "Prüfbericht zu Information und KI-Ergebnis",
   "ampel": "GRÜN",
-  "lernprodukt": "Prüfbericht: Fachaussage, Diagramm und KI-Antwort nach Kriterien bewertet, Grenzen und Verzerrungen benannt",
+  "lernprodukt": "Prüfbericht: Information, Diagramm und KI-Antwort nach Kriterien bewertet, Grenzen benannt",
   "formativ": "Rückmeldung zu Prüfbogen und Erstbewertung anhand der Kriterien; nicht benotet",
   "eigenleistung": "Kurzgespräch: Lernende begründen eine Bewertungsentscheidung und prüfen live eine KI-Aussage an einer Quelle.",
   "prozessdokumente": "Der Prüfbogen mit Erstbewertung und Korrektur geht als summativer Nachweis ein.",

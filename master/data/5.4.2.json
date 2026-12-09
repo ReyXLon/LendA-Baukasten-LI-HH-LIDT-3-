@@ -1,109 +1,155 @@
 {
-  "nr": "5.4.2",
-  "titel": "Persönliches System von vernetzten digitalen Lern- und Arbeitsressourcen selbst organisieren können",
-  "satz": "Ich kann Notizen, Aufgaben, Ablage und Wiederholung in einem eigenen System verbinden.",
-  "erklaerung": "Ein Lernsystem verbindet vier Teile: Notizen, Aufgabenplanung, Ablage, Wiederholung. Lernende legen feste Orte und Namen fest und verknüpfen Material miteinander. Sie prüfen regelmäßig, ob das System noch passt.",
-  "beispiel": "Ein Schüler legt je Fach einen Ordner an, verlinkt Notizen mit Quellen und plant freitags zehn Minuten Wiederholung.",
-  "begriffe": [
-    ["Lernsystem", "Persönliche Ordnung aus Notizen, Aufgabenplanung, Ablage und Wiederholung."],
-    ["Verknüpfung", "Verweis zwischen zwei Inhalten, etwa Notiz und Quelle oder Aufgabe und Datei."],
-    ["Wiederholungsrhythmus", "Festgelegte Zeitabstände, in denen Gelerntes erneut abgerufen wird."]
-  ],
-  "indikatoren": [
-    "legen eine Ordner- und Namensstruktur für mindestens drei Fächer an.",
-    "verknüpfen Notizen mit Quellen und Aufgaben.",
-    "planen eine Wiederholung mit festen Terminen."
-  ],
-  "stolpersteine": [
-    ["Zu komplex gestartet", "Ein aufwendiges System wird nach zwei Wochen aufgegeben. Klein anfangen."],
-    ["Mehrere Orte für alles", "Wenn Notizen an vielen Orten liegen, wird nichts wiedergefunden."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: System überprüfen, Ordnung behalten",
-    "erklaerung": "KI kann Strukturvorschläge machen oder Notizen zusammenfassen. Lernende prüfen, ob Vorschläge zu ihrem System passen, und behalten die Kontrolle über Ablage und Inhalte. Jg 5–7: Ordnungsspiel mit Karten statt KI-Chat.",
-    "beispiel": "Ab Jg 8 lässt ein Schüler eine Ordnerstruktur vorschlagen. Er übernimmt zwei Ordner, benennt den Rest um und prüft nach zwei Wochen, ob er alles findet.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "prüfen KI-Strukturvorschläge an ihrem Fächerplan.",
-      "geben keine personenbezogenen Daten oder fremde Dokumente in den KI-Chat."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Daten organisieren", "aktion": "Lernende organisieren Dateien, indem sie Ordnerstruktur und Namensregeln festlegen und anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Selbstständiges Sprachenlernen", "aktion": "Lernende führen eine digitale Vokabel- und Notizsammlung, indem sie Themen verknüpfen und Wiederholungstermine planen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Lernstrategien", "aktion": "Lernende organisieren ihre Texte, indem sie Entwürfe, Quellen und Fassungen sinnvoll benennen und ablegen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Lernen reflektieren", "aktion": "Lernende organisieren Formelsammlung und Übungen, indem sie Aufgaben nach Themen verlinken und wiederholen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung und Dokumentation", "aktion": "Lernende organisieren Messdaten, indem sie Protokolle, Rohdaten und Auswertung verknüpft ablegen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Textarbeit und Wissensorganisation", "aktion": "Lernende organisieren Textexzerpte, indem sie Zitate, Thesen und Fragen verknüpfen und nach Thema ordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Recherche und Dokumentation", "aktion": "Lernende organisieren Recherchematerial, indem sie Quellen, Notizen und Daten themenweise verknüpfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Lernprozesse gestalten", "aktion": "Lernende führen ein Lernjournal, indem sie Notizen, Fragen und Aufgaben geordnet digital festhalten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltungsprozesse dokumentieren", "aktion": "Lernende ordnen Skizzen, Entwürfe und Quellenbilder, indem sie Versionen und Quellen verknüpft ablegen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren und dokumentieren", "aktion": "Lernende ordnen Aufnahmen und Notenfassungen, indem sie Versionen benennen und Rechte vermerken.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Daten organisieren", "aktion": "Lernende prüfen KI-Strukturvorschläge, indem sie diese an ihrer Ordnerstruktur testen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Selbstständiges Sprachenlernen", "aktion": "Lernende prüfen KI-Zusammenfassungen ihrer Notizen, indem sie diese mit dem Original abgleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Lernstrategien", "aktion": "Lernende organisieren Quellen, indem sie KI-Strukturvorschläge prüfen und eigene Ordnung begründen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Lernen reflektieren", "aktion": "Lernende ordnen Aufgaben, indem sie im Kartenspiel „Sortier-Roboter“ eigene Regeln prüfen (unplugged).", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Dokumentation", "aktion": "Lernende organisieren Messprotokolle, indem sie KI-Vorschläge zur Benennung prüfen und anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Technik und Wissen reflektieren", "aktion": "Lernende erörtern Wissensorganisation, indem sie prüfen, was verloren geht, wenn KI Notizen zusammenfasst.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Recherche und Datenschutz", "aktion": "Lernende ordnen Material, indem sie klären, welche Inhalte nicht in KI-Dienste gehören.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Reflektieren und Verantwortung", "aktion": "Lernende reflektieren ihr Lernjournal, indem sie KI-Rückmeldungen zur Ordnung prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestaltungsprozesse dokumentieren", "aktion": "Lernende ordnen Entwürfe, indem sie KI-Benennungsvorschläge prüfen und eigene Regeln festlegen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren und dokumentieren", "aktion": "Lernende ordnen Aufnahmen, indem sie KI-Vorschläge zu Benennung und Versionen prüfen.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Mein Lernsystem in 4 Teilen",
-    "ablauf": "Teilnehmende skizzieren in 8 Min. ihr System aus Notizen, Aufgaben, Ablage, Wiederholung. Im Paar suchen sie Lücken und Verknüpfungen.",
-    "moderation": "Klein anfangen. Pro Teil nur einen festen Ort zulassen.",
-    "leitfrage": "Welches Mindestsystem erwarten Sie von Ihren Lernenden, und wie überprüfen Sie es?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 9 · Lernsystem aufbauen",
-    "muster": [
-      "Nenne vier Bausteine eines Lernsystems für [Thema deines Fachs]. (3 P · AFB I)",
-      "Zeichne eine Ordnerstruktur und zwei Verknüpfungen. (4 P · AFB II)",
-      "Begründe deinen Wiederholungsrhythmus. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Notizen, Aufgaben, Ablage, Wiederholung benannt.",
-      "Struktur logisch; Verknüpfungen sinnvoll.",
-      "Rhythmus mit Lernziel und Zeit begründet."
-    ],
-    "stunden": [
-      ["Lernsystem bauen", "Einzeln: Ordnerstruktur und Wiederholungsplan", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: System für neues Fach entwerfen", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [
-    {
-      "tool": "Hamburger LMS (iServ/Moodle/Teams)",
-      "warum": "Kalender, Aufgaben, Abgabe und Dateistruktur liegen an einem Ort. Lernende sehen Fristen, Rechte und Dateiversionen zentral.",
-      "wie": "Aufgabenfristen in den Kalender übernehmen, je Fach eine Ablagestruktur anlegen und Dateien nach festem Namensmuster hochladen."
-    }
-  ],
-  "koennen": [
-    "wissen, dass ein Lernsystem Notizen, Aufgaben, Ablage und Wiederholung verbindet.",
-    "legen Ordnerstruktur und Namensregeln an und wenden sie durchgehend an.",
-    "setzen Verknüpfungen zwischen Notizen, Quellen und Aufgaben.",
-    "planen Wiederholungstermine und halten sie ein.",
-    "sichern ihre Dateien regelmäßig an einem zweiten Ort.",
-    "beurteilen begründet, ob ihr System noch funktioniert, und passen es an."
-  ],
-  "kel": {
-    "titel": "Mein Lernsystem über sechs Wochen",
-    "produkt": "Systemdokumentation mit Struktur, Verknüpfungen, Wiederholungsplan und Beispielmaterial aus zwei Fächern.",
-    "prozess": "Wochenlogbuch zur Nutzung, Zwischenaudit mit Peer-Feedback, Anpassung mit Begründung.",
-    "summativ": "Bewertet wird das Lernprodukt: Dokumentation und Systemstruktur (z. B. 50 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Logbuch, Anpassungen, Reflexion (z. B. 50 %).",
-    "eigenleistung": "Kurzgespräch mit Vorführung des Systems; Versionsverlauf; eigenes Fachmaterial.",
-    "ampel": "ROT"
-  },
-  "_unsicher": [
-    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
-    "LMS-Funktionen (Kalender, Aufgaben, Abgabe) je Schule und Ausstattung unterschiedlich; nicht geprüft.",
-    "Mathe Jg 7 „Sortier-Roboter“ ist Vorschlag, kein belegtes Format."
+ "nr": "5.4.2",
+ "titel": "Persönliches System von vernetzten digitalen Lern- und Arbeitsressourcen selbst organisieren können",
+ "satz": "Ich kann Notizen, Aufgaben, Ablage und Wiederholung in einem eigenen System verbinden.",
+ "erklaerung": "Ein Lernsystem verbindet Notizen, Aufgabenplanung, Ablage und Wiederholung. Lernende legen feste Orte und Namen fest, verknüpfen Material und prüfen, ob das System passt.",
+ "beispiel": "Ein Schüler legt je Fach einen Ordner an, verlinkt Notizen mit Quellen und plant freitags zehn Minuten Wiederholung.",
+ "begriffe": [
+  ["Lernsystem", "Persönliche Ordnung aus Notizen, Aufgabenplanung, Ablage und Wiederholung."],
+  ["Verknüpfung", "Verweis zwischen zwei Inhalten, etwa Notiz und Quelle oder Aufgabe und Datei."],
+  ["Wiederholungsrhythmus", "Festgelegte Zeitabstände, in denen Gelerntes erneut abgerufen wird."]
+ ],
+ "indikatoren": [
+  "legen eine Ordner- und Namensstruktur für mindestens drei Fächer an.",
+  "verknüpfen Notizen mit Quellen und Aufgaben.",
+  "planen eine Wiederholung mit festen Terminen."
+ ],
+ "stolpersteine": [
+  ["Zu komplex gestartet", "Ein aufwendiges System scheitert nach zwei Wochen. Klein anfangen."],
+  ["Mehrere Orte für alles", "Liegen Notizen an vielen Orten, wird nichts wiedergefunden."]
+ ],
+ "koennen": [
+  "wissen, dass ein Lernsystem Notizen, Aufgaben, Ablage und Wiederholung verbindet.",
+  "legen Ordnerstruktur und Namensregeln an und wenden sie durchgehend an.",
+  "setzen Verknüpfungen zwischen Notizen, Quellen und Aufgaben.",
+  "planen Wiederholungstermine und halten sie ein.",
+  "sichern ihre Dateien regelmäßig an einem zweiten Ort.",
+  "beurteilen begründet, ob ihr System noch funktioniert, und passen es an."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Hamburger LMS (iServ/Moodle/Teams)",
+   "warum": "Kalender, Aufgaben, Abgabe und Ablage an einem Ort: Fristen und Dateien zentral sichtbar.",
+   "wie": "Fristen in den Kalender übernehmen, je Fach eine Ablage anlegen, Dateien nach festem Namensmuster ablegen."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Strukturvorschläge prüfen, Ordnung behalten",
+  "erklaerung": "KI kann Ordnerstrukturen vorschlagen. Lernende prüfen, ob sie zu ihrem Fächerplan passen, und behalten die Kontrolle über Ablage und Inhalt.",
+  "beispiel": "Ein Schüler lässt eine Ordnerstruktur vorschlagen, übernimmt zwei Ordner, benennt den Rest um und prüft nach zwei Wochen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen KI-Strukturvorschläge an ihrem Fächerplan.",
+   "geben keine personenbezogenen Daten oder fremde Dokumente in KI-Dienste.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Dateien ordnen", "aktion": "Lernende organisieren Dateien, indem sie Ordnerstruktur und Namensregeln festlegen und anwenden; Ergebnis: Ablage mit Regelblatt."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Vokabelsammlung verknüpfen", "aktion": "Lernende führen eine digitale Vokabelsammlung, indem sie Themen verknüpfen und Wiederholungstermine planen; Ergebnis: Sammlung mit Plan."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Textfassungen ablegen", "aktion": "Lernende organisieren ihre Texte, indem sie Entwürfe, Quellen und Fassungen benennen und ablegen; Ergebnis: geordneter Ordner."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Formelsammlung ordnen", "aktion": "Lernende organisieren Formelsammlung und Übungen, indem sie Aufgaben nach Themen verlinken; Ergebnis: verlinkte Sammlung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messdaten verknüpft ablegen", "aktion": "Lernende organisieren Messdaten, indem sie Protokolle, Rohdaten und Auswertung verknüpft ablegen; Ergebnis: Versuchsordner."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Exzerpte verknüpfen", "aktion": "Lernende organisieren Textexzerpte, indem sie Zitate, Thesen und Fragen verknüpfen; Ergebnis: thematisch geordnete Sammlung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Material ordnen und verknüpfen", "aktion": "PGW: Recherchematerial aus Quellen, Notizen und Daten verknüpfen; AuB: Bewerbungsunterlagen und Berufsinformationen geordnet ablegen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Lernjournal führen", "aktion": "Lernende führen ein Lernjournal, indem sie Notizen, Fragen und Aufgaben geordnet festhalten; Ergebnis: Journal mit Verknüpfungen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Skizzen und Versionen ordnen", "aktion": "Lernende ordnen Skizzen, Entwürfe und Quellenbilder, indem sie Versionen und Quellen verknüpfen; Ergebnis: Entwurfsordner."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmen und Fassungen", "aktion": "Lernende ordnen Aufnahmen und Notenfassungen, indem sie Versionen benennen und Rechte vermerken; Ergebnis: Versionsliste."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Quellen und Notizen verknüpfen", "aktion": "Lernende organisieren Quellen und Notizen zu einem Thema, indem sie Fundstellen verlinken; Ergebnis: Themenordner mit Quellenliste."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Karten und Daten ablegen", "aktion": "Lernende ordnen Karten, Tabellen und Notizen, indem sie diese nach Raum benennen und verknüpfen; Ergebnis: Raumordner."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Beobachtungen dokumentieren", "aktion": "Lernende ordnen Fotos und Protokolle einer Langzeitbeobachtung, indem sie Datum und Quelle benennen; Ergebnis: Beobachtungsordner."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsprotokolle ablegen", "aktion": "Lernende ordnen Versuchsprotokolle und Messdaten, indem sie Namensregeln anwenden und verknüpfen; Ergebnis: Versuchsordner mit Index."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Quellensammlung verwalten", "aktion": "Lernende legen eine Quellensammlung an, indem sie Notizen, Quellen und Zitate verknüpfen; Ergebnis: Projektordner mit Verweisen."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Ordnerstruktur prüfen", "aktion": "Lernende prüfen KI-Strukturvorschläge, indem sie diese an ihrer Ordnerstruktur testen; Ergebnis: Vergleich mit Entscheidung."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Zusammenfassung von Notizen", "aktion": "Lernende prüfen KI-Zusammenfassungen ihrer Notizen, indem sie diese mit dem Original abgleichen; Ergebnis: Liste verlorener Inhalte."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Quellenordnung mit KI", "aktion": "Lernende prüfen einen KI-Strukturvorschlag für ihre Quellen, indem sie die eigene Ordnung begründen; Ergebnis: begründete Ordnung."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Sortier-Roboter", "aktion": "Lernende ordnen Aufgaben, indem sie im Kartenspiel „Sortier-Roboter“ eigene Regeln prüfen (unplugged); Ergebnis: Regelkarte."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Benennung von Protokollen", "aktion": "Lernende prüfen KI-Vorschläge zur Benennung ihrer Messprotokolle, indem sie diese anwenden; Ergebnis: Namensregel mit Begründung."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Verlust beim Zusammenfassen", "aktion": "Lernende erörtern, was verloren geht, wenn KI Notizen zusammenfasst, indem sie Original und Zusammenfassung vergleichen; Ergebnis: Erörterung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Was gehört nicht in KI-Dienste?", "aktion": "PGW: Material sortieren, was nicht in KI-Dienste gehört (Datenschutz); AuB: Bewerbungs- und Betriebsdaten danach einstufen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Lernjournal und KI-Rückmeldung", "aktion": "Lernende prüfen KI-Rückmeldungen zur Ordnung ihres Lernjournals, indem sie diese mit dem eigenen Eindruck vergleichen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "KI-Benennung von Entwürfen", "aktion": "Lernende prüfen KI-Benennungsvorschläge für Entwürfe, indem sie eigene Regeln festlegen; Ergebnis: Namensregel mit Begründung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Vorschläge zu Versionen", "aktion": "Lernende prüfen KI-Vorschläge zu Benennung und Versionen ihrer Aufnahmen, indem sie diese anwenden; Ergebnis: Versionsliste."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Gliederung des Quellenordners", "aktion": "Lernende prüfen eine KI-Gliederung ihres Quellenordners, indem sie Zuordnungen am Material kontrollieren; Ergebnis: korrigierte Ordnung."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI fasst Raumnotizen zusammen", "aktion": "Lernende lassen Notizen zu einem Raum zusammenfassen, indem sie Zahlen und Namen mit dem Original prüfen; Ergebnis: Korrekturliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Schlagworte prüfen", "aktion": "Lernende prüfen KI-Schlagworte für ihr Beobachtungsprotokoll, indem sie diese am Protokoll kontrollieren; Ergebnis: bereinigte Schlagwortliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Ablage von Datenblättern", "aktion": "Lernende prüfen KI-Vorschläge zur Ablage von Sicherheitsdatenblättern, indem sie Zuordnungen kontrollieren; Ergebnis: geprüfte Ablage."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "KI-Struktur für Projektordner", "aktion": "Lernende prüfen eine KI-Struktur für ihren Projektordner, indem sie diese an ihrem Plan messen; Ergebnis: Ordnerplan mit Änderungsvermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Ein persönliches Lernsystem aus Notizen, Aufgaben, Ablage und Wiederholung organisieren.",
+  "sichtbar": {
+   "ergebnis": "Ordnerstruktur, Verknüpfungen und Wiederholungsplan liegen nachvollziehbar vor.",
+   "merkmale": [
+    "Struktur logisch: feste Orte, einheitliche Namensregel",
+    "Verknüpfungen sinnvoll: Notiz, Quelle und Aufgabe verbunden",
+    "Wiederholung geplant: feste Termine, Rhythmus begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne die vier Bausteine eines Lernsystems und ordne jedem ein Beispiel zu.", "nachweis": "Vier Bausteine mit je einem Beispiel"},
+   {"afb": "II", "auftrag": "Lege in der digitalen Phase eine Ordnerstruktur mit Namensregel an und verknüpfe zwei Notizen mit Quelle und Aufgabe.", "nachweis": "Struktur und zwei Verknüpfungen; Durchführung beobachtbar"},
+   {"afb": "III", "auftrag": "Beurteile ein vorgelegtes Lernsystem, nenne eine Schwäche und begründe eine Änderung.", "nachweis": "Schwäche und Änderung mit Begründung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Lernsystem aufbauen vormachen", "lernende": "Lernende legen für zwei Fächer Ordner an, benennen sie nach einer Regel und verknüpfen eine Notiz.", "methodik": "Lehrkraft baut ein Mindestsystem laut denkend auf und stellt ein Raster bereit: Notizen, Aufgaben, Ablage, Wiederholung.", "zeit": "45 Min"},
+   {"titel": "Eigenes System nutzen", "lernende": "Lernende organisieren Material aus drei Fächern in ihrem System und planen Wiederholungstermine.", "methodik": "Lehrkraft stellt Material und Raster bereit und gibt Rückmeldung zur Struktur; Lernende überarbeiten ihr System.", "zeit": "45 Min"},
+   {"titel": "Transfer: fremdes System", "lernende": "Lernende beurteilen ein fremdes System, finden eine Schwäche und schlagen eine Änderung vor.", "methodik": "Lehrkraft legt zwei fiktive Systeme vor, eines mit mehreren Ablageorten; Lernende prüfen nach dem Raster und sichern schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktive Aufgabenliste mit Notizen und Quellen; Antwortbogen mit Strukturfeld",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Ordnerstruktur zeichnen, Verknüpfungen eintragen, Wiederholungsplan schreiben, Urteil",
+    "medium": "Papier: Antwortbogen mit Feldern für Struktur, Verknüpfung, Plan",
+    "nachweis": "Antwortbogen belegt Entwurf; das Anlegen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fachmaterial als Dateiordner mit Notizen und Quellen, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Ordner anlegen, Namensregel anwenden, Verknüpfungen setzen, Wiederholung planen",
+    "medium": "Eigener Ordner im Dateiordner; Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Ordnerstruktur und Vorlage zeigen das System; das Anlegen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Material aus zwei Fächern und Vorlage zur Systemdokumentation",
+    "zugang": "Material und Vorlage in der Lernplattform; Ordner im Dateiordner der schulischen Cloud",
+    "abfolge": "Aufbau in Phase 1, Zwischenaudit sichern, Anpassen in Phase 2, abgeben",
+    "medium": "Eigenes System plus Systemdokumentation im Abgabeordner",
+    "nachweis": "System, Dokumentation, Anpassung; Eigenleistung in der Demonstration"
+   }
+  },
+  "formatwahl": "Papier belegt den Entwurf eines Systems. Soll das Anlegen am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Mein Lernsystem über sechs Wochen",
+  "ampel": "ROT",
+  "lernprodukt": "Systemdokumentation: Struktur, Verknüpfungen, Wiederholungsplan, Beispielmaterial aus zwei Fächern",
+  "formativ": "Rückmeldung zur Struktur beim Zwischenaudit; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende organisieren live eine neue Notiz in ihr System und erklären die Ablage",
+  "prozessdokumente": "Das Wochenlogbuch geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI nicht vorgesehen; Rückmeldung zur Struktur kommt von Mitlernenden",
+   "material": "keine",
+   "live": "Nicht vorgesehen: keine Live-KI in diesem Szenario",
+   "ohne_live": "Gesamte Demonstration und das Kurzgespräch ohne KI",
+   "nachweis": "entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Mein Lernsystem in 4 Teilen",
+  "ablauf": "Teilnehmende skizzieren in 8 Min. ihr System aus Notizen, Aufgaben, Ablage, Wiederholung. Im Paar suchen sie Lücken und Verknüpfungen.",
+  "moderation": "Klein anfangen. Pro Teil nur einen festen Ort zulassen.",
+  "leitfrage": "Welches Mindestsystem erwarten Sie von Ihren Lernenden, und wie überprüfen Sie es?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "LMS-Funktionen (Kalender, Aufgaben, Abgabe) je Schule und Ausstattung unterschiedlich; nicht geprüft.",
+  "Mathematik 7/8 „Sortier-Roboter“ ist Vorschlag, kein belegtes Format.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

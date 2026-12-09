@@ -75,7 +75,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Mailentwurf an Expertin", "aktion": "Lernende prüfen einen KI-Entwurf der Anfrage, indem sie Ton, Anlass und Umfang bewerten; Ergebnis: eigene Fassung mit Änderungsliste."}
  ],
  "pruefung": {
-  "kernhandlung": "Dieselbe Mitteilung für zwei Kanäle und Empfänger anpassen und die Unterschiede begründen.",
+  "kernhandlung": "Anpassen einer Mitteilung an zwei Kanäle und Empfänger; Unterschiede begründen.",
   "sichtbar": {
    "ergebnis": "Zwei Fassungen derselben Mitteilung mit begründeten Unterschieden liegen vor.",
    "merkmale": [
@@ -86,12 +86,12 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Nenne zwei Merkmale formeller und zwei Merkmale informeller Nachrichten und ordne sie dem Kanal zu.", "nachweis": "Vier Merkmale mit Kanalzuordnung"},
-   {"afb": "II", "auftrag": "Passe die vorgelegte Anfrage für Chat und formelle E-Mail an und schreibe beide Fassungen.", "nachweis": "Zwei Fassungen mit gleichem Kerninhalt"},
+   {"afb": "II", "auftrag": "Führe die Anpassung der Anfrage für Chat und formelle E-Mail durch und schreibe beide Fassungen.", "nachweis": "Anpassung in zwei Fassungen mit gleichem Kerninhalt"},
    {"afb": "III", "auftrag": "Beurteile eine neue Nachricht für einen anderen Empfänger und begründe, was du am Ton änderst.", "nachweis": "Urteil mit zwei begründeten Änderungen"}
   ],
   "vorbereitung": [
-   {"titel": "Anpassen vormachen", "lernende": "Lernende vergleichen Chat und E-Mail zur selben Bitte und notieren Unterschiede in Anrede, Ton und Länge.", "methodik": "Lehrkraft passt eine Bitte laut denkend an zwei Empfänger an und gibt ein Raster vor: Empfänger, Anlass, Kanal, Form.", "zeit": "45 Min"},
-   {"titel": "Selbstständig anpassen", "lernende": "Lernende passen eine Anfrage allein für zwei Empfänger an und vermerken, was sie wie geändert haben.", "methodik": "Lehrkraft stellt Anfragen in der Lernplattform bereit und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten ihre Fassungen.", "zeit": "45 Min"},
+   {"titel": "Anpassen vormachen", "lernende": "Lernende vergleichen Chat und E-Mail zur selben Bitte und notieren, was die Anpassung ändert: Anrede, Ton, Länge.", "methodik": "Lehrkraft zeigt das Anpassen einer Bitte laut denkend für zwei Empfänger und gibt ein Raster vor: Empfänger, Anlass, Kanal, Form.", "zeit": "45 Min"},
+   {"titel": "Selbstständig anpassen", "lernende": "Lernende führen die Anpassung einer Anfrage allein für zwei Empfänger durch und vermerken Änderungen.", "methodik": "Lehrkraft stellt Anfragen in der Lernplattform bereit und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten ihre Fassungen.", "zeit": "45 Min"},
    {"titel": "Transfer: neuer Empfänger", "lernende": "Lernende passen eine Mitteilung aus einem neuen Fachkontext an einen neuen Empfänger an und begründen ihre Änderungen.", "methodik": "Lehrkraft legt Anlass und Empfänger aus einem anderen Fach vor; Lernende sichern beide Fassungen und Begründung schriftlich.", "zeit": "45 Min"}
   ],
   "varianten": {
@@ -124,7 +124,7 @@
   "ampel": "GELB",
   "lernprodukt": "Portfolio: eine Anfrage in drei Fassungen für verschiedene Empfänger, begründet",
   "formativ": "Rückmeldung zum Zwischenstand nach Raster und im Peer-Review; nicht benotet",
-  "eigenleistung": "Demonstration: Anfrage zu neuem Anlass live für einen Empfänger anpassen und erläutern",
+  "eigenleistung": "Demonstration: Anpassung einer Anfrage an neuen Anlass live vorführen und erläutern",
   "prozessdokumente": "Die Vorher-Nachher-Fassungen gehen als summativer Leistungsnachweis in die Bewertung ein.",
   "ki_regel": {
    "uebung": "Live-KI darf formellere oder lockerere Varianten liefern; Prüfung erfolgt selbst",

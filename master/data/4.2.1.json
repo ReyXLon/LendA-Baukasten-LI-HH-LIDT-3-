@@ -80,7 +80,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Eingaberegel fürs Projekt", "aktion": "Lernende legen für KI-Nutzung im Projekt eine Eingaberegel fest, indem sie Personendaten ausschließen; Ergebnis: Checkliste für das Projektteam."}
  ],
  "pruefung": {
-  "kernhandlung": "Daten sichern und Eingaben vor dem Absenden auf Notwendigkeit und Empfänger prüfen.",
+  "kernhandlung": "Sichern: Dateien an zwei Orten sichern, Eingaben vor dem Absenden auf Notwendigkeit prüfen.",
   "sichtbar": {
    "ergebnis": "Gesicherte Dateien mit Testprotokoll und eine begründete Auswahl der Eingabe liegen vor.",
    "merkmale": [

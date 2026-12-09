@@ -1,110 +1,153 @@
 {
-  "nr": "6.1.2",
-  "titel": "Interessengeleitete sowie algorithmisch beeinflusste Setzung, Verbreitung und Sichtbarkeit von Themen in digitalen Umgebungen erkennen und beurteilen",
-  "satz": "Ich kann erkennen, wer bestimmt, welche Themen ich sehe, und das begründet beurteilen.",
-  "erklaerung": "Was Lernende sehen, ist ausgewählt: durch Anbieter, Werbung, Nutzungsdaten und Ranking-Regeln. Lernende vergleichen Trefferlisten und Feeds und benennen Interessen dahinter. Sie beurteilen, welche Themen sichtbar werden und welche fehlen.",
-  "beispiel": "Zwei Lernende suchen denselben Begriff auf getrennten Geräten. Sie vergleichen Reihenfolge und Anzeigen und notieren mögliche Gründe.",
-  "begriffe": [
-    ["Ranking", "Reihenfolge von Treffern oder Beiträgen nach Regeln des Anbieters."],
-    ["Personalisierung", "Anpassung von Angeboten an bisheriges Verhalten und Profildaten."],
-    ["Sichtbarkeit", "Was Nutzende überhaupt zu sehen bekommen, bevor sie selbst auswählen."]
-  ],
-  "indikatoren": [
-    "vergleichen zwei Trefferlisten oder Feeds und benennen drei Unterschiede.",
-    "nennen mögliche Interessen hinter Auswahl und Reihenfolge.",
-    "beurteilen begründet, welche Themen fehlen könnten und wie sie diese suchen."
-  ],
-  "stolpersteine": [
-    ["Oben heißt wichtig", "Die Treffer-Reihenfolge gilt als Qualitätsurteil. Sie folgt aber auch Anbieterinteressen."],
-    ["Verschwörung statt Analyse", "„Alles wird gesteuert“ erklärt nichts. Konkrete Regeln und Interessen am Beispiel prüfen."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Empfehlungssysteme und KI-Antworten befragen",
-    "erklaerung": "Empfehlungssysteme lernen aus Nutzungsdaten, welche Inhalte Aufmerksamkeit binden. KI-Antworten wählen ebenfalls aus und gewichten. Lernende prüfen, welche Perspektiven fehlen, und gleichen mit Quellen ab.",
-    "beispiel": "Eine Klasse lässt eine Frage im KI-Chat der Schule beantworten. Sie sucht dieselbe Frage in einer Suchmaschine und vergleicht Themen und Gewichtung.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "benennen, welche Perspektiven in einer KI-Antwort fehlen, und belegen das mit Quellen.",
-      "erklären in eigenen Worten, wie ein Empfehlungssystem aus Nutzungsdaten Vorschläge ableitet."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Algorithmen und Datenverarbeitung", "aktion": "Lernende beschreiben Rankingregeln, indem sie eine einfache Sortierregel für Treffer als Ablaufplan umsetzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien und Informationsquellen beurteilen", "aktion": "Lernende vergleichen englischsprachige Trefferlisten, indem sie Herkunft und Interessen der Anbieter notieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Informationen recherchieren und bewerten", "aktion": "Lernende untersuchen einen Nachrichtenfeed, indem sie Themenauswahl und Reihenfolge protokollieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Daten und Wahrscheinlichkeit", "aktion": "Lernende zählen Themenanteile in Feeds, indem sie Häufigkeiten auswerten und Unterschiede begründen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Daten erfassen und auswerten", "aktion": "Lernende vergleichen Suchergebnisse zu einem Messverfahren, indem sie Quellen nach Nachprüfbarkeit ordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Fragen und Argumente prüfen", "aktion": "Lernende prüfen das Argument „Oben stehen die besten Treffer“, indem sie Gegenbeispiele suchen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien, Interessen und Öffentlichkeit", "aktion": "Lernende untersuchen bezahlte Platzierungen, indem sie Anzeigen von redaktionellen Treffern trennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Wahrheit und Verantwortung im Umgang mit Medien", "aktion": "Lernende fragen, wessen Stimme fehlt, indem sie Perspektiven zu einem Thema in Beiträgen sammeln.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Bildauswahl und Bildwirkung", "aktion": "Lernende vergleichen Bildergebnisse einer Suche, indem sie Motive, Stile und Lücken sortieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musikverbreitung und Hörgewohnheiten", "aktion": "Lernende untersuchen Hörempfehlungen eines Streamingdienstes, indem sie Genre-Vielfalt in Listen vergleichen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Maschinelles Lernen und Empfehlungssysteme", "aktion": "Lernende erklären ein Empfehlungssystem, indem sie ein einfaches Modell mit Beispieldaten nachbauen und dessen Grenzen benennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien und Informationsquellen beurteilen", "aktion": "Lernende vergleichen eine KI-Antwort auf Englisch mit Quellen, indem sie fehlende Perspektiven markieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Informationen recherchieren und bewerten", "aktion": "Lernende vergleichen KI-Zusammenfassung und Originaltext, indem sie Gewichtung und Auslassungen belegen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Daten und Wahrscheinlichkeit", "aktion": "Lernende erläutern, wie Nutzungsdaten Empfehlungen verschieben, indem sie eine Mini-Simulation mit Wahrscheinlichkeiten auswerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informationen beschaffen und bewerten", "aktion": "Lernende prüfen KI-Antworten zu einem Energiethema, indem sie Aussagen mit Fachquellen abgleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Ethik, Medien und Gesellschaft", "aktion": "Lernende erörtern, ob Personalisierung Freiheit einschränkt, indem sie Pro- und Contra-Argumente gewichten.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Medien, Interessen und Öffentlichkeit", "aktion": "Lernende untersuchen, wie Empfehlungslogik Aufmerksamkeit steuert, indem sie Feed-Regeln im Rollenspiel ausspielen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Wahrheit in Medien", "aktion": "Lernende fragen, welche Weltsicht eine KI-Antwort bevorzugt, indem sie Antworten zu einer Wertefrage vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Bildauswahl und Bildwirkung", "aktion": "Lernende untersuchen typische Motive eines Bildgenerators, indem sie Bildreihen auf wiederkehrende Muster auswerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musikverbreitung und Hörgewohnheiten", "aktion": "Lernende reflektieren Playlist-Empfehlungen, indem sie ihre Hörliste mit einer Empfehlung vergleichen und Unterschiede begründen.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Zwei Feeds, ein Thema",
-    "ablauf": "Paare vergleichen zwei vorbereitete Feed- oder Trefferlisten zum selben Thema. In 8 Min. markieren sie Unterschiede und vermuten Interessen. Danach sammeln alle Fragen, die sie ihren Lernenden stellen würden.",
-    "moderation": "Beobachtung vor Deutung trennen. Vermutungen als Vermutungen markieren, nicht dramatisieren.",
-    "leitfrage": "Welche Themen sehen Ihre Lernenden nie – und woran würden sie das bemerken?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 9 · Sichtbarkeit analysieren",
-    "muster": [
-      "Beschreibe Unterschiede zweier Trefferlisten zu [Thema deines Fachs]. (3 P · AFB I)",
-      "Erkläre mögliche Interessen und Regeln hinter der Reihenfolge. (4 P · AFB II)",
-      "Beurteile begründet, welche Sichtweisen in der Liste fehlen könnten. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Unterschiede genau und am Material beschrieben.",
-      "Mindestens zwei plausible Interessen oder Regeln mit Bezug zum Beispiel.",
-      "Urteil benennt fehlende Perspektiven und gibt einen Suchweg an."
-    ],
-    "stunden": [
-      ["Zwei Feeds, ein Thema", "Paar: Listen vergleichen, Interessen vermuten", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: neues Listenpaar, Unterschiede – Interessen – Urteil", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [
-    {
-      "tool": "Browser-Einstellungen (privates Fenster, Verlauf, Cookies)",
-      "warum": "Lernende können personalisierte und weniger personalisierte Suche selbst erzeugen und so Personalisierung sichtbar machen.",
-      "wie": "Dieselbe Suche im normalen und im privaten Fenster ausführen, Treffer und Anzeigen protokollieren. Wirkung beschreiben, nicht als Beweis werten."
-    }
-  ],
-  "koennen": [
-    "wissen, dass Trefferlisten und Feeds ausgewählt und sortiert sind.",
-    "öffnen ein privates Browserfenster und führen dieselbe Suche zum Vergleich durch.",
-    "unterscheiden Anzeigen, bezahlte Platzierungen und redaktionelle Treffer.",
-    "erkennen mögliche Interessen hinter Auswahl und Reihenfolge von Beiträgen.",
-    "suchen gezielt nach fehlenden Themen und Sichtweisen.",
-    "beurteilen begründet, ob ein Feed vielfältig oder einseitig informiert.",
-    "beurteilen, ob KI-Antworten Perspektiven auslassen."
-  ],
-  "kel": {
-    "titel": "Feed-Untersuchung über mehrere Wochen",
-    "produkt": "Untersuchungsbericht zu einem Feed oder einer Suche: Protokoll, Vergleich, Interessenanalyse, Handlungsplan für vielfältigere Information.",
-    "prozess": "Beobachtungsprotokoll über zwei Wochen, Zwischenstand mit Peer-Feedback, Reflexion zur eigenen Nutzung.",
-    "summativ": "Bewertet wird das Lernprodukt: Bericht und Handlungsplan (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Protokoll, Zwischenstand, Reflexion (z. B. 40 %).",
-    "eigenleistung": "Eigene Daten aus eigenem Protokoll; Kurzgespräch zur Auswertung; Versionsverlauf.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Angaben der Fächerkarten sind generisch formuliert, nicht gegen die Bildungspläne geprüft.",
-    "Browser-Funktion privates Fenster: Wirkung auf Personalisierung variiert je Dienst; Ergebnis als Beobachtung, nicht als Beweis rahmen.",
-    "Datenschutz: Protokolle über eigene Nutzung nur mit anonymisierten oder fiktiven Profilen in der Schule."
+ "nr": "6.1.2",
+ "titel": "Interessengeleitete sowie algorithmisch beeinflusste Setzung, Verbreitung und Sichtbarkeit von Themen in digitalen Umgebungen erkennen und beurteilen",
+ "satz": "Ich kann Beobachtung und Vermutung zu Feed-Unterschieden trennen und begründet beurteilen.",
+ "erklaerung": "Feeds und Trefferlisten sind ausgewählt und sortiert. Lernende protokollieren Unterschiede als Beobachtung und kennzeichnen Ursachen als begründete Vermutung.",
+ "beispiel": "Zwei Lernende suchen denselben Begriff. Sie protokollieren Reihenfolge und Anzeigen und markieren Vermutungen.",
+ "begriffe": [
+  ["Ranking", "Reihenfolge von Treffern oder Beiträgen nach Regeln des Anbieters."],
+  ["Personalisierung", "Anpassung von Angeboten an bisheriges Verhalten und Profildaten."],
+  ["Vermutung", "Mögliche Ursache ohne Beleg; sie wird begründet und als Vermutung markiert."]
+ ],
+ "indikatoren": [
+  "halten drei Unterschiede zweier Feeds als Beobachtung im Protokoll fest.",
+  "kennzeichnen jede Ursache als begründete Vermutung und nennen den Grund.",
+  "benennen, welche Themen fehlen könnten und wie sie diese suchen."
+ ],
+ "stolpersteine": [
+  ["Beobachtung gleich Erklärung", "„Er sieht mehr Sport, weil …“ ist Deutung. Erst beschreiben, dann vermuten."],
+  ["Verschwörung statt Analyse", "„Alles wird gesteuert“ erklärt nichts. Vermutung am Beispiel begründen."]
+ ],
+ "koennen": [
+  "wissen, dass Trefferlisten und Feeds ausgewählt und sortiert sind.",
+  "führen dieselbe Suche im normalen und privaten Fenster durch und protokollieren sie.",
+  "unterscheiden Anzeigen, bezahlte Platzierungen und redaktionelle Treffer.",
+  "trennen Beobachtung im Protokoll von Vermutung über Ursachen.",
+  "suchen gezielt nach fehlenden Themen und Sichtweisen.",
+  "beurteilen begründet, ob ein Feed vielfältig oder einseitig informiert."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Browser-Einstellungen (privates Fenster, Verlauf, Cookies)",
+   "warum": "Lernende erzeugen weniger und stärker personalisierte Suche selbst und sehen Unterschiede.",
+   "wie": "Dieselbe Suche normal und privat ausführen, Treffer und Anzeigen protokollieren; Ursachen nur vermuten."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Empfehlungen und KI-Antworten vergleichen",
+  "erklaerung": "Empfehlungssysteme und KI-Antworten wählen aus und gewichten. Lernende protokollieren Unterschiede und vermuten Ursachen begründet.",
+  "beispiel": "Eine Klasse stellt dieselbe Frage dem schulischen KI-Chat und einer Suchmaschine. Sie protokolliert Themen und Gewichtung.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "trennen Beobachtung (Themen, Gewichtung) von Vermutung über Ursachen.",
+   "benennen fehlende Perspektiven einer KI-Antwort und belegen sie mit Quellen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Suchmaschinen-Ranking", "aktion": "Lernende vergleichen Trefferlisten zweier Suchen zum selben Begriff, indem sie Abweichungen zählen; Ergebnis: Protokoll Beobachtung und Vermutung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Treffer auf Englisch und Deutsch", "aktion": "Lernende suchen einen Begriff auf Englisch und Deutsch, indem sie Treffer vergleichen; Ergebnis: Protokoll der Unterschiede, Vermutungen markiert."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Nachrichtenfeeds vergleichen", "aktion": "Lernende vergleichen zwei vorbereitete Feeds, indem sie Themen und Reihenfolge notieren; Ergebnis: Tabelle mit Beobachtung und Vermutung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Themenanteile in Feeds", "aktion": "Lernende zählen Themenanteile in zwei Feeds, indem sie Strichlisten führen; Ergebnis: Diagramm; Ursachen nur als Vermutung gekennzeichnet."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Treffer zu Energiefragen", "aktion": "Lernende vergleichen Treffer zu einer Energiefrage aus zwei Suchen, indem sie Quellenarten ordnen; Ergebnis: Protokoll, Vermutungen markiert."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Beobachtung und Erklärung", "aktion": "Lernende unterscheiden an einem Feedvergleich Beschreibung und Erklärung, indem sie Sätze sortieren; Ergebnis: Satzliste Beobachtung oder Vermutung."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Feeds und Berufssuche", "aktion": "PGW: Feeds zu einem Schulthema vergleichen, Beobachtung von Vermutung trennen; AuB: Treffer zu einem Ausbildungsberuf vergleichen, Anzeigen kennzeichnen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Treffer zu Glaubensfragen", "aktion": "Lernende vergleichen Trefferlisten zu einer Glaubensfrage, indem sie Anbieterarten notieren; Ergebnis: Protokoll mit markierten Vermutungen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Bildersuche vergleichen", "aktion": "Lernende vergleichen Bildtreffer zu einem Begriff aus zwei Suchen, indem sie Motive zählen; Ergebnis: Tabelle, Ursachen als Vermutung."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Musikempfehlungen vergleichen", "aktion": "Lernende vergleichen Empfehlungslisten zweier fiktiver Profile, indem sie Genres notieren; Ergebnis: Protokoll mit begründeten Vermutungen."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Treffer zu einem Ereignis", "aktion": "Lernende vergleichen Trefferlisten zu einem Ereignis, indem sie Quellenarten ordnen; Ergebnis: Protokoll, welche Sichtweisen fehlen könnten."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Ortssuche zweier Profile", "aktion": "Lernende vergleichen Treffer einer Ortssuche zweier Profile, indem sie Reihenfolge und Anzeigen notieren; Ergebnis: Vergleichsprotokoll."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Gesundheitsthemen im Feed", "aktion": "Lernende vergleichen Feeds zu einem Gesundheitsthema, indem sie Behauptungen zählen; Ergebnis: Protokoll, Vermutungen zur Auswahl markiert."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Treffer zu einem Stoff", "aktion": "Lernende vergleichen Treffer zu einem Stoff, indem sie Anzeigen und Fachquellen trennen; Ergebnis: Tabelle mit Beobachtung und Vermutung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Recherche-Ergebnisse vergleichen", "aktion": "Lernende vergleichen Trefferlisten zweier Recherchewege, indem sie Quellenarten zählen; Ergebnis: Notiz zu Lücken für das Projekt."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Empfehlungssystem modellieren", "aktion": "Lernende modellieren ein Empfehlungssystem aus Klickdaten, indem sie Regeln aufschreiben; Ergebnis: Skizze, Ursachen als Vermutung markiert."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort und Suchtreffer", "aktion": "Lernende stellen dieselbe Frage einer KI und einer Suche, indem sie Themen notieren; Ergebnis: Vergleichstabelle der Perspektiven."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort: fehlende Sichtweisen", "aktion": "Lernende markieren in einer KI-Antwort zu einem Streitthema fehlende Sichtweisen, indem sie Quellen suchen; Ergebnis: Protokoll."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Empfehlungsdaten auswerten", "aktion": "Lernende werten simulierte Klickdaten aus, indem sie Empfehlungsanteile berechnen; Ergebnis: Auswertung, Ursachen als Vermutung markiert."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Antwort zu Energiefrage", "aktion": "Lernende vergleichen eine KI-Antwort zu einer Energiefrage mit zwei Quellen, indem sie Gewichtung notieren; Ergebnis: Protokoll fehlender Aspekte."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "KI-Erklärung für Feeds prüfen", "aktion": "Lernende prüfen eine KI-Erklärung für Feed-Unterschiede, indem sie Behauptungen sortieren; Ergebnis: Urteil, was belegt und was vermutet ist."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "KI-Antworten und Berufsinfos", "aktion": "PGW: KI-Antwort zu einer Streitfrage mit Quellen abgleichen, Lücken benennen; AuB: KI-Berufsempfehlungen mit Informationsportalen vergleichen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Antwort zu Weltbildern", "aktion": "Lernende prüfen eine KI-Antwort zu Weltbildern, indem sie Perspektiven zählen; Ergebnis: Protokoll fehlender Sichtweisen."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bildempfehlung und KI-Bild", "aktion": "Lernende vergleichen Bildempfehlungen mit KI-Bildvorschlägen zu einem Begriff, indem sie Motive notieren; Ergebnis: Tabelle der Unterschiede."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Playlist und eigene Liste", "aktion": "Lernende vergleichen eine KI-Playlist mit ihrer eigenen Liste, indem sie Stile notieren; Ergebnis: Protokoll, Vermutungen zur Auswahl markiert."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Antwort und Fachbuch", "aktion": "Lernende vergleichen KI-Antwort und Fachbuch zu einem Ereignis, indem sie Perspektiven notieren; Ergebnis: Liste ausgelassener Sichtweisen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort zu einer Region", "aktion": "Lernende fragen eine KI nach Vor- und Nachteilen einer Region, indem sie Aspekte zählen; Ergebnis: Protokoll fehlender Themen."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Antworten zu Ernährung", "aktion": "Lernende vergleichen KI-Antworten zu Ernährung mit Fachquellen, indem sie Gewichtung notieren; Ergebnis: Protokoll; Ursachen nur vermutet."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Antwort und Fachquellen", "aktion": "Lernende vergleichen KI-Antwort und Fachquellen zu einem Stoff, indem sie Aspekte notieren; Ergebnis: Protokoll fehlender Aspekte."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Recherche und Lücken", "aktion": "Lernende vergleichen KI-Recherche und Datenbanksuche zur Projektfrage, indem sie Quellen zählen; Ergebnis: Protokoll der Lücken."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Beobachtete Feed-Unterschiede von Vermutungen über Ursachen unterscheiden.",
+  "sichtbar": {
+   "ergebnis": "Vergleichsprotokoll trennt Beobachtung und begründete Vermutung.",
+   "merkmale": [
+    "Unterschiede belegbar festgehalten: was, wo, in welcher Reihenfolge",
+    "Vermutungen als solche gekennzeichnet und begründet",
+    "Fehlende Themen benannt, Suchweg dazu genannt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne vier Aussagen zu zwei Feeds als Beobachtung oder Vermutung ein.", "nachweis": "Vier Zuordnungen mit je einem Merkmal"},
+   {"afb": "II", "auftrag": "Führe die Suche in zwei Einstellungen durch und erstelle ein Vergleichsprotokoll mit drei Unterschieden.", "nachweis": "Protokoll mit drei Beobachtungen; Suche nachvollziehbar"},
+   {"afb": "III", "auftrag": "Beurteile eine Erklärung für Feed-Unterschiede: Was ist belegt, was Vermutung? Begründe.", "nachweis": "Urteil mit Beleg und gekennzeichneter Vermutung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Protokoll vormachen", "lernende": "Lernende vergleichen zwei Feeds, notieren Beobachtungen und markieren Vermutungen.", "methodik": "Lehrkraft zeigt den Vergleich laut denkend und stellt ein Raster bereit: Beobachtung, Vermutung, Grund.", "zeit": "45 Min"},
+   {"titel": "Eigene Suche protokollieren", "lernende": "Lernende führen eine Suche in zwei Einstellungen durch und protokollieren Unterschiede.", "methodik": "Lehrkraft gibt Suchbegriff und Raster vor und rückmeldet, ob Beobachtung und Vermutung getrennt sind.", "zeit": "45 Min"},
+   {"titel": "Fremde Erklärung prüfen", "lernende": "Lernende prüfen eine Erklärung zu neuen Feed-Daten und trennen Beleg und Vermutung.", "methodik": "Lehrkraft legt ein fiktives Protokoll mit gemischten Aussagen vor; Lernende markieren und sichern schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte fiktive Feed-Auszüge, Raster Beobachtung oder Vermutung",
+    "zugang": "Auszüge liegen als Heft vor; keine Geräte nötig",
+    "abfolge": "Auszüge vergleichen, Beobachtungen notieren, Vermutungen kennzeichnen",
+    "medium": "Papier: Protokollbogen mit Feldern für Beobachtung und Vermutung",
+    "nachweis": "Bogen zeigt die Trennung; eigenes Suchen in Einstellungen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Suchauftrag, Protokollvorlage, Hinweise zu zwei Browser-Einstellungen",
+    "zugang": "Aufgabe in der Lernplattform; Schulgeräte mit Browser, ohne persönliche Konten",
+    "abfolge": "Suche in zwei Einstellungen, Treffer protokollieren, Ursachen als Vermutung kennzeichnen",
+    "medium": "Digitale Protokollvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Protokoll zeigt Beobachtung und Vermutung; Durchführung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Feed-Vergleichsauftrag zu einem Thema und Protokollvorlage",
+    "zugang": "Auftrag und Vorlage in der Lernplattform; Suche an Schulgeräten",
+    "abfolge": "Suche und Protokoll in Phase 1, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Protokoll mit Beobachtung und Vermutung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt das Trennen von Beobachtung und Vermutung. Soll die Suche selbst geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Vergleichsprotokoll zweier Feeds",
+  "ampel": "GELB",
+  "lernprodukt": "Vergleichsprotokoll: drei Beobachtungen, gekennzeichnete Vermutungen, Urteil zu fehlenden Themen",
+  "formativ": "Rückmeldung zum Zwischenstand: Trennung von Beobachtung und Vermutung; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende unterscheiden an ihrem Protokoll Beobachtung und Vermutung und begründen",
+  "ki_regel": {
+   "uebung": "KI-Antworten dürfen in der Übung mit Suchtreffern verglichen werden",
+   "material": "Eine vorgelegte KI-Antwort ist Vergleichsmaterial",
+   "live": "Live-KI erlaubt, zum Vergleich einer KI-Antwort mit Suchtreffern",
+   "ohne_live": "Kurzgespräch zu Beobachtung und Vermutung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Zwei Feeds, ein Thema",
+  "ablauf": "Paare vergleichen zwei vorbereitete Feed- oder Trefferlisten zum selben Thema. In 8 Min. markieren sie Unterschiede und vermuten Interessen. Danach sammeln alle Fragen, die sie ihren Lernenden stellen würden.",
+  "moderation": "Beobachtung vor Deutung trennen. Vermutungen als Vermutungen markieren, nicht dramatisieren.",
+  "leitfrage": "Welche Themen sehen Ihre Lernenden nie – und woran würden sie das bemerken?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte.",
+  "Browser-Funktion „privates Fenster“ nicht belegt als Personalisierungsfreiheit; Protokoll nur als Beobachtung werten."
+ ]
 }

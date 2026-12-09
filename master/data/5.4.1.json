@@ -1,102 +1,148 @@
 {
-  "nr": "5.4.1",
-  "titel": "Effektive digitale Lern- und Arbeitsmöglichkeiten finden, bewerten und nutzen",
-  "satz": "Ich kann digitale Lernangebote ausprobieren, vergleichen und prüfen, ob sie mir beim Lernen helfen.",
-  "erklaerung": "Nicht jedes Lernangebot passt zu jedem Ziel. Lernende testen Angebote mit einer Probeaufgabe. Sie wählen eines aus und prüfen am Ergebnis, ob sich ihr Lernstand verbessert.",
-  "beispiel": "Zwei Übungsangebote zu Vokabeln werden je zehn Minuten getestet. Nach einer Woche prüft die Schülerin mit einem Kurztest, welches half.",
-  "begriffe": [
-    ["Lernangebot", "Digitale Übung, Erklärung oder Sammlung, die beim Lernen eines Themas hilft."],
-    ["Probeaufgabe", "Kurze echte Aufgabe, mit der ein Angebot vor der Wahl getestet wird."],
-    ["Lernfortschritt", "Messbare Veränderung des Könnens, geprüft durch eine Aufgabe vorher und nachher."]
-  ],
-  "indikatoren": [
-    "vergleichen zwei Lernangebote durch eine Probeaufgabe.",
-    "wählen ein Angebot und begründen die Wahl mit Beobachtungen.",
-    "prüfen nach einer Woche mit einer Aufgabe, ob sich ihr Können verbessert hat."
-  ],
-  "stolpersteine": [
-    ["Unterhaltung statt Lernen", "Ein Angebot wirkt motivierend, bringt aber keinen Lernzuwachs."],
-    ["Kein Messpunkt", "Ohne Aufgabe vorher und nachher bleibt der Fortschritt eine Vermutung."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Lernangebote prüfen",
-    "erklaerung": "KI kann Lernangebote vorschlagen oder selbst als Lernhilfe dienen. Lernende prüfen Qualität und Quellen und messen den eigenen Fortschritt. Jg 5–7: Angebotskarten und Lernpartner statt KI-Chat.",
-    "beispiel": "Ab Jg 8 prüft ein Kurs KI-Erklärungen zu einem Thema mit der Probeaufgabe. Er vergleicht sie mit dem Schulbuch und notiert Abweichungen.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "prüfen KI-Erklärungen an einer zweiten Quelle.",
-      "messen vor und nach der Nutzung, ob sich ihr Können verbessert hat."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende vergleichen Lernangebote zur Programmierung, indem sie je eine Probeaufgabe lösen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Selbstständiges Sprachenlernen", "aktion": "Lernende vergleichen Vokabelangebote, indem sie nach einer Woche einen Kurztest schreiben.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "6", "stufe": 1, "bp": "Fachkompetenz: Rechtschreiben und Lernstrategien", "aktion": "Lernende prüfen Übungsangebote, indem sie vor und nach der Übung ein Diktat vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Lernen reflektieren", "aktion": "Lernende wählen ein Übungsangebot, indem sie je zehn Minuten testen und Fehlerquoten vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Erkenntnisgewinnung und Lernen", "aktion": "Lernende prüfen Simulationen als Lernhilfe, indem sie Aussagen mit eigenem Versuch vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Fragen und Begründen", "aktion": "Lernende bewerten Lernangebote, indem sie Gründe für und gegen deren Nutzen sammeln.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Informationen bewerten", "aktion": "Lernende vergleichen Informationsangebote zu einem Thema, indem sie Herkunft und Aktualität prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Wahrnehmen und Urteilen", "aktion": "Lernende vergleichen Quellen zu einem Thema, indem sie Absicht und Vertrauenswürdigkeit prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten und Lernen", "aktion": "Lernende vergleichen Lernvideos zu einer Technik, indem sie diese an einem Entwurf erproben.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik erlernen", "aktion": "Lernende vergleichen Übehilfen, indem sie ein Stück mit beiden einstudieren und Fortschritte notieren.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende prüfen KI-Erklärungen zu Programmierung, indem sie Code selbst ausführen und Abweichungen notieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Selbstständiges Sprachenlernen", "aktion": "Lernende nutzen KI-Übungsaufgaben, indem sie diese an einem Kurztest bewerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Lernstrategien", "aktion": "Lernende prüfen KI-Erklärungen zu Grammatik, indem sie mit Nachschlagewerk und Beispielen abgleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Lernen reflektieren", "aktion": "Lernende prüfen Erklärungen eines „Karten-Tutors“, indem sie deren Schritte nachrechnen (unplugged).", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Erkenntnisgewinnung", "aktion": "Lernende prüfen KI-Erklärungen zu physikalischen Gesetzen, indem sie diese mit Lehrbuch und Rechnung vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Argumentieren und Begründen", "aktion": "Lernende beurteilen KI-Erklärungen, indem sie Behauptungen von Begründungen unterscheiden.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Informationen bewerten", "aktion": "Lernende prüfen KI-Zusammenfassungen zu politischen Themen, indem sie Quellen und Gegenmeinungen nachsuchen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Urteilen und Verantwortung", "aktion": "Lernende prüfen KI-Auskünfte zu Glaubensfragen, indem sie Quellen benennen und Deutungen unterscheiden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Lernen", "aktion": "Lernende prüfen KI-Hinweise zu Techniken, indem sie diese an einem Entwurf erproben.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Musik erlernen", "aktion": "Lernende nutzen KI-Übungsvorschläge, indem sie Ergebnisse aufnehmen und selbst bewerten.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Probeaufgabe statt Bauchgefühl",
-    "ablauf": "Paare testen zwei Lernangebote je 5 Min. mit derselben Aufgabe. Sie vergleichen Verständlichkeit, Aufwand und Lernzuwachs.",
-    "moderation": "Messpunkt vorher festlegen. Unterhaltung und Lernen trennen.",
-    "leitfrage": "Woran erkennen Ihre Lernenden, dass ein Angebot wirklich beim Lernen hilft?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 8 · Lernangebote bewerten",
-    "muster": [
-      "Nenne zwei Kriterien für ein Lernangebot zu [Thema deines Fachs]. (3 P · AFB I)",
-      "Beschreibe eine Probeaufgabe zum Vergleich von zwei Angeboten. (4 P · AFB II)",
-      "Beurteile, woran du Lernfortschritt erkennst. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Zwei prüfbare Kriterien.",
-      "Probeaufgabe passt zum Thema und ist vergleichbar.",
-      "Fortschritt mit Aufgabe vorher und nachher begründet."
-    ],
-    "stunden": [
-      ["Probeaufgabe", "Paar: zwei Angebote testen, vergleichen", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: Angebot bewerten, Fortschritt prüfen", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [],
-  "koennen": [
-    "wissen, dass Lernangebote nach Ziel und Lernform ausgewählt werden.",
-    "testen Angebote mit einer Probeaufgabe und vergleichen die Ergebnisse.",
-    "lesen Quellenangaben und Aktualität eines Angebots nach.",
-    "messen ihren Fortschritt mit einer Aufgabe vor und nach der Nutzung.",
-    "unterscheiden Motivation von Lernzuwachs.",
-    "beurteilen begründet, ob ein Angebot dauerhaft in ihr Lernen passt."
-  ],
-  "kel": {
-    "titel": "Lernangebote im Praxistest",
-    "produkt": "Testbericht zu zwei Lernangeboten mit Probeaufgaben, Fortschrittsmessung und Empfehlung für den Kurs.",
-    "prozess": "Lerntagebuch über mehrere Wochen, Zwischenmessung, Peer-Feedback, Reflexion.",
-    "summativ": "Bewertet wird das Lernprodukt: Testbericht und Empfehlung (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Messungen, Reflexion (z. B. 40 %).",
-    "eigenleistung": "Kurzgespräch zu einer Messung; eigene Probeaufgaben; Versionsverlauf.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
-    "Mathe Jg 7 „Karten-Tutor“ ist Vorschlag, kein belegtes Format."
+ "nr": "5.4.1",
+ "titel": "Effektive digitale Lern- und Arbeitsmöglichkeiten finden, bewerten und nutzen",
+ "satz": "Ich kann Lernangebote testen, vergleichen und prüfen, ob sie mir helfen.",
+ "erklaerung": "Nicht jedes Lernangebot passt zu jedem Ziel. Lernende testen Angebote mit einer Probeaufgabe, wählen eines aus und prüfen am Ergebnis, ob sich ihr Lernstand verbessert.",
+ "beispiel": "Zwei Vokabelangebote werden je zehn Minuten getestet. Nach einer Woche zeigt ein Kurztest, welches half.",
+ "begriffe": [
+  ["Lernangebot", "Digitale Übung, Erklärung oder Sammlung, die beim Lernen eines Themas hilft."],
+  ["Probeaufgabe", "Kurze echte Aufgabe, mit der ein Angebot vor der Wahl getestet wird."],
+  ["Lernfortschritt", "Veränderung des Könnens, geprüft mit einer Aufgabe vorher und nachher."]
+ ],
+ "indikatoren": [
+  "vergleichen zwei Lernangebote durch dieselbe Probeaufgabe.",
+  "wählen ein Angebot und begründen die Wahl mit Beobachtungen.",
+  "prüfen mit einer Aufgabe vorher und nachher, ob sich ihr Können verbessert hat."
+ ],
+ "stolpersteine": [
+  ["Unterhaltung statt Lernen", "Ein Angebot wirkt motivierend, bringt aber keinen Lernzuwachs."],
+  ["Kein Messpunkt", "Ohne Aufgabe vorher und nachher bleibt der Fortschritt eine Vermutung."]
+ ],
+ "koennen": [
+  "wissen, dass Lernangebote nach Ziel und Lernform ausgewählt werden.",
+  "suchen Lernangebote zu einem Lernziel mit gezielten Suchbegriffen.",
+  "testen Angebote mit derselben Probeaufgabe und vergleichen die Ergebnisse.",
+  "lesen Quellenangaben und Aktualität eines Angebots nach.",
+  "messen ihren Fortschritt mit einer Aufgabe vor und nach der Nutzung.",
+  "unterscheiden Motivation von Lernzuwachs.",
+  "beurteilen begründet, ob ein Angebot dauerhaft in ihr Lernen passt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: KI-Erklärungen als Lernangebot prüfen",
+  "erklaerung": "KI kann Lernangebote vorschlagen oder selbst erklären. Lernende prüfen die Qualität an einer zweiten Quelle und messen ihren Fortschritt.",
+  "beispiel": "Ein Kurs prüft KI-Erklärungen zu einem Thema mit der Probeaufgabe, vergleicht sie mit dem Schulbuch und notiert Abweichungen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen KI-Erklärungen an einer zweiten Quelle.",
+   "messen vor und nach der Nutzung, ob sich ihr Können verbessert hat.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Programmierangebote vergleichen", "aktion": "Lernende vergleichen zwei Lernangebote zur Programmierung, indem sie je eine Probeaufgabe lösen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Vokabelangebote testen", "aktion": "Lernende vergleichen zwei Vokabelangebote, indem sie nach einer Woche einen Kurztest schreiben; Ergebnis: Testergebnis mit Empfehlung."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Rechtschreibübung prüfen", "aktion": "Lernende prüfen ein Übungsangebot, indem sie vor und nach der Übung ein Diktat vergleichen; Ergebnis: Fehlerzahl vorher und nachher."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Übungsangebote testen", "aktion": "Lernende wählen ein Übungsangebot, indem sie je zehn Minuten testen und Fehler zählen; Ergebnis: begründete Wahl."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Simulation als Lernhilfe", "aktion": "Lernende prüfen Simulationen als Lernhilfe, indem sie Aussagen mit eigenem Versuch vergleichen; Ergebnis: Urteil zur Eignung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Nutzen von Lernangeboten", "aktion": "Lernende bewerten Lernangebote, indem sie Gründe für und gegen ihren Nutzen sammeln; Ergebnis: begründetes Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Angebote vergleichen", "aktion": "PGW: Informationsangebote zu einem Thema nach Herkunft und Aktualität vergleichen; AuB: Online-Angebote zur Berufsvorbereitung bewerten."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Quellen vergleichen", "aktion": "Lernende vergleichen zwei Quellen zu einem Thema, indem sie Absicht und Vertrauenswürdigkeit prüfen; Ergebnis: Bewertungsnotiz."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Lernvideos erproben", "aktion": "Lernende vergleichen Lernvideos zu einer Technik, indem sie diese an einem Entwurf erproben; Ergebnis: begründete Empfehlung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Übehilfen vergleichen", "aktion": "Lernende vergleichen zwei Übehilfen, indem sie ein Stück mit beiden einstudieren; Ergebnis: Fortschrittsnotiz mit Empfehlung."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Erklärvideos prüfen", "aktion": "Lernende prüfen ein Erklärvideo zu einer Epoche, indem sie Aussagen mit dem Schulbuch vergleichen; Ergebnis: Eignungsurteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Kartenangebote vergleichen", "aktion": "Lernende vergleichen zwei digitale Kartenangebote, indem sie dieselbe Aufgabe lösen; Ergebnis: Vergleich mit Empfehlung."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Lernangebote zur Zelle", "aktion": "Lernende vergleichen zwei Lernangebote zum Aufbau der Zelle, indem sie ein Kurzquiz lösen; Ergebnis: Auswertung mit begründeter Wahl."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Angebote zu Reaktionsgleichungen", "aktion": "Lernende vergleichen zwei Lernangebote zu Reaktionsgleichungen, indem sie dieselbe Aufgabe lösen; Ergebnis: Vergleich mit Begründung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Recherchewege vergleichen", "aktion": "Lernende vergleichen zwei Recherchewege für ihr Projekt, indem sie dieselbe Suchaufgabe lösen; Ergebnis: Vergleich mit Empfehlung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärungen testen", "aktion": "Lernende prüfen KI-Erklärungen zur Programmierung, indem sie Code selbst ausführen; Ergebnis: Abweichungsnotiz."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Übungsaufgaben bewerten", "aktion": "Lernende bewerten KI-Übungsaufgaben, indem sie diese lösen und mit einem Kurztest prüfen; Ergebnis: Urteil zum Nutzen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung zur Grammatik", "aktion": "Lernende prüfen KI-Erklärungen zur Grammatik, indem sie diese mit dem Nachschlagewerk abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Erklärkarten eines Tutors", "aktion": "Lernende prüfen Erklärkarten eines „Tutors“, indem sie jeden Rechenschritt nachrechnen (unplugged); Ergebnis: Fehlermarkierung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Erklärung zu Gesetzen", "aktion": "Lernende prüfen KI-Erklärungen zu einem physikalischen Gesetz, indem sie mit Lehrbuch und Rechnung vergleichen; Ergebnis: Abweichungsliste."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärungen beurteilen", "aktion": "Lernende beurteilen KI-Erklärungen, indem sie Behauptungen von Begründungen trennen; Ergebnis: markierter Text mit Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Auskünfte prüfen", "aktion": "PGW: KI-Zusammenfassung zu politischem Thema mit Quellen und Gegenposition prüfen; AuB: KI-Auskunft zu einem Beruf mit Berufsinformation abgleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Auskünfte zu Glaubensfragen", "aktion": "Lernende prüfen KI-Auskünfte zu Glaubensfragen, indem sie Quellen benennen und Deutungen unterscheiden; Ergebnis: Prüfprotokoll."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zur Technik", "aktion": "Lernende prüfen KI-Hinweise zu einer Technik, indem sie diese an einem Entwurf erproben; Ergebnis: Liste bewährter und verworfener Hinweise."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Übungsvorschläge", "aktion": "Lernende nutzen KI-Übungsvorschläge, indem sie Ergebnisse aufnehmen und bewerten; Ergebnis: Aufnahme mit Urteil."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung zu Ereignis", "aktion": "Lernende prüfen eine KI-Erklärung zu einem Ereignis, indem sie diese mit Schulbuch und Quelle abgleichen; Ergebnis: Abweichungsliste."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu Räumen", "aktion": "Lernende prüfen eine KI-Auskunft zu einem Raum, indem sie Daten in einer zweiten Quelle suchen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Quiz prüfen", "aktion": "Lernende lösen ein KI-Quiz zu einem Thema, indem sie die Antworten am Lehrbuch prüfen; Ergebnis: Liste fehlerhafter Fragen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung zu Reaktionen", "aktion": "Lernende prüfen eine KI-Erklärung zu einer Reaktion, indem sie die Reaktionsgleichung nachprüfen; Ergebnis: Korrekturvermerk."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Suchvorschläge bewerten", "aktion": "Lernende bewerten KI-Suchvorschläge für ihr Projekt, indem sie diese im Katalog prüfen; Ergebnis: Liste auffindbarer Quellen."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Digitale Lernangebote mit einer Probeaufgabe testen und ihren Nutzen bewerten.",
+  "sichtbar": {
+   "ergebnis": "Testvergleich, Messung vorher und nachher und begründete Bewertung liegen vor.",
+   "merkmale": [
+    "Vergleichbar getestet: dieselbe Probeaufgabe für beide Angebote",
+    "Fortschritt gemessen: Aufgabe vorher und nachher, Ergebnis genannt",
+    "Bewertung begründet: Wahl mit Beobachtungen belegt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne zwei Kriterien, an denen du ein Lernangebot zu deinem Lernziel erkennst.", "nachweis": "Zwei prüfbare Kriterien"},
+   {"afb": "II", "auftrag": "Finde zu einem Lernziel zwei Angebote und teste beide in der digitalen Phase mit derselben Probeaufgabe.", "nachweis": "Zwei Angebote, Testergebnisse; Durchführung beobachtbar"},
+   {"afb": "III", "auftrag": "Bewerte, welches Angebot deinem Lernen hilft, und begründe mit Messung vorher und nachher.", "nachweis": "Bewertung mit Beleg aus der Messung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Angebote testen vormachen", "lernende": "Lernende lösen eine Probeaufgabe mit zwei Angeboten und notieren Beobachtungen im Raster.", "methodik": "Lehrkraft testet zwei digitale Angebote laut denkend und stellt ein Raster bereit: Aufgabe, Dauer, Ergebnis, Eindruck.", "zeit": "45 Min"},
+   {"titel": "Eigenes Angebot messen", "lernende": "Lernende wählen ein Angebot, lösen Aufgabe vorher und nachher und halten den Fortschritt fest.", "methodik": "Lehrkraft stellt Angebote und Aufgaben bereit und gibt Rückmeldung nach dem Raster; Lernende überarbeiten die Bewertung.", "zeit": "45 Min"},
+   {"titel": "Transfer: neues Lernziel", "lernende": "Lernende bewerten zwei Angebote zu einem neuen Lernziel und begründen ihre Wahl schriftlich.", "methodik": "Lehrkraft legt Testergebnisse zu neuem Ziel vor; Lernende prüfen sie nach dem Raster und sichern das Urteil.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Beschreibungen und Testergebnisse zweier fiktiver Lernangebote; Antwortbogen",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Ergebnisse lesen, Kriterien anwenden, Fortschritt prüfen, Bewertung schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Kriterien, Vergleich, Bewertung",
+    "nachweis": "Antwortbogen belegt Bewertung; das Finden und Testen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Lernziel, zwei bereitgestellte Angebote und Probeaufgabe, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Linkdokument",
+    "abfolge": "Angebote öffnen, Probeaufgabe lösen, Ergebnisse vergleichen, Bewertung dokumentieren",
+    "medium": "Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Ergebnisse und Bewertung; das Testen am Gerät ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Lernziel, Linkliste zu Angeboten, Vorlage für Probeaufgabe und Messung",
+    "zugang": "Vorlage und Linkliste in der Lernplattform; Zwischenmessung im Dateiordner",
+    "abfolge": "Test in Phase 1, Zwischenmessung sichern, zweite Messung und Bewertung in Phase 2",
+    "medium": "Digitale Dokumentationsvorlage im Abgabeordner",
+    "nachweis": "Testbericht mit Messwerten und Bewertung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Vergleich und Bewertung. Soll das Finden und Testen am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Phase."
+ },
+ "kel": {
+  "titel": "Lernangebote im Praxistest",
+  "ampel": "GELB",
+  "lernprodukt": "Testbericht zu zwei Lernangeboten: Probeaufgabe, Messung vorher und nachher, Empfehlung",
+  "formativ": "Rückmeldung zu Probeaufgabe und Zwischenmessung; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende testen ein digitales Angebot mit neuer Probeaufgabe und bewerten es",
+  "ki_regel": {
+   "uebung": "KI darf als weiteres Angebot getestet werden; Erklärungen am Lehrbuch prüfen",
+   "material": "Eine vorgelegte KI-Erklärung dient als Testfall; Lernende prüfen sie",
+   "live": "Live-KI erlaubt, nur als zu testendes Angebot; die Bewertung schreiben sie selbst",
+   "ohne_live": "Kurzgespräch zu Messung und Bewertung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Probeaufgabe statt Bauchgefühl",
+  "ablauf": "Paare testen zwei Lernangebote je 5 Min. mit derselben Aufgabe. Sie vergleichen Verständlichkeit, Aufwand und Lernzuwachs.",
+  "moderation": "Messpunkt vorher festlegen. Unterhaltung und Lernen trennen.",
+  "leitfrage": "Woran erkennen Ihre Lernenden, dass ein Angebot wirklich beim Lernen hilft?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Mathematik 7/8 „Tutor“-Erklärkarten ist Vorschlag, kein belegtes Format.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

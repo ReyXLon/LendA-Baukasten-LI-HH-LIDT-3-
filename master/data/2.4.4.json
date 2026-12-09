@@ -75,7 +75,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Quellen und Perspektiven", "aktion": "Lernende prüfen KI-Literaturvorschläge auf einseitige Herkunft, indem sie Autoren und Länder zählen; Ergebnis: ergänzte Liste."}
  ],
  "pruefung": {
-  "kernhandlung": "Einen Beitrag auf Mehrdeutigkeit prüfen und für eine vielfältige Gruppe verständlich überarbeiten.",
+  "kernhandlung": "Überarbeiten eines Beitrags nach Prüfung auf Mehrdeutigkeit für eine vielfältige Gruppe.",
   "sichtbar": {
    "ergebnis": "Überarbeiteter Beitrag mit zwei benannten Deutungen und klarer Fassung liegt vor.",
    "merkmale": [

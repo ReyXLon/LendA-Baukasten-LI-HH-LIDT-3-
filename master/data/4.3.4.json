@@ -1,110 +1,154 @@
 {
-  "nr": "4.3.4",
-  "titel": "Zwischen menschlicher Kommunikation und Mensch-Maschine-Kommunikation auch emotional unterscheiden",
-  "satz": "Ich kann erkennen, ob ein Gegenüber Mensch oder Maschine ist, und was daran Gefühl bedeutet.",
-  "erklaerung": "Menschliche Kommunikation beruht auf Beziehung, Erfahrung und Verantwortung. Maschinen erzeugen Antworten nach Regeln oder Wahrscheinlichkeiten und können Gefühle nur nachahmen. Lernende unterscheiden beides auch emotional und gehen bewusst mit Nähe zu Maschinen um.",
-  "beispiel": "Zwei Gesprächsbeiträge trösten dieselbe fiktive Person, einer von einem Menschen, einer von einer Maschine. Lernende vergleichen Wirkung, Verlässlichkeit und Verantwortung.",
-  "begriffe": [
-    ["Mensch-Maschine-Kommunikation", "Austausch zwischen Menschen und Systemen, die Sprache verarbeiten oder erzeugen."],
-    ["Simulierte Empathie", "Sprache, die mitfühlend klingt, ohne dass ein Gefühl dahintersteht."],
-    ["Beziehung", "Gegenseitige Bindung mit Verantwortung, Erinnerung und gemeinsamer Erfahrung."]
-  ],
-  "indikatoren": [
-    "vergleichen einen menschlichen und einen maschinell erzeugten Gesprächsbeitrag nach drei Merkmalen.",
-    "erklären, warum mitfühlende Sprache kein Gefühl beweist.",
-    "benennen, wo menschliche Hilfe nötig bleibt und wie sie diese suchen."
-  ],
-  "stolpersteine": [
-    ["Klingt freundlich, also fühlt es", "Freundlicher Ton ist ein Sprachmuster. Gefühl ist daraus nicht ableitbar."],
-    ["Maschinen verdammen", "Auch nüchterne Hilfe von Maschinen kann nützlich sein. Entscheidend ist die klare Einordnung."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Simulierte Empathie erkennen",
-    "erklaerung": "KI-Chats formulieren verständnisvoll, erinnern sich aber nicht wie Menschen und tragen keine Verantwortung. Lernende vergleichen KI-Antworten mit menschlichen und erklären, warum Empathie-Sprache keine Gefühle belegt. Bei persönlichen Sorgen bleibt menschliche Hilfe erste Wahl.",
-    "beispiel": "Die Klasse lässt einen KI-Chat auf eine fiktive Sorge antworten. Sie markieren empathische Formeln und nennen drei Unterschiede zu einer Freundin.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "markieren in einer KI-Antwort Formulierungen, die Empathie nur simulieren.",
-      "begründen, warum bei persönlichen Sorgen Menschen die erste Anlaufstelle bleiben."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende vergleichen einen regelbasierten Chatbot mit einem Menschen, indem sie dessen Antwortregeln nachbauen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Sprechen", "aktion": "Lernende vergleichen Trostformeln auf Englisch, indem sie persönliche und floskelhafte Wendungen unterscheiden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Literarische Texte verstehen", "aktion": "Lernende deuten einen Dialog zwischen Mensch und Maschine, indem sie Sprache und Beziehung analysieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Wahrscheinlichkeit", "aktion": "Lernende zeigen, wie Wahrscheinlichkeiten Textfolgen erzeugen, indem sie Wortfolgen anhand von Häufigkeiten fortsetzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Technik und Gesellschaft", "aktion": "Lernende vergleichen Sensorreaktionen mit menschlichem Wahrnehmen, indem sie Messen und Empfinden gegenüberstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Texte und Erkenntnis", "aktion": "Lernende analysieren einen Text zu Bewusstsein und Gefühl, indem sie Argumente rekonstruieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Medien", "aktion": "Lernende untersuchen Kundenservice mit Automaten, indem sie Rechte auf menschliche Ansprechpersonen prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Mensch und Beziehung", "aktion": "Lernende erörtern, was Zuwendung zwischen Menschen ausmacht, indem sie Erzählungen zu Nähe deuten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Ausdruck und Wirkung", "aktion": "Lernende gestalten Gesichtsausdrücke, indem sie Gefühl in Bildern von Figuren und Robotern vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Ausdruck und Wirkung", "aktion": "Lernende vergleichen Gefühlswirkung von gespielter und mechanisch erzeugter Musik, indem sie Hörproben beschreiben.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informatik und Gesellschaft", "aktion": "Lernende erklären, wie Sprachmodelle Antworten erzeugen, indem sie Textvorhersage an Beispielen nachvollziehen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Sprechen", "aktion": "Lernende vergleichen KI-Trost auf Englisch mit menschlichen Wendungen und markieren Simulation.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Medien reflektieren", "aktion": "Lernende untersuchen Sprache eines KI-Begleiters, indem sie Nähe-Formeln und deren Wirkung analysieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Wahrscheinlichkeit", "aktion": "Lernende deuten KI-Antworten als wahrscheinliche Wortfolgen, indem sie Beispiele mit Häufigkeiten erklären.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Technik und Gesellschaft", "aktion": "Lernende klären, wie Sensoren Stimme und Gesicht erfassen, und trennen Messen von Verstehen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Texte und Erkenntnis", "aktion": "Lernende prüfen Argumente zu maschinellem Bewusstsein, indem sie Thesen und Begründungen gegenüberstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gesellschaft und Medien", "aktion": "Lernende bewerten KI-Gefährten als Geschäftsmodell, indem sie Bindung und Interessen der Anbieter prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Mensch und Beziehung", "aktion": "Lernende erörtern Nähe zu Maschinen, indem sie Menschenbilder auf KI-Begleiter anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Ausdruck und Wirkung", "aktion": "Lernende analysieren Gesichter künstlicher Assistenten, indem sie Gestaltungsmittel für Vertrauen benennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Ausdruck und Wirkung", "aktion": "Lernende vergleichen KI-erzeugte und eingespielte Musik, indem sie Ausdruck und Gefühlswirkung beschreiben.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Zwei Antworten, ein Gefühl",
-    "ablauf": "Teilnehmende erhalten zwei Antworten auf dieselbe fiktive Sorge, eine menschlich, eine maschinell. In 6 Min. raten sie, welche welche ist, und benennen Merkmale. Plenum.",
-    "moderation": "Sachlich bleiben, keine Maschinenschelte. Raten ist erlaubt, Begründen ist Pflicht.",
-    "leitfrage": "Woran sollen Ihre Lernenden merken, dass ein freundlicher Ton noch keine Zuwendung ist?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 9 · Mensch und Maschine unterscheiden",
-    "muster": [
-      "Vergleiche zwei Gesprächsbeiträge zu [Thema deines Fachs] nach drei Merkmalen. (4 P · AFB II)",
-      "Erkläre, warum mitfühlende Sprache kein Gefühl belegt. (3 P · AFB II)",
-      "Beurteile, wann menschliche Hilfe nötig ist. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Drei Merkmale, etwa Beziehung, Verantwortung, Erinnerung, belegt am Text.",
-      "Sprachmuster von Gefühl unterschieden, Ursache der Wirkung benannt.",
-      "Begründung nennt persönliche Sorgen und nennt Anlaufstellen allgemein."
-    ],
-    "stunden": [
-      ["Zwei Antworten", "Paare vergleichen zwei Beiträge nach Merkmalen", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: neues Beispiel, Vergleich und Urteil", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [
-    {
-      "tool": "AiS.chat (Hamburg)",
-      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: Lernende erleben simulierte Empathie in geschütztem Rahmen, ohne persönliche Daten an kommerzielle Anbieter zu geben.",
-      "wie": "Fiktive Sorge einer erfundenen Person eingeben, Antwort mit Empathie-Formeln markieren und mit einer menschlichen Antwort im Klassenvergleich auswerten."
-    }
-  ],
-  "koennen": [
-    "wissen, dass Sprachsysteme Antworten nach Mustern erzeugen und keine Gefühle haben.",
-    "erkennen Merkmale simulierter Empathie in Texten.",
-    "vergleichen menschliche und maschinell erzeugte Beiträge nach Beziehung, Verantwortung und Verlässlichkeit.",
-    "unterscheiden, wann Maschinen nützen und wann menschliche Zuwendung nötig ist.",
-    "nehmen ihre eigenen Gefühle gegenüber Maschinen ernst und ordnen sie bewusst ein.",
-    "beurteilen begründet, wen sie bei persönlichen Sorgen ansprechen.",
-    "beurteilen, ob KI-Ausgaben Nähe erzeugen sollen und wem das nützt."
-  ],
-  "kel": {
-    "titel": "Mensch oder Maschine? Vergleichsstudie",
-    "produkt": "Vergleichsbericht zu zwei Gesprächsformen mit Merkmalsraster, Fazit und Empfehlung für Gleichaltrige.",
-    "prozess": "Beobachtungsprotokoll über drei Sitzungen, Zwischenstand, Peer-Feedback, Reflexion eigener Eindrücke.",
-    "summativ": "Bewertet wird das Lernprodukt: Bericht, Raster, Fazit (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Protokoll, Überarbeitung, Reflexion (z. B. 40 %).",
-    "eigenleistung": "Eigene Merkmalswahl begründet; Kurzgespräch zu einem Beispiel; Versionsverlauf.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
-    "Konkrete Beratungsangebote der Schule nicht bekannt; nur allgemein verwiesen.",
-    "Thema neu (KMK 16.10.2026); fachdidaktische Quellen zu simulierter Empathie noch nicht ergänzt."
+ "nr": "4.3.4",
+ "titel": "Zwischen menschlicher Kommunikation und Mensch-Maschine-Kommunikation auch emotional unterscheiden",
+ "satz": "Ich kann offengelegte Beiträge von Mensch und KI vergleichen und Hilfe begründet wählen.",
+ "erklaerung": "Menschen sprechen aus Beziehung und Verantwortung. KI erzeugt Antworten nach Mustern; ihr Ton belegt kein Gefühl. Lernende vergleichen offengelegte Beiträge und wählen begründet Hilfe.",
+ "beispiel": "Mensch und KI antworten, beide benannt, auf eine fiktive Sorge. Lernende vergleichen und wählen Hilfe.",
+ "begriffe": [
+  ["Offengelegter Beitrag", "Der Beitrag nennt, ob ein Mensch oder eine KI ihn verfasst hat."],
+  ["Verantwortung", "Wer für eine Aussage einsteht und ihre Folgen mitträgt."],
+  ["Hilfsentscheidung", "Begründete Wahl, wann und bei wem ich Unterstützung suche."]
+ ],
+ "indikatoren": [
+  "vergleichen zwei offengelegte Beiträge nach Wirkung, Beziehung und Verantwortung.",
+  "belegen Unterschiede mit Textstellen, ohne der KI Gefühle zuzuschreiben.",
+  "begründen eine Hilfsentscheidung: wann sie Menschen um Unterstützung bitten."
+ ],
+ "stolpersteine": [
+  ["Freundlicher Ton gleich Gefühl", "Freundlicher Ton belegt kein Gefühl. Prüfen: Wirkung, Beziehung, Verantwortung."],
+  ["Maschinen verdammen", "Auch nüchterne KI-Hilfe kann nützen. Entscheidend ist die klare Einordnung."]
+ ],
+ "koennen": [
+  "wissen, dass KI Antworten nach Mustern erzeugt und dafür keine Verantwortung trägt.",
+  "erkennen in offengelegten Beiträgen Merkmale von Beziehung, Wirkung und Verantwortung.",
+  "vergleichen menschliche und KI-Beiträge nach Wirkung, Beziehung und Verantwortung.",
+  "unterscheiden, wann KI nützt und wann menschliche Zuwendung nötig ist.",
+  "nehmen eigene Gefühle gegenüber Maschinen ernst und ordnen sie bewusst ein.",
+  "beurteilen begründet, wen sie bei persönlichen Sorgen um Unterstützung bitten."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "AiS.chat (Hamburg)",
+   "warum": "Schulisch bereitgestellter KI-Chat: Ein KI-Beitrag zu einer erfundenen Sorge entsteht im Unterricht.",
+   "wie": "Erfundene Sorge eingeben, Beitrag als „KI“ benennen, neben einen Menschenbeitrag legen, vergleichen."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Offengelegte KI-Antworten vergleichen",
+  "erklaerung": "KI-Chats formulieren verständnisvoll, tragen aber keine Verantwortung. Lernende vergleichen KI- und Menschenbeitrag und wählen Hilfe.",
+  "beispiel": "Die Klasse lässt einen KI-Chat auf eine fiktive Sorge antworten und legt ihn neben einen Menschenbeitrag. Beide sind benannt.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "vergleichen KI- und Menschenbeitrag nach Wirkung, Beziehung und Verantwortung.",
+   "begründen, wann bei persönlichen Sorgen Menschen die erste Anlaufstelle sind.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Regelbasierter Chatbot", "aktion": "Lernende bauen die Antwortregeln eines einfachen Chatbots nach, indem sie sie als Tabelle notieren; Ergebnis: Regeltabelle mit Grenzen."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Trostwendungen vergleichen", "aktion": "Lernende vergleichen persönliche und formelhafte englische Trostwendungen, indem sie die Wirkung begründen; Ergebnis: Tabelle mit Beispielen."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Dialog Mensch und Maschine", "aktion": "Lernende deuten einen Dialog zwischen Mensch und Maschine, indem sie Sprache und Beziehung belegen; Ergebnis: Deutung mit Textstellen."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Textfolgen nach Häufigkeit", "aktion": "Lernende setzen Wortfolgen anhand von Häufigkeitstabellen fort, indem sie Wahrscheinlichkeiten nutzen; Ergebnis: erzeugter Satz mit Erklärung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Mikrofon und Hören", "aktion": "Lernende vergleichen Messwerte eines Mikrofons mit dem Hörempfinden, indem sie Messen und Empfinden gegenüberstellen; Ergebnis: Tabelle."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Gefühl und Bewusstsein im Text", "aktion": "Lernende rekonstruieren die Argumente eines Textes zu Bewusstsein und Gefühl; Ergebnis: Argumentationsskizze."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Automaten im Kundenservice", "aktion": "PGW: Automaten im Kundenservice untersuchen, Ansprechpersonen an Fällen prüfen; AuB: Beratung durch Mensch oder Automat im Beruf vergleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Zuwendung zwischen Menschen", "aktion": "Lernende erörtern, was Zuwendung zwischen Menschen ausmacht, indem sie Erzählungen zu Nähe deuten; Ergebnis: Merkmalsliste."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Gesichtsausdruck gestalten", "aktion": "Lernende gestalten Gesichtsausdrücke von Figuren, indem sie Gefühlswirkung bei Menschen und Robotern vergleichen; Ergebnis: Skizzenreihe."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Gespielte und mechanische Musik", "aktion": "Lernende vergleichen die Gefühlswirkung gespielter und mechanisch erzeugter Musik, indem sie Hörproben beschreiben; Ergebnis: Hörprotokoll."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Brief gegen Kurznachricht", "aktion": "Lernende vergleichen einen edierten Brief mit einer heutigen Kurznachricht, indem sie Nähe und Verbindlichkeit belegen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Kontakt über Distanz", "aktion": "Lernende vergleichen persönlichen Kontakt und digitale Kommunikation über Distanz, indem sie Beispiele aus Stadt und Land auswerten; Ergebnis: Auswertung."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Gefühle zeigen und erkennen", "aktion": "Lernende beschreiben, wie Menschen Gefühle über Mimik und Stimme zeigen, indem sie Lehrbuchtexte auswerten; Ergebnis: Merkmalsliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Messen und Empfinden", "aktion": "Lernende vergleichen die Anzeige eines Indikators mit dem Geruchseindruck, indem sie Messen und Empfinden trennen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Literatur zu Mensch-Maschine-Dialog", "aktion": "Lernende recherchieren Fachliteratur zu Mensch-Maschine-Kommunikation, indem sie Quellen nach Belegtiefe ordnen; Ergebnis: kommentierte Literaturliste."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Sprachmodell als Textvorhersage", "aktion": "Lernende erklären, wie Sprachmodelle Antworten erzeugen, indem sie Textvorhersage an Beispielen nachvollziehen; Ergebnis: Erklärschema."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Benannte KI-Trostantwort", "aktion": "Lernende vergleichen eine benannte KI-Antwort mit einer menschlichen auf Englisch; Ergebnis: Tabelle zu Wirkung, Beziehung und Verantwortung."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Sprache eines KI-Begleiters", "aktion": "Lernende untersuchen Nähe-Formeln in einem vorgelegten KI-Begleiter-Dialog, indem sie Wirkung belegen; Ergebnis: Analyse mit Textstellen."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Antworten als Wortwahrscheinlichkeit", "aktion": "Lernende deuten KI-Antworten als wahrscheinliche Wortfolgen, indem sie ein Häufigkeitsbeispiel durchrechnen; Ergebnis: Erklärung mit Rechnung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Sensoren erfassen Stimme", "aktion": "Lernende klären, wie Mikrofon und Kamera Stimme und Gesicht erfassen, und trennen Messen von Verstehen; Ergebnis: Schema."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "Maschinelles Bewusstsein?", "aktion": "Lernende prüfen Argumente zu maschinellem Bewusstsein, indem sie Thesen und Begründungen gegenüberstellen; Ergebnis: Argumentskizze."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Gefährten als Geschäftsmodell", "aktion": "PGW: KI-Gefährten als Geschäftsmodell bewerten, Anbieterinteressen prüfen; AuB: KI-Chat im Kundenservice nach Nutzen und Grenzen für Beschäftigte beurteilen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Nähe zu Maschinen", "aktion": "Lernende erörtern Nähe zu Maschinen, indem sie Menschenbilder auf KI-Begleiter anwenden; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Gesichter künstlicher Assistenten", "aktion": "Lernende analysieren Gesichter künstlicher Assistenten, indem sie Gestaltungsmittel für Vertrauen benennen; Ergebnis: Analyse mit Skizze."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musik und Gefühlswirkung", "aktion": "Lernende vergleichen KI-erzeugte und eingespielte Musik, indem sie Ausdruck und Gefühlswirkung beschreiben; Ergebnis: Hörprotokoll."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Deutung von Briefgefühlen", "aktion": "Lernende prüfen eine KI-Deutung eines edierten Briefs an der Quelle, indem sie Aussagen zuordnen; Ergebnis: markierte Deutung mit Urteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Beratung in Stadt und Land", "aktion": "Lernende vergleichen KI-Beratung und persönliche Beratung in Stadt und Land nach Erreichbarkeit; Ergebnis: Vergleichstabelle."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Emotionserkennung und Grenzen", "aktion": "Lernende vergleichen, wie Menschen Gefühle erkennen und wie Emotionserkennung Gesichter einordnet; Ergebnis: Liste der Grenzen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort zu Sensor prüfen", "aktion": "Lernende prüfen eine vorgelegte KI-Erklärung zu Sensor und Sinneseindruck am Lehrbuch, indem sie Aussagen zuordnen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Begleiter als Projektthema", "aktion": "Lernende werten offengelegte KI-Beiträge als Material für ein Projekt aus, indem sie Fragestellung bilden; Ergebnis: Projektskizze mit Einordnung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Offengelegte Beiträge von Mensch und KI vergleichen und eine Hilfsentscheidung begründen.",
+  "sichtbar": {
+   "ergebnis": "Vergleich zweier offengelegter Beiträge und eine begründete Hilfsentscheidung liegen vor.",
+   "merkmale": [
+    "Vergleich nach Wirkung, Beziehung, Verantwortung, am Text belegt",
+    "Keine Gefühle der KI behauptet; Ton von Gefühl unterschieden",
+    "Hilfsentscheidung begründet: wann und bei wem Menschen helfen"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Gib zu zwei benannten Beiträgen jeweils zwei Merkmale an: Wirkung, Beziehung oder Verantwortung.", "nachweis": "Zwei Beiträge mit je zwei belegten Merkmalen"},
+   {"afb": "II", "auftrag": "Vergleiche zwei benannte Beiträge nach Wirkung, Beziehung und Verantwortung und belege am Wortlaut.", "nachweis": "Vergleichstabelle mit Textbelegen"},
+   {"afb": "III", "auftrag": "Begründe an einem neuen Fall eine Hilfsentscheidung: Wann holst du Unterstützung bei Menschen?", "nachweis": "Begründete Entscheidung mit Bezug auf den Vergleich"}
+  ],
+  "vorbereitung": [
+   {"titel": "Beiträge vergleichen vormachen", "lernende": "Lernende vergleichen zwei benannte Beiträge in einer Tabelle nach Wirkung, Beziehung, Verantwortung und belegen am Text.", "methodik": "Lehrkraft macht den Vergleich laut denkend vor; stellt fiktive, jeweils benannte Beiträge und das Raster bereit."},
+   {"titel": "Vergleich und Entscheidung", "lernende": "Lernende vergleichen zwei neue benannte Beiträge allein und begründen, wann sie Menschen um Hilfe bitten würden.", "methodik": "Lehrkraft gibt Rückmeldung am Raster. Fälle fiktiv, keine Selbstoffenbarung; Hinweis auf Beratungsangebote der Schule."},
+   {"titel": "Transfer: neuer Fall", "lernende": "Lernende vergleichen offengelegte Beiträge in einem neuen Kontext und begründen ihre Hilfsentscheidung schriftlich.", "methodik": "Lehrkraft legt einen neuen Fall mit benannten Beiträgen vor; Lernende prüfen zwei Urteile am Raster."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktive Beiträge, jeweils als Mensch oder KI benannt, als Ausdruck; Antwortbogen",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Beiträge lesen, nach drei Kriterien vergleichen, Hilfsentscheidung begründen",
+    "medium": "Papier: Antwortbogen mit Vergleichstabelle",
+    "nachweis": "Antwortbogen belegt Vergleich und Entscheidung; digitale Bearbeitung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fiktive, benannte Beiträge als Dateien, für alle gleich; Vergleichsvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Beiträge öffnen, in der Vorlage vergleichen, Textstellen markieren, Entscheidung begründen",
+    "medium": "Digitale Vergleichsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Vergleich mit Belegen und Entscheidung; Bearbeitung beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei benannte Beiträge zu einem fiktiven Fall; Vorlage für Vergleich und Entscheidung",
+    "zugang": "Material und Vorlage in der Lernplattform; Zwischenstände im Dateiordner",
+    "abfolge": "Phase 1 vergleichen, Zwischenstand sichern, Phase 2 Entscheidung begründen, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner",
+    "nachweis": "Ausgefüllte Vorlage; Eigenleistung im Kurzgespräch zur Hilfsentscheidung"
+   }
+  },
+  "formatwahl": "Papier belegt Vergleich und Entscheidung. Soll auch die digitale Auswertung der Beiträge geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Vergleichsbericht: Mensch- und KI-Beitrag",
+  "ampel": "ROT",
+  "lernprodukt": "Vergleichsbericht zu zwei offengelegten Beiträgen mit Raster und begründeter Hilfsentscheidung",
+  "formativ": "Rückmeldung zu Raster und Entwurf der Entscheidung; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende vergleichen einen neuen Beitrag live und begründen ihre Hilfsentscheidung",
+  "ki_regel": {
+   "uebung": "Übung an vorgelegten Beiträgen, ohne eigene Chats mit KI",
+   "material": "Vorgelegte KI-Beiträge, als KI benannt, zu einer fiktiven Sorge",
+   "live": "Nicht vorgesehen: persönliches Thema, Eigenleistung liegt im Vergleich",
+   "ohne_live": "Gesamte Bearbeitung und Kurzgespräch ohne Live-KI",
+   "nachweis": "Entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Zwei Antworten, ein Gefühl",
+  "ablauf": "Teilnehmende erhalten zwei benannte Antworten auf dieselbe fiktive Sorge, eine von einem Menschen, eine von einer KI. In 6 Min. vergleichen sie Wirkung, Beziehung, Verantwortung. Plenum.",
+  "moderation": "Sachlich bleiben, keine Maschinenschelte. Begründen ist Pflicht; der Ton der KI belegt kein Gefühl.",
+  "leitfrage": "Woran sollen Ihre Lernenden merken, dass ein freundlicher Ton noch keine Zuwendung ist?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Konkrete Beratungsangebote der Schule nicht bekannt; nur allgemein verwiesen.",
+  "„Simulierte Empathie“ gestrichen: fachdidaktisch nicht belegt. Bei Quelle als Begriffsangebot ergänzen.",
+  "Einsatz des schulischen KI-Chats im Unterricht vorab mit der Schule klären (Freigabe, Datenschutz)."
+ ]
 }

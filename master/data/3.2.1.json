@@ -80,7 +80,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Projektbericht auf Aufbau prüfen", "aktion": "Lernende lassen ihren Projektbericht auf Aufbau und Lesbarkeit prüfen, indem sie Hinweise abwägen; Ergebnis: überarbeitete Fassung mit Vermerk."}
  ],
  "pruefung": {
-  "kernhandlung": "Inhalte aus Text, Bild, Ton und Daten zu einem stimmigen Produkt zusammenführen.",
+  "kernhandlung": "Zusammenführen von Text, Bild, Ton und Daten zu einem stimmigen Produkt.",
   "sichtbar": {
    "ergebnis": "Zusammengeführtes Produkt mit einheitlicher Gestaltung, Quellenangabe und Export liegt vor.",
    "merkmale": [

@@ -75,7 +75,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Nutzungsnachweis für Projekt", "aktion": "Lernende führen für ihr Projekt einen KI-Nutzungsnachweis, indem sie Prompts, Datum und Änderungen festhalten; Ergebnis: Nachweis im Anhang."}
  ],
  "pruefung": {
-  "kernhandlung": "KI-Einsatz nach Risiko einordnen, gesetzliche Pflicht und Schulregel trennen und anwenden.",
+  "kernhandlung": "Ordnen und kennzeichnen: KI-Einsatz nach Risiko einordnen, Gesetz und Schulregel trennen.",
   "sichtbar": {
    "ergebnis": "Dreiteilige Einordnung eines Falls (Risiko, Art. 50, Schulregel) mit Kennzeichnungsvermerk.",
    "merkmale": [

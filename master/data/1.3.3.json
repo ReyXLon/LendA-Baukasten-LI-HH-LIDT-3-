@@ -40,7 +40,7 @@
   "tools": [],
   "ampel": "GELB",
   "indikatoren_ki": [
-   "führen ein Prompt-Quellenprotokoll mit Entscheidung übernommen, angepasst oder nicht verwendet.",
+   "führen ein Prompt-Protokoll: übernommen, angepasst oder verworfen.",
    "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
  },
@@ -79,7 +79,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Eingriffe im Projekttext", "aktion": "Lernende führen für ihr Projekt ein Protokoll über KI-Eingriffe, indem sie Prompt und Änderung notieren; Ergebnis: Versionsliste mit Entscheidung."}
  ],
  "pruefung": {
-  "kernhandlung": "Arbeitsschritte als Versionen festhalten, eine Publikation aktualisieren und die Änderung vermerken.",
+  "kernhandlung": "Versionen festhalten, eine Publikation aktualisieren und die Änderung vermerken.",
   "sichtbar": {
    "ergebnis": "Neue Version der Publikation mit Änderungsvermerk und Arbeitsprotokoll liegt vor.",
    "merkmale": [
@@ -102,7 +102,7 @@
    },
    {
     "titel": "Publikation selbst aktualisieren",
-    "lernende": "Lernende aktualisieren ein neues Übungsmaterial, führen ein Änderungsprotokoll und speichern jede Fassung.",
+    "lernende": "Lernende aktualisieren ein neues Übungsmaterial, führen ein Änderungsprotokoll und speichern jede Version.",
     "methodik": "Lehrkraft stellt Material mit zwei überholten Angaben und Quellen bereit und gibt Rückmeldung zum Vermerk; Lernende überarbeiten.",
     "zeit": "45 Min"
    },
@@ -147,7 +147,7 @@
   "prozessdokumente": "Das Änderungsprotokoll mit den Versionen geht als summativer Nachweis ein.",
   "ki_regel": {
    "uebung": "KI darf Aktualisierungen vorschlagen; jede Angabe wird an aktuellen Quellen geprüft",
-   "material": "Ein vorgelegtes KI-Änderungsprotokoll ist Material; seine Nachvollziehbarkeit wird beurteilt",
+   "material": "Vorgelegtes KI-Änderungsprotokoll ist Material; Nachvollziehbarkeit wird beurteilt",
    "live": "Live-KI erlaubt, nur für Aktualisierungsvorschläge; Prüfung und Vermerk machen Lernende",
    "ohne_live": "Kurzgespräch zu einer Änderung ohne KI",
    "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"

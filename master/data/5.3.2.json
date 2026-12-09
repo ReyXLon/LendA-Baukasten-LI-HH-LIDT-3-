@@ -1,102 +1,148 @@
 {
-  "nr": "5.3.2",
-  "titel": "Eigene Strategien zur Problemlösung mit anderen teilen",
-  "satz": "Ich kann meinen Lösungsweg so erklären, dass andere ihn nachmachen können.",
-  "erklaerung": "Wer eine Lösung gefunden hat, macht den Weg für andere nutzbar. Lernende halten Schritte in einer bebilderten Anleitung fest. Sie erklären ihre Fehlersuche an einem Beispiel und lassen andere den Weg testen.",
-  "beispiel": "Eine Schülerin erstellt eine Anleitung mit vier Bildschirmfotos zum Komprimieren großer Dateien. Ein Mitschüler testet sie und markiert Unklarheiten.",
-  "begriffe": [
-    ["Anleitung", "Geordnete Schritte mit Bildern, die eine Handlung nachvollziehbar machen."],
-    ["Usability-Test", "Eine andere Person folgt der Anleitung allein; Stolperstellen werden notiert."],
-    ["Fehlersuche erklären", "Vorgehen am Beispiel zeigen: Vermutung, Test, Ergebnis, nächste Idee."]
-  ],
-  "indikatoren": [
-    "erstellen eine Anleitung mit nummerierten Schritten und Bildern.",
-    "lassen eine Mitschülerin die Anleitung testen und überarbeiten sie.",
-    "erklären ihre Fehlersuche mit Vermutung, Test und Ergebnis."
-  ],
-  "stolpersteine": [
-    ["Zu viel Vorwissen", "Die Anleitung überspringt Schritte, die für Lernende selbstverständlich sind."],
-    ["Nur das Ergebnis", "Der Lösungsweg und die verworfenen Wege bleiben unsichtbar."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Anleitung prüfen lassen",
-    "erklaerung": "KI kann Anleitungen auf Lücken und Verständlichkeit prüfen. Lernende bewerten die Hinweise, testen mit Mitlernenden und entscheiden. Jg 5–7: Partnertest und Feedbackkarten statt KI-Chat.",
-    "beispiel": "Ab Jg 8 lässt ein Kurs den Anleitungstext auf unklare Schritte prüfen. Danach testet ein Mitschüler die überarbeitete Fassung.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "prüfen KI-Hinweise zur Anleitung und übernehmen nur begründete.",
-      "testen die überarbeitete Anleitung mit einer realen Person."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Kommunizieren und Dokumentieren", "aktion": "Lernende teilen ihren Lösungsweg, indem sie eine Anleitung zu einem Programmierfehler verfassen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Schreiben: instructions", "aktion": "Lernende schreiben ein englisches Tutorial, indem sie Schritte mit Bildern erklären.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Anleitungen", "aktion": "Lernende verfassen eine Anleitung, indem sie Schritte klar ordnen und mit Bildern ergänzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Kommunizieren", "aktion": "Lernende erklären einen Lösungsweg, indem sie ihn Schritt für Schritt mit Begründung dokumentieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende erklären ein Messverfahren, indem sie eine bebilderte Anleitung für ein Experiment erstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Argumentieren und Darstellen", "aktion": "Lernende teilen ihren Gedankengang, indem sie ein Problem und die verworfenen Lösungen darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Alltagskompetenz und Kommunikation", "aktion": "Lernende erstellen eine Anleitung für Verbraucher, indem sie einen Vorgang wie Kündigung in Schritten darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Gemeinschaft und Hilfe", "aktion": "Lernende helfen einander, indem sie Tipps in einer gemeinsamen Sammlung verständlich aufschreiben.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Gestalten und Dokumentieren", "aktion": "Lernende dokumentieren eine Gestaltungstechnik, indem sie Arbeitsschritte mit Bildern erklären.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Musik produzieren und vermitteln", "aktion": "Lernende erklären eine Aufnahmetechnik, indem sie Schritte mit Bildern und Hörbeispiel zeigen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Kommunizieren und Dokumentieren", "aktion": "Lernende prüfen ihre Anleitung, indem sie KI-Rückmeldungen auswerten und Lücken schließen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Schreiben: instructions", "aktion": "Lernende überarbeiten ihr englisches Tutorial, indem sie KI-Hinweise zu Klarheit prüfen und entscheiden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Schreiben: Überarbeiten", "aktion": "Lernende verbessern ihre Anleitung, indem sie KI-Rückmeldungen mit Partnerrückmeldung vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Kommunizieren und Argumentieren", "aktion": "Lernende prüfen KI-Lösungsdarstellungen, indem sie fehlende Begründungen ergänzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende überarbeiten ihre Versuchsanleitung, indem sie KI-Hinweise zu fehlenden Schritten prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Begründen und Erklären", "aktion": "Lernende erklären einander ihren Gedankengang, indem sie mit Feedbackkarten „Verstanden / unklar“ rückmelden (unplugged).", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Kommunikation und Verbraucher", "aktion": "Lernende prüfen KI-Hinweise zu einer Verbraucheranleitung, indem sie rechtliche Aussagen nachrecherchieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9", "stufe": 3, "bp": "Fachkompetenz: Verantwortung und Gemeinschaft", "aktion": "Lernende reflektieren Hilfsbereitschaft, indem sie fragen, wann KI-Hilfe Mitlernende ersetzt.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gestalten und Dokumentieren", "aktion": "Lernende überarbeiten ihre Techniken-Anleitung, indem sie KI-Hinweise zur Anschaulichkeit prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "10", "stufe": 3, "bp": "Fachkompetenz: Musik produzieren und vermitteln", "aktion": "Lernende prüfen KI-Hinweise zu ihrer Anleitung, indem sie Schritte am Instrument oder Gerät nachvollziehen.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Anleitung im Praxistest",
-    "ablauf": "Paare schreiben in 8 Min. eine Anleitung für einen Handgriff. Das andere Paar folgt ihr wörtlich und markiert Stolperstellen.",
-    "moderation": "Tester dürfen nicht nachfragen. Stolperstellen sofort überarbeiten lassen.",
-    "leitfrage": "Welche Gelegenheiten haben Ihre Lernenden, Lösungswege für andere sichtbar zu machen?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 10 · Lösungsweg erklären",
-    "muster": [
-      "Beschreibe die Schritte zur Lösung eines Problems bei [Thema deines Fachs]. (4 P · AFB I)",
-      "Gestalte daraus eine Anleitung für eine Mitschülerin. (3 P · AFB II)",
-      "Begründe, woran du erkennst, dass deine Anleitung verständlich ist. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Schritte vollständig und in sinnvoller Reihenfolge.",
-      "Anleitung klar gegliedert, mit Bildhinweis.",
-      "Begründung nennt Test mit realer Person."
-    ],
-    "stunden": [
-      ["Anleitung im Praxistest", "Paar: Anleitung schreiben und testen", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: neues Problem, Anleitung", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [],
-  "koennen": [
-    "wissen, dass eine gute Anleitung Vorwissen nicht voraussetzt.",
-    "erstellen Bildschirmfotos und beschriften sie für eine Anleitung.",
-    "ordnen Schritte nummeriert und prüfen sie auf Vollständigkeit.",
-    "erklären ihre Fehlersuche mit Vermutung, Test und Ergebnis.",
-    "nehmen Rückmeldungen zu ihrer Anleitung an und arbeiten sie ein.",
-    "beurteilen begründet, ob eine Anleitung für Mitlernende ausreicht."
-  ],
-  "kel": {
-    "titel": "Anleitungsmappe für den Kurs",
-    "produkt": "Anleitungsmappe mit zwei bebilderten Lösungswegen und Testprotokoll der Mitlernenden.",
-    "prozess": "Lerntagebuch, Peer-Test mit Rückmeldung, Überarbeitung mit Versionsverlauf, Reflexion.",
-    "summativ": "Bewertet wird das Lernprodukt: Anleitungen und Testprotokoll (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Peer-Test, Überarbeitung (z. B. 40 %).",
-    "eigenleistung": "Kurzgespräch zu einem Schritt; eigene Lösungswege je Person; Versionsverlauf.",
-    "ampel": "ROT"
-  },
-  "_unsicher": [
-    "bp-Formulierungen der Fächerkarten nicht mit den Hamburger Bildungsplänen abgeglichen.",
-    "Jahrgangszuordnung der Karten ist Empfehlung, nicht belegt."
+ "nr": "5.3.2",
+ "titel": "Eigene Strategien zur Problemlösung mit anderen teilen",
+ "satz": "Ich kann meinen Lösungsweg so erklären, dass andere ihn nachmachen können.",
+ "erklaerung": "Wer eine Lösung gefunden hat, macht den Weg für andere nutzbar. Lernende halten Schritte in einer bebilderten Anleitung fest, erklären ihre Fehlersuche und lassen andere den Weg testen.",
+ "beispiel": "Eine Schülerin erklärt in vier Schritten mit Bildschirmfotos, wie man große Dateien komprimiert. Ein Mitschüler testet sie.",
+ "begriffe": [
+  ["Anleitung", "Geordnete Schritte mit Bildern, die eine Handlung nachvollziehbar machen."],
+  ["Usability-Test", "Eine andere Person folgt der Anleitung allein; Stolperstellen werden notiert."],
+  ["Fehlersuche erklären", "Vorgehen zeigen: Vermutung, Test, Ergebnis, nächste Idee."]
+ ],
+ "indikatoren": [
+  "erstellen eine Anleitung mit nummerierten Schritten und Bildern.",
+  "lassen die Anleitung von einer Person testen und überarbeiten sie.",
+  "erklären ihre Fehlersuche mit Vermutung, Test und Ergebnis."
+ ],
+ "stolpersteine": [
+  ["Zu viel Vorwissen", "Die Anleitung überspringt Schritte, die für Lernende selbstverständlich sind."],
+  ["Nur das Ergebnis", "Lösungsweg und verworfene Wege bleiben unsichtbar."]
+ ],
+ "koennen": [
+  "wissen, dass eine gute Anleitung Vorwissen nicht voraussetzt.",
+  "erstellen Bildschirmfotos und beschriften sie für eine Anleitung.",
+  "ordnen Schritte nummeriert und prüfen sie auf Vollständigkeit.",
+  "erklären ihre Fehlersuche mit Vermutung, Test und Ergebnis.",
+  "führen einen Testlauf mit Mitlernenden durch und halten Stolperstellen fest.",
+  "nehmen Rückmeldungen an und arbeiten sie in die Anleitung ein.",
+  "beurteilen begründet, ob eine Anleitung für Mitlernende ausreicht."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Anleitung prüfen lassen",
+  "erklaerung": "KI kann Anleitungen auf Lücken prüfen. Lernende bewerten die Hinweise, testen mit Mitlernenden und entscheiden selbst.",
+  "beispiel": "Ein Kurs lässt den Anleitungstext auf unklare Schritte prüfen. Danach testet ein Mitschüler die überarbeitete Fassung.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen KI-Hinweise zur Anleitung und übernehmen nur begründete.",
+   "testen die überarbeitete Anleitung mit einer realen Person.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Programmierfehler erklären", "aktion": "Lernende teilen ihren Lösungsweg, indem sie eine Anleitung zu einem Programmierfehler schreiben; Ergebnis: Anleitung mit Fehlersuche."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Tutorial auf Englisch", "aktion": "Lernende schreiben ein englisches Tutorial, indem sie Schritte mit Bildern erklären; Ergebnis: nummerierte Instructions mit Screenshots."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Anleitung verfassen und testen", "aktion": "Lernende verfassen eine Anleitung, indem sie Schritte ordnen und eine Partnerin testen lassen; Ergebnis: überarbeitete bebilderte Anleitung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Lösungsweg dokumentieren", "aktion": "Lernende erklären einen Lösungsweg, indem sie jeden Schritt begründen; Ergebnis: Lösungsdokumentation für Mitlernende."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messverfahren erklären", "aktion": "Lernende erklären ein Messverfahren, indem sie eine bebilderte Versuchsanleitung schreiben; Ergebnis: getestete Anleitung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Gedankengang erklären", "aktion": "Lernende teilen ihren Gedankengang, indem sie Problem und verworfene Lösungen darlegen; Ergebnis: Gedankengang in Schritten."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Anleitung für Verbraucher", "aktion": "PGW: Anleitung für einen Vorgang wie Kündigung in Schritten schreiben; AuB: Arbeitsanleitung für einen Betriebsablauf erstellen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Tipps gemeinsam sammeln", "aktion": "Lernende helfen einander, indem sie Tipps verständlich aufschreiben; Ergebnis: Tippsammlung, von einer Partnerin getestet."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Gestaltungstechnik dokumentieren", "aktion": "Lernende dokumentieren eine Technik, indem sie Arbeitsschritte mit Bildern erklären; Ergebnis: Schrittanleitung."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Aufnahmetechnik erklären", "aktion": "Lernende erklären eine Aufnahmetechnik, indem sie Schritte mit Bildern und Hörbeispiel zeigen; Ergebnis: Anleitung."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Quellenanalyse erklären", "aktion": "Lernende erklären ihr Vorgehen bei einer Quellenanalyse, indem sie Schritte nummerieren; Ergebnis: Handlungsanleitung für Mitlernende."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Kartenauswertung erklären", "aktion": "Lernende erklären eine Kartenauswertung, indem sie Schritte mit Kartenausschnitten zeigen; Ergebnis: Anleitung mit Bildern."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Mikroskopieren erklären", "aktion": "Lernende erklären, wie man ein Präparat mikroskopiert, indem sie Schritte skizzieren; Ergebnis: getestete Schrittanleitung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsaufbau erklären", "aktion": "Lernende erklären einen Versuchsaufbau samt Sicherheitsregeln, indem sie Schritte mit Fotos ordnen; Ergebnis: Anleitung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Recherchemethode erklären", "aktion": "Lernende erklären ihre Recherchemethode, indem sie Schritte und verworfene Wege dokumentieren; Ergebnis: Methodenanleitung für den Kurs."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung zur Anleitung", "aktion": "Lernende prüfen ihre Anleitung, indem sie KI-Rückmeldung auswerten; Ergebnis: Liste geschlossener Lücken."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zum Tutorial", "aktion": "Lernende überarbeiten ihr englisches Tutorial, indem sie KI-Hinweise zur Klarheit prüfen; Ergebnis: Fassung mit Änderungsliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI- und Partnerfeedback", "aktion": "Lernende verbessern ihre Anleitung, indem sie KI-Rückmeldung mit Partnerrückmeldung vergleichen; Ergebnis: begründet überarbeitete Fassung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Lösungsdarstellung ergänzen", "aktion": "Lernende prüfen KI-Lösungsdarstellungen, indem sie fehlende Begründungen ergänzen; Ergebnis: vervollständigte Lösung mit Markierung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Versuchsanleitung mit KI prüfen", "aktion": "Lernende überarbeiten ihre Versuchsanleitung, indem sie KI-Hinweise zu fehlenden Schritten prüfen; Ergebnis: Änderungsliste."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "KI-Hinweise zum Gedankengang", "aktion": "Lernende prüfen KI-Hinweise zu ihrem Gedankengang, indem sie Lücken in der Begründung markieren; Ergebnis: überarbeitete Begründung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zu Anleitungen", "aktion": "PGW: KI-Hinweise zu einer Verbraucheranleitung rechtlich nachprüfen; AuB: KI-Hinweise zu einer Arbeitsanleitung mit dem Betriebsablauf abgleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Hilfe: KI oder Mitlernende", "aktion": "Lernende reflektieren, wann KI-Hilfe Mitlernende ersetzt, indem sie Beispiele abwägen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zur Anschaulichkeit", "aktion": "Lernende überarbeiten ihre Techniken-Anleitung, indem sie KI-Hinweise zur Anschaulichkeit prüfen; Ergebnis: Vorher-Nachher-Fassung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Anleitung am Gerät prüfen", "aktion": "Lernende prüfen KI-Hinweise zu ihrer Anleitung, indem sie Schritte am Instrument oder Gerät nachvollziehen; Ergebnis: korrigierte Anleitung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zur Methodenanleitung", "aktion": "Lernende prüfen KI-Hinweise zu ihrer Quellenanleitung, indem sie fehlende Schritte ergänzen; Ergebnis: ergänzte Anleitung mit Begründung."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Anleitung Kartenauswertung", "aktion": "Lernende prüfen eine KI-Anleitung zur Kartenauswertung, indem sie diese am Atlas ausführen; Ergebnis: Fehler- und Lückenliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Anleitung Mikroskopieren", "aktion": "Lernende prüfen eine KI-erzeugte Mikroskopieranleitung, indem sie die Schritte am Gerät testen; Ergebnis: korrigierte Fassung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Sicherheitshinweise prüfen", "aktion": "Lernende prüfen eine KI-Versuchsanleitung auf fehlende Sicherheitshinweise, indem sie diese mit der Vorlage abgleichen; Ergebnis: Ergänzungsliste."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "KI-Hinweise zur Methodenbeschreibung", "aktion": "Lernende prüfen KI-Hinweise zu ihrer Methodenbeschreibung, indem sie Lücken ergänzen; Ergebnis: überarbeitete Fassung mit Nutzungsvermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Einen Lösungsweg als Anleitung erklären und von einer anderen Person testen lassen.",
+  "sichtbar": {
+   "ergebnis": "Eine Anleitung mit Testergebnis und Überarbeitung liegt vor.",
+   "merkmale": [
+    "Schritte vollständig, nummeriert und in sinnvoller Reihenfolge",
+    "Ohne Vorwissen nachvollziehbar: Bildhinweis, klare Begriffe",
+    "Testergebnis genutzt: Stolperstelle benannt, Anleitung überarbeitet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne die Schritte eines bekannten Lösungswegs in der richtigen Reihenfolge.", "nachweis": "Nummerierte Schrittfolge"},
+   {"afb": "II", "auftrag": "Erkläre in der digitalen Phase einen Lösungsweg als Anleitung mit nummerierten Schritten und einem Bildschirmfoto.", "nachweis": "Anleitung mit Bild; Erstellung beobachtbar"},
+   {"afb": "III", "auftrag": "Teste eine fremde Anleitung Schritt für Schritt, markiere Stolperstellen und beurteile ihre Verständlichkeit.", "nachweis": "Markierte Stolperstellen mit begründetem Urteil"}
+  ],
+  "vorbereitung": [
+   {"titel": "Anleitung vormachen", "lernende": "Lernende ordnen Schritte eines Lösungswegs, nummerieren sie und ergänzen ein Bild.", "methodik": "Lehrkraft erklärt einen Lösungsweg laut denkend und stellt ein Raster bereit: Schritt, Bild, Hinweis, Stolperstelle.", "zeit": "45 Min"},
+   {"titel": "Eigene Anleitung testen lassen", "lernende": "Lernende schreiben eine Anleitung, lassen sie testen und überarbeiten sie nach den Stolperstellen.", "methodik": "Lehrkraft bildet Paare, stellt Material bereit und gibt Rückmeldung nach dem Raster; Tester dürfen nicht nachfragen.", "zeit": "45 Min"},
+   {"titel": "Fremde Anleitung beurteilen", "lernende": "Lernende testen eine neue fremde Anleitung und halten fest, welche Schritte fehlen.", "methodik": "Lehrkraft legt zwei fiktive Anleitungen aus anderem Fach vor; Lernende prüfen nach dem Raster und sichern schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Fachaufgabe mit Lösungsweg; fiktive Anleitung mit Lücken zum Testen",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Lösungsweg lesen, Anleitung schreiben, fremde Anleitung prüfen, Urteil schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Schritte, Bildskizze, Urteil",
+    "nachweis": "Antwortbogen belegt Anleitung und Urteil; Erstellung am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fachaufgabe, Dokumentationsvorlage und eine fremde Anleitung als Datei, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Lösungsweg ausführen, Anleitung mit Bildschirmfoto erstellen, fremde Anleitung testen",
+    "medium": "Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Anleitung und Urteil; das Erstellen am Gerät ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei Fachprobleme und eine Anleitungsvorlage; Testprotokoll für Mitlernende",
+    "zugang": "Vorlage in der Lernplattform; Testprotokoll im Linkdokument",
+    "abfolge": "Anleitung in Phase 1, Test durch Mitlernende, Überarbeitung in Phase 2, abgeben",
+    "medium": "Digitale Anleitungsvorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Anleitung, Testprotokoll, Überarbeitung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Antworten auf Papier belegen Anleitung und Urteil. Soll das Erstellen am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Phase."
+ },
+ "kel": {
+  "titel": "Anleitungsmappe für den Kurs",
+  "ampel": "ROT",
+  "lernprodukt": "Mappe mit zwei bebilderten Anleitungen und Testprotokoll der Mitlernenden",
+  "formativ": "Rückmeldung zu Entwurf und Testergebnis nach dem Raster; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende erklären einen Schritt ihrer Anleitung und begründen eine Überarbeitung",
+  "prozessdokumente": "Das Testprotokoll mit Überarbeitung geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI nicht vorgesehen; Rückmeldung zur Anleitung kommt von Mitlernenden",
+   "material": "keine",
+   "live": "Nicht vorgesehen: keine Live-KI in diesem Szenario",
+   "ohne_live": "Gesamte Erarbeitung und das Kurzgespräch ohne KI",
+   "nachweis": "entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Anleitung im Praxistest",
+  "ablauf": "Paare schreiben in 8 Min. eine Anleitung für einen Handgriff. Das andere Paar folgt ihr wörtlich und markiert Stolperstellen.",
+  "moderation": "Tester dürfen nicht nachfragen. Stolperstellen sofort überarbeiten lassen.",
+  "leitfrage": "Welche Gelegenheiten haben Ihre Lernenden, Lösungswege für andere sichtbar zu machen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

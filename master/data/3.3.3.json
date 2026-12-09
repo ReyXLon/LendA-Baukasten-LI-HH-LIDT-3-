@@ -21,7 +21,7 @@
  "koennen": [
   "nennen personenbezogene Daten: Bild, Stimme, Name, Adresse.",
   "erkennen, wer in Bild, Video oder Ton erkennbar ist.",
-  "gestalten Aufnahmen so, dass niemand erkennbar bleibt, etwa durch Ausschnitt oder Unschärfe.",
+  "gestalten Aufnahmen so, dass niemand erkennbar bleibt, z. B. per Ausschnitt.",
   "wissen, dass Einwilligungen zweckgebunden und widerrufbar sind.",
   "holen vor dem Teilen Einwilligungen ein und lassen ein Nein gelten.",
   "nehmen die Perspektive Betroffener ein, auch bei scherzhaft gemeinten Beiträgen.",
@@ -75,7 +75,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI und Befragungsdaten", "aktion": "Lernende prüfen, welche Befragungsdaten ihres Projekts nicht in KI-Werkzeuge gehören, indem sie Daten sortieren; Ergebnis: Datenliste mit Regel."}
  ],
  "pruefung": {
-  "kernhandlung": "Vor dem Teilen prüfen, wer erkennbar ist, und Einwilligung einholen oder Erkennbarkeit vermeiden.",
+  "kernhandlung": "Prüfen, wer erkennbar ist, und vor dem Teilen Einwilligung einholen oder Erkennbarkeit vermeiden.",
   "sichtbar": {
    "ergebnis": "Angepasstes Produkt und Prüfprotokoll mit Entscheidung zum Teilen liegen vor.",
    "merkmale": [
@@ -156,7 +156,7 @@
   "ki_regel": {
    "uebung": "Kein KI-Einsatz; Fotos und Stimmen echter Personen gehören nicht in KI-Werkzeuge",
    "material": "Keine vorgelegten KI-Ausgaben",
-   "live": "Live-KI nicht vorgesehen",
+   "live": "Nicht vorgesehen: keine Live-KI",
    "ohne_live": "Gesamte Prüfung und Kolloquium ohne KI",
    "nachweis": "Entfällt, keine Live-KI"
   }

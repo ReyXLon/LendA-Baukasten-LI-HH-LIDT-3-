@@ -80,7 +80,7 @@
   {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Textbausteine für Projekt", "aktion": "Lernende prüfen KI-Textbausteine für ihr Projekt an Quellen, indem sie Aussagen belegen; Ergebnis: Kapitel mit Änderungsliste und KI-Kennzeichnung."}
  ],
  "pruefung": {
-  "kernhandlung": "Vorhandene Inhalte prüfen, überarbeiten und begründet in ein eigenes Produkt einbinden.",
+  "kernhandlung": "Prüfen, überarbeiten und begründet einbinden: vorhandene Inhalte im eigenen Produkt.",
   "sichtbar": {
    "ergebnis": "Überarbeitete Fassung mit Änderungsliste, Quelle und Begründung liegt vor.",
    "merkmale": [
@@ -156,7 +156,7 @@
   "ampel": "GRÜN",
   "lernprodukt": "Endfassung mit Änderungsliste: Prüfung an zweiter Quelle und begründete Änderungen",
   "formativ": "Rückmeldung zu Prüfschritten und Änderungsliste im Entwurf; nicht benotet",
-  "eigenleistung": "Kolloquium: Lernende überarbeiten eine Stelle live und begründen drei Änderungen am Original",
+  "eigenleistung": "Kolloquium: Lernende prüfen eine Stelle live, überarbeiten sie und begründen drei Änderungen",
   "prozessdokumente": "Änderungsliste und Entwurf gehen als summativer Leistungsnachweis in die Bewertung ein.",
   "ki_regel": {
    "uebung": "KI-Ausgaben dürfen in der Übung als Rohmaterial geprüft und überarbeitet werden",
