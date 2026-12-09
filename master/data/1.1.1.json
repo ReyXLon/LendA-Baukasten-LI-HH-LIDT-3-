@@ -90,7 +90,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Unterscheide bei zwei Angaben Thema und Leitfrage und nenne das Merkmal der Eingrenzung.", "nachweis": "Zwei Zuordnungen mit je einem Merkmal"},
-   {"afb": "II", "auftrag": "Formuliere zu einem vorgegebenen Thema eine Leitfrage und lege eine Suchliste mit vier Teilfragen an.", "nachweis": "Leitfrage und Suchliste mit vier Teilfragen"},
+   {"afb": "II", "auftrag": "Formuliere zu einem Thema Leitfrage und vier Teilfragen; begründe in einem Satz, wofür du die Informationen brauchst.", "nachweis": "Leitfrage, vier Teilfragen, Zweck in einem Satz"},
    {"afb": "III", "auftrag": "Beurteile zwei Leitfragen zu einem neuen Thema und begründe, welche besser eingegrenzt und beantwortbar ist.", "nachweis": "Urteil mit Bezug auf Eingrenzung und Zweck"}
   ],
   "vorbereitung": [

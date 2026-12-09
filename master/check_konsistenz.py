@@ -44,7 +44,8 @@ def regel_A(i, d):
     if amp == "GRÜN" and live_aus: f.append("KEL GRÜN, aber Live-KI ausgeschlossen")
     seite = d["ki_block"]["ampel"]
     if amp == "ROT" and seite == "GRÜN": f.append("Mit-KI-Seite GRÜN, KEL ROT: Unterschied begründen oder angleichen")
-    if tm and amp == "ROT" and live_aus:
+    demo = all(re.search(r"lehrkraft|demonstration|demo\b|übungsfall|uebungsfall", (x.get("warum", "") + " " + x.get("wie", "")), re.I) for x in tm)
+    if tm and amp == "ROT" and live_aus and not demo:
         f.append("tool_mehrwert nennt ein Werkzeug, KEL ROT/ohne Live-KI: Rolle als Lehrkraft-Demo/Übung kennzeichnen")
     return f
 

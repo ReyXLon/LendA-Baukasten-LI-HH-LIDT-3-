@@ -12,7 +12,7 @@ import io, os, re, sys, json, html, glob, subprocess
 
 M = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(M)
-VERSION = "v_0.3.1"
+VERSION = "v_0.4"
 STAND = "09.12.2026"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 E = lambda s: html.escape(s or "", quote=False)

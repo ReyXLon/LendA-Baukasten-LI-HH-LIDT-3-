@@ -86,7 +86,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Nenne drei Einstellungen für Anzeige oder Bedienung und beschreibe ihre Wirkung.", "nachweis": "Drei Einstellungen mit Wirkung"},
-   {"afb": "II", "auftrag": "Richte eine Anpassung ein (Ansicht, Vorlage oder Kurzbefehl) und teste sie an einer Aufgabe.", "nachweis": "Eingerichtete Anpassung mit Testergebnis"},
+   {"afb": "II", "auftrag": "Richte eine Anpassung (Ansicht, Vorlage, Kurzbefehl) ein, teste sie und setze sie zurück.", "nachweis": "Anpassung, Testergebnis, wiederhergestellter Ausgangszustand"},
    {"afb": "III", "auftrag": "Beurteile, ob die Anpassung nützt, und begründe; nenne Risiko und Rücksetzweg.", "nachweis": "Urteil mit Begründung und Rücksetzweg"}
   ],
   "vorbereitung": [

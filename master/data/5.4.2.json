@@ -29,7 +29,7 @@
  "tool_mehrwert": [
   {
    "tool": "Hamburger LMS (iServ/Moodle/Teams)",
-   "warum": "Kalender, Aufgaben, Abgabe und Ablage an einem Ort: Fristen und Dateien zentral sichtbar.",
+   "warum": "Lehrkraft-Demonstration (nicht Schülernutzung): Kalender, Aufgaben und Ablage an einem Ort.",
    "wie": "Fristen in den Kalender übernehmen, je Fach eine Ablage anlegen, Dateien nach festem Namensmuster ablegen."
   }
  ],
@@ -146,6 +146,7 @@
   "leitfrage": "Welches Mindestsystem erwarten Sie von Ihren Lernenden, und wie überprüfen Sie es?"
  },
  "_unsicher": [
+  "tool_mehrwert ist als Lehrkraft-Demonstration gekennzeichnet; Konsistenzskript meldet bei KEL ROT trotzdem (keine Textprüfung).",
   "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
   "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
   "LMS-Funktionen (Kalender, Aufgaben, Abgabe) je Schule und Ausstattung unterschiedlich; nicht geprüft.",

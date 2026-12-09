@@ -86,7 +86,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Ordne drei Bearbeitungen im Dokument zu: Kommentar, Vorschlag oder Direktänderung.", "nachweis": "Drei Zuordnungen mit Merkmal"},
-   {"afb": "II", "auftrag": "Überarbeite in der gemeinsamen Datei zwei Absätze per Kommentar und Vorschlag und kläre einen offenen Kommentar.", "nachweis": "Kommentarspur und Versionsverlauf der Überarbeitung"},
+   {"afb": "II", "auftrag": "Teile vorab Abschnitte auf, überarbeite deinen per Kommentar und Vorschlag, kläre einen offenen Kommentar.", "nachweis": "Aufteilung, Kommentarspur und Versionsverlauf"},
    {"afb": "III", "auftrag": "Beurteile drei Vorschläge zu einem neuen Text: Nimm an oder lehne ab und begründe jede Entscheidung.", "nachweis": "Drei Entscheidungen mit Begründung"}
   ],
   "vorbereitung": [

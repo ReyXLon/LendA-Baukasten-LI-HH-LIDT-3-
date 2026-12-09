@@ -10,7 +10,7 @@ import io, os, re, sys, json, glob, collections
 
 M = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(M)
 BER = json.load(io.open(os.path.join(M, "bereiche.json"), encoding="utf-8"))
-VERSION = "v_0.3.1"
+VERSION = "v_0.4"
 NEU = ["Geschichte", "Geographie", "Biologie", "Chemie", "Seminar"]
 ALT = ["Prüfbaustein (10 P)", "Pflichtstunden", "3 Pflichtstunden vorher", "Testfassung", "LendA-Kompetenz-Template · Testfassung", "Hamburger Setzung",
        "Mini-Erwartungshorizont", "Digitale Klassenarbeit · 90 Min <span", "11/12", "Version 0.2", "v0.2", "v0.1"]

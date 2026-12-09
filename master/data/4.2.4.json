@@ -86,7 +86,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Entnimm der Beschreibung eines fiktiven Dienstes Altersfreigabe und Preis.", "nachweis": "Altersangabe und Preis mit Fundstelle"},
-   {"afb": "II", "auftrag": "Prüfe einen fiktiven Dienst: Finde Schutzoptionen und Kündigungsfrist und berechne die Gesamtkosten.", "nachweis": "Fundstellen und nachvollziehbare Kostenrechnung"},
+   {"afb": "II", "auftrag": "Prüfe einen fiktiven Dienst: Finde Schutzoptionen, Kündigungsfrist; benenne Kostenfallen (Abo, Probezeit); berechne die Kosten.", "nachweis": "Fundstellen, benannte Kostenfallen, Kostenrechnung"},
    {"afb": "III", "auftrag": "Beurteile begründet, ob du den Dienst nutzt; stütze dich auf Alter, Kosten und Schutzoptionen.", "nachweis": "Entscheidung mit Begründung aus drei Prüfkriterien"}
   ],
   "vorbereitung": [

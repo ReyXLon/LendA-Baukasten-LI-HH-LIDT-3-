@@ -86,7 +86,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Ordne vier Einträge der Beitragsspur zu: Person, Teil und Zeitpunkt aus Protokoll oder Versionsverlauf.", "nachweis": "Vier Zuordnungen mit Beleg"},
-   {"afb": "II", "auftrag": "Führe zwei Teilergebnisse in der gemeinsamen Tabelle zusammen und belege deinen Beitrag per Kommentar.", "nachweis": "Tabelle mit Zusammenführung und Beitragsbeleg"},
+   {"afb": "II", "auftrag": "Führe zwei Teilergebnisse in der Tabelle zusammen, prüfe auf Lücken und Doppelungen, belege deinen Beitrag.", "nachweis": "Tabelle ohne Lücken und Doppelungen, Beitragsbeleg"},
    {"afb": "III", "auftrag": "Beurteile an Beitragsprotokoll und Kommentar, ob ein KI-Beitrag übernommen wird, und begründe die Entscheidung.", "nachweis": "Entscheidung mit Beleg und Begründung"}
   ],
   "vorbereitung": [

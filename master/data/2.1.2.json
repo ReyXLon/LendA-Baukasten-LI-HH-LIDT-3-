@@ -87,7 +87,7 @@
   "bausteine": [
    {"afb": "I", "auftrag": "Nenne zu einem Anliegen zwei geeignete Kanäle und je ein Merkmal: Zweck, Zielgruppe oder Vertraulichkeit.", "nachweis": "Zwei Kanäle mit je einem Merkmal"},
    {"afb": "II", "auftrag": "Wähle für ein Anliegen in der Lernplattform den Kanal, verfasse dort die Nachricht und begründe die Wahl.", "nachweis": "Nachricht im Kanal, Begründung mit zwei Kriterien"},
-   {"afb": "III", "auftrag": "Beurteile eine KI-Antwort auf ein neues Anliegen: Nenne Chance und Grenze und entscheide, ob ein Mensch beraten sollte.", "nachweis": "Urteil mit Chance, Grenze und Kriterium"}
+   {"afb": "III", "auftrag": "Beurteile eine KI-Antwort zu einem neuen Anliegen: Nenne Chance, Grenze; entscheide, ob ein persönliches Gespräch besser ist.", "nachweis": "Urteil mit Chance, Grenze, Gesprächsentscheidung"}
   ],
   "vorbereitung": [
    {"titel": "Kanalwahl vormachen", "lernende": "Lernende ordnen drei Fallkarten Kanälen zu und notieren Kriterien: Zweck, Zielgruppe, Vertraulichkeit.", "methodik": "Lehrkraft entscheidet einen Fall laut denkend vor und stellt Fallkarten und Kriterienraster bereit.", "zeit": "45 Min"},

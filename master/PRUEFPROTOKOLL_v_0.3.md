@@ -11,7 +11,7 @@ Erzeugt aus `master/data/*.json` (`py -3 master/protokoll.py`). Nur zur Abnahme;
 - **Fach-/Jahrgangszuordnung:** 65 Hinweise
 - **Bildungsplanbezug:** 61 Hinweise
 - **Zeitrichtwerte:** 55 Hinweise
-- **Sonstiges:** 36 Hinweise
+- **Sonstiges:** 38 Hinweise
 - **Rechtsstand:** 17 Hinweise
 - **Funktionsumfang Werkzeug/Plattform:** 15 Hinweise
 - **Verortung Seminar:** 4 Hinweise
@@ -224,6 +224,7 @@ Erzeugt aus `master/data/*.json` (`py -3 master/protokoll.py`). Nur zur Abnahme;
 - Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.
 - Rechte auf Barrierefreiheit nur allgemein genannt; PGW klärt die Rechtsgrundlagen.
 ### 4.3.4
+- tool_mehrwert ist als Lehrkraft-Demonstration gekennzeichnet; Konsistenzskript meldet bei KEL ROT trotzdem (keine Textprüfung).
 - Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.
 - Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.
 - Konkrete Beratungsangebote der Schule nicht bekannt; nur allgemein verwiesen.
@@ -283,6 +284,7 @@ Erzeugt aus `master/data/*.json` (`py -3 master/protokoll.py`). Nur zur Abnahme;
 - Mathematik 7/8 „Tutor“-Erklärkarten ist Vorschlag, kein belegtes Format.
 - Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte.
 ### 5.4.2
+- tool_mehrwert ist als Lehrkraft-Demonstration gekennzeichnet; Konsistenzskript meldet bei KEL ROT trotzdem (keine Textprüfung).
 - Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.
 - Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.
 - LMS-Funktionen (Kalender, Aufgaben, Abgabe) je Schule und Ausstattung unterschiedlich; nicht geprüft.

@@ -92,7 +92,7 @@
   "bausteine": [
    {"afb": "I", "auftrag": "Nenne drei Prüfschritte der Herkunftsprüfung und ordne sie einem fiktiven Beitrag zu.", "nachweis": "Drei Schritte mit Bezug zum Beitrag"},
    {"afb": "II", "auftrag": "Prüfe einen fiktiven Beitrag auf Herkunft, Kontext und Plausibilität und protokolliere Fundstellen.", "nachweis": "Herkunftsprotokoll mit Fundstellen"},
-   {"afb": "III", "auftrag": "Entscheide bei offener Evidenz: zurückstellen, weiter prüfen oder melden. Begründe.", "nachweis": "Entscheidung mit Begründung und nächstem Schritt"}
+   {"afb": "III", "auftrag": "Entscheide bei offener Evidenz: zurückstellen, prüfen, melden; begründe, warum Fehler im Bild suchen nicht reicht.", "nachweis": "Entscheidung mit Begründung und nächstem Schritt"}
   ],
   "vorbereitung": [
    {"titel": "Herkunftsprüfung vormachen", "lernende": "Lernende prüfen einen fiktiven Beitrag Schritt für Schritt und halten Zwischenergebnisse fest.", "methodik": "Lehrkraft prüft laut denkend; Fallkarte und Raster: Herkunft, Kontext, Plausibilität, Entscheidung.", "zeit": "45 Min"},

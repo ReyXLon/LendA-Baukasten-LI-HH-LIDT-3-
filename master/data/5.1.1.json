@@ -85,8 +85,8 @@
    ]
   },
   "bausteine": [
-   {"afb": "I", "auftrag": "Nenne zu einer Aufgabenbeschreibung Anforderungen an Zugang, Dateiformat und Funktion.", "nachweis": "Liste mit je einer Anforderung zu Zugang, Format, Funktion"},
-   {"afb": "II", "auftrag": "Leite aus der Aufgabe eine Anforderungsliste ab und ordne sie nach Muss und Kann.", "nachweis": "Anforderungsliste mit Einordnung Muss oder Kann"},
+   {"afb": "I", "auftrag": "Nenne zur Aufgabe Zugänge, Dateiformate und Funktionen, die die Gruppe braucht.", "nachweis": "Liste mit je einer Anforderung zu Zugang, Format, Funktion"},
+   {"afb": "II", "auftrag": "Leite aus der Aufgabe eine Anforderungsliste mit mindestens fünf Einträgen ab; ordne sie nach Muss und Kann.", "nachweis": "Anforderungsliste mit Einordnung Muss oder Kann"},
    {"afb": "III", "auftrag": "Beurteile an einer vorgelegten Umgebungsbeschreibung, ob sie die Muss-Anforderungen erfüllt, und begründe.", "nachweis": "Urteil mit Abgleich je Muss-Anforderung"}
   ],
   "vorbereitung": [

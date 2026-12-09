@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""LendA-Baukasten · maschinelle Pruefung der Inhaltsdaten (Standard v_0.3)
+"""LendA-Baukasten · maschinelle Pruefung der Inhaltsdaten (Standard v_0.4)
 
   py -3 master/check.py            alle 65 IDs pruefen (Menge, Schema, Baender, Limits, Verbote)
   py -3 master/check.py 1.2.2 5.5  einzelne IDs oder Praefixe pruefen

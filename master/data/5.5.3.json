@@ -87,7 +87,7 @@
   "bausteine": [
    {"afb": "I", "auftrag": "Ordne in einem vorgelegten Flussdiagramm Start, Entscheidung, Wiederholung und Ende zu.", "nachweis": "Vier Elemente korrekt benannt"},
    {"afb": "II", "auftrag": "Plane einen Ablauf als Flussdiagramm, setze ihn in der digitalen Phase um und teste mit drei Eingaben.", "nachweis": "Diagramm, lauffähige Umsetzung, Testprotokoll; Durchführung beobachtbar"},
-   {"afb": "III", "auftrag": "Überarbeite deinen Ablauf nach dem Test, wie der Auftrag es verlangt; belege Vorher, Nachher und Grund.", "nachweis": "Vorher-Fassung, Nachher-Fassung, Begründung der Änderung"}
+   {"afb": "III", "auftrag": "Beurteile deinen Ablauf nach dem Test und überarbeite ihn; begründe Vorher, Nachher und Änderung.", "nachweis": "Vorher-Fassung, Nachher-Fassung, Begründung der Änderung"}
   ],
   "vorbereitung": [
    {"titel": "Ablauf planen und testen", "lernende": "Lernende planen einen Ablauf als Flussdiagramm, testen ihn mit drei Eingaben und notieren Fehler.", "methodik": "Lehrkraft plant ein Beispiel laut denkend und stellt ein Raster bereit: Eingabe, Bedingung, Wiederholung, Testfälle.", "zeit": "45 Min"},

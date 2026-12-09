@@ -270,7 +270,7 @@
   }
  ],
  "pruefung": {
-  "kernhandlung": "Aussagen einer Darstellung mit der Originalstelle abgleichen und das Urteil begründen.",
+  "kernhandlung": "Aussagen einer Darstellung mit der vorgelegten Originalstelle abgleichen und das Urteil begründen.",
   "sichtbar": {
    "ergebnis": "Fundstelle, Abgleich und Urteil zu einer Aussage liegen nachvollziehbar vor.",
    "merkmale": [
@@ -287,7 +287,7 @@
    },
    {
     "afb": "II",
-    "auftrag": "Finde zu einer Aussage die Originalstelle und gleiche beide nach den Kriterien ab: Fundstelle, Wortlaut, Abweichung.",
+    "auftrag": "Gleiche eine Aussage mit der vorgelegten Originalstelle ab: Fundstelle, Wortlaut, Abweichung.",
     "nachweis": "Fundstelle, zitierter Wortlaut und benannte Abweichung"
    },
    {
@@ -349,11 +349,11 @@
   "eigenleistung": "Kommentierte Revision: Lernende überarbeiten einen Abgleich und erläutern im Kurzgespräch eine Fundstelle",
   "prozessdokumente": "Die Vorlage mit Fundstellen geht als summativer Leistungsnachweis in die Bewertung ein.",
   "ki_regel": {
-   "uebung": "Live-KI darf das Finden üben; jede Fundstelle wird am Original belegt",
+   "uebung": "Live-KI darf das Finden üben; Leistung gleicht eine vorgelegte Stelle ab",
    "material": "Eine vorgelegte KI-Zusammenfassung ist Material; ihre Aussagen werden am Original geprüft",
-   "live": "Live-KI erlaubt, nur zum Auffinden möglicher Originalstellen; Beleg am Original",
+   "live": "Live-KI nicht vorgesehen: Originalstelle liegt vor, Abgleich ohne KI",
    "ohne_live": "Kurzgespräch zu einer Fundstelle und mündliche Begründung des Urteils ohne KI",
-   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+   "nachweis": "Entfällt, keine Live-KI"
   }
  },
  "fobi": {

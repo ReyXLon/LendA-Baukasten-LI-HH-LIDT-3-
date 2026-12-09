@@ -29,7 +29,7 @@
  "tool_mehrwert": [
   {
    "tool": "AiS.chat (Hamburg)",
-   "warum": "Schulisch bereitgestellter KI-Chat: Ein KI-Beitrag zu einer erfundenen Sorge entsteht im Unterricht.",
+   "warum": "Lehrkraft-Demonstration (nicht Schülernutzung): KI-Beitrag zu einer erfundenen Sorge als Vergleichsmaterial.",
    "wie": "Erfundene Sorge eingeben, Beitrag als „KI“ benennen, neben einen Menschenbeitrag legen, vergleichen."
   }
  ],
@@ -145,6 +145,7 @@
   "leitfrage": "Woran sollen Ihre Lernenden merken, dass ein freundlicher Ton noch keine Zuwendung ist?"
  },
  "_unsicher": [
+  "tool_mehrwert ist als Lehrkraft-Demonstration gekennzeichnet; Konsistenzskript meldet bei KEL ROT trotzdem (keine Textprüfung).",
   "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
   "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
   "Konkrete Beratungsangebote der Schule nicht bekannt; nur allgemein verwiesen.",

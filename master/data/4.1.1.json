@@ -86,7 +86,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Ordne in einer fiktiven Nachricht Absender, Linkziel und Anhang als auffällig oder unauffällig ein.", "nachweis": "Drei Einordnungen mit je einem Merkmal"},
-   {"afb": "II", "auftrag": "Prüfe eine fiktive Nachricht am Übungsgerät: Markiere Warnsignale und kontrolliere das Linkziel ohne Klick.", "nachweis": "Markierte Nachricht, Notiz zum Linkziel, Signalliste"},
+   {"afb": "II", "auftrag": "Prüfe eine fiktive Nachricht am Übungsgerät: Markiere Warnsignale, kontrolliere das Linkziel ohne Klick, erkläre das Risiko.", "nachweis": "Markierte Nachricht, Linknotiz, Risiko in eigenen Worten"},
    {"afb": "III", "auftrag": "Prüfe eine neue Nachricht, entscheide über das Öffnen und begründe mit benannten Warnsignalen.", "nachweis": "Entscheidung, Begründung mit Signalen, nächster Schritt"}
   ],
   "vorbereitung": [

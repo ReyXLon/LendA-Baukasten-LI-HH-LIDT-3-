@@ -11,7 +11,7 @@
  ],
  "indikatoren": [
   "geben zu Texten und Bildern Autor, Titel, Datum und Link an.",
-  "führen das Quellenverzeichnis während der Recherche.",
+  "legen zu einem Beitrag ein Quellenverzeichnis aller Quellen an.",
   "trennen eigene Gedanken sichtbar von übernommenen Inhalten."
  ],
  "stolpersteine": [
@@ -86,8 +86,8 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Ordne vier Angaben als vollständig oder unvollständig ein und nenne je das fehlende Merkmal.", "nachweis": "Vier Einordnungen mit fehlendem Merkmal"},
-   {"afb": "II", "auftrag": "Gib zu einem Beitrag drei Quellen vollständig an und kennzeichne einen vorgegebenen KI-Anteil mit Prompt, Antwort und Änderung.", "nachweis": "Quellenliste und Kennzeichnung in der Vorlage"},
-   {"afb": "III", "auftrag": "Beurteile die Kennzeichnung eines neuen Beitrags auf Vollständigkeit und markiere, was eigene Leistung ist.", "nachweis": "Urteil mit Fundstelle, Eigenleistung markiert"}
+   {"afb": "II", "auftrag": "Gib zu Text und Bild je Autor, Titel, Datum, Link an; kennzeichne einen KI-Anteil mit Prompt, Antwort, Änderung.", "nachweis": "Quellenverzeichnis mit Kennzeichnung in der Vorlage"},
+   {"afb": "III", "auftrag": "Beurteile die Kennzeichnung eines neuen Beitrags und trenne eigene Gedanken sichtbar von Übernommenem.", "nachweis": "Urteil mit Fundstelle; Eigenes sichtbar getrennt"}
   ],
   "vorbereitung": [
    {"titel": "Angaben vormachen", "lernende": "Lernende ergänzen in einem Beispielbeitrag fehlende Quellenangaben und kennzeichnen einen KI-Anteil.", "methodik": "Lehrkraft zeigt beides laut denkend; Vorlage: Urheber, Titel, Datum, Fundort, Prompts, Antwort, Änderung.", "zeit": "45 Min"},

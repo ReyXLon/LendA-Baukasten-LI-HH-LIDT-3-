@@ -86,7 +86,7 @@
   },
   "bausteine": [
    {"afb": "I", "auftrag": "Ordne vier Freigabefälle dem engsten passenden Recht zu: lesen, kommentieren oder bearbeiten.", "nachweis": "Vier Zuordnungen mit je einem Merkmal"},
-   {"afb": "II", "auftrag": "Gib im Übungsordner eine Datei für eine Gruppe frei, benenne sie nach Muster und kommentiere einen Link.", "nachweis": "Freigabe prüfbar, Dateiname, Linkkommentar"},
+   {"afb": "II", "auftrag": "Gib im Übungsordner eine Datei frei, benenne sie nach Muster, ergänze einen Link um einen Satz zu Inhalt und Quelle.", "nachweis": "Freigabe prüfbar, Dateiname, Linksatz mit Quelle"},
    {"afb": "III", "auftrag": "Beurteile eine neue Freigabe: Nenne Risiken, schlage ein engeres Recht vor und begründe es.", "nachweis": "Urteil mit Risiko, Alternative, Begründung"}
   ],
   "vorbereitung": [

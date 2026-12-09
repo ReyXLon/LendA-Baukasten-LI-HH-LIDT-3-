@@ -87,7 +87,7 @@
   "bausteine": [
    {"afb": "I", "auftrag": "Nenne die Schritte eines bekannten Lösungswegs in der richtigen Reihenfolge.", "nachweis": "Nummerierte Schrittfolge"},
    {"afb": "II", "auftrag": "Erkläre in der digitalen Phase einen Lösungsweg als Anleitung mit nummerierten Schritten und einem Bildschirmfoto.", "nachweis": "Anleitung mit Bild; Erstellung beobachtbar"},
-   {"afb": "III", "auftrag": "Teste eine fremde Anleitung Schritt für Schritt, markiere Stolperstellen und beurteile ihre Verständlichkeit.", "nachweis": "Markierte Stolperstellen mit begründetem Urteil"}
+   {"afb": "III", "auftrag": "Teste eine fremde Anleitung; erkläre die Fehlersuche mit Vermutung, Test, Ergebnis; beurteile die Verständlichkeit.", "nachweis": "Stolperstellen mit Vermutung, Test, Ergebnis, Urteil"}
   ],
   "vorbereitung": [
    {"titel": "Anleitung vormachen", "lernende": "Lernende ordnen Schritte eines Lösungswegs, nummerieren sie und ergänzen ein Bild.", "methodik": "Lehrkraft erklärt einen Lösungsweg laut denkend und stellt ein Raster bereit: Schritt, Bild, Hinweis, Stolperstelle.", "zeit": "45 Min"},
