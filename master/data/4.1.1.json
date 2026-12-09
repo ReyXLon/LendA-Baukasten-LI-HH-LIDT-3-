@@ -1,103 +1,147 @@
 {
-  "nr": "4.1.1",
-  "titel": "Risiken und Gefahren in digitalen Umgebungen kennen, reflektieren und berücksichtigen",
-  "satz": "Ich kann Risiken in digitalen Umgebungen erkennen und mein Handeln darauf einstellen.",
-  "erklaerung": "Lernende kennen typische Risiken: Phishing, manipulierte Dateien, gefälschte Webseiten, Kostenfallen. Sie erkennen Warnsignale und unterscheiden sie von harmlosen Auffälligkeiten. Daraus folgt ein eigenes Vorgehen: prüfen, nicht klicken, melden.",
-  "beispiel": "Eine fiktive Nachricht droht mit Kontosperrung und nennt einen Link. Lernende markieren Absender, Zeitdruck und Linkziel als Warnsignale.",
-  "begriffe": [
-    ["Phishing", "Betrugsversuch: Gefälschte Nachricht lockt zur Preisgabe von Zugangsdaten oder zum Klick."],
-    ["Warnsignal", "Auffälligkeit, die zur Prüfung zwingt: Zeitdruck, fremder Absender, unpassendes Linkziel."],
-    ["Schadsoftware", "Programm oder Datei, die Geräte oder Daten schädigt oder ausspäht."]
-  ],
-  "indikatoren": [
-    "markieren in einer Beispielnachricht mindestens drei Warnsignale.",
-    "erklären das Risiko einer manipulierten Datei oder Webseite in eigenen Worten.",
-    "nennen nächste Schritte bei Verdacht: nicht klicken, prüfen, melden."
-  ],
-  "stolpersteine": [
-    ["Fehlerfrei gleich sicher", "Gute Rechtschreibung ist kein Echtheitsbeleg. Absender, Linkziel und Handlungsdruck zählen."],
-    ["Alles gefährlich", "Pauschale Angst lähmt. Ziel ist gezieltes Prüfen, nicht Vermeiden jeder Nutzung."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Täuschung wird glatter, Prüfen bleibt nötig",
-    "erklaerung": "KI-Sprachmodelle erzeugen fehlerfreie, personalisierte Betrugstexte. Rechtschreibfehler taugen daher nicht mehr als Warnsignal. Lernende reflektieren, welche Prüfschritte unabhängig vom Sprachstil tragen.",
-    "beispiel": "Die Klasse vergleicht zwei von der Lehrkraft vorbereitete Nachrichten, eine echt, eine KI-geglättet. Sie begründen ihre Einschätzung nur mit Absender, Linkziel und Handlungsdruck.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "begründen, warum sprachliche Qualität allein keine Echtheit belegt.",
-      "wenden Prüfschritte unabhängig vom Stil auf eine KI-geglättete Nachricht an."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende bewerten das Risiko einer Datei, indem sie Endung, Herkunft und Größe prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende erkennen Warnsignale in einer englischen Betrugsmail, indem sie Anrede, Druck und Link markieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Texte untersuchen", "aktion": "Lernende untersuchen die Sprache von Betrugsnachrichten, indem sie Appelle und Dringlichkeitsformeln markieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Wahrscheinlichkeit", "aktion": "Lernende schätzen Risiken ein, indem sie Eintrittswahrscheinlichkeit und Schaden gegenüberstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende prüfen eine geladene Messdatei auf Manipulation, indem sie Quelle und Werteverlauf vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Argumente prüfen", "aktion": "Lernende prüfen Drohargumente in Betrugsnachrichten, indem sie Behauptung und Begründung trennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende beurteilen Betrugsmaschen, indem sie rechtliche Folgen und Meldewege zuordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende erörtern Verantwortung gegenüber Betrugsopfern, indem sie fiktive Fälle auf Würde prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung wahrnehmen", "aktion": "Lernende erkennen Täuschung durch Gestaltung, indem sie Logo, Layout und Farben vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende erkennen Risiken bei Musikdownloads, indem sie Quelle und Dateityp prüfen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende prüfen KI-geglättete Phishing-Texte, indem sie Linkziel und Absender technisch kontrollieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Leseverstehen", "aktion": "Lernende vergleichen zwei englische Mustermails, indem sie Warnsignale jenseits der Sprachqualität benennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Texte untersuchen", "aktion": "Lernende bewerten, ob KI-Texte Betrug glaubwürdiger machen, indem sie Sprachmerkmale vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende bewerten einen KI-Spamfilter, indem sie Fehlalarme und übersehene Fälle auszählen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende prüfen ein KI-erzeugtes Versuchsbild, indem sie Details mit dem Messprotokoll abgleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "7", "stufe": 2, "bp": "Fachkompetenz: Argumente prüfen", "aktion": "Lernende sortieren auf Papierkarten Nachrichten nach selbst gewählten Regeln und prüfen, wo die Regel irrt.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Verbraucher und Recht", "aktion": "Lernende beurteilen KI-gestützte Betrugsmaschen, indem sie Verbraucherrechte und Meldewege zuordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Würde und Verantwortung", "aktion": "Lernende erörtern Verantwortung beim Erzeugen täuschender KI-Texte, indem sie Handlungsfolgen abwägen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Bilder untersuchen", "aktion": "Lernende erkennen KI-Fälschungen auf Betrugsseiten, indem sie Bildfehler und Bildquelle prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende prüfen eine KI-erzeugte Audiodatei, indem sie Klangauffälligkeiten und Herkunft vergleichen.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Warnsignale-Werkstatt",
-    "ablauf": "Kleingruppen (3–4) erhalten je eine fiktive Nachricht. In 8 Min. markieren sie Warnsignale, ordnen Risiko und legen den nächsten Schritt fest. Austausch im Plenum.",
-    "moderation": "Warnsignale von harmlosen Auffälligkeiten trennen lassen. Keine echten Nachrichten oder Namen verwenden.",
-    "leitfrage": "Welches Warnsignal verlieren Ihre Lernenden, wenn Texte künftig fehlerfrei sind, und was ersetzt es?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 7 · Warnsignale erkennen",
-    "muster": [
-      "Markiere in der Nachricht zu [Thema deines Fachs] alle Warnsignale. (4 P · AFB I)",
-      "Erkläre das Risiko der angehängten Datei. (3 P · AFB II)",
-      "Beurteile begründet, ob du den Link öffnen würdest. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Mind. drei Signale: Absender, Zeitdruck, Linkziel, ungewöhnlicher Anhang.",
-      "Risiko konkret benannt: Schadsoftware oder Datenabgriff.",
-      "Entscheidung begründet durch benannte Signale; Alternativweg genannt."
-    ],
-    "stunden": [
-      ["Warnsignale-Werkstatt", "Gruppen markieren Signale an fiktiven Nachrichten", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: neue Nachricht, Signale, Risiko, Entscheidung", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [],
-  "koennen": [
-    "wissen, dass Betrugsnachrichten Druck erzeugen und zum schnellen Klicken drängen.",
-    "prüfen das Linkziel, bevor sie klicken, und vergleichen es mit dem Absender.",
-    "öffnen Dateianhänge nur nach Prüfung von Herkunft und Dateiendung.",
-    "unterscheiden Warnsignale von harmlosen Auffälligkeiten.",
-    "melden verdächtige Nachrichten an die vorgesehene Stelle der Schule.",
-    "beurteilen begründet, ob eine Nachricht vertrauenswürdig ist.",
-    "erkennen, dass KI-Texte Sprachfehler als Warnsignal entwerten."
-  ],
-  "kel": {
-    "titel": "Sicherheits-Merkblatt mit Fallanalysen",
-    "produkt": "Merkblatt mit drei analysierten fiktiven Fällen (Warnsignale, Risiko, Vorgehen) für eine Zielgruppe der Schule.",
-    "prozess": "Lerntagebuch je Sitzung, Zwischenstand mit Peer-Feedback, Reflexion: Was habe ich neu geprüft?",
-    "summativ": "Bewertet wird das Lernprodukt: Fallanalysen und Merkblatt (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung nach Feedback, Reflexion (z. B. 40 %).",
-    "eigenleistung": "Kurzgespräch zu einer Fallentscheidung; Versionsverlauf; Fälle selbst gewählt und begründet.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
-    "Kein konkreter Meldeweg der Schule bekannt; allgemein formuliert."
+ "nr": "4.1.1",
+ "titel": "Risiken und Gefahren in digitalen Umgebungen kennen, reflektieren und berücksichtigen",
+ "satz": "Ich kann Warnsignale in Nachrichten erkennen und mein Vorgehen begründet festlegen.",
+ "erklaerung": "Betrug nutzt Druck, Fälschung und Neugier. Lernende prüfen Absender, Linkziel und Anhang und erkennen Warnsignale. Daraus folgt ein Vorgehen: nicht klicken, prüfen, melden.",
+ "beispiel": "Eine fiktive Nachricht droht mit Kontosperrung und nennt einen Link. Lernende markieren Absender, Zeitdruck und Linkziel.",
+ "begriffe": [
+  ["Phishing", "Gefälschte Nachricht, die zum Klick oder zur Preisgabe von Zugangsdaten verleiten soll."],
+  ["Warnsignal", "Auffälligkeit, die zur Prüfung zwingt: Zeitdruck, fremder Absender, falsches Linkziel."],
+  ["Schadsoftware", "Programm oder Datei, die Geräte oder Daten schädigt oder ausspäht."]
+ ],
+ "indikatoren": [
+  "markieren in einer fiktiven Nachricht mindestens drei Warnsignale.",
+  "erklären das Risiko einer Datei oder Webseite in eigenen Worten.",
+  "legen den nächsten Schritt fest und begründen ihn: nicht klicken, prüfen, melden."
+ ],
+ "stolpersteine": [
+  ["Fehlerfrei gleich sicher", "Gute Rechtschreibung belegt keine Echtheit. Absender, Linkziel und Druck zählen."],
+  ["Alles gefährlich", "Pauschale Angst lähmt. Ziel ist gezieltes Prüfen, nicht Verzicht."]
+ ],
+ "koennen": [
+  "wissen, dass Betrugsnachrichten Druck erzeugen und zum schnellen Klicken drängen.",
+  "prüfen das Linkziel, bevor sie klicken, und vergleichen es mit dem Absender.",
+  "öffnen Anhänge erst nach Prüfung von Herkunft und Dateiendung.",
+  "unterscheiden Warnsignale von harmlosen Auffälligkeiten.",
+  "melden Verdachtsfälle an die dafür vorgesehene Stelle der Schule.",
+  "bleiben bei Verdacht ruhig und prüfen, statt vorschnell zu reagieren.",
+  "beurteilen begründet, ob eine Nachricht vertrauenswürdig ist."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Täuschung wird glatter, Prüfen bleibt nötig",
+  "erklaerung": "KI formuliert fehlerfreie, persönliche Betrugstexte. Sprachfehler taugen nicht mehr als Warnsignal; Absender und Linkziel zählen.",
+  "beispiel": "Die Klasse vergleicht zwei vorbereitete Nachrichten, eine echt, eine KI-geglättet, und begründet nur mit Absender, Linkziel und Druck.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "begründen, warum sprachliche Qualität keine Echtheit belegt.",
+   "wenden Prüfschritte unabhängig vom Stil auf eine KI-geglättete Nachricht an.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Dateirisiko prüfen", "aktion": "Lernende bewerten das Risiko einer Datei, indem sie Endung, Herkunft und Größe prüfen; Ergebnis: Ampelurteil mit Begründung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Betrugsmail im Englischen", "aktion": "Lernende erkennen Warnsignale in einer fiktiven englischen Betrugsmail, indem sie Anrede, Druck und Link markieren; Ergebnis: Signalliste."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Appelle in Betrugstexten", "aktion": "Lernende untersuchen Betrugsnachrichten, indem sie Appelle und Dringlichkeitsformeln markieren; Ergebnis: Tabelle mit Wirkung je Formel."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Risiko: Wahrscheinlichkeit, Schaden", "aktion": "Lernende schätzen Risiken ein, indem sie Wahrscheinlichkeit und Schaden gegenüberstellen; Ergebnis: Risikomatrix für drei fiktive Fälle."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Messdatei auf Manipulation prüfen", "aktion": "Lernende prüfen eine fiktive Messdatei auf Manipulation, indem sie Quelle und Werteverlauf vergleichen; Ergebnis: Befund mit begründetem Verdacht."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Drohargumente prüfen", "aktion": "Lernende trennen in Betrugsnachrichten Behauptung und Begründung, indem sie Drohargumente zerlegen; Ergebnis: Argumentskizze mit Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Betrugsmaschen und Meldewege", "aktion": "PGW: Betrugsmaschen nach Folgen und Meldewegen ordnen; AuB: unseriöse Stellenanzeige an Warnsignalen prüfen und Ergebnis als Merkblatt festhalten."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Verantwortung gegenüber Opfern", "aktion": "Lernende erörtern Verantwortung gegenüber Betrugsopfern, indem sie fiktive Fälle auf Würde prüfen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Täuschung durch Gestaltung", "aktion": "Lernende erkennen Täuschung durch Gestaltung, indem sie Logo, Layout und Farben echter und gefälschter Seiten vergleichen; Ergebnis: Merkmalstabelle."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Risiken bei Musikdownloads", "aktion": "Lernende prüfen fiktive Downloadangebote, indem sie Quelle und Dateityp vergleichen; Ergebnis: Ampelurteil je Angebot."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Propagandaplakat prüfen", "aktion": "Lernende prüfen ein Propagandaplakat auf Täuschungsmittel, indem sie Absender, Druck und Bildwahl markieren; Ergebnis: Vergleich mit Betrugsnachrichten."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Fake-Reiseangebot prüfen", "aktion": "Lernende prüfen ein fiktives Reiseangebot, indem sie Ortsangaben und Preis mit Atlas und Karte abgleichen; Ergebnis: Liste der Auffälligkeiten."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Wundermittel-Werbung", "aktion": "Lernende prüfen die Werbung für ein fiktives Wundermittel, indem sie Heilversprechen mit Fachwissen vergleichen; Ergebnis: Liste der Warnsignale."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Kettenbrief-Warnmeldung", "aktion": "Lernende prüfen eine fiktive Warnmeldung zu einem Haushaltsstoff, indem sie Aussagen mit dem Sicherheitsdatenblatt abgleichen; Ergebnis: Urteil mit Beleg."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Mail mit Literaturanhang", "aktion": "Lernende prüfen eine fiktive Mail mit Literaturanhang auf Warnsignale, indem sie Absender und Dateityp kontrollieren; Ergebnis: Prüfprotokoll."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-geglättetes Phishing", "aktion": "Lernende prüfen KI-geglättete Phishing-Texte, indem sie Linkziel und Absender technisch kontrollieren; Ergebnis: Prüfprotokoll mit Befund."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Mustermails im Vergleich", "aktion": "Lernende vergleichen zwei fiktive englische Mustermails, eine KI-geglättet, indem sie Warnsignale jenseits der Sprache benennen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Glaubwürdigkeit von KI-Texten", "aktion": "Lernende bewerten, ob KI-Texte Betrug glaubwürdiger machen, indem sie vorbereitete Texte nach Sprachmerkmalen vergleichen; Ergebnis: Merkmalliste und Urteil."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Spamfilter bewerten", "aktion": "Lernende bewerten einen KI-Spamfilter, indem sie Fehlalarme und übersehene Fälle einer Testliste auszählen; Ergebnis: Vierfeldertafel und Urteil."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Versuchsbild prüfen", "aktion": "Lernende prüfen ein KI-erzeugtes Versuchsbild, indem sie Details mit dem Messprotokoll abgleichen; Ergebnis: Liste der Abweichungen."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Überzeugungsmittel eines KI-Textes", "aktion": "Lernende analysieren einen vorbereiteten KI-Text mit Drohappell, indem sie Überzeugungsmittel und Lücken benennen; Ergebnis: Kommentar zur Manipulation."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-gestützte Betrugsmaschen", "aktion": "PGW: KI-gestützte Betrugsmasche nach Folgen und Meldeweg einordnen; AuB: KI-geglättetes Jobangebot an Warnsignalen prüfen, Ergebnis: Leitfaden."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Täuschende KI-Texte erzeugen", "aktion": "Lernende erörtern Verantwortung beim Erzeugen täuschender KI-Texte, indem sie Handlungsfolgen abwägen; Ergebnis: begründete Position."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Fälschung auf Betrugsseite", "aktion": "Lernende erkennen KI-Fälschungen auf einer fiktiven Betrugsseite, indem sie Bildfehler und Bildquelle prüfen; Ergebnis: Befundliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Audiodatei prüfen", "aktion": "Lernende prüfen eine vorbereitete KI-Audiodatei, indem sie Klangauffälligkeiten und Herkunftsangaben vergleichen; Ergebnis: Echtheitsurteil mit Gründen."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Bild als Quelle", "aktion": "Lernende prüfen ein vorbereitetes KI-Bild einer „historischen Szene“, indem sie Herkunft und Bildfehler belegen; Ergebnis: Quellenurteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Satellitenbild prüfen", "aktion": "Lernende prüfen ein KI-erzeugtes Satellitenbild, indem sie es mit amtlichem Kartenmaterial abgleichen; Ergebnis: Liste der Abweichungen."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Text zum Wundermittel", "aktion": "Lernende prüfen einen KI-Text zu einem Wundermittel, indem sie Aussagen mit Fachquellen abgleichen; Ergebnis: Tabelle gestützt oder widerlegt."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Warnmeldung zu Stoffen", "aktion": "Lernende prüfen eine KI-erzeugte Warnmeldung zu einem Stoff am Sicherheitsdatenblatt, indem sie Angaben zitieren; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Anfragen ans Projektteam", "aktion": "Lernende bewerten das Betrugsrisiko KI-gestützter Anfragen an ein Projektteam, indem sie Prüfschritte festlegen; Ergebnis: Prüfleitfaden."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Nachrichten auf Warnsignale prüfen und begründet über das weitere Vorgehen entscheiden.",
+  "sichtbar": {
+   "ergebnis": "Markierte Warnsignale, benanntes Risiko und begründete Entscheidung zu einer Nachricht.",
+   "merkmale": [
+    "Warnsignale belegt: Absender, Linkziel, Druck oder Anhang markiert",
+    "Risiko konkret benannt: Datenabgriff oder Schadsoftware",
+    "Entscheidung begründet: Signale und nächster Schritt genannt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne in einer fiktiven Nachricht Absender, Linkziel und Anhang als auffällig oder unauffällig ein.", "nachweis": "Drei Einordnungen mit je einem Merkmal"},
+   {"afb": "II", "auftrag": "Prüfe eine fiktive Nachricht am Übungsgerät: Markiere Warnsignale und kontrolliere das Linkziel ohne Klick.", "nachweis": "Markierte Nachricht, Notiz zum Linkziel, Signalliste"},
+   {"afb": "III", "auftrag": "Prüfe eine neue Nachricht, entscheide über das Öffnen und begründe mit benannten Warnsignalen.", "nachweis": "Entscheidung, Begründung mit Signalen, nächster Schritt"}
+  ],
+  "vorbereitung": [
+   {"titel": "Warnsignale vormachen", "lernende": "Lernende prüfen eine fiktive Nachricht, markieren Warnsignale und notieren Risiko und nächsten Schritt.", "methodik": "Lehrkraft prüft eine Nachricht laut denkend vor und stellt ein Raster bereit: Absender, Linkziel, Druck, Anhang."},
+   {"titel": "Neue Nachricht selbstständig prüfen", "lernende": "Lernende prüfen allein eine neue fiktive Nachricht und halten Signale, Risiko und Entscheidung fest.", "methodik": "Lehrkraft stellt Nachrichten über die Lernplattform bereit und gibt Rückmeldung am Raster; Lernende überarbeiten."},
+   {"titel": "Transfer: neuer Kontext", "lernende": "Lernende prüfen eine Nachricht aus einem neuen Kontext und begründen ihre Entscheidung schriftlich.", "methodik": "Lehrkraft legt zwei fiktive Nachrichten vor, eine echt, eine gefälscht; Sicherung als begründete Entscheidung."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte fiktive Nachrichten mit sichtbarem Absender und Linkziel",
+    "zugang": "Nachrichten im Aufgabenheft; keine Geräte nötig",
+    "abfolge": "Nachricht lesen, Warnsignale markieren, Risiko benennen, Entscheidung begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Signale, Risiko, Entscheidung",
+    "nachweis": "Antwortbogen belegt Markierung und Urteil; Prüfen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fiktive Nachrichten als Dateien in der Übungsumgebung, für alle gleich, ohne echte Konten",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Nachricht öffnen, Warnsignale markieren, Linkziel prüfen, Entscheidung dokumentieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Markierungen und Urteil; das Prüfen der Nachricht ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Drei fiktive Nachrichten und eine Vorlage für Signale, Risiko und Vorgehen",
+    "zugang": "Nachrichten und Vorlage in der Lernplattform",
+    "abfolge": "Fälle bearbeiten, Zwischenstand sichern, überarbeiten, Merkblatt abgeben",
+    "medium": "Digitales Merkblatt im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Merkblatt mit drei Analysen; Eigenleistung im Kurzgespräch zu einer Entscheidung"
+   }
+  },
+  "formatwahl": "Papier belegt Markieren, Benennen und Entscheiden. Soll das Prüfen am Gerät sichtbar werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Merkblatt mit drei Fallanalysen",
+  "ampel": "GELB",
+  "lernprodukt": "Merkblatt mit drei fiktiven Fällen: Warnsignale, Risiko, begründete Entscheidung",
+  "formativ": "Rückmeldung zu Zwischenstand und Raster; Überarbeitung vor Abgabe; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende prüfen eine neue Nachricht und begründen ihre Entscheidung mündlich",
+  "ki_regel": {
+   "uebung": "Übung mit vorbereiteten KI-geglätteten Beispielen; Begriffe darf eine KI erklären",
+   "material": "Vorgelegte KI-geglättete Nachrichten sind Material und werden geprüft",
+   "live": "Live-KI erlaubt, nur zum Klären von Begriffen; keine Betrugstexte erzeugen",
+   "ohne_live": "Kurzgespräch zur Entscheidung ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Warnsignale-Werkstatt",
+  "ablauf": "Kleingruppen (3–4) erhalten je eine fiktive Nachricht. In 8 Min. markieren sie Warnsignale, ordnen Risiko und legen den nächsten Schritt fest. Austausch im Plenum.",
+  "moderation": "Warnsignale von harmlosen Auffälligkeiten trennen lassen. Keine echten Nachrichten oder Namen verwenden.",
+  "leitfrage": "Welches Warnsignal verlieren Ihre Lernenden, wenn Texte künftig fehlerfrei sind, und was ersetzt es?"
+ },
+ "_unsicher": [
+  "Kein konkreter Meldeweg der Schule bekannt; allgemein formuliert („vorgesehene Stelle“).",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt."
+ ]
 }

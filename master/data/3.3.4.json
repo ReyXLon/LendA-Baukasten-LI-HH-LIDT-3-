@@ -1,106 +1,177 @@
 {
-  "nr": "3.3.4",
-  "titel": "Grundlagen der KI-spezifischen Regulierung (z. B. KI-Verordnung der EU) kennen und berücksichtigen",
-  "satz": "Ich kann Grundzüge der EU-KI-Verordnung nennen und einem Anwendungsfall zuordnen.",
-  "erklaerung": "Die EU-KI-Verordnung ordnet KI-Systeme nach Risiko. Manches ist verboten, Hochrisiko-Systeme haben strenge Pflichten, andere Systeme brauchen vor allem Transparenz. Lernende nutzen diese Stufen als Raster, um Anwendungen einzuordnen. Das sind Grundzüge, keine Rechtsberatung; Einzelpflichten und Fristen gesondert prüfen.",
-  "beispiel": "Die Klasse ordnet drei Fälle: Gesichtserkennung im Alltag, Bewertung von Bewerbungen, Chat zur Hausaufgabenhilfe. Sie begründet jede Stufe mit einem Satz.",
-  "begriffe": [
-    ["Risikoklasse", "Einstufung eines KI-Systems nach möglichem Schaden: verboten, hoch, begrenzt, gering."],
-    ["Transparenzpflicht", "Pflicht, offenzulegen, dass Menschen mit KI zu tun haben oder Inhalte KI-erzeugt sind."],
-    ["Hochrisiko-System", "KI in sensiblen Bereichen, z. B. Bewerbung oder Bildung; strengere Pflichten."]
-  ],
-  "indikatoren": [
-    "nennen die vier Risikostufen der KI-Verordnung und je ein Beispiel.",
-    "ordnen einen Anwendungsfall begründet einer Stufe zu.",
-    "erklären, was Transparenz für Nutzende konkret heißt."
-  ],
-  "stolpersteine": [
-    ["Verbot = alles reguliert", "Die meisten KI-Anwendungen sind erlaubt. Die Verordnung unterscheidet nach Risiko und regelt gestuft."],
-    ["Regel = Garantie", "Pflichten für Anbieter ersetzen nicht die eigene Prüfung. Auch regulierte KI macht Fehler."]
-  ],
-  "tool_mehrwert": [],
-  "ki_block": {
-    "titel": "Mit KI: Einsatz einordnen und Fall prüfen",
-    "erklaerung": "Lernende ordnen einen konkreten KI-Einsatz, etwa in der Schule, nach dem Raster der Verordnung ein. KI kann Begriffe erklären, aber keine rechtliche Bewertung liefern. Entscheidend sind Quelle, Datenschutz und Kennzeichnung. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
-    "beispiel": "Eine Gruppe prüft, wie der KI-Chat der Schule eingestuft werden könnte. Sie sammelt Hinweise zu Transparenz und belegt jede Aussage mit einer verlässlichen Quelle.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "belegen jede Einordnung mit einer verlässlichen Quelle statt mit KI-Antworten.",
-      "benennen, welche Kennzeichnung für ihren eigenen KI-Einsatz gilt.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Gesellschaftliche Auswirkungen bewerten", "aktion": "Lernende ordnen KI-Anwendungen Risikoklassen zu, indem sie Zweck, Daten und möglichen Schaden prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende fassen auf Englisch Grundzüge der KI-Regulierung zusammen, indem sie ein vereinfachtes Informationsblatt auswerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Sachtexte verstehen", "aktion": "Lernende erschließen einen vereinfachten Sachtext zur KI-Regulierung, indem sie Kernaussagen exzerpieren und Begriffe klären.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Mit Daten arbeiten", "aktion": "Lernende erörtern an Fehlerraten eines Verfahrens, warum Risiko und Kontrolle zusammenhängen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Bewerten", "aktion": "Lernende ordnen KI-gestützte Messsysteme nach Risiko ein, indem sie Folgen von Fehlern abwägen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "S4", "stufe": 3, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende prüfen ethische Prinzipien hinter Verboten und Pflichten, indem sie Würde, Autonomie und Gerechtigkeit anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Politik und Recht", "aktion": "Lernende analysieren die Grundzüge der EU-KI-Verordnung, indem sie Risikoklassen auf Fälle anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende erörtern Menschenwürde als Maßstab für Verbote, indem sie Fälle von Überwachung einordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bildwirkung reflektieren", "aktion": "Lernende erklären Kennzeichnung KI-erzeugter Bilder, indem sie Beispiele mit und ohne Hinweis vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musik reflektieren", "aktion": "Lernende erklären, warum KI-erzeugte Musik gekennzeichnet werden sollte, indem sie Hörbeispiele diskutieren.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Gesellschaftliche Auswirkungen bewerten", "aktion": "Lernende prüfen ein KI-Werkzeug der Schule, indem sie Zweck, Daten und Transparenzhinweise dokumentieren und einordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Medienkompetenz", "aktion": "Lernende prüfen eine KI-Übersetzung eines Regulierungstextes am Original und kennzeichnen Abweichungen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medien analysieren", "aktion": "Lernende prüfen, ob ein KI-Beitrag gekennzeichnet ist, und bewerten Wirkung auf Leser.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Mit Daten arbeiten", "aktion": "Lernende prüfen Aussagen zu Genauigkeit eines KI-Systems auf Aussagekraft und fehlende Angaben.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Bewerten", "aktion": "Lernende prüfen den KI-Einsatz bei Messdatenauswertung und dokumentieren, wie sie ihn kennzeichnen würden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "S4", "stufe": 3, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende prüfen einen KI-Einsatzfall mit ethischen Prinzipien und der Risikologik und urteilen begründet über Zulässigkeit.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Politik und Recht", "aktion": "Lernende prüfen einen Fall von KI-Einsatz in Schule oder Verwaltung und ordnen ihn nach Verordnung und Datenschutz ein.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Ethisch urteilen", "aktion": "Lernende prüfen den KI-Einsatz in Seelsorge oder Beratung nach Würde und Transparenz und urteilen begründet.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung reflektieren", "aktion": "Lernende kennzeichnen KI-gestützte Bilder ihres Produkts und erklären, warum Transparenz Vertrauen schafft.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musik reflektieren", "aktion": "Lernende kennzeichnen KI-gestützte Teile ihrer Komposition und begründen die Angabe im Begleittext.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Risiko-Sortierung",
-    "ablauf": "Gruppen (3–4) erhalten acht Anwendungskarten. In 10 Min. sortieren sie nach vier Risikostufen und begründen je Karte mit einem Satz. Plenum klärt Streitfälle.",
-    "moderation": "Grundzüge, keine Detailjuristerei. Unklare Fälle als offen benennen, Quellen vor Meinung.",
-    "leitfrage": "Welche Pflichten und Kennzeichnungen sollten Ihre Lernenden bei eigenem KI-Einsatz selbstverständlich beachten?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 9/10 · Fall einer Risikostufe zuordnen",
-    "muster": [
-      "Nenne die vier Risikostufen der KI-Verordnung mit je einem Beispiel zu [Thema deines Fachs]. (4 P · AFB I)",
-      "Ordne einen Anwendungsfall einer Stufe zu. (3 P · AFB II)",
-      "Material: ein vorgegebener KI-erzeugter Beitrag ohne Hinweis. Kennzeichne ihn und begründe, welche Transparenz für Nutzende gilt. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Vier Stufen korrekt benannt, Beispiele plausibel.",
-      "Zuordnung folgt Zweck und möglichem Schaden.",
-      "Beitrag korrekt als KI-erzeugt gekennzeichnet; Begründung nennt Offenlegung gegenüber Nutzenden."
-    ],
-    "stunden": [
-      ["Risiko-Sortierung", "Gruppe: Karten sortieren, Streitfälle klären; KI-Beitrag kennzeichnen", "GELB"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: neuer Fall, Zuordnung und Begründung", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "koennen": [
-    "wissen, dass die EU-KI-Verordnung KI-Systeme nach Risiko in Stufen ordnet.",
-    "nennen die vier Risikostufen und je ein Beispiel.",
-    "unterscheiden verbotene, hohe, begrenzte und geringe Risiken anhand von Zweck und möglichem Schaden.",
-    "bedienen vertrauenswürdige Quellen, um Aussagen zur Regulierung nachzuprüfen.",
-    "nehmen Kennzeichnung und Offenlegung als Teil guter Arbeit an und lassen KI-Anteile in eigenen Produkten nicht unmarkiert.",
-    "beurteilen begründet, ob ein Anwendungsfall einer Stufe zugeordnet werden kann oder offen bleibt.",
-    "begründen, warum Regeln für Anbieter die eigene Prüfung nicht ersetzen."
-  ],
-  "kel": {
-    "titel": "Fallprotokoll: KI-Einsatz einordnen und kennzeichnen",
-    "produkt": "Fallprotokoll zu einem KI-Einsatz: Einordnung nach Risikostufe mit Quellenbeleg, Kennzeichnungsvorschlag und Begründung.",
-    "prozess": "Quellenprotokoll mit Prüfschritten, offene Fragen als solche markiert, Kolloquium zu einer Einordnung.",
-    "summativ": "Bewertet wird das Lernprodukt: Fallprotokoll und Begründung (60 %).",
-    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Quellenprotokoll, markierte Unsicherheiten, Kolloquium (40 %).",
-    "eigenleistung": "Kolloquium zur Einordnung mit Rückfragen. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "Vier Risikostufen und Transparenzpflicht sind Grundzüge der EU-KI-Verordnung; Einzelpflichten, Fristen und aktueller Anwendungsstand vor Veröffentlichung prüfen.",
-    "Einstufung von Bildungsanwendungen als Hochrisiko nur als Beispielbegriff genannt; genaue Zuordnung nicht belegt.",
-    "Leitfach PGW laut Entscheidungsgrundlage; Fächerstreuung ist Empfehlung. Keine Paragrafennummern genannt.",
-    "Keine Rechtsberatung. bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate."
+ "nr": "3.3.4",
+ "titel": "Grundlagen der KI-spezifischen Regulierung (z. B. KI-Verordnung der EU) kennen und berücksichtigen",
+ "satz": "Ich kann Risiko einordnen, Transparenzpflichten nennen und KI-Nutzung schulisch kennzeichnen.",
+ "erklaerung": "Drei Ebenen trennen: Risiko, Gesetz, Schulregel (keine Rechtsberatung). Art. 50 KI-Verordnung verpflichtet Anbieter und Betreiber, nicht Lernende. Die Schulregel verlangt Kennzeichnung der KI-Nutzung.",
+ "beispiel": "Ein Chat informiert, dass KI antwortet (Anbieterpflicht). Die Schülerin kennzeichnet ihre Nutzung im Anhang (Schulregel).",
+ "begriffe": [
+  ["Risikoeinordnung", "Einstufung eines KI-Einsatzes nach möglichem Schaden; Lernraster, keine Rechtsprüfung."],
+  ["Transparenzpflicht (Art. 50)", "Anbieter und Betreiber informieren über KI-Interaktion und künstlich erzeugte Inhalte."],
+  ["Kennzeichnungsregel der Schule", "Lernende erläutern: Prompts, Antworten, eigene Änderung; Volltext im Anhang."]
+ ],
+ "indikatoren": [
+  "ordnen einen KI-Einsatz begründet nach möglichem Schaden in ein Risikoraster ein.",
+  "nennen, wer nach Art. 50 informieren muss: Anbieter und Betreiber, nicht Lernende.",
+  "kennzeichnen eigene KI-Nutzung nach der Schulregel mit Prompts, Antworten, Änderung."
+ ],
+ "stolpersteine": [
+  ["Gesetz = Schulregel", "Art. 50 gilt für Anbieter und Betreiber. Lernende kennzeichnen nach der Schulregel."],
+  ["Reguliert = fehlerfrei", "Pflichten für Anbieter ersetzen nicht die eigene Prüfung. Auch regulierte KI irrt."]
+ ],
+ "koennen": [
+  "nennen die drei Ebenen: Risikoeinordnung, gesetzliche Transparenzpflicht, Schulregel.",
+  "unterscheiden, wen Art. 50 verpflichtet: Anbieter und Betreiber, nicht Lernende.",
+  "ordnen KI-Anwendungen nach möglichem Schaden in ein Risikoraster ein.",
+  "erstellen einen Kennzeichnungsvermerk mit Prompts, Antworten und eigenen Änderungen.",
+  "wissen, dass übermäßige KI-Nutzung ohne Kennzeichnung als Täuschungsversuch gilt.",
+  "nehmen Kennzeichnung als Teil ehrlicher Eigenleistung an.",
+  "beurteilen begründet, wo eine Einordnung offen bleibt und welche Regel greift."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Einsatz einordnen und kennzeichnen",
+  "erklaerung": "KI erklärt Begriffe, bewertet aber nicht rechtlich. Lernende belegen Einordnungen mit verlässlichen Quellen und kennzeichnen ihre Nutzung.",
+  "beispiel": "Eine Gruppe ordnet den Schul-KI-Chat im Risikoraster ein, belegt jede Aussage mit Quelle und schreibt einen Vermerk.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "belegen jede Einordnung mit einer verlässlichen Quelle statt mit KI-Antworten.",
+   "erstellen für eigene KI-Nutzung einen Vermerk mit Prompts, Antworten und Änderungen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Anwendungen im Risikoraster", "aktion": "Lernende ordnen KI-Anwendungen in ein Risikoraster ein, indem sie Zweck, Daten und möglichen Schaden prüfen; Ergebnis: begründete Rastertabelle."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Transparenzpflicht auf Englisch", "aktion": "Lernende fassen auf Englisch zusammen, wer nach Art. 50 informieren muss, indem sie ein vereinfachtes Infoblatt auswerten; Ergebnis: Kurztext."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Sachtext zur KI-Regulierung", "aktion": "Lernende erschließen einen vereinfachten Sachtext zur KI-Regulierung, indem sie Kernaussagen exzerpieren; Ergebnis: Stichwortzettel mit geklärten Begriffen."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Fehlerraten und Risiko", "aktion": "Lernende erörtern an Fehlerraten eines Verfahrens, wie Schaden und Kontrolle zusammenhängen, indem sie Fälle rechnen; Ergebnis: begründete Rastereinordnung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Messsysteme nach Risiko", "aktion": "Lernende ordnen KI-gestützte Messsysteme nach Risiko ein, indem sie Folgen von Fehlern abwägen; Ergebnis: Einordnung mit Begründung."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "Ethik hinter Regeln", "aktion": "Lernende prüfen ethische Prinzipien hinter Verboten und Pflichten, indem sie Würde, Autonomie und Gerechtigkeit auf Fälle anwenden; Ergebnis: Urteil."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Art. 50 und Bewerbungsverfahren", "aktion": "PGW: Art. 50 an Fällen anwenden, wer informieren muss; AuB: KI im Bewerbungsverfahren nach möglichem Schaden einordnen und Folgen für Bewerber nennen."},
+  {"fach": "Religion", "jg": "S2", "stufe": 3, "thema": "Menschenwürde als Maßstab", "aktion": "Lernende erörtern Menschenwürde als Maßstab für Grenzen, indem sie Fälle von Überwachung einordnen; Ergebnis: begründetes Urteil."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Kennzeichnung von Bildern", "aktion": "Lernende vergleichen Bilder mit und ohne Hinweis auf KI-Erzeugung, indem sie Wirkung notieren; Ergebnis: Begründung, warum Hinweise Vertrauen schaffen."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Hinweis bei KI-Musik", "aktion": "Lernende erklären, warum KI-erzeugte Musik gekennzeichnet werden sollte, indem sie Hörbeispiele diskutieren; Ergebnis: Positionspapier."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Manipulation und Offenlegung", "aktion": "Lernende vergleichen historische Bildmanipulationen mit heutigen Fälschungen, indem sie Offenlegung als Maßstab prüfen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Überwachung und Risiko", "aktion": "Lernende ordnen Fälle von Satelliten- und Kameraüberwachung nach möglichem Schaden ein, indem sie Betroffene benennen; Ergebnis: Rasterübersicht."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Gesundheits-KI im Raster", "aktion": "Lernende ordnen KI-Anwendungen in der Medizin nach möglichem Schaden ein, indem sie Fallkarten auswerten; Ergebnis: begründete Rastertabelle."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Laborassistenz im Risikoraster", "aktion": "Lernende ordnen KI-Assistenz im Labor nach möglichem Schaden ein, indem sie Fehlerfolgen abwägen; Ergebnis: Einordnung mit Begründung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Vermerk für das Projekt", "aktion": "Lernende entwerfen den Kennzeichnungsvermerk für ihr Projekt, indem sie Prompts, Antworten und Änderungen festlegen; Ergebnis: Vermerkvorlage."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Schulwerkzeug einordnen", "aktion": "Lernende prüfen ein KI-Werkzeug der Schule, indem sie Zweck, Daten und Transparenzhinweise dokumentieren; Ergebnis: Einordnung im Risikoraster."},
+  {"fach": "Englisch", "jg": "S1", "stufe": 3, "thema": "Übersetzung eines Regeltexts", "aktion": "Lernende prüfen eine KI-Übersetzung eines Regulierungstextes am Original, indem sie Stellen vergleichen; Ergebnis: Liste der Abweichungen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Beitrag mit Vermerk", "aktion": "Lernende schreiben einen Beitrag mit KI-Entwurf, indem sie einen Vermerk zu Prompts, Antworten und Änderung erstellen; Ergebnis: Beitrag mit Vermerk."},
+  {"fach": "Mathematik", "jg": "S2", "stufe": 3, "thema": "Genauigkeitsangaben prüfen", "aktion": "Lernende prüfen Aussagen zur Genauigkeit eines KI-Systems, indem sie fehlende Angaben markieren; Ergebnis: Prüfliste zur Aussagekraft."},
+  {"fach": "Physik", "jg": "S2", "stufe": 3, "thema": "KI in der Datenauswertung", "aktion": "Lernende kennzeichnen den KI-Einsatz bei einer Messdatenauswertung, indem sie Eingabe und Änderung dokumentieren; Ergebnis: Auswertung mit Vermerk."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "Einsatzfall ethisch prüfen", "aktion": "Lernende prüfen einen KI-Einsatzfall mit ethischen Prinzipien und Risikoraster, indem sie abwägen; Ergebnis: begründetes Urteil zur Zulässigkeit."},
+  {"fach": "PGW / AuB", "jg": "S2", "stufe": 3, "thema": "Einsatz in Schule oder Betrieb", "aktion": "PGW: KI-Einsatz in Verwaltung oder Schule im Risikoraster und nach Datenschutz einordnen; AuB: KI-Einsatz in einem Betrieb einordnen, Kennzeichnung prüfen."},
+  {"fach": "Religion", "jg": "S3", "stufe": 3, "thema": "KI in Beratung und Seelsorge", "aktion": "Lernende prüfen den KI-Einsatz in Beratung nach Würde und Transparenz, indem sie einen Fall abwägen; Ergebnis: begründetes Urteil."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Anteile im Bild kennzeichnen", "aktion": "Lernende kennzeichnen KI-gestützte Teile ihres Bildes, indem sie einen Vermerk schreiben; Ergebnis: Bild mit Vermerk und Begründung."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Teile der Komposition", "aktion": "Lernende kennzeichnen KI-gestützte Teile ihrer Komposition, indem sie Eingaben und Änderungen festhalten; Ergebnis: Begleittext mit Vermerk."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Bild als Quelle kennzeichnen", "aktion": "Lernende kennzeichnen ein KI-erzeugtes historisches Bild in ihrem Produkt, indem sie Herkunft und Zweck vermerken; Ergebnis: Produkt mit Kennzeichnung."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "KI-Karten kennzeichnen", "aktion": "Lernende kennzeichnen KI-gestützte Auswertungen in einem Kartenprodukt, indem sie Daten und Änderungen vermerken; Ergebnis: Produkt mit Vermerk."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Hilfe im Protokoll", "aktion": "Lernende kennzeichnen KI-Hilfe in einem Versuchsprotokoll, indem sie Prompts, Antworten und eigene Änderungen dokumentieren; Ergebnis: Protokoll mit Anhang."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI im Auswertungsbericht", "aktion": "Lernende kennzeichnen KI-gestützte Textteile eines Berichts und prüfen sie an Daten, indem sie Änderungen belegen; Ergebnis: Bericht mit Vermerk."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Nutzungsnachweis für Projekt", "aktion": "Lernende führen für ihr Projekt einen KI-Nutzungsnachweis, indem sie Prompts, Datum und Änderungen festhalten; Ergebnis: Nachweis im Anhang."}
+ ],
+ "pruefung": {
+  "kernhandlung": "KI-Einsatz nach Risiko einordnen, gesetzliche Pflicht und Schulregel trennen und anwenden.",
+  "sichtbar": {
+   "ergebnis": "Dreiteilige Einordnung eines Falls (Risiko, Art. 50, Schulregel) mit Kennzeichnungsvermerk.",
+   "merkmale": [
+    "Risiko begründet eingeordnet, Raster als Lernraster benannt",
+    "Art. 50 richtig zugeordnet: Anbieter und Betreiber, nicht Lernende",
+    "Vermerk vollständig: Prompts, Antworten, eigene Änderung"
+   ]
+  },
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Ordne drei Aussagen den Ebenen Risiko, Art. 50 oder Schulregel zu und nenne je ein Merkmal.",
+    "nachweis": "Drei Zuordnungen mit je einem Merkmal"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Ordne einen vorgelegten KI-Einsatz im Risikoraster ein und erstelle den Kennzeichnungsvermerk für einen KI-Entwurf.",
+    "nachweis": "Einordnung mit Begründung; Vermerk mit Prompts, Antworten, Änderung"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile einen neuen Fall und begründe, welche Ebene greift, wen eine Pflicht trifft und was offen bleibt.",
+    "nachweis": "Urteil mit Ebene, Adressat und offener Frage"
+   }
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Drei Ebenen vormachen",
+    "lernende": "Lernende ordnen Aussagen zu KI-Einsätzen den Ebenen Risiko, Gesetz und Schulregel zu.",
+    "methodik": "Lehrkraft zeigt die Trennung an einem Fall und gibt ein Raster vor: Ebene, Adressat, Folge.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Einordnen und kennzeichnen",
+    "lernende": "Lernende ordnen einen KI-Einsatz ein und schreiben den Vermerk zu einem KI-Entwurf.",
+    "methodik": "Lehrkraft stellt Fallkarten und Vermerkvorlage bereit und gibt Rückmeldung zum Vermerk; Lernende überarbeiten.",
+    "zeit": "90 Min"
+   },
+   {
+    "titel": "Neuen Fall beurteilen",
+    "lernende": "Lernende beurteilen einen neuen Fall nach Ebene, Adressat und offener Frage.",
+    "methodik": "Lehrkraft legt einen erfundenen Fall vor; Lernende nutzen das Raster und sichern das Urteil schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Fallkarten, Auszug der Schulregel zur Kennzeichnung, Raster, Vermerkvorlage",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Fälle einordnen, Ebenen zuordnen, Vermerk für einen Beispieltext ausfüllen",
+    "medium": "Papier: Raster und Vermerkvorlage",
+    "nachweis": "Raster und Vermerk belegen die Einordnung; echte KI-Nutzung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fallkarten, KI-Entwurf als Datei, Vermerkvorlage; freigegebenes KI-Werkzeug",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform; Werkzeug nach Schulfreigabe",
+    "abfolge": "Fall einordnen, Prompt eingeben, Antwort ändern, Vermerk mit Anhang erstellen",
+    "medium": "Digitale Vermerkvorlage mit Anhang; Abgabe im Abgabeordner",
+    "nachweis": "Vermerk und Anhang belegen die Kennzeichnung; der Einsatz ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fallauftrag, Vermerkvorlage, Raster für die drei Ebenen",
+    "zugang": "Material in der Lernplattform; KI-Werkzeug nach Schulfreigabe",
+    "abfolge": "Fall einordnen, KI-Entwurf erstellen, ändern, Vermerk schreiben, Zwischenstand sichern, abgeben",
+    "medium": "Fallprotokoll mit Vermerk und Anhang im Abgabeordner",
+    "nachweis": "Protokoll belegt Einordnung und Kennzeichnung; Eigenleistung im Kolloquium"
+   }
+  },
+  "formatwahl": "Papier belegt Einordnung und Zuordnung der Ebenen. Soll auch das Kennzeichnen echter KI-Nutzung geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Fallprotokoll: KI-Einsatz einordnen und kennzeichnen",
+  "ampel": "GELB",
+  "lernprodukt": "Fallprotokoll: Risikoeinordnung, Zuordnung der Ebenen und Vermerk mit Anhang",
+  "formativ": "Rückmeldung zu Einordnung und Vermerk im Entwurf anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kolloquium: Lernende ordnen einen neuen Fall live ein und erläutern ihren Vermerk",
+  "prozessdokumente": "Entwurf und Vermerk gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI darf Begriffe erklären und Entwürfe liefern; die Nutzung wird gekennzeichnet",
+   "material": "Ein vorgelegter KI-Entwurf ist Material für den Vermerk",
+   "live": "Live-KI erlaubt, nur für einen Entwurf zum Kennzeichnen; Einordnung selbst",
+   "ohne_live": "Kolloquium zur Einordnung ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Risiko-Sortierung",
+  "ablauf": "Gruppen (3–4) erhalten acht Anwendungskarten. In 10 Min. sortieren sie nach vier Risikostufen und begründen je Karte mit einem Satz. Plenum klärt Streitfälle.",
+  "moderation": "Grundzüge, keine Detailjuristerei. Unklare Fälle als offen benennen, Quellen vor Meinung.",
+  "leitfrage": "Welche Pflichten und Kennzeichnungen sollten Ihre Lernenden bei eigenem KI-Einsatz selbstverständlich beachten?"
+ },
+ "_unsicher": [
+  "Risikoraster ist ein didaktisches Lernraster; Stufen und Zuordnung nach KI-Verordnung nicht in fakten_belegt.md, vor Veröffentlichung gegenprüfen.",
+  "Art. 50 nur sinngemäß nach F7 (Abs. 1–5); Fristen, Anwendungsstand und weitere Artikel bewusst nicht ergänzt.",
+  "Einstufung von Bildungsanwendungen nicht belegt und nicht behauptet.",
+  "Fobi nennt „vier Risikostufen“ (unverändert übernommen); Belegstand gegenprüfen.",
+  "Keine Rechtsberatung. Fach- und Bandzuordnung der Karten sind Vorschläge; Seminar (S1, S2) nicht belegt."
+ ]
 }

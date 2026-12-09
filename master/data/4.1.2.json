@@ -1,109 +1,153 @@
 {
-  "nr": "4.1.2",
-  "titel": "Strategien zum Schutz entwickeln und anwenden, auch im Umgang mit KI-gestützten Anwendungen und automatisierten Entscheidungen",
-  "satz": "Ich kann einen Schutzplan entwickeln, anwenden und automatisierte Entscheidungen kontrollieren.",
-  "erklaerung": "Schutz entsteht aus Gewohnheiten, nicht aus Einzeltricks: starke Zugangsdaten, zweiter Faktor, Wiederherstellungsweg, Rechte prüfen. Auch automatisierte Entscheidungen nach festen Regeln brauchen einen Kontrollschritt. Lernende planen, wer wann was prüft.",
-  "beispiel": "Für ein fiktives Konto erstellen Lernende einen Schutzplan mit Passwort, zweitem Faktor und Wiederherstellung. Bei einer automatischen Kontosperrung planen sie einen Widerspruchsschritt.",
-  "begriffe": [
-    ["Zwei-Faktor-Anmeldung", "Anmeldung mit zwei verschiedenen Nachweisen, etwa Passwort und Code."],
-    ["Schutzplan", "Schriftliche Liste: Maßnahmen, Zuständigkeit, Prüfrhythmus für ein Konto."],
-    ["Automatisierte Entscheidung", "Ergebnis, das ein System ohne menschliche Prüfung nach Regeln erzeugt."]
-  ],
-  "indikatoren": [
-    "entwickeln einen Schutzplan mit mindestens vier Maßnahmen für ein Konto.",
-    "legen Prüfrhythmus und Zuständigkeit für jede Maßnahme fest.",
-    "planen für eine automatisierte Entscheidung einen konkreten Kontrollschritt."
-  ],
-  "stolpersteine": [
-    ["Ein Passwort für alles", "Ein Datenleck öffnet dann alle Konten. Pläne müssen Wiederverwendung ausschließen."],
-    ["Plan ohne Prüfung", "Maßnahmen ohne Rhythmus veralten. Ein Plan braucht Termine."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Schutz bei KI-Anwendungen und automatischen Entscheidungen",
-    "erklaerung": "KI-Anwendungen verarbeiten Eingaben und treffen Vorschläge oder Entscheidungen. Lernende ergänzen ihren Plan: keine sensiblen Angaben eingeben, Ausgaben prüfen, bei Entscheidungen einen menschlichen Kontrollschritt festlegen.",
-    "beispiel": "Ein fiktives Bewerbungsportal sortiert Anträge automatisch. Lernende legen fest, welche Entscheidung ein Mensch prüft und wie Betroffene widersprechen können.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "benennen, welche Angaben sie einem KI-Dienst nicht anvertrauen.",
-      "planen für eine automatisierte Entscheidung Prüfung durch Menschen und Widerspruchsweg."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende entwickeln einen Schutzplan, indem sie Zugangsdaten, zweiten Faktor und Wiederherstellung festlegen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Schreiben", "aktion": "Lernende verfassen eine englische Schutz-Checkliste, indem sie Maßnahmen als Imperative formulieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Sachtexte verfassen", "aktion": "Lernende schreiben eine Anleitung zum Kontoschutz, indem sie Schritte geordnet und adressatengerecht darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Kombinatorik", "aktion": "Lernende vergleichen Passwortlängen, indem sie mögliche Kombinationen berechnen und Ergebnisse deuten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende sichern Messdaten, indem sie einen Sicherungsplan mit Kopien und Ablageorten erstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Gedankenexperimente", "aktion": "Lernende erörtern im Gedankenexperiment, wer Kontrolle über Zugänge haben darf, und begründen Regeln.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende klären Rechte bei automatischer Kontosperrung, indem sie Widerspruchswege ordnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Fürsorge für gemeinsame Konten, indem sie Verantwortung in Gruppen aushandeln.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7/8", "stufe": 2, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten ein Plakat zum Schutzplan, indem sie Schritte als klare Bildfolge darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende sichern eigene Aufnahmen, indem sie Kopien, Ablageorte und Freigaben planen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Informationssicherheit", "aktion": "Lernende prüfen eine KI-Anwendung, indem sie Datenfluss, Zugriffsrechte und Speicherort erfassen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Sprachmittlung", "aktion": "Lernende vergleichen KI-Übersetzung und eigene Version, indem sie Daten vor der Eingabe bereinigen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Medien reflektieren", "aktion": "Lernende erörtern automatisierte Textbewertung, indem sie Kontrollschritt und Widerspruch begründen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Statistik", "aktion": "Lernende beurteilen eine automatische Einstufung, indem sie Fehlerquoten verschiedener Gruppen vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Daten und Messung", "aktion": "Lernende prüfen eine KI-Auswertung, indem sie Stichproben von Hand nachrechnen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "8", "stufe": 2, "bp": "Fachkompetenz: Argumente prüfen", "aktion": "Lernende prüfen im Gedankenexperiment, wer bei automatischer Entscheidung haftet, und begründen Kontrollschritte.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Recht und Verbraucher", "aktion": "Lernende klären Betroffenenrechte bei automatisierten Entscheidungen, indem sie Fallbeispiele auswerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "11/12", "stufe": 4, "bp": "Fachkompetenz: Verantwortung", "aktion": "Lernende erörtern Verantwortung für Maschinenentscheidungen, indem sie ethische Positionen auf Fälle anwenden.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Gestaltung", "aktion": "Lernende gestalten ein Ablaufschema zur KI-Kontrolle, indem sie Prüfschritte visuell darstellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 3, "bp": "Fachkompetenz: Musik und Rechte", "aktion": "Lernende prüfen automatische Urheberrechtsmeldungen, indem sie Einspruchswege an Beispielen planen.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Schutzplan in 10 Minuten",
-    "ablauf": "Paare erstellen für ein fiktives Konto einen Schutzplan auf einer Karte. Danach ergänzen sie einen Kontrollschritt für eine automatisierte Entscheidung. Plenum vergleicht Pläne.",
-    "moderation": "Pläne mit Zuständigkeit und Rhythmus einfordern. Keine echten Konten oder Passwörter nennen lassen.",
-    "leitfrage": "Welche Entscheidung in Ihrem Fach sollte nie ohne menschlichen Kontrollschritt ablaufen?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 8 · Schutzplan und Kontrollschritt",
-    "muster": [
-      "Nenne vier Schutzmaßnahmen für ein Konto zu [Thema deines Fachs]. (4 P · AFB I)",
-      "Lege für zwei Maßnahmen Zuständigkeit und Prüfrhythmus fest. (3 P · AFB II)",
-      "Beurteile, wo eine automatische Entscheidung menschliche Kontrolle braucht. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Passwort, zweiter Faktor, Wiederherstellung, Rechte oder Updates genannt.",
-      "Wer, wann, womit ist je Maßnahme klar benannt.",
-      "Begründung nennt Folgen für Betroffene und konkreten Kontrollschritt."
-    ],
-    "stunden": [
-      ["Schutzplan erstellen", "Paare: Plan für fiktives Konto", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: Plan und Kontrollschritt zu neuem Fall", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [
-    {
-      "tool": "Passwortmanager (Kategorie)",
-      "warum": "Erzeugt und speichert einzigartige Passwörter. Lernende erleben Wiederverwendung als vermeidbares Risiko und gewinnen Kontrolle über Zugänge.",
-      "wie": "Im Übungskonto mit Testdaten ein langes Passwort erzeugen lassen und das Hauptpasswort als Passphrase festlegen. Echte Zugangsdaten bleiben außen vor."
-    }
-  ],
-  "koennen": [
-    "wissen, dass jedes Konto ein eigenes starkes Passwort braucht.",
-    "richten für ein Übungskonto die Zwei-Faktor-Anmeldung ein und notieren den Wiederherstellungsweg.",
-    "erstellen einen Schutzplan mit Zuständigkeit und Prüfrhythmus.",
-    "unterscheiden regelbasierte Entscheidungen von menschlichen Entscheidungen.",
-    "planen für eine automatisierte Entscheidung einen Kontrollschritt und Widerspruchsweg.",
-    "nehmen regelmäßiges Prüfen ihrer Schutzmaßnahmen als eigene Aufgabe ernst.",
-    "beurteilen, ob KI-Anwendungen sensible Eingaben verdienen."
-  ],
-  "kel": {
-    "titel": "Persönlicher Schutzplan mit Erprobung",
-    "produkt": "Schutzplan für ein Übungskonto plus Kontrollschritt-Konzept für eine automatisierte Entscheidung, als Mappe.",
-    "prozess": "Lerntagebuch über vier Wochen: umgesetzte Maßnahmen, Probleme, Zwischenstand mit Peer-Feedback.",
-    "summativ": "Bewertet wird das Lernprodukt: Plan, Begründungen, Kontrollkonzept (z. B. 60 %).",
-    "formativ": "Bewertet/rückgemeldet wird der Lernprozess: Tagebuch, Überarbeitung, Reflexion zur KI-Nutzung (z. B. 40 %).",
-    "eigenleistung": "Schriftlicher Plan in eigenen Worten; Kurzgespräch zu einer Maßnahme; Versionsverlauf.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind Empfehlungen des Referats, nicht gegen Bildungspläne geprüft.",
-    "Betroffenenrechte bei automatisierten Entscheidungen im Unterricht nur allgemein; rechtliche Details von PGW prüfen."
+ "nr": "4.1.2",
+ "titel": "Strategien zum Schutz entwickeln und anwenden, auch im Umgang mit KI-gestützten Anwendungen und automatisierten Entscheidungen",
+ "satz": "Ich kann einen Schutzplan entwickeln, anwenden und automatische Entscheidungen kontrollieren.",
+ "erklaerung": "Schutz entsteht aus Gewohnheiten: starke Zugangsdaten, zweiter Faktor, Wiederherstellung. Auch automatische Entscheidungen brauchen einen Kontrollschritt.",
+ "beispiel": "Für ein Übungskonto planen Lernende Passwort, zweiten Faktor und Wiederherstellung und legen Prüftermine fest.",
+ "begriffe": [
+  ["Zwei-Faktor-Anmeldung", "Anmeldung mit zwei verschiedenen Nachweisen, etwa Passwort und Code."],
+  ["Schutzplan", "Schriftliche Liste: Maßnahmen, Zuständigkeit, Prüfrhythmus für ein Konto."],
+  ["Automatische Entscheidung", "Ergebnis, das ein System ohne menschliche Prüfung nach Regeln erzeugt."]
+ ],
+ "indikatoren": [
+  "entwickeln einen Schutzplan mit mindestens vier Maßnahmen für ein Übungskonto.",
+  "richten zwei Maßnahmen am Übungskonto ein und legen Zuständigkeit und Rhythmus fest.",
+  "planen für eine automatische Entscheidung einen Kontrollschritt mit Widerspruchsweg."
+ ],
+ "stolpersteine": [
+  ["Ein Passwort für alles", "Ein Datenleck öffnet alle Konten. Der Plan schließt Wiederverwendung aus."],
+  ["Plan ohne Prüfung", "Maßnahmen ohne Rhythmus veralten. Ein Plan braucht Termine."]
+ ],
+ "koennen": [
+  "wissen, dass jedes Konto ein eigenes starkes Passwort braucht.",
+  "richten am Übungskonto Zwei-Faktor-Anmeldung ein und notieren den Wiederherstellungsweg.",
+  "erstellen einen Schutzplan mit Zuständigkeit und Prüfrhythmus.",
+  "unterscheiden regelbasierte von menschlichen Entscheidungen.",
+  "nehmen regelmäßiges Prüfen ihrer Maßnahmen als eigene Aufgabe ernst.",
+  "beurteilen begründet, wo eine automatische Entscheidung menschliche Kontrolle braucht."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Passwortmanager (Kategorie)",
+   "warum": "Erzeugt einzigartige Passwörter. Lernende erleben Wiederverwendung als vermeidbares Risiko.",
+   "wie": "Im Übungskonto Testpasswort erzeugen, Hauptpasswort als Passphrase wählen. Keine echten Zugänge."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Eingaben und automatische Entscheidungen absichern",
+  "erklaerung": "KI-Dienste verarbeiten Eingaben und treffen Vorschläge. Der Plan ergänzt: nichts Sensibles eingeben, Ausgaben prüfen, Mensch entscheidet.",
+  "beispiel": "Ein fiktives Bewerbungsportal sortiert Anträge automatisch. Lernende legen fest, was ein Mensch prüft und wie Betroffene widersprechen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "benennen, welche Angaben sie einem KI-Dienst nicht anvertrauen.",
+   "planen für eine KI-Entscheidung Prüfung durch Menschen und Widerspruchsweg.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Schutzplan für Übungskonto", "aktion": "Lernende richten an einem Übungskonto zweiten Faktor und Wiederherstellung ein, indem sie Schritte ausführen; Ergebnis: Schutzplan mit Prüfterminen."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Account security tips", "aktion": "Lernende schreiben englische Sicherheitstipps für ein Übungskonto, indem sie Maßnahmen als Anweisungen formulieren; Ergebnis: Poster mit fünf Tipps."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Anleitung zum Schutzplan", "aktion": "Lernende schreiben eine verständliche Anleitung zum Schutzplan, indem sie Schritte ordnen und erproben lassen; Ergebnis: Anleitung mit Rückmeldung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Passwortstärke berechnen", "aktion": "Lernende vergleichen Passwörter, indem sie die Zahl möglicher Kombinationen berechnen; Ergebnis: Tabelle zu Länge und Zeichenvorrat mit Fazit."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Messdaten sichern", "aktion": "Lernende planen die Sicherung von Messdaten eines Versuchs, indem sie Speicherorte und Zuständigkeit festlegen; Ergebnis: Schutzplan der Gruppe."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Sicherheit gegen Bequemlichkeit", "aktion": "Lernende wägen Sicherheit und Bequemlichkeit bei Schutzmaßnahmen ab, indem sie Argumente ordnen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Kontoschutz und Verantwortung", "aktion": "PGW: Verantwortung für Kontoschutz zwischen Nutzer und Anbieter erörtern; AuB: Schutzregeln für Arbeitskonten eines fiktiven Betriebs auswerten, Ergebnis: Regelkarte."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Vertrauen und Kontrolle", "aktion": "Lernende erörtern Vertrauen und Kontrolle bei Zugangsdaten, indem sie Fälle zur Weitergabe prüfen; Ergebnis: begründete Regel für Passwörter."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Schutzplan als Infografik", "aktion": "Lernende gestalten einen Schutzplan als Infografik, indem sie Maßnahmen in Bildzeichen übersetzen; Ergebnis: Plakat mit Prüfterminen."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Musikprojekte sichern", "aktion": "Lernende planen die Sicherung ihrer Musikprojekte, indem sie Speicherorte und Zugriffsrechte festlegen; Ergebnis: Sicherungsplan der Gruppe."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Geheimhaltung früher und heute", "aktion": "Lernende vergleichen historische Geheimhaltung mit heutigem Kontoschutz, indem sie Schutzmaßnahmen zuordnen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Gemeinsames Kartenprojekt", "aktion": "Lernende planen den Schutz eines gemeinsamen Kartenprojekts, indem sie Zugriffsrechte festlegen; Ergebnis: Rechtetabelle mit Zuständigkeiten."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Gesundheitsdaten schützen", "aktion": "Lernende planen den Schutz fiktiver Gesundheitsdaten einer Fitness-App, indem sie Zugriffe festlegen; Ergebnis: Schutzplan mit Begründung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsprotokolle absichern", "aktion": "Lernende sichern ihre digitalen Versuchsprotokolle, indem sie Speicherort, Rechte und Rhythmus festlegen; Ergebnis: Schutzplan zum Protokollordner."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektdaten schützen", "aktion": "Lernende erstellen für ein Projektteam einen Schutzplan, indem sie Konten, Rechte und Prüfrhythmus festlegen; Ergebnis: Teamplan mit Zuständigkeiten."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Automatische Entscheidung prüfen", "aktion": "Lernende prüfen ein fiktives Scoring-Verfahren, indem sie Regeln und Ergebnisse vergleichen; Ergebnis: Kontrollschritt-Konzept mit Widerspruchsweg."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Privacy notes of an AI service", "aktion": "Lernende lesen englische Hinweise eines fiktiven KI-Dienstes, indem sie Aussagen zu Eingaben markieren; Ergebnis: Liste der Angaben, die sie nicht eingeben."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Anleitung zum Kontoschutz", "aktion": "Lernende prüfen eine KI-erzeugte Anleitung zum Kontoschutz, indem sie Schritte am Schutzplan abgleichen; Ergebnis: korrigierte Anleitung, KI-Anteil markiert."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Fehlentscheidungen auszählen", "aktion": "Lernende zählen für ein fiktives Prüfsystem Fehlalarme und Übersehenes aus, indem sie Testdaten auswerten; Ergebnis: Vierfeldertafel mit Folgen für Betroffene."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Auswertung kontrollieren", "aktion": "Lernende kontrollieren eine KI-Auswertung fiktiver Messreihen, indem sie Stichproben nachrechnen; Ergebnis: Kontrollprotokoll mit Abweichungen."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Verantwortung bei Automatisierung", "aktion": "Lernende erörtern, wer bei automatischen Entscheidungen Verantwortung trägt, indem sie Fallbeispiele prüfen; Ergebnis: begründete Position."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Automatische Vorauswahl", "aktion": "PGW: automatische Entscheidung einer fiktiven Behörden-Software mit Widerspruchsweg bewerten; AuB: KI-Vorauswahl bei Bewerbungen prüfen, Ergebnis: Checkliste."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Gerechtigkeit automatischer Urteile", "aktion": "Lernende prüfen eine automatische Entscheidung auf Gerechtigkeit, indem sie Folgen für Betroffene abwägen; Ergebnis: Stellungnahme mit Kontrollforderung."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Skizzen und Bild-KI", "aktion": "Lernende klären, welche eigenen Skizzen sie einer Bild-KI anvertrauen, indem sie Beispiele sichten; Ergebnis: Regelkarte: erlaubt, bedenklich, tabu."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmen und KI-Dienste", "aktion": "Lernende klären, welche Aufnahmen sie einem KI-Dienst geben, indem sie Stimmen und Rechte prüfen; Ergebnis: Entscheidungsliste mit Begründung."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Entscheidung früher und automatisch", "aktion": "Lernende vergleichen Kontrollmöglichkeiten gegen Behördenentscheidungen früher und gegen automatische Entscheidungen heute; Ergebnis: Tabelle mit Urteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Routenempfehlung", "aktion": "Lernende prüfen eine fiktive KI-Routen-App auf Datensammlung, indem sie Standortfreigaben abwägen; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Gesundheitsangaben im KI-Chat", "aktion": "Lernende prüfen, welche Gesundheitsangaben sie einem KI-Chat nicht geben, indem sie Fallkarten sortieren; Ergebnis: Regelkarte mit Begründung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Sicherheitsempfehlung prüfen", "aktion": "Lernende prüfen KI-Sicherheitsempfehlungen zu einem Versuch, indem sie sie am Sicherheitsdatenblatt kontrollieren; Ergebnis: Kontrollschritt-Protokoll."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Eingaberegeln im Projekt", "aktion": "Lernende legen fest, welche Projektdaten sie einem KI-Dienst eingeben, indem sie ihren Schutzplan ergänzen; Ergebnis: Plan mit Kontrollschritten."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Schutzplan entwickeln, am Übungskonto anwenden und Kontrollschritte für Automatisierung festlegen.",
+  "sichtbar": {
+   "ergebnis": "Schutzplan mit eingerichteten Maßnahmen und ein begründeter Kontrollschritt liegen vor.",
+   "merkmale": [
+    "Plan vollständig: Maßnahme, Zuständigkeit und Prüfrhythmus genannt",
+    "Anwendung belegt: Einrichtung am Übungskonto protokolliert",
+    "Kontrollschritt begründet: Folgen für Betroffene und Widerspruchsweg"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne vier Schutzmaßnahmen einem bekannten Risiko für ein Konto zu.", "nachweis": "Vier Zuordnungen Maßnahme zu Risiko"},
+   {"afb": "II", "auftrag": "Entwickle für ein Übungskonto einen Schutzplan und richte zwei Maßnahmen ein.", "nachweis": "Schutzplan und Protokoll der Einrichtung mit Zuständigkeit"},
+   {"afb": "III", "auftrag": "Beurteile, wo eine automatische Entscheidung menschliche Kontrolle braucht, und lege einen Kontrollschritt fest.", "nachweis": "Urteil mit Begründung, Kontrollschritt und Widerspruchsweg"}
+  ],
+  "vorbereitung": [
+   {"titel": "Schutzplan vormachen", "lernende": "Lernende entwickeln am Beispiel einen Schutzplan: Maßnahme, Zuständigkeit, Prüfrhythmus.", "methodik": "Lehrkraft entwickelt einen Plan für ein fiktives Konto laut denkend vor und stellt eine Planvorlage bereit."},
+   {"titel": "Plan am Übungskonto anwenden", "lernende": "Lernende entwickeln einen eigenen Plan und richten zwei Maßnahmen am Übungskonto ein.", "methodik": "Lehrkraft stellt Übungskonten ohne echte Daten bereit und gibt Rückmeldung am Raster; Lernende überarbeiten."},
+   {"titel": "Kontrollschritt im Transfer", "lernende": "Lernende legen für eine neue automatische Entscheidung Kontrollschritt und Widerspruchsweg fest.", "methodik": "Lehrkraft legt einen fiktiven Fall vor, etwa eine automatische Kontosperrung; Sicherung als schriftlicher Plan."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktives Konto, Planvorlage und Abbildung einer Einstellungsseite auf Papier",
+    "zugang": "Aufgabenheft; keine Geräte nötig",
+    "abfolge": "Fall lesen, Maßnahmen wählen, Zuständigkeit und Rhythmus eintragen, Kontrollschritt begründen",
+    "medium": "Papier: Planvorlage und Antwortbogen",
+    "nachweis": "Plan und Begründung belegt; das Einrichten am Konto bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungskonto ohne echte Daten und Planvorlage, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform; Übungsumgebung",
+    "abfolge": "Plan entwickeln, zwei Maßnahmen einrichten, Ergebnis im Protokoll festhalten",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage und Protokoll belegen den Plan; das Einrichten ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fiktives Konto, Planvorlage und Fall zu einer automatischen Entscheidung",
+    "zugang": "Vorlagen und Fall in der Lernplattform; Übungskonto der Schule",
+    "abfolge": "Plan entwickeln, Maßnahmen erproben, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Digitale Mappe im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Mappe mit Plan, Erprobungsprotokoll, Kontrollkonzept; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Plan und Kontrollschritt. Soll auch das Einrichten am Übungskonto geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Schutzplan mit Erprobung am Übungskonto",
+  "ampel": "GELB",
+  "lernprodukt": "Mappe mit Schutzplan, Erprobungsprotokoll und Kontrollschritt für eine automatische Entscheidung",
+  "formativ": "Rückmeldung zu Planentwurf und Zwischenstand am Raster; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende entwickeln für einen neuen Fall einen Schutzplan und erläutern eine Maßnahme",
+  "ki_regel": {
+   "uebung": "KI darf Schutzmaßnahmen erklären; Aussagen werden am Plan geprüft",
+   "material": "Vorgelegte KI-Ausgabe zu einer automatischen Entscheidung ist Material und wird geprüft",
+   "live": "Live-KI erlaubt, nur zum Klären von Begriffen; keine sensiblen Eingaben",
+   "ohne_live": "Kurzgespräch zum Plan ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Schutzplan in 10 Minuten",
+  "ablauf": "Paare erstellen für ein fiktives Konto einen Schutzplan auf einer Karte. Danach ergänzen sie einen Kontrollschritt für eine automatisierte Entscheidung. Plenum vergleicht Pläne.",
+  "moderation": "Pläne mit Zuständigkeit und Rhythmus einfordern. Keine echten Konten oder Passwörter nennen lassen.",
+  "leitfrage": "Welche Entscheidung in Ihrem Fach sollte nie ohne menschlichen Kontrollschritt ablaufen?"
+ },
+ "_unsicher": [
+  "Betroffenenrechte bei automatischen Entscheidungen nur allgemein; rechtliche Details nicht belegt.",
+  "Menüführung der Übungsumgebung variiert; Einrichtung der Zwei-Faktor-Anmeldung vorab testen.",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt."
+ ]
 }

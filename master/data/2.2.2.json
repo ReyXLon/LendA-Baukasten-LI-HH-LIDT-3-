@@ -1,273 +1,150 @@
 {
-  "nr": "2.2.2",
-  "titel": "Referenzierungspraxis beherrschen (Quellenangaben und transparente Kennzeichnung KI-generierter und -überarbeiteter Beiträge)",
-  "satz": "Ich kann Quellen für Texte, Bilder und Daten korrekt angeben.",
-  "erklaerung": "Wer fremde Inhalte nutzt, nennt die Quelle. Lernende notieren Autor, Titel, Datum und Link und beschriften Bilder mit Herkunft. So bleibt prüfbar, was eigene Leistung ist und was übernommen wurde.",
-  "beispiel": "Unter einer Folie steht: „Bild: Name, Titel, Datum, Link.“ Das Quellenverzeichnis wird beim Recherchieren geführt, nicht nachträglich.",
-  "begriffe": [
-    [
-      "Quellenangabe",
-      "Angabe von Urheber, Titel, Datum und Fundort eines fremden Inhalts."
-    ],
-    [
-      "Kennzeichnung",
-      "Sichtbarer Hinweis, welche Teile eines Beitrags von wem stammen."
-    ],
-    [
-      "Zitat",
-      "Wörtliche Übernahme in Anführungszeichen mit Quelle."
-    ]
-  ],
-  "indikatoren": [
-    "geben zu Texten und Bildern Autor, Titel, Datum und Link an.",
-    "führen das Quellenverzeichnis während der Recherche.",
-    "trennen eigene Gedanken sichtbar von übernommenen Inhalten."
-  ],
-  "stolpersteine": [
-    [
-      "Nur der Link",
-      "Eine nackte URL ist keine Quellenangabe. Sie verschwindet oder ändert sich."
-    ],
-    [
-      "Nachträgliches Sammeln",
-      "Quellen werden am Ende erraten. Angaben sind lückenhaft und nicht prüfbar."
-    ]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Beiträge kennzeichnen und Überarbeitung dokumentieren",
-    "erklaerung": "Lernende legen offen, wofür sie KI genutzt haben: Tool-Art, Datum, Auftrag, eigene Änderung. Hamburger Setzung des Referats: KI-Ausgaben gelten nicht als Quelle im Sinne einer Autorin oder eines Autors; sie werden gekennzeichnet. Aussagen prüfen Lernende an einer echten Quelle. Ein Beleg in einer Leitlinie steht aus. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
-    "beispiel": "Unter einem Text steht: „KI-Hilfe: KI-Chat, Gliederungsvorschlag. Ich habe Punkt 2 geändert.“ Eine Tabelle belegt die Prüfung am Fachbuch.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "kennzeichnen KI-Anteile mit Tool, Datum und Auftrag.",
-      "dokumentieren, was sie an KI-Vorschlägen geändert und an Quellen geprüft haben.",
-      "unterscheiden in ihrem Beitrag Quelle, KI-Anteil und eigenen Text.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Informationen beschaffen und bewerten",
-      "aktion": "Lernende dokumentieren Quellen, indem sie zu jedem Codeschnipsel aus dem Netz die Fundstelle im Kommentar notieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Text- und Medienkompetenz",
-      "aktion": "Lernende belegen Aussagen, indem sie in einer Präsentation englische Quellen mit Autor und Link angeben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Schreiben und Recherchieren",
-      "aktion": "Lernende zitieren korrekt, indem sie in einer Recherchemappe wörtliche Zitate und Quellenverzeichnis führen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Kommunizieren",
-      "aktion": "Lernende belegen Satz und Formel, indem sie Fundstelle in Buch oder Webseite beim Lösungsweg nennen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Kommunikation",
-      "aktion": "Lernende kennzeichnen Daten, indem sie im Protokoll Messwerte von Tabellenwerten mit Quelle trennen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "S2",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Textarbeit",
-      "aktion": "Lernende zitieren Primärtexte, indem sie Stellen nach Seite und Ausgabe belegen und eigene Deutung abgrenzen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Methodenkompetenz",
-      "aktion": "Lernende belegen Argumente, indem sie Statistik und Zeitungsartikel mit Quelle und Datum angeben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Texte und Quellen erschließen",
-      "aktion": "Lernende belegen Textstellen, indem sie Bibelstelle oder Textquelle genau angeben und in Anführungszeichen setzen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Bildquellen nutzen",
-      "aktion": "Lernende beschriften Abbildungen, indem sie Künstler, Titel, Jahr und Fundort unter jedes Bild setzen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Musik recherchieren",
-      "aktion": "Lernende belegen Hörbeispiele, indem sie Komponistin, Titel, Interpret und Fundort in einer Hörliste notieren.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "karten_mit_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Informatik und Gesellschaft",
-      "aktion": "Lernende kennzeichnen KI-Hilfe, indem sie im Quelltext-Kommentar Tool, Datum und eigene Änderung vermerken.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Schreiben und Sprachbewusstheit",
-      "aktion": "Lernende kennzeichnen KI-Korrekturen, indem sie im KI-Chat überarbeitete Sätze mit Original und Änderung dokumentieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Schreiben und Medien reflektieren",
-      "aktion": "Lernende legen KI-Nutzung offen, indem sie in der Recherchemappe ein KI-Protokoll mit Prompt und Prüfung führen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Kommunizieren und Argumentieren",
-      "aktion": "Lernende kennzeichnen KI-Lösungsideen, indem sie diese farbig markieren und eigene Korrekturen daneben schreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Bewerten und Kommunizieren",
-      "aktion": "Lernende dokumentieren KI-Erklärungen im Protokoll, indem sie Quelle, KI-Anteil und Prüfung am Experiment angeben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "S3",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Reflektieren und Urteilen",
-      "aktion": "Lernende erörtern Autorschaft, indem sie klären, ob ein KI-Text als eigener Gedanke gelten darf.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "S1",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
-      "aktion": "Lernende prüfen KI-Zitate, indem sie genannte Quellen einer KI-Antwort auf Existenz und Inhalt kontrollieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Deutungs- und Urteilsfähigkeit",
-      "aktion": "Lernende prüfen KI-Textverweise, indem sie angebliche Stellenangaben im Originaltext nachschlagen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Gestaltung reflektieren",
-      "aktion": "Lernende kennzeichnen KI-Bilder im Portfolio, indem sie Tool, Prompt und eigene Bearbeitung unter das Bild schreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Musik reflektieren",
-      "aktion": "Lernende kennzeichnen KI-erzeugte Klänge, indem sie in der Aufnahmebeschreibung Werkzeug und eigenen Anteil nennen.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "fobi": {
-    "titel": "Kennzeichnungs-Werkstatt",
-    "ablauf": "Gruppen (3–4) erhalten einen Beitrag mit ungekennzeichneten KI-Anteilen. In 6 Min. entwickeln sie eine Kennzeichnungsregel. Pitch: 60 Sek. mit Beispielzeile.",
-    "moderation": "Regel einfach halten: Tool, Datum, Auftrag, eigene Änderung. Kennzeichnung als Eigenleistung würdigen, nicht als Makel.",
-    "leitfrage": "Welche Kennzeichnung verlangen Sie bei Prüfungen, und wie bewerten Sie fehlende Angaben?"
-  },
-  "pruefung": {
-    "muster_titel": "Beispiel 7/8 · Quellenangaben und Kennzeichnung",
-    "muster": [
-      "Gib zu den Quellen zu [Thema deines Fachs] vollständige Quellenangaben an. (3 P · AFB I)",
-      "Kennzeichne im vorgegebenen, teils KI-gestützten Beitrag Zitat, KI-Anteil und eigenen Text. (4 P · AFB II)",
-      "Begründe, warum Kennzeichnung und Quellenangaben den Beitrag überprüfbar machen. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Autor, Titel, Datum, Fundort je Quelle vollständig.",
-      "Zitate in Anführungszeichen; KI-Anteil mit Tool-Art und Zweck markiert; eigene Anteile abgegrenzt.",
-      "Begründung nennt Nachprüfbarkeit, Fairness gegenüber Urhebern und Transparenz über KI-Hilfe."
-    ],
-    "stunden": [
-      [
-        "Quellenverzeichnis üben",
-        "Paar: Quellen einer Seite aufnehmen, in der Lernplattform ablegen",
-        "GELB"
-      ],
-      [
-        "Im KA-Format üben",
-        "Einzeln, 20 Min: Quellenverzeichnis zu Material erstellen",
-        "ROT"
-      ],
-      [
-        "Transparenz",
-        "Raster am Beispiel anwenden; kein neuer Stoff",
-        "ROT"
-      ]
-    ]
-  },
-  "koennen": [
-    "wissen, dass eine Quellenangabe Urheber, Titel, Datum und Fundort nennt.",
-    "bedienen Zitierfunktion oder Quellenliste und führen sie während der Recherche.",
-    "unterscheiden wörtliches Zitat, Paraphrase und eigenen Gedanken.",
-    "erkennen unvollständige oder nicht nachprüfbare Angaben.",
-    "legen Hilfen offen, weil Nachprüfbarkeit und Fairness gegenüber Urhebern zählen.",
-    "beurteilen die Kennzeichnung eines KI-gestützten Beitrags auf Vollständigkeit.",
-    "begründen, welche Teile eines Beitrags eigene Leistung sind."
-  ],
-  "kel": {
-    "titel": "Beitragsdossier mit Quellen- und Kennzeichnungsprotokoll",
-    "produkt": "Fachbeitrag mit vollständigem Quellenverzeichnis und gekennzeichneten KI-Anteilen.",
-    "prozess": "Quellen- und Prompt-Protokoll während der Arbeit; Vorher/Nachher-Version mit markierten Änderungen.",
-    "summativ": "Bewertet wird das Lernprodukt: Fachbeitrag und Verzeichnis (60 %).",
-    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Protokoll, Versionsvergleich, Reflexion (40 %).",
-    "eigenleistung": "Kolloquium (5 Min.) zu Quellen und Änderungen. KI-Nutzungsnachweis (Pflicht): Tool-Art, Zweck, Eingabe, Änderung durch Lernende; fehlende Angaben gehen in die Bewertung ein.",
-    "ampel": "GRÜN"
-  },
-  "_unsicher": [
-    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
-    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
-    "Zitierstil (Kurzform) ist schulintern festzulegen; hier nur Mindestangaben.",
-    "Aussage „KI-Ausgaben sind keine Quelle im Sinne einer Autorin oder eines Autors“ ist Hamburger Setzung; Leitlinienbeleg offen."
+ "nr": "2.2.2",
+ "titel": "Referenzierungspraxis beherrschen (Quellenangaben und transparente Kennzeichnung KI-generierter und -überarbeiteter Beiträge)",
+ "satz": "Ich kann Quellen für Texte, Bilder und Daten korrekt angeben.",
+ "erklaerung": "Wer fremde Inhalte nutzt, nennt die Quelle: Autor, Titel, Datum, Fundort. Bilder erhalten ihre Herkunft. So bleibt prüfbar, was eigene Leistung ist und was übernommen wurde.",
+ "beispiel": "Unter einer Folie steht: „Bild: Name, Titel, Datum, Link.“ Das Verzeichnis wird beim Recherchieren geführt, nicht nachträglich.",
+ "begriffe": [
+  ["Quellenangabe", "Angabe von Urheber, Titel, Datum und Fundort eines fremden Inhalts."],
+  ["Kennzeichnung", "Sichtbarer Hinweis, welche Teile eines Beitrags von wem stammen."],
+  ["Zitat", "Wörtliche Übernahme in Anführungszeichen mit Quelle."]
+ ],
+ "indikatoren": [
+  "geben zu Texten und Bildern Autor, Titel, Datum und Link an.",
+  "führen das Quellenverzeichnis während der Recherche.",
+  "trennen eigene Gedanken sichtbar von übernommenen Inhalten."
+ ],
+ "stolpersteine": [
+  ["Nur der Link", "Eine nackte URL ist keine Quellenangabe. Sie verschwindet oder ändert sich."],
+  ["Nachträgliches Sammeln", "Quellen werden am Ende erraten. Angaben sind lückenhaft und nicht prüfbar."]
+ ],
+ "koennen": [
+  "wissen, dass eine Quellenangabe Urheber, Titel, Datum und Fundort nennt.",
+  "bedienen Zitierfunktion oder Quellenliste und führen sie während der Recherche.",
+  "unterscheiden wörtliches Zitat, Paraphrase und eigenen Gedanken.",
+  "erkennen unvollständige oder nicht nachprüfbare Angaben.",
+  "legen Hilfen offen, weil Nachprüfbarkeit und Fairness gegenüber Urhebern zählen.",
+  "beurteilen eine Quellenangabe auf Vollständigkeit und Nachprüfbarkeit.",
+  "begründen, welche Teile eines Beitrags eigene Leistung sind."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Prompt, Antwort und Änderung kennzeichnen",
+  "erklaerung": "Nach der Hamburger KI-Leitlinie (Kap. 4.2) kennzeichnen Lernende Prompts, KI-Antwort und eigene Änderung. Der Ausgabetext kommt in den Anhang.",
+  "beispiel": "Unter dem Text: „KI-Hilfe: 2 Prompts, Antwort im Anhang. Ich habe Punkt 2 geändert.“ Eine Tabelle belegt die Prüfung am Fachbuch.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "kennzeichnen KI-Anteile mit Prompts, Antwort und eigener Änderung.",
+   "hängen den Ausgabetext an und prüfen Aussagen an einer echten Quelle.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Quellen für Bilder und Texte", "aktion": "Lernende führen ein Quellenverzeichnis, indem sie beim Recherchieren Autor, Titel, Datum und Link notieren; Ergebnis: Verzeichnis zum Vortrag."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Sources in English", "aktion": "Lernende belegen Zitate aus englischen Texten, indem sie Autor, Titel, Datum und Link angeben; Ergebnis: Quellenliste mit zwei Zitaten."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Zitat und Paraphrase", "aktion": "Lernende unterscheiden wörtliches Zitat und Paraphrase, indem sie beides belegen; Ergebnis: Textabschnitt mit korrekten Quellenangaben."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Formeln und Daten belegen", "aktion": "Lernende belegen Formeln und Datensätze in einer Ausarbeitung, indem sie Fundorte angeben; Ergebnis: Verzeichnis mit Datum und Link."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Literaturwerte belegen", "aktion": "Lernende belegen Literaturwerte in einem Protokoll, indem sie Tabelle, Quelle und Jahr nennen; Ergebnis: Protokoll mit Quellenangabe je Wert."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Zitate nachweisen", "aktion": "Lernende belegen Zitate in einem Essay, indem sie Werk, Seite und Ausgabe angeben; Ergebnis: Essay mit Belegapparat."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Belege in Referat und Berufsinfo", "aktion": "PGW: Daten und Zitate in einem Referat belegen; AuB: Quellen und Stand einer Berufsinformation angeben, Aussagen dem Betrieb zuordnen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Schriftstellen belegen", "aktion": "Lernende belegen Schriftstellen und Deutungen, indem sie Ausgabe, Vers und Autor nennen; Ergebnis: Referat mit Belegen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Bildnachweise", "aktion": "Lernende beschriften verwendete Bilder einer Collage mit Urheber und Herkunft, indem sie Angaben sammeln; Ergebnis: Bildnachweisliste."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Notenquellen angeben", "aktion": "Lernende nennen für Noten und Aufnahmen Komponist, Ausgabe und Fundort, indem sie ein Verzeichnis führen; Ergebnis: Quellenliste."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Quellenverzeichnis führen", "aktion": "Lernende führen für eine Präsentation ein Verzeichnis, indem sie Quellen und Darstellungen trennen; Ergebnis: Verzeichnis mit Quellenart."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Karten und Zahlen belegen", "aktion": "Lernende belegen Karten und Zahlen in einem Steckbrief, indem sie Herausgeber, Jahr und Link angeben; Ergebnis: Steckbrief mit Belegen."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Quellenzeile im Steckbrief", "aktion": "Lernende notieren in einem Steckbrief unplugged, woher Bild und Information stammen; Ergebnis: Steckbrief mit Quellenzeile aus Buch und Seite."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Stoffdaten belegen", "aktion": "Lernende belegen Stoffdaten in einem Protokoll, indem sie Datenbank, Datum und Eintrag angeben; Ergebnis: Protokoll mit Quellenangabe."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Einheitliche Zitierweise", "aktion": "Lernende führen ein Verzeichnis nach einheitlicher Zitierweise, indem sie Angaben beim Lesen eintragen; Ergebnis: vollständiges Verzeichnis."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Anteile kennzeichnen", "aktion": "Lernende kennzeichnen KI-Anteile eines Textes, indem sie Prompts, Antwort und eigene Änderung festhalten; Ergebnis: Kennzeichnungsprotokoll."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Korrektur im Aufsatz", "aktion": "Lernende kennzeichnen KI-Korrekturen an einem englischen Text, indem sie Original, KI-Fassung und Änderung vergleichen; Ergebnis: Protokoll."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Überarbeitung kennzeichnen", "aktion": "Lernende markieren in einem überarbeiteten Text, was die KI vorschlug und was sie änderten; Ergebnis: Text mit Kennzeichnung und Anhang."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Rechenweg belegen", "aktion": "Lernende kennzeichnen einen KI-Lösungsweg, indem sie Prompt und Antwort festhalten und nachrechnen; Ergebnis: Protokoll mit Prüfvermerk."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Literaturwert prüfen", "aktion": "Lernende kennzeichnen einen von der KI genannten Literaturwert und belegen ihn an einer echten Quelle; Ergebnis: Tabelle mit Prüfvermerk."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "KI-Anteile im Essay", "aktion": "Lernende kennzeichnen KI-Anteile in einem Essay, indem sie Prompts und eigene Änderung dokumentieren; Ergebnis: Essay mit Methodenvermerk."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Anteile in Referat, Anschreiben", "aktion": "PGW: KI-Anteile im Referat kennzeichnen, Aussagen an der Quelle prüfen; AuB: KI-Entwurf eines Anschreibens kennzeichnen, eigene Änderung festhalten."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Zusammenfassung belegen", "aktion": "Lernende kennzeichnen eine KI-Zusammenfassung eines Textes, indem sie Prompt, Antwort und Prüfung an der Schrift festhalten; Ergebnis: Vermerk."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bildteile kennzeichnen", "aktion": "Lernende kennzeichnen KI-erzeugte Bildteile einer Collage, indem sie Prompt und Werkzeugart angeben; Ergebnis: beschriftete Collage."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Ideen kennzeichnen", "aktion": "Lernende kennzeichnen KI-Ideen für eine Melodie, indem sie Prompt, Ergebnis und eigene Änderung notieren; Ergebnis: Notiz zum Entstehungsweg."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Entwurf belegen", "aktion": "Lernende kennzeichnen einen KI-Entwurf zu einem Ereignis und belegen jede Aussage an einer Quelle; Ergebnis: Entwurf mit Kennzeichnung und Belegen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Zahlen kennzeichnen", "aktion": "Lernende kennzeichnen KI-genannte Zahlen in einem Steckbrief und belegen sie an der amtlichen Tabelle; Ergebnis: Steckbrief mit Prüfvermerk."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "KI-Hilfe im Steckbrief", "aktion": "Lernende kennzeichnen KI-Hilfe bei einem Steckbrief, indem sie Prompt und Änderung notieren; Ergebnis: Steckbrief mit Hinweis."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Stoffdaten prüfen", "aktion": "Lernende kennzeichnen KI-genannte Stoffdaten und gleichen sie mit einer Datenbank ab; Ergebnis: Protokoll mit Kennzeichnung."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI im Methodenteil", "aktion": "Lernende erläutern im Methodenteil einer Projektarbeit, welche Prompts sie stellten und wie sie Antworten änderten; Ergebnis: Methodenabschnitt mit Anhang."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Quellen angeben und KI-Anteile kennzeichnen: Prompts, Antwort, eigene Änderung",
+  "sichtbar": {
+   "ergebnis": "Beitrag mit Quellenangaben und Kennzeichnung der KI-Anteile liegt vor und ist nachprüfbar.",
+   "merkmale": [
+    "Quellenangabe vollständig: Urheber, Titel, Datum, Fundort",
+    "KI-Anteil gekennzeichnet: Prompts, Antwort, eigene Änderung",
+    "Eigenes, Zitat und KI-Anteil sind getrennt erkennbar"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne vier Angaben als vollständig oder unvollständig ein und nenne je das fehlende Merkmal.", "nachweis": "Vier Einordnungen mit fehlendem Merkmal"},
+   {"afb": "II", "auftrag": "Gib zu einem Beitrag drei Quellen vollständig an und kennzeichne einen vorgegebenen KI-Anteil mit Prompt, Antwort und Änderung.", "nachweis": "Quellenliste und Kennzeichnung in der Vorlage"},
+   {"afb": "III", "auftrag": "Beurteile die Kennzeichnung eines neuen Beitrags auf Vollständigkeit und markiere, was eigene Leistung ist.", "nachweis": "Urteil mit Fundstelle, Eigenleistung markiert"}
+  ],
+  "vorbereitung": [
+   {"titel": "Angaben vormachen", "lernende": "Lernende ergänzen in einem Beispielbeitrag fehlende Quellenangaben und kennzeichnen einen KI-Anteil.", "methodik": "Lehrkraft zeigt beides laut denkend; Vorlage: Urheber, Titel, Datum, Fundort, Prompts, Antwort, Änderung.", "zeit": "45 Min"},
+   {"titel": "Eigenen Beitrag belegen", "lernende": "Lernende führen beim Schreiben Quellenverzeichnis und KI-Protokoll, hängen den Ausgabetext an und überarbeiten.", "methodik": "Lehrkraft stellt Vorlage und Kurzauftrag mit einem erlaubten KI-Schritt bereit; Rückmeldung anhand der Merkmale.", "zeit": "45 Min"},
+   {"titel": "Fremden Beitrag prüfen", "lernende": "Lernende prüfen einen neuen Beitrag auf Quellenangaben und Kennzeichnung und markieren Lücken.", "methodik": "Lehrkraft legt einen fiktiven Beitrag mit Lücken vor; Lernende sichern ihr Urteil schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckter Beitrag mit Quellen, KI-Protokoll und Ausgabetext im Anhang",
+    "zugang": "Beitrag liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Beitrag lesen, Angaben ergänzen, Kennzeichnung prüfen, Urteil schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Quelle, Kennzeichnung, Urteil",
+    "nachweis": "Antwortbogen belegt Angaben und Urteil; das eigene Führen von Verzeichnis bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Rechercheauftrag mit bereitgestellten Quellen und vorgegebenem KI-Ausgabetext",
+    "zugang": "Bereitstellung als Dateiordner oder Linkdokument in der Lernplattform",
+    "abfolge": "Quellen sichten, Verzeichnis anlegen, KI-Anteil kennzeichnen, abgeben",
+    "medium": "Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Angaben und Kennzeichnung; das Führen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fachauftrag mit erlaubtem KI-Schritt und Vorlage für Quellen- und KI-Protokoll",
+    "zugang": "Vorlage und Auftrag in der Lernplattform; von der Schule bereitgestelltes KI-System",
+    "abfolge": "Recherchieren, KI-Schritt ausführen, kennzeichnen, überarbeiten, abgeben",
+    "medium": "Dokumentationsvorlage; Abgabeordner mit Ausgabetext im Anhang",
+    "nachweis": "Beitrag mit Verzeichnis, Protokoll und Anhang; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Angaben und Urteil zur Kennzeichnung. Soll auch das Führen von Verzeichnis und Protokoll geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Beitragsdossier mit Quellen- und Kennzeichnungsprotokoll",
+  "ampel": "GRÜN",
+  "lernprodukt": "Fachbeitrag mit Quellenverzeichnis und gekennzeichnetem KI-Anteil: Prompts, Antwort, Änderung",
+  "formativ": "Rückmeldung zum Zwischenstand von Verzeichnis und Protokoll; nicht benotet",
+  "eigenleistung": "Kommentierte Revision: Lernende kennzeichnen ihre Änderung am KI-Anteil und erläutern sie mündlich",
+  "prozessdokumente": "Verzeichnis und KI-Protokoll gehen als summative Leistungsnachweise in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf in der Übung Entwürfe liefern; Prompts und Antworten werden festgehalten",
+   "material": "Ein vorgelegter KI-Text ist Material; sein Ausgabetext liegt im Anhang",
+   "live": "Live-KI erforderlich: ein Arbeitsschritt wird mit KI ausgeführt und gekennzeichnet",
+   "ohne_live": "Quellenverzeichnis und Kurzgespräch zur eigenen Änderung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Prompts, Antwort im Anhang, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Kennzeichnungs-Werkstatt",
+  "ablauf": "Gruppen (3–4) erhalten einen Beitrag mit ungekennzeichneten KI-Anteilen. In 6 Min. entwickeln sie eine Kennzeichnungsregel. Pitch: 60 Sek. mit Beispielzeile.",
+  "moderation": "Regel einfach halten: Tool, Datum, Auftrag, eigene Änderung. Kennzeichnung als Eigenleistung würdigen, nicht als Makel.",
+  "leitfrage": "Welche Kennzeichnung verlangen Sie bei Prüfungen, und wie bewerten Sie fehlende Angaben?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Ob und wie KI-Ausgaben als Quelle zitiert werden, ist nicht belegt; Zitierform vor Einsatz klären.",
+  "Konkretes Format der Kennzeichnung (Vorlage, Ort im Dokument) legt die Schule fest; Leitlinie nennt nur Inhalte.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

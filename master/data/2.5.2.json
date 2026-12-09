@@ -1,267 +1,149 @@
 {
-  "nr": "2.5.2",
-  "titel": "Medienerfahrungen weitergeben und in kommunikative Prozesse einbringen",
-  "satz": "Ich kann meine Erfahrungen mit Medien und Werkzeugen verständlich weitergeben und Rückfragen beantworten.",
-  "erklaerung": "Wer ein Werkzeug gut nutzt, kann anderen helfen. Lernende fassen ihren Arbeitsweg in einer Kurzanleitung zusammen, berichten über Erfahrungen und beantworten Rückfragen. So lernen alle voneinander.",
-  "beispiel": "Ein Schüler erklärt in einer Kurzanleitung mit drei Schritten, wie er im Kurs der Lernplattform eine Aufgabe abgibt. Er beantwortet Rückfragen im Forum.",
-  "begriffe": [
-    [
-      "Kurzanleitung",
-      "Knappe Schrittfolge mit Bildschirmfotos oder Stichpunkten für eine konkrete Aufgabe."
-    ],
-    [
-      "Erfahrungsbericht",
-      "Schilderung, was funktionierte, was nicht und warum."
-    ]
-  ],
-  "indikatoren": [
-    "erstellen eine Kurzanleitung mit drei bis fünf Schritten zu einem digitalen Arbeitsweg.",
-    "berichten, was gut und was schlecht funktionierte, mit Beispiel.",
-    "beantworten Rückfragen sachlich und ergänzen die Anleitung."
-  ],
-  "stolpersteine": [
-    [
-      "Zu viel Fachjargon",
-      "Wer Begriffe voraussetzt, verliert Anfänger. Die Anleitung wird nicht genutzt."
-    ],
-    [
-      "Nur Lob oder nur Kritik",
-      "Einseitige Berichte helfen nicht bei der Entscheidung für ein Werkzeug."
-    ]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Erfahrungen mit KI weitergeben und einordnen",
-    "erklaerung": "Lernende berichten, wo KI geholfen hat und wo sie irrte. Sie teilen Prompts, Prüfwege und Grenzen. So entsteht eine gemeinsame, kritische Erfahrungsbasis. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
-    "beispiel": "Eine Gruppe schreibt eine Kurzanleitung: „So prüfe ich eine KI-Antwort in drei Schritten.“ Sie hängt zwei Fehlerbeispiele an.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "berichten konkret, wo KI-Antworten richtig und wo falsch waren.",
-      "teilen Prüfwege für KI-Antworten in einer Kurzanleitung.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Kommunizieren und Kooperieren",
-      "aktion": "Lernende geben Know-how weiter, indem sie eine Kurzanleitung zu einem Werkzeug schreiben und Rückfragen beantworten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Schreiben und Sprechen",
-      "aktion": "Lernende berichten über ein Tool, indem sie eine englische Kurzanleitung mit drei Schritten im Kursforum veröffentlichen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "5/6",
-      "stufe": 0,
-      "bp": "Fachkompetenz: Schreiben und Sprechen",
-      "aktion": "Lernende berichten über Medienerfahrungen, indem sie einen kurzen Erfahrungstext verfassen und im Forum Fragen beantworten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Kommunizieren",
-      "aktion": "Lernende erklären ein Werkzeug, indem sie eine Kurzanleitung zu einer Geometrie-Software mit Beispielaufgabe schreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Kommunikation",
-      "aktion": "Lernende erklären einen Auswertungsweg, indem sie Schritte der Tabellenauswertung als Anleitung festhalten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Reflektieren",
-      "aktion": "Lernende reflektieren Medienerfahrung, indem sie einen Beitrag über Medienwirkung im Kursforum begründet diskutieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Politische Handlungskompetenz",
-      "aktion": "Lernende teilen Erfahrungen, indem sie über Social-Media-Nutzung berichten und Rückfragen der Klasse beantworten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Dialogfähigkeit",
-      "aktion": "Lernende teilen Medienerfahrungen, indem sie in einem Forum über Umgang mit sensiblen Online-Inhalten berichten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Präsentieren",
-      "aktion": "Lernende erklären einen Arbeitsweg, indem sie in einem Portfolio-Beitrag Schritte der Bildbearbeitung dokumentieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Musik gestalten",
-      "aktion": "Lernende erklären ihre Aufnahme, indem sie Schritte mit Aufnahme-App als kurze Anleitung veröffentlichen.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "karten_mit_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Informatik und Gesellschaft",
-      "aktion": "Lernende berichten über KI-Werkzeuge, indem sie Erfahrungen mit Codevorschlägen auswerten und Prüfwege teilen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Sprachlernkompetenz",
-      "aktion": "Lernende teilen Lernstrategien, indem sie berichten, wie sie im KI-Chat Übungsdialoge nutzen und prüfen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
-      "aktion": "Lernende erklären Prompt-Rezepte, indem sie ein Flussdiagramm für Rolle, Anliegen und Format zeichnen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Kommunizieren",
-      "aktion": "Lernende berichten über KI als Übungspartner, indem sie Fehler einer KI-Lösung und die Prüfung erläutern.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "S1",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Bewerten",
-      "aktion": "Lernende berichten über KI-Erklärungen, indem sie dokumentieren, welche Aussagen das Experiment bestätigte.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "S1",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Reflektieren und Urteilen",
-      "aktion": "Lernende reflektieren KI-Nutzung, indem sie einen Beitrag über Chancen und Grenzen von KI im Lernen verfassen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "S2",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
-      "aktion": "Lernende diskutieren KI im Alltag, indem sie eigene Erfahrungen berichten und Regeln für Schulen vorschlagen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Urteilsfähigkeit",
-      "aktion": "Lernende berichten über KI-Erfahrungen mit Sinnfragen, indem sie Chancen und Grenzen im Forum begründen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Gestaltung reflektieren",
-      "aktion": "Lernende berichten über KI-Bildwerkzeuge, indem sie Arbeitsweg, Ergebnis und eigene Eingriffe im Portfolio beschreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Musik reflektieren",
-      "aktion": "Lernende berichten über KI-Werkzeuge in Musik, indem sie Nutzen, Grenzen und eigenen Anteil kommentieren.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "fobi": {
-    "titel": "Anleitung in fünf Minuten",
-    "ablauf": "Gruppen (3–4) wählen einen digitalen Arbeitsweg. In 6 Min. schreiben sie eine Kurzanleitung mit drei Schritten. Pitch: 60 Sek. mit einer Rückfrage-Runde.",
-    "moderation": "Anleitung mit Fachfremden testen lassen. Rückfragen als Qualitätsprüfung nutzen.",
-    "leitfrage": "Wie bewerten Sie in Prüfungen, ob Lernende Medienerfahrung selbst erworben und verstanden haben?"
-  },
-  "pruefung": {
-    "muster_titel": "Beispiel 7/8 · Kurzanleitung schreiben",
-    "muster": [
-      "Nenne zu [Thema deines Fachs] drei Schritte eines digitalen Arbeitswegs. (3 P · AFB I)",
-      "Schreibe eine Kurzanleitung für Mitschüler. (4 P · AFB II)",
-      "Beurteile die vorgegebene KI-Anleitung zum selben Arbeitsweg: Nenne eine Lücke oder einen Fehler und ergänze. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Drei Schritte in sinnvoller Reihenfolge.",
-      "Anleitung verständlich, ohne Jargon, mit Beispiel.",
-      "Lücke oder Fehler konkret benannt; Ergänzung passt zum Arbeitsweg."
-    ],
-    "stunden": [
-      [
-        "Anleitung testen",
-        "Paar: Anleitung für Funktion der Lernplattform schreiben und testen",
-        "GELB"
-      ],
-      [
-        "Im KA-Format üben",
-        "Einzeln, 20 Min: Kurzanleitung zu neuem Arbeitsweg",
-        "ROT"
-      ],
-      [
-        "Transparenz",
-        "Raster am Beispiel anwenden; kein neuer Stoff",
-        "ROT"
-      ]
-    ]
-  },
-  "koennen": [
-    "wissen, dass eine Anleitung Schritte, Beispiel und bekannte Stolperstellen enthält.",
-    "bedienen Bildschirmfoto, Text und Gliederung für eine Kurzanleitung.",
-    "erkennen Fachjargon und Lücken in einer Anleitung durch Rückfragen.",
-    "unterscheiden Erfahrungsbericht von Werbung und von bloßer Kritik.",
-    "teilen auch Misserfolge mit Werkzeugen, damit andere daraus lernen.",
-    "beurteilen eine Anleitung danach, ob Fachfremde sie nutzen können.",
-    "begründen, ob sie ein Werkzeug weiterempfehlen."
-  ],
-  "kel": {
-    "titel": "Wissensbörse: Anleitung und Erfahrungsbericht",
-    "produkt": "Kurzanleitung mit Beispiel und Erfahrungsbericht, getestet von Fachfremden.",
-    "prozess": "Test mit Fachfremden, dokumentierte Rückfragen, Überarbeitung der Anleitung; Lerntagebuch.",
-    "summativ": "Bewertet wird das Lernprodukt: Anleitung und Erfahrungsbericht (50 %).",
-    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Testprotokoll, Rückfragen, Überarbeitung, Lerntagebuch (50 %).",
-    "eigenleistung": "Kolloquium (5 Min.): Anleitung live erklären und Rückfragen beantworten. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
-    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
-    "KI-Ampel von GRÜN auf GELB gesetzt: Erfahrungsbericht ist kein Üben mit KI als Tutor."
+ "nr": "2.5.2",
+ "titel": "Medienerfahrungen weitergeben und in kommunikative Prozesse einbringen",
+ "satz": "Ich kann Medienerfahrungen verständlich weitergeben und Rückfragen beantworten.",
+ "erklaerung": "Wer ein Werkzeug gut nutzt, kann anderen helfen. Lernende fassen ihren Arbeitsweg in einer Kurzanleitung zusammen, berichten von Erfahrungen und beantworten Rückfragen. So lernen alle voneinander.",
+ "beispiel": "Ein Schüler erklärt in drei Schritten, wie er in der Lernplattform eine Aufgabe abgibt, und beantwortet Rückfragen im Forum.",
+ "begriffe": [
+  ["Kurzanleitung", "Knappe Schrittfolge mit Bildschirmfotos oder Stichworten für eine Aufgabe."],
+  ["Erfahrungsbericht", "Schilderung, was funktionierte, was nicht und warum."],
+  ["Rückfrage", "Nachfrage, die eine Lücke oder einen unklaren Schritt zeigt."]
+ ],
+ "indikatoren": [
+  "erstellen eine Kurzanleitung mit drei bis fünf Schritten zu einem digitalen Arbeitsweg.",
+  "berichten mit Beispiel, was gut und was schlecht funktionierte.",
+  "beantworten Rückfragen sachlich und ergänzen die Anleitung."
+ ],
+ "stolpersteine": [
+  ["Zu viel Fachjargon", "Wer Begriffe voraussetzt, verliert Anfänger. Die Anleitung wird nicht genutzt."],
+  ["Nur Lob oder nur Kritik", "Einseitige Berichte helfen nicht bei der Wahl eines Werkzeugs."]
+ ],
+ "koennen": [
+  "wissen, dass eine Anleitung Schritte, Beispiel und bekannte Stolperstellen enthält.",
+  "bedienen Bildschirmfoto, Text und Gliederung für eine Kurzanleitung.",
+  "erkennen Fachjargon und Lücken in einer Anleitung durch Rückfragen.",
+  "unterscheiden Erfahrungsbericht von Werbung und von bloßer Kritik.",
+  "teilen auch Misserfolge mit Werkzeugen, damit andere daraus lernen.",
+  "beurteilen eine Anleitung danach, ob Fachfremde sie nutzen können.",
+  "begründen, ob sie ein Werkzeug weiterempfehlen."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Erfahrungen mit KI weitergeben und einordnen",
+  "erklaerung": "Lernende berichten, wo KI half und wo sie irrte. Sie teilen Prompts, Prüfwege und Grenzen als kritische Erfahrungsbasis.",
+  "beispiel": "Eine Gruppe schreibt „So prüfe ich eine KI-Antwort in drei Schritten“ und hängt zwei Fehlerbeispiele an.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "berichten konkret, wo KI-Antworten richtig und wo falsch waren.",
+   "teilen Prüfwege für KI-Antworten in einer Kurzanleitung.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Anleitung für ein Werkzeug", "aktion": "Lernende schreiben eine Kurzanleitung zu einem Werkzeug, indem sie drei Schritte mit Bildschirmfotos festhalten; Ergebnis: getestete Anleitung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "How-to in English", "aktion": "Lernende schreiben eine englische Kurzanleitung zu einer App, indem sie Schritte nummerieren; Ergebnis: how-to mit Rückfragen der Gruppe."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Erfahrungsbericht schreiben", "aktion": "Lernende berichten, was bei einer Aufgabe mit einem Werkzeug gut und schlecht lief; Ergebnis: Bericht mit zwei Beispielen."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Lösungsweg digital erklären", "aktion": "Lernende erklären einen digitalen Lösungsweg, indem sie Schritte kurz mit Bildschirmfotos zeigen; Ergebnis: Kurzanleitung für Mitschüler."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messauswertung erklären", "aktion": "Lernende erklären die digitale Auswertung von Messdaten Schritt für Schritt; Ergebnis: Kurzanleitung, getestet von einer anderen Gruppe."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Wissen weitergeben", "aktion": "Lernende erörtern, was gute Erfahrungsberichte auszeichnet, indem sie zwei Berichte vergleichen; Ergebnis: Kriterienliste mit Begründung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Erfahrungen in Gruppe und Betrieb", "aktion": "PGW: Erfahrungen mit digitaler Beteiligung berichten; AuB: digitalen Arbeitsschritt aus dem Praktikum in einer Kurzanleitung erklären."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Erfahrungen austauschen", "aktion": "Lernende berichten von Erfahrungen mit digitalen Gesprächsformen zu Glaubensfragen; Ergebnis: Bericht mit Beispielen und Rückfragen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Anleitung zur Bildbearbeitung", "aktion": "Lernende erklären eine Bildbearbeitungstechnik in vier Schritten mit Beispielbildern; Ergebnis: Kurzanleitung für den Kurs."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Anleitung zur Aufnahme", "aktion": "Lernende erklären, wie man eine Aufnahme sauber erstellt und teilt, in vier Schritten; Ergebnis: Kurzanleitung mit Stolperstellen."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Rechercheweg dokumentieren", "aktion": "Lernende dokumentieren ihren Rechercheweg im Archivportal in vier Schritten; Ergebnis: Anleitung für die Lerngruppe."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenwerkzeug erklären", "aktion": "Lernende erklären Mitlernenden, wie sie in einem Kartenwerkzeug Daten eintragen, in drei Schritten; Ergebnis: Kurzanleitung."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Bestimmungsapp: Erfahrungen", "aktion": "Lernende berichten über Erfahrungen mit einer Bestimmungsapp, indem sie Treffer und Fehler belegen; Ergebnis: Erfahrungsbericht."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Datenauswertung erklären", "aktion": "Lernende erklären die digitale Auswertung von Messwerten eines Versuchs in vier Schritten; Ergebnis: getestete Kurzanleitung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Recherchewerkzeug vermitteln", "aktion": "Lernende erklären der Gruppe ein Recherchewerkzeug, indem sie Suchstrategie und Stolperstellen zeigen; Ergebnis: Kurzanleitung mit Rückfragerunde."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Prompt-Erfahrungen teilen", "aktion": "Lernende dokumentieren fünf Prompts mit Ergebnis und Bewertung, indem sie Erfolg und Fehler vergleichen; Ergebnis: Erfahrungsbericht."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Schreibhilfe: Bericht", "aktion": "Lernende berichten über Erfahrungen mit einer KI-Schreibhilfe, indem sie hilfreiche und falsche Vorschläge belegen; Ergebnis: Report."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Bot-Antworten bewerten und teilen", "aktion": "Lernende bewerten gedruckte Bot-Antworten und berichten, welche sie nutzen würden; Ergebnis: Kurzbericht mit Begründung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärungen im Erfahrungsbericht", "aktion": "Lernende vergleichen KI-Erklärungen zu einer Aufgabe, indem sie Fehler suchen; Ergebnis: Bericht, wann KI hilft und wann nicht."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Prüfweg für Fachtexte", "aktion": "Lernende schreiben eine Kurzanleitung zum Prüfen von KI-Fachantworten, indem sie Quellenabgleich zeigen; Ergebnis: getestete Anleitung."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "Erfahrung und Urteil bei KI", "aktion": "Lernende erörtern, was Erfahrungsberichte über KI belegen, indem sie Beispielberichte prüfen; Ergebnis: Stellungnahme zur Aussagekraft."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "KI-Erfahrungen: Gesellschaft, Beruf", "aktion": "PGW: Erfahrungsberichte zur KI-Nutzung auswerten und Folgen benennen; AuB: KI-Einsatz im Berufsfeld erkunden und berichten, was Mitarbeitende prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Bot-Antworten: Erfahrungen", "aktion": "Lernende prüfen ausgedruckte KI-Antworten zu Glaubensfragen und berichten über Grenzen; Ergebnis: Kurzbericht."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bilder: Erfahrungen teilen", "aktion": "Lernende erzeugen Bilder per KI und berichten, wie Prompt und Ergebnis zusammenhingen; Ergebnis: Bericht mit Prompt-Tabelle."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Klangwerkzeug: Bericht", "aktion": "Lernende testen ein KI-Klangwerkzeug und berichten, was gelang und was nicht; Ergebnis: Erfahrungsbericht mit Hörbeispiel."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Rechercheweg dokumentieren", "aktion": "Lernende dokumentieren, wie sie KI-Hinweise an Quellen prüften, in einer Kurzanleitung; Ergebnis: Anleitung mit Fehlerbeispiel."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Kartenauskunft: Bericht", "aktion": "Lernende berichten, wie sie KI-Angaben zu einer Region prüften, indem sie Quellen nennen; Ergebnis: Erfahrungsbericht mit Beispielen."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Hilfe bei Bestimmung", "aktion": "Lernende berichten über eine KI-gestützte Artbestimmung, indem sie Treffer und Fehler belegen; Ergebnis: Bericht mit Prüfweg."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Hilfe bei Protokollen", "aktion": "Lernende berichten, wo ein KI-Entwurf eines Protokolls Fehler hatte, indem sie diese belegen; Ergebnis: Bericht mit Tipps zur Prüfung."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI im Projekt: Erfahrungen", "aktion": "Lernende berichten über KI-Einsatz im Projekt, indem sie Nutzen, Fehler und Prüfwege festhalten; Ergebnis: Erfahrungsbericht mit Kurzanleitung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine Kurzanleitung zu einem digitalen Arbeitsweg erstellen und Rückfragen beantworten.",
+  "sichtbar": {
+   "ergebnis": "Kurzanleitung mit Erfahrungsbericht und beantworteten Rückfragen liegt vor.",
+   "merkmale": [
+    "Schritte vollständig, nummeriert und ohne Fachjargon",
+    "Erfahrungsbericht nennt Gelungenes und Probleme mit Beispiel",
+    "Rückfragen sachlich beantwortet, Anleitung ergänzt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne vier Bestandteile einer guten Kurzanleitung und erkläre, wozu jeder dient.", "nachweis": "Vier Bestandteile mit je einer Funktion"},
+   {"afb": "II", "auftrag": "Erstelle zu einem digitalen Arbeitsweg eine Kurzanleitung mit drei bis fünf Schritten und beantworte zwei Rückfragen.", "nachweis": "Kurzanleitung und zwei beantwortete Rückfragen"},
+   {"afb": "III", "auftrag": "Beurteile eine vorgelegte Anleitung danach, ob Fachfremde sie nutzen können, und begründe deine Empfehlung.", "nachweis": "Urteil mit zwei Belegen und Empfehlung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Anleitung vormachen", "lernende": "Lernende lesen eine Beispielanleitung, markieren Fachjargon und Lücken und notieren, was Fachfremde nicht verstehen.", "methodik": "Lehrkraft erstellt eine Anleitung laut denkend und gibt ein Raster vor: Ziel, Schritte, Stolperstelle, Rückfrage.", "zeit": "45 Min"},
+   {"titel": "Selbstständig erstellen", "lernende": "Lernende schreiben allein eine Kurzanleitung zu einem Arbeitsweg und beantworten Rückfragen eines Testlesers.", "methodik": "Lehrkraft organisiert den Test mit Fachfremden und gibt Rückmeldung anhand des Rasters; Lernende ergänzen die Anleitung.", "zeit": "45 Min"},
+   {"titel": "Transfer: anderer Arbeitsweg", "lernende": "Lernende erstellen eine Anleitung zu einem neuen Arbeitsweg aus einem anderen Fach und beantworten Rückfragen.", "methodik": "Lehrkraft legt einen neuen Arbeitsweg vor; Lernende sichern Anleitung, Bericht und Rückfragen schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Bildschirmfotos eines Arbeitswegs und zwei Rückfragen",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Arbeitsweg lesen, Kurzanleitung schreiben, Rückfragen beantworten, Bericht ergänzen",
+    "medium": "Papier: Antwortbogen mit Feldern für Schritte, Bericht und Antworten",
+    "nachweis": "Antwortbogen belegt Anleitung und Rückfragen; eigene digitale Durchführung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsumgebung mit einem Arbeitsweg und Vorlage für Anleitung und Bericht",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform, für alle gleich",
+    "abfolge": "Arbeitsweg ausführen, Bildschirmfotos aufnehmen, Anleitung schreiben, Rückfragen beantworten",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Durchführung beobachtbar; Anleitung mit Bildschirmfotos und Antworten in der Vorlage"
+   },
+   "kel_hybrid": {
+    "material": "Eigener Arbeitsweg, Vorlage für Anleitung, Erfahrungsbericht und Rückfragenprotokoll",
+    "zugang": "Material in der Lernplattform; Zwischenstand im Dateiordner",
+    "abfolge": "Anleitung erstellen, Test mit Fachfremden, Rückfragen einarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Anleitung, Bericht und Rückfragenprotokoll; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Aufbau der Anleitung und Antworten. Soll auch die eigene Durchführung des Arbeitswegs geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Wissensbörse: Anleitung und Erfahrungsbericht",
+  "ampel": "GELB",
+  "lernprodukt": "Kurzanleitung mit Beispiel und Erfahrungsbericht, von Fachfremden getestet",
+  "formativ": "Rückmeldung zu Testprotokoll und Rückfragen nach Raster; nicht benotet",
+  "eigenleistung": "Demonstration: die Anleitung live erklären und Rückfragen im Kurzgespräch beantworten",
+  "prozessdokumente": "Das Testprotokoll mit Rückfragen geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf beim Gliedern einer Anleitung helfen; Schritte werden selbst geprüft",
+   "material": "Ein vorgelegter KI-Entwurf einer Anleitung ist Material und wird ergänzt",
+   "live": "Live-KI erlaubt, nur für Gliederung und Verständlichkeit; Erfahrungen sind eigene",
+   "ohne_live": "Live-Erklärung der Anleitung und Rückfragen im Kurzgespräch ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Anleitung in fünf Minuten",
+  "ablauf": "Gruppen (3–4) wählen einen digitalen Arbeitsweg. In 6 Min. schreiben sie eine Kurzanleitung mit drei Schritten. Pitch: 60 Sek. mit einer Rückfrage-Runde.",
+  "moderation": "Anleitung mit Fachfremden testen lassen. Rückfragen als Qualitätsprüfung nutzen.",
+  "leitfrage": "Wie bewerten Sie in Prüfungen, ob Lernende Medienerfahrung selbst erworben und verstanden haben?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "KI-Ampel GELB: Erfahrungsbericht ist kein Üben mit KI als Tutor.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

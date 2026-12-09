@@ -1,270 +1,148 @@
 {
-  "nr": "2.4.1",
-  "titel": "Verhaltensregeln bei digitaler Interaktion und Kooperation kennen und anwenden",
-  "satz": "Ich kann Regeln für respektvolle digitale Kommunikation anwenden.",
-  "erklaerung": "Digital fehlen Mimik und Tonfall. Deshalb braucht es klare Regeln: sachlich schreiben, Bezug nehmen, Kritik an der Sache üben, Absprachen einhalten. Lernende formulieren Rückmeldungen regelgeleitet und überarbeiten verletzende Nachrichten.",
-  "beispiel": "Aus „Das ist totaler Quatsch“ wird: „Mir fehlt hier ein Beleg. Kannst du die Quelle nennen?“",
-  "begriffe": [
-    [
-      "Netiquette",
-      "Vereinbarte Regeln für respektvollen Umgang in digitalen Räumen."
-    ],
-    [
-      "Ich-Botschaft",
-      "Formulierung, die Eindruck oder Bedarf beschreibt, ohne die Person anzugreifen."
-    ],
-    [
-      "Regelgeleitetes Feedback",
-      "Rückmeldung nach festen Schritten, etwa Beobachtung, Wirkung, Vorschlag."
-    ]
-  ],
-  "indikatoren": [
-    "geben Feedback nach vereinbarten Regeln mit Beobachtung und Vorschlag.",
-    "überarbeiten eine verletzende Nachricht zu einem sachlichen Beitrag.",
-    "nennen drei Regeln der Klassen-Netiquette und wenden sie an."
-  ],
-  "stolpersteine": [
-    [
-      "Schärfe durch Tempo",
-      "Schnelles Tippen führt zu Spitzen. Ironie wird digital oft als Angriff gelesen."
-    ],
-    [
-      "Regeln nur gehängt",
-      "Eine Netiquette ohne Übung und Folgen bleibt wirkungslos."
-    ]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Tonfall prüfen lassen, Verantwortung behalten",
-    "erklaerung": "KI kann Nachrichten auf Ton prüfen und Alternativen anbieten. Sie ersetzt keine Haltung. Lernende bewerten Vorschläge nach der Netiquette und bleiben für ihren Text verantwortlich. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
-    "beispiel": "Ein Schüler lässt im KI-Chat drei sachliche Varianten einer scharfen Nachricht vorschlagen. Er wählt eine, ändert sie und begründet nach der Netiquette.",
-    "tools": [],
-    "ampel": "GRÜN",
-    "indikatoren_ki": [
-      "bewerten KI-Formulierungsvorschläge anhand der Netiquette.",
-      "begründen, warum sie eine Variante ändern oder ablehnen.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "5/6",
-      "stufe": 0,
-      "bp": "Fachkompetenz: Kommunizieren und Kooperieren",
-      "aktion": "Lernende vereinbaren Regeln, indem sie für den Klassen-Messenger eine Netiquette mit fünf Punkten erstellen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Interkulturelle kommunikative Kompetenz",
-      "aktion": "Lernende geben Feedback auf Englisch, indem sie im Kursforum Mitschülerbeiträge mit „praise, question, suggestion“ kommentieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "5/6",
-      "stufe": 0,
-      "bp": "Fachkompetenz: Sprechen und Schreiben",
-      "aktion": "Lernende überarbeiten verletzende Nachrichten, indem sie diese in sachliche Beiträge umformulieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Kommunizieren",
-      "aktion": "Lernende geben Rückmeldung zu Lösungen, indem sie im Kurskanal Fehler sachlich beschreiben und Hilfen vorschlagen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Kommunikation",
-      "aktion": "Lernende kommentieren Versuchsprotokolle anderer Gruppen, indem sie Beobachtung und Verbesserungsvorschlag trennen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Argumentieren und Diskutieren",
-      "aktion": "Lernende debattieren fair im Forum, indem sie Gegenpositionen zusammenfassen, bevor sie erwidern.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Politische Handlungskompetenz",
-      "aktion": "Lernende debattieren streitbare Themen, indem sie im Forum Regeln der Gesprächsführung anwenden und auswerten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "5/6",
-      "stufe": 0,
-      "bp": "Fachkompetenz: Dialogfähigkeit",
-      "aktion": "Lernende üben respektvolle Sprache, indem sie Beiträge zu Glaubensfragen mit Ich-Botschaften formulieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Bildkritik",
-      "aktion": "Lernende kommentieren Werke anderer, indem sie unter Fotos wertschätzend Beobachtung, Wirkung und Vorschlag schreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Über Musik sprechen",
-      "aktion": "Lernende geben Feedback zu Aufnahmen, indem sie in der Kommentarfunktion Stärken und Vorschläge trennen.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "karten_mit_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Informatiksysteme verstehen (unplugged)",
-      "aktion": "Lernende erkunden Moderation, indem sie auf Papier Regeln eines Filters festlegen und Fehlentscheidungen sammeln.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Sprachbewusstheit",
-      "aktion": "Lernende prüfen Tonfall, indem sie im KI-Chat eine englische Nachricht neutraler formulieren lassen und bewerten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
-      "aktion": "Lernende prüfen Fallkarten, indem sie entscheiden, ob eine Bot-Antwort höflich und sachlich genug ist.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Kommunizieren",
-      "aktion": "Lernende bewerten KI-Feedback zu ihrer Lösung, indem sie Ton und fachliche Richtigkeit getrennt beurteilen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Bewerten",
-      "aktion": "Lernende vergleichen KI- und Mitschüler-Rückmeldung zum Protokoll, indem sie Hilfreichkeit und Ton bewerten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "S1/S2",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Reflektieren und Urteilen",
-      "aktion": "Lernende erörtern Höflichkeit, indem sie prüfen, ob KI-Höflichkeit Verantwortung für Aussagen ersetzt.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "S2",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
-      "aktion": "Lernende analysieren Hassrede, indem sie prüfen, wie Moderationsfilter und KI-Hinweise Beiträge bewerten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Dialogfähigkeit (unplugged)",
-      "aktion": "Lernende bewerten ausgedruckte Bot-Antworten zu Glaubensfragen, indem sie Respekt und Sachlichkeit mit Kriterien prüfen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Bildkritik",
-      "aktion": "Lernende prüfen KI-Bildkritik, indem sie diese mit Regeln für wertschätzendes Feedback vergleichen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Musik reflektieren",
-      "aktion": "Lernende prüfen KI-Rückmeldung zu ihrer Aufnahme, indem sie Ton und Brauchbarkeit mit Feedbackregeln beurteilen.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "fobi": {
-    "titel": "Aus scharf mach sachlich",
-    "ablauf": "Gruppen (3–4) erhalten drei harsche Forumsbeiträge. In 6 Min. formulieren sie sachliche Fassungen. Pitch: 60 Sek. mit Vorher-Nachher und Regel.",
-    "moderation": "Beispiele erfunden und anonym halten, nie echte Schülerbeiträge. Regeln gemeinsam in Netiquette überführen.",
-    "leitfrage": "Wie prüfen Sie Verhalten in digitalen Räumen, ohne einzelne Lernende bloßzustellen?"
-  },
-  "pruefung": {
-    "muster_titel": "Beispiel 7/8 · Sachlich Feedback geben",
-    "muster": [
-      "Nenne drei Regeln für Kommunikation im Forum zu [Thema deines Fachs]. (3 P · AFB I)",
-      "Überarbeite die vorgegebene verletzende Nachricht zu einem sachlichen Beitrag. (4 P · AFB II)",
-      "Bewerte den vorgegebenen KI-Vorschlag für dieselbe Nachricht nach der Netiquette: Was passt, was nicht? (3 P · AFB III)"
-    ],
-    "eh": [
-      "Drei Regeln passend, etwa Sachbezug, Respekt, Belege.",
-      "Fassung ohne Angriff; Kritik an der Sache bleibt erhalten.",
-      "Bewertung nennt je einen passenden und einen unpassenden Teil des KI-Vorschlags mit Regelbezug."
-    ],
-    "stunden": [
-      [
-        "Feedback üben",
-        "Paar: Forumsbeiträge in der Lernplattform regelgeleitet kommentieren",
-        "GRÜN"
-      ],
-      [
-        "Im KA-Format üben",
-        "Einzeln, 20 Min: Nachricht überarbeiten, begründen",
-        "ROT"
-      ],
-      [
-        "Transparenz",
-        "Raster am Beispiel anwenden; kein neuer Stoff",
-        "ROT"
-      ]
-    ]
-  },
-  "koennen": [
-    "wissen, dass fehlende Mimik und Tonfall digitale Nachrichten schärfer wirken lassen.",
-    "bedienen Feedbackschritte: Beobachtung, Wirkung, Vorschlag.",
-    "erkennen verletzende Formulierungen und formulieren sie sachlich um.",
-    "unterscheiden Kritik an der Sache von Angriffen auf die Person.",
-    "bleiben bei Streit in digitalen Räumen sachlich und holen bei Eskalation Hilfe.",
-    "beurteilen Beiträge nach der vereinbarten Netiquette.",
-    "begründen, ob ein KI-Vorschlag zum Tonfall zu ihrer Absicht passt."
-  ],
-  "kel": {
-    "titel": "Netiquette-Werkstatt über drei Wochen",
-    "produkt": "Klassen-Netiquette mit Beispielen, Vorher/Nachher-Nachrichten und Feedbackkarte.",
-    "prozess": "Vorher/Nachher-Version je Nachricht und Lerntagebuch zu Konflikten; Peer-Review.",
-    "summativ": "Bewertet wird das Lernprodukt: Netiquette, Beispiele, Feedbackkarte (60 %).",
-    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Vorher/Nachher-Versionen, Lerntagebuch, Peer-Review (40 %).",
-    "eigenleistung": "Kolloquium (5 Min.): eine Nachricht live überarbeiten. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
-    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest."
+ "nr": "2.4.1",
+ "titel": "Verhaltensregeln bei digitaler Interaktion und Kooperation kennen und anwenden",
+ "satz": "Ich kann Regeln für respektvolle digitale Kommunikation anwenden.",
+ "erklaerung": "Digital fehlen Mimik und Tonfall. Lernende vereinbaren Regeln: sachlich schreiben, Bezug nehmen, Kritik an der Sache üben. Sie überarbeiten Nachrichten regelgeleitet und begründen jede Änderung.",
+ "beispiel": "Aus „Totaler Quatsch“ wird: „Mir fehlt ein Beleg. Kannst du die Quelle nennen?“",
+ "begriffe": [
+  ["Netiquette", "Vereinbarte Regeln für respektvollen Umgang in digitalen Räumen."],
+  ["Ich-Botschaft", "Formulierung, die Eindruck oder Bedarf beschreibt, ohne die Person anzugreifen."],
+  ["Regelgeleitetes Feedback", "Rückmeldung nach festen Schritten: Beobachtung, Wirkung, Vorschlag."]
+ ],
+ "indikatoren": [
+  "überarbeiten eine verletzende Nachricht zu einem sachlichen Beitrag.",
+  "geben Feedback in den Schritten Beobachtung, Wirkung und Vorschlag.",
+  "benennen die Regel, nach der sie eine Nachricht geändert haben."
+ ],
+ "stolpersteine": [
+  ["Schärfe durch Tempo", "Schnelles Tippen führt zu Spitzen. Ironie wird digital oft als Angriff gelesen."],
+  ["Regeln nur gehängt", "Eine Netiquette ohne Übung und Folgen bleibt wirkungslos."]
+ ],
+ "koennen": [
+  "wissen, dass fehlende Mimik und Tonfall Nachrichten schärfer wirken lassen.",
+  "bedienen die Feedbackschritte Beobachtung, Wirkung und Vorschlag.",
+  "erkennen verletzende Formulierungen und formulieren sie sachlich um.",
+  "unterscheiden Kritik an der Sache von Angriffen auf die Person.",
+  "bleiben bei Streit sachlich und holen bei Eskalation Hilfe.",
+  "beurteilen Beiträge nach der vereinbarten Netiquette.",
+  "begründen, welche Regel eine Änderung an ihrer Nachricht erfordert."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Tonfall prüfen lassen, Verantwortung behalten",
+  "erklaerung": "KI schlägt sachliche Varianten vor. Lernende prüfen sie an der Netiquette und bleiben für den Text verantwortlich.",
+  "beispiel": "Eine Schülerin lässt drei sachliche Varianten einer scharfen Nachricht erzeugen. Sie wählt eine, ändert sie und begründet.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "bewerten KI-Formulierungsvorschläge anhand der Netiquette.",
+   "begründen, warum sie eine Variante ändern oder ablehnen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Netiquette für den Klassenchat", "aktion": "Lernende vereinbaren Regeln, indem sie Beispielnachrichten sortieren; Ergebnis: Netiquette mit fünf Regeln für den Klassenchat."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Feedback auf Englisch geben", "aktion": "Lernende kommentieren Beiträge auf Englisch, indem sie „praise, question, suggestion“ anwenden; Ergebnis: drei Kommentare im Kursforum."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Harsche Nachricht umformulieren", "aktion": "Lernende überarbeiten eine harsche Beispielnachricht, indem sie Angriffe streichen; Ergebnis: sachliche Fassung mit markierten Änderungen."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Rückmeldung zu Lösungen", "aktion": "Lernende kommentieren fiktive Lösungen, indem sie Fehler sachlich beschreiben; Ergebnis: Rückmeldung mit Hilfe in drei Feedbackschritten."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Versuchsprotokolle kommentieren", "aktion": "Lernende kommentieren ein fiktives Versuchsprotokoll, indem sie Beobachtung und Vorschlag trennen; Ergebnis: Kommentar in drei Schritten."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Fair diskutieren im Forum", "aktion": "Lernende diskutieren eine Streitfrage im Forum, indem sie die Gegenposition zusammenfassen, bevor sie erwidern; Ergebnis: Forumsbeitrag."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Gesprächsregeln und Kundenkonflikt", "aktion": "PGW: Streitthema im Forum nach Gesprächsregeln diskutieren; AuB: Kundenbeschwerde per Mail sachlich beantworten, Regeln benennen."},
+  {"fach": "Religion", "jg": "5/6", "stufe": 0, "thema": "Respektvolle Sprache", "aktion": "Lernende üben respektvolle Sprache, indem sie Beiträge zu Glaubensfragen mit Ich-Botschaften formulieren; Ergebnis: drei Ich-Botschaften."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Wertschätzende Bildkommentare", "aktion": "Lernende kommentieren Bilder anderer, indem sie Beobachtung, Wirkung und Vorschlag schreiben; Ergebnis: Kommentar unter dem Foto."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Feedback zu Aufnahmen", "aktion": "Lernende geben Feedback zu einer Aufnahme, indem sie Stärken und Vorschläge trennen; Ergebnis: Kommentar mit Regelhinweis."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Streit um Geschichtsbilder", "aktion": "Lernende diskutieren ein strittiges Geschichtsbild im Forum, indem sie Gesprächsregeln anwenden; Ergebnis: Regelprotokoll der Diskussion."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Exkursion im Gruppenchat planen", "aktion": "Lernende planen eine Exkursion im Gruppenchat, indem sie Absprachen schriftlich festhalten; Ergebnis: Absprachenliste mit Zuständigen."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Projektarbeit digital absprechen", "aktion": "Lernende verteilen Aufgaben eines Projekts, indem sie Absprachen und Fristen im Linkdokument festhalten; Ergebnis: Arbeitsplan."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Rückfragen zu Versuchen stellen", "aktion": "Lernende formulieren Rückfragen zu einem Versuch, indem sie Hinweise sachlich und eindeutig schreiben; Ergebnis: Rückfragenliste an die Gruppe."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Feedback zum Projektentwurf", "aktion": "Lernende geben Feedback zu einem Projektentwurf, indem sie Beobachtung, Wirkung und Vorschlag trennen; Ergebnis: Rückmeldung im Projektordner."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Moderationsfilter prüfen", "aktion": "Lernende prüfen einen Beispiel-Moderationsfilter an zehn Nachrichten, indem sie Fehlentscheidungen markieren; Ergebnis: Fehlerliste."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Tonfall englischer Nachrichten", "aktion": "Lernende lassen eine englische Nachricht per KI neutraler formulieren, indem sie Ton und Wortwahl prüfen; Ergebnis: begründete Wahl einer Fassung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Bot-Antworten bewerten", "aktion": "Lernende bewerten gedruckte Bot-Antworten, indem sie Höflichkeit und Sachlichkeit mit Kriterien prüfen; Ergebnis: Bewertungstabelle."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Feedback zur Lösung", "aktion": "Lernende bewerten KI-Feedback zu ihrer Lösung, indem sie Ton und fachliche Richtigkeit trennen; Ergebnis: Tabelle mit Urteil je Aussage."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI- und Peer-Feedback vergleichen", "aktion": "Lernende vergleichen KI- und Mitschüler-Rückmeldung zu einem Protokoll, indem sie Hilfe und Ton bewerten; Ergebnis: Vergleichstabelle."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Höflichkeit und Verantwortung", "aktion": "Lernende erörtern, ob KI-Höflichkeit Verantwortung für Aussagen ersetzt, indem sie Beispieltexte prüfen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "S2", "stufe": 3, "thema": "KI-Moderation und Kundenservice", "aktion": "PGW: Hassrede-Fälle und KI-Moderationshinweise vergleichen und beurteilen; AuB: KI-Antwortvorschlag im Kundenservice auf Ton prüfen und anpassen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Bot-Antworten zu Glaubensfragen", "aktion": "Lernende bewerten ausgedruckte Bot-Antworten zu Glaubensfragen, indem sie Respekt und Sachlichkeit prüfen; Ergebnis: ausgefülltes Kriterienraster."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bildkritik prüfen", "aktion": "Lernende prüfen eine KI-Bildkritik, indem sie diese mit Regeln für wertschätzendes Feedback abgleichen; Ergebnis: überarbeiteter Kommentar."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung zur Aufnahme", "aktion": "Lernende prüfen KI-Rückmeldung zu ihrer Aufnahme, indem sie Ton und Brauchbarkeit beurteilen; Ergebnis: Notiz mit übernommenen Hinweisen."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Wertungen in KI-Antworten", "aktion": "Lernende prüfen KI-Antworten zu einem Streitthema, indem sie Wertungen markieren; Ergebnis: neutral umformulierte Fassung mit Begründung."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Debattenregeln für ein Planspiel", "aktion": "Lernende lassen per KI Regeln für eine Planspiel-Debatte vorschlagen, indem sie diese prüfen; Ergebnis: gewählte Regeln mit Begründung."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung zum Projektbericht", "aktion": "Lernende lassen per KI Rückmeldung zum Projektbericht geben, indem sie Ton und Hinweise prüfen; Ergebnis: Liste übernommener und abgelehnter Hinweise."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsrückfrage verbessern", "aktion": "Lernende lassen eine Versuchsrückfrage per KI verbessern, indem sie Eindeutigkeit prüfen; Ergebnis: Vergleich beider Fassungen."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Rückmeldung per KI überarbeiten", "aktion": "Lernende lassen eine Rückmeldung per KI überarbeiten, indem sie Ton und Sachbezug prüfen; Ergebnis: eigene Endfassung mit Vermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine Nachricht nach vereinbarten Regeln sachlich überarbeiten und die Änderung begründen.",
+  "sichtbar": {
+   "ergebnis": "Überarbeitete Nachricht mit benannter Regel und Begründung liegt vor.",
+   "merkmale": [
+    "Kritik an der Sache, kein Angriff auf die Person",
+    "Vereinbarte Regel benannt und der Änderung zugeordnet",
+    "Absicht der ursprünglichen Nachricht bleibt erhalten"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Regeln der vereinbarten Netiquette und ordne jeder Regel ein Beispiel zu.", "nachweis": "Drei Regeln mit je einem Beispiel"},
+   {"afb": "II", "auftrag": "Überarbeite die vorgelegte verletzende Nachricht im Übungsforum regelgeleitet und markiere jede Änderung.", "nachweis": "Überarbeitete Nachricht, Änderungen markiert"},
+   {"afb": "III", "auftrag": "Beurteile zwei Antworten auf eine Nachricht nach der Netiquette und begründe, welche besser passt.", "nachweis": "Urteil mit Regelbezug zu beiden Antworten"}
+  ],
+  "vorbereitung": [
+   {"titel": "Überarbeitung vormachen", "lernende": "Lernende sortieren Beispielnachrichten, markieren Angriffe und notieren, welche Regel verletzt ist.", "methodik": "Lehrkraft überarbeitet eine fiktive Nachricht laut denkend und gibt ein Raster vor: Regel, Wirkung, neue Fassung.", "zeit": "45 Min"},
+   {"titel": "Selbstständig überarbeiten", "lernende": "Lernende überarbeiten zwei fiktive Nachrichten allein und notieren zu jeder Änderung die angewandte Regel.", "methodik": "Lehrkraft stellt die Nachrichten im Übungsforum bereit und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten erneut.", "zeit": "45 Min"},
+   {"titel": "Transfer in neuem Fachkontext", "lernende": "Lernende überarbeiten eine Nachricht aus einem neuen Fachkontext und begründen jede Änderung mit einer Regel.", "methodik": "Lehrkraft legt eine fiktive Nachricht aus einem anderen Fach vor; Lernende sichern neue Fassung und Begründung schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte fiktive Nachrichten, Netiquette-Karte, Antwortbogen",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Nachricht lesen, Regelverstoß markieren, sachliche Fassung schreiben, begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für neue Fassung und Regel",
+    "nachweis": "Antwortbogen belegt Überarbeitung und Begründung; digitales Posten bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsforum mit fiktiven Beiträgen und Netiquette als Datei",
+    "zugang": "Bereitstellung über Lernplattform oder schulische Cloud, für alle gleich",
+    "abfolge": "Beitrag öffnen, überarbeiten, Änderung markieren, Regel benennen, abgeben",
+    "medium": "Digitales Übungsforum und Dokumentationsvorlage; Abgabeordner",
+    "nachweis": "Überarbeitung im Forum sichtbar; Regelbegründung in der Vorlage"
+   },
+   "kel_hybrid": {
+    "material": "Netiquette, drei fiktive Nachrichten, Vorlage für Vorher und Nachher",
+    "zugang": "Material in der Lernplattform; Zwischenstand im Dateiordner",
+    "abfolge": "Überarbeiten, Zwischenstand sichern, Rückmeldung einarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Vorher und Nachher mit Regelbezug; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Überarbeitung und Begründung. Soll das Handeln im digitalen Forum geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Netiquette-Werkstatt: Nachrichten überarbeiten",
+  "ampel": "GELB",
+  "lernprodukt": "Klassen-Netiquette mit drei überarbeiteten Nachrichten und Regelbegründung",
+  "formativ": "Rückmeldung zum Zwischenstand nach Raster und im Peer-Review; nicht benotet",
+  "eigenleistung": "Kommentierte Revision: eine Nachricht live überarbeiten, im Kurzgespräch begründen",
+  "prozessdokumente": "Die Vorher-Nachher-Fassungen gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf Tonvarianten vorschlagen; Auswahl und Änderung erfolgen selbst",
+   "material": "Eine vorgelegte KI-Variante ist Material und wird nach der Netiquette bewertet",
+   "live": "Live-KI erlaubt, nur für Tonvarianten; die Entscheidung treffen die Lernenden",
+   "ohne_live": "Kurzgespräch: neue Nachricht überarbeiten und begründen, ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Aus scharf mach sachlich",
+  "ablauf": "Gruppen (3–4) erhalten drei harsche Forumsbeiträge. In 6 Min. formulieren sie sachliche Fassungen. Pitch: 60 Sek. mit Vorher-Nachher und Regel.",
+  "moderation": "Beispiele erfunden und anonym halten, nie echte Schülerbeiträge. Regeln gemeinsam in Netiquette überführen.",
+  "leitfrage": "Wie prüfen Sie Verhalten in digitalen Räumen, ohne einzelne Lernende bloßzustellen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

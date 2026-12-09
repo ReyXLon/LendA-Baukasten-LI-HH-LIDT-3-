@@ -1,104 +1,163 @@
 {
-  "nr": "1.1.2",
-  "titel": "Suchstrategien nutzen und weiterentwickeln",
-  "satz": "Ich kann Suchbegriffe, Filter und Operatoren gezielt verbessern.",
-  "erklaerung": "Die erste Suche trifft selten. Lernende verändern Begriffe, setzen Operatoren und Filter ein und vergleichen die Treffer. So entwickeln sie ihre Strategie bewusst weiter.",
-  "beispiel": "Für „Schulweg Sicherheit“ testen sie Synonyme, Anführungszeichen und Zeitfilter. Sie notieren, welche Änderung die Treffer verbessert.",
-  "begriffe": [
-    ["Suchoperator", "Zeichen oder Wort, das die Suche steuert, z. B. Anführungszeichen, UND, ODER, Minus."],
-    ["Filter", "Einstellung, die Treffer nach Zeit, Typ oder Region eingrenzt."],
-    ["Suchstrategie", "Geplantes Vorgehen: Begriffe wählen, testen, Treffer prüfen, Suche anpassen."]
-  ],
-  "indikatoren": [
-    "vergleichen Treffer zu mindestens drei unterschiedlichen Suchbegriffen.",
-    "verbessern eine Suche mit einem Filter und einem Operator.",
-    "benennen, welche Änderung der Suche die Treffer verbessert hat."
-  ],
-  "stolpersteine": [
-    ["Immer derselbe Begriff", "Wer nur einen Begriff tippt, sieht nur einen Ausschnitt des Angebots."],
-    ["Erste Trefferseite genügt", "Die Anordnung folgt der Logik des Anbieters, nicht der Qualität."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Suchbegriffe üben mit Coach",
-    "erklaerung": "Nach erarbeiteten Grundlagen schlägt KI Alternativbegriffe vor. Lernende testen sie in der klassischen Suche und bewerten die Wirkung.",
-    "beispiel": "Der KI-Chat der Schule nennt Alternativbegriffe. Der Kurs testet sie im Browser und protokolliert die Trefferqualität.",
-    "tools": [],
-    "ampel": "GRÜN",
-    "indikatoren_ki": [
-      "protokollieren KI-Begriffsvorschläge samt Wirkung auf die Treffer.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Suchverfahren und Suchanfragen verstehen", "aktion": "Lernende verbessern eine Suchanfrage, indem sie Operatoren setzen und die Trefferzahl vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen in englischen Quellen finden", "aktion": "Lernende suchen englische Texte, indem sie Synonyme und Sprachfilter systematisch testen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Informationen in Medien recherchieren", "aktion": "Lernende verfeinern eine Kindersuche, indem sie Suchwörter ändern und die Treffer vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Daten und Sachinformationen beschaffen", "aktion": "Lernende finden Statistiken, indem sie Fachbegriffe, Datei-Typ-Filter und Zeitraum kombinieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Physikalische Informationen beschaffen und prüfen", "aktion": "Lernende finden Messdaten, indem sie Größen, Einheiten und Operatoren in die Suche setzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Positionen und Argumente recherchieren", "aktion": "Lernende finden Positionen zu einer Streitfrage, indem sie Begriffspaare und Gegenbegriffe suchen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen zu Politik und Wirtschaft beschaffen", "aktion": "Lernende ermitteln aktuelle Daten, indem sie Zeitfilter und Seiten-Operatoren für amtliche Quellen nutzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Religiöse Quellen und Positionen finden", "aktion": "Lernende suchen Stellungnahmen zu einer Glaubensfrage, indem sie Begriffe variieren und Herkunft vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Bildquellen finden und einordnen", "aktion": "Lernende finden Werke einer Epoche, indem sie Bildsuche, Stichworte und Lizenzfilter kombinieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musikalische Informationen recherchieren", "aktion": "Lernende finden Aufnahmen und Noten, indem sie Werktitel, Fassung und Dateiformat in der Suche eingrenzen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Suchverfahren und Suchanfragen verstehen", "aktion": "Lernende vergleichen KI-gebildete Suchanfragen mit eigenen und messen den Unterschied an den Treffern.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen in englischen Quellen finden", "aktion": "Lernende lassen sich englische Suchbegriffe vorschlagen und testen deren Treffer in der klassischen Suche.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Informationen in Medien recherchieren", "aktion": "Lernende sammeln unplugged Suchwörter auf Karten, tauschen sie wie ein Assistent und wählen die besten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Daten und Sachinformationen beschaffen", "aktion": "Lernende testen KI-Suchbegriffe für Datenquellen und prüfen, ob die Fundstellen tatsächlich existieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Physikalische Informationen beschaffen und prüfen", "aktion": "Lernende lassen sich Fachbegriffe für eine Messdaten-Suche nennen und streichen unpassende Vorschläge.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Positionen und Argumente recherchieren", "aktion": "Lernende lassen KI Gegenbegriffe zu einer These vorschlagen und prüfen, ob Gegenpositionen belegt sind.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen zu Politik und Wirtschaft beschaffen", "aktion": "Lernende vergleichen KI-Suchvorschläge mit Operator-Suchen in amtlichen Quellen und halten Unterschiede fest.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Religiöse Quellen und Positionen finden", "aktion": "Lernende lassen Suchbegriffe zu mehreren Religionen vorschlagen und prüfen die Vorschläge auf Einseitigkeit.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildquellen finden und einordnen", "aktion": "Lernende vergleichen Treffer einer KI-Bildsuche mit denen eines Bildarchivs und notieren Herkunftsangaben.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musikalische Informationen recherchieren", "aktion": "Lernende lassen Suchbegriffe für Werkfassungen vorschlagen und prüfen jede Angabe in einem Archiv.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Suchen im Vergleich",
-    "ablauf": "Paare lösen dieselbe Suchaufgabe in drei Runden: nur Begriffe, mit Operatoren, mit Filtern. Sie zählen passende Treffer unter den ersten zehn.",
-    "moderation": "Ergebnisse an der Tafel sammeln. Nach dem Grund der Verbesserung fragen, nicht nach dem Tipp.",
-    "leitfrage": "Wie machen Sie die Weiterentwicklung der Suchstrategie für Ihre Lernenden sichtbar?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 7/8 · Suche verbessern",
-    "muster": [
-      "Nenne zwei Operatoren und beschreibe ihre Wirkung. (4 P · AFB I)",
-      "Verbessere die Suche zu [Thema deines Fachs] in drei Schritten. (4 P · AFB II)",
-      "Begründe, welche Änderung die Treffer am meisten verbessert. (2 P · AFB III)"
-    ],
-    "eh": [
-      "Operatoren korrekt benannt, Wirkung zutreffend beschrieben.",
-      "Drei nachvollziehbare Schritte mit Begriffs-, Operator- oder Filteränderung.",
-      "Begründung bezieht sich auf konkrete Treffer."
-    ],
-    "stunden": [
-      ["Suchen im Vergleich", "Paar: Suche in drei Runden verbessern, Treffer zählen", "GRÜN"],
-      ["Im KA-Format üben", "Einzeln, 20 Min.: Suche zu neuem Thema in drei Schritten verbessern", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [],
-  "koennen": [
-    "wissen, dass Suchmaschinen Treffer nach Anbieterlogik ordnen und nicht nach Qualität.",
-    "bedienen Anführungszeichen, Minus, UND/ODER und Filter in der Suchmaske.",
-    "vergleichen Treffer verschiedener Suchbegriffe und leiten daraus die nächste Suche ab.",
-    "wechseln bei schlechten Treffern die Strategie, statt die Aufgabe abzubrechen.",
-    "unterscheiden bezahlte Anzeigen von organischen Treffern.",
-    "sehen Suchen als Handwerk, das sie durch Übung verbessern, und halten Ausdauer für Teil guter Arbeit.",
-    "beurteilen begründet, ob ihre Strategie für die Aufgabe ausreichend war."
-  ],
-  "kel": {
-    "titel": "Suchstrategie-Dossier",
-    "produkt": "Dossier: dieselbe Fachfrage mit drei Strategien gesucht, Trefferqualität verglichen, beste Strategie begründet.",
-    "prozess": "Suchprotokoll mit Vorher/Nachher-Suchanfragen und Begründung jedes Strategiewechsels.",
-    "summativ": "Bewertet wird das Lernprodukt: Dossier und Strategievergleich (60 %).",
-    "formativ": "Prozessorientiert bewertet: Suchprotokoll und Reflexion der Verbesserungen (40 %).",
-    "eigenleistung": "Live-Suche im Kolloquium nach neuer Teilfrage. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Änderung der vorgeschlagenen Begriffe.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
-    "Operator-Syntax (z. B. Minus, UND/ODER) variiert je Suchdienst; vor Einsatz prüfen.",
-    "Leitfach Geschichte fehlt in der Kartenreihe; Quellensuche über Deutsch und PGW abgebildet."
+ "nr": "1.1.2",
+ "titel": "Suchstrategien nutzen und weiterentwickeln",
+ "satz": "Ich kann Suchbegriffe, Filter und Operatoren gezielt verbessern.",
+ "erklaerung": "Die erste Suche trifft selten. Lernende ändern Begriffe, setzen Operatoren und Filter ein und vergleichen die Treffer. So entwickeln sie ihre Strategie bewusst weiter.",
+ "beispiel": "Für „Schulweg Sicherheit“ testen sie Synonyme, Anführungszeichen und Zeitfilter und notieren, was die Treffer verbessert.",
+ "begriffe": [
+  ["Suchoperator", "Zeichen oder Wort, das die Suche steuert, z. B. Anführungszeichen, UND, ODER, Minus."],
+  ["Filter", "Einstellung, die Treffer nach Zeit, Typ oder Region eingrenzt."],
+  ["Suchstrategie", "Geplantes Vorgehen: Begriffe wählen, testen, Treffer prüfen, Suche anpassen."]
+ ],
+ "indikatoren": [
+  "vergleichen Treffer zu mindestens drei unterschiedlichen Suchbegriffen.",
+  "verbessern eine Suche mit einem Filter und einem Operator.",
+  "benennen, welche Änderung der Suche die Treffer verbessert hat."
+ ],
+ "stolpersteine": [
+  ["Immer derselbe Begriff", "Wer nur einen Begriff tippt, sieht nur einen Ausschnitt des Angebots."],
+  ["Erste Trefferseite genügt", "Die Anordnung folgt der Logik des Anbieters, nicht der Qualität."]
+ ],
+ "koennen": [
+  "wissen, dass Suchmaschinen Treffer nach Anbieterlogik ordnen, nicht nach Qualität.",
+  "bedienen Anführungszeichen, Minus, UND/ODER und Filter in der Suchmaske.",
+  "vergleichen Treffer verschiedener Suchbegriffe und leiten die nächste Suche ab.",
+  "wechseln bei schlechten Treffern die Strategie, statt die Aufgabe abzubrechen.",
+  "unterscheiden bezahlte Anzeigen von organischen Treffern.",
+  "sehen Suchen als Handwerk, das Übung und Ausdauer verbessern.",
+  "beurteilen begründet, ob ihre Strategie für die Aufgabe ausreichend war."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Suchbegriffe üben mit Coach",
+  "erklaerung": "Nach erarbeiteten Grundlagen schlägt KI Alternativbegriffe vor. Lernende testen sie in der klassischen Suche und bewerten die Wirkung.",
+  "beispiel": "Der KI-Chat der Schule nennt Alternativbegriffe. Der Kurs testet sie im Browser und protokolliert die Trefferqualität.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "protokollieren KI-Begriffsvorschläge samt Wirkung auf die Treffer.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Suchanfrage mit Operatoren", "aktion": "Lernende verbessern eine Suchanfrage, indem sie Operatoren setzen und Trefferzahlen vergleichen; Ergebnis: Tabelle Anfrage – Treffer."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englische Quellen finden", "aktion": "Lernende suchen englische Texte, indem sie Synonyme und Sprachfilter testen; Ergebnis: Suchprotokoll mit bester Anfrage."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Suchwörter verfeinern", "aktion": "Lernende verfeinern eine Suche in einer Kindersuchmaschine, indem sie Suchwörter ändern; Ergebnis: Wortliste mit Trefferbewertung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Statistiken finden", "aktion": "Lernende finden Statistiken, indem sie Fachbegriff, Dateityp-Filter und Zeitraum kombinieren; Ergebnis: Fundliste mit wirksamster Kombination."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messdaten suchen", "aktion": "Lernende suchen Messdaten, indem sie Größen, Einheiten und Operatoren in die Anfrage setzen; Ergebnis: Protokoll mit drei Suchschritten."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Gegenpositionen suchen", "aktion": "Lernende suchen Positionen zu einer Streitfrage, indem sie Begriffspaare und Gegenbegriffe testen; Ergebnis: Positionenliste mit Suchweg."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Amtliche Daten, Ausbildungsangebote", "aktion": "PGW: aktuelle Daten mit Zeitfilter und Seiten-Operator in amtlichen Quellen suchen; AuB: Ausbildungsangebote eines Berufs mit Ortsfilter eingrenzen, Suchweg notieren."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Stellungnahmen finden", "aktion": "Lernende suchen Stellungnahmen zu einer Glaubensfrage, indem sie Begriffe variieren; Ergebnis: Liste mit Herkunft und Suchbegriff."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Werke einer Epoche finden", "aktion": "Lernende finden Werke einer Epoche, indem sie Stichworte und Lizenzfilter kombinieren; Ergebnis: Bildliste mit Suchweg."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmen und Noten finden", "aktion": "Lernende finden Aufnahmen und Noten, indem sie Werktitel, Fassung und Dateiformat eingrenzen; Ergebnis: Fundliste mit Suchanfragen."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Quellen zur Stadtgeschichte", "aktion": "Lernende suchen Quellen zur Stadtgeschichte, indem sie Orts- und Zeitbegriffe kombinieren; Ergebnis: Liste mit Fundorten und Suchwegen."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Karten zu einer Region", "aktion": "Lernende suchen Karten zu einer Region, indem sie Ortsnamen, Thema und Jahr eingrenzen; Ergebnis: Fundliste mit Suchanfragen."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Fachinfos zu einer Art", "aktion": "Lernende suchen Fachinformationen zu einer Art, indem sie wissenschaftlichen Namen und Operatoren nutzen; Ergebnis: Vergleich zweier Suchen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Stoffdaten suchen", "aktion": "Lernende suchen Stoffdaten, indem sie Formel, Stoffname und Dateityp kombinieren; Ergebnis: Protokoll, welche Anfrage das Datenblatt fand."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Fachliteratur suchen", "aktion": "Lernende suchen Fachliteratur zu einer Projektfrage, indem sie Suchbegriffe variieren und Treffer sichten; Ergebnis: Suchprotokoll."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Anfrage gegen eigene", "aktion": "Lernende vergleichen KI-gebildete Suchanfragen mit eigenen, indem sie Treffer zählen; Ergebnis: Tabelle mit Urteil zur besseren Anfrage."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Englische Begriffe testen", "aktion": "Lernende lassen sich englische Suchbegriffe vorschlagen und testen sie in der klassischen Suche; Ergebnis: Trefferprotokoll je Begriff."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Suchassistent spielen", "aktion": "Lernende sammeln unplugged Suchwörter auf Karten, tauschen sie wie ein Assistent und wählen die besten; Ergebnis: Wortliste mit Begründung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Datenquellen-Suchbegriffe", "aktion": "Lernende testen KI-Suchbegriffe für Datenquellen, indem sie prüfen, ob die Fundstellen existieren; Ergebnis: Liste auffindbar oder nicht."},
+  {"fach": "Physik", "jg": "S2", "stufe": 3, "thema": "Fachbegriffe prüfen lassen", "aktion": "Lernende lassen sich Fachbegriffe für eine Messdaten-Suche nennen und streichen unpassende; Ergebnis: Begriffsliste mit Streichgrund."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Gegenbegriffe prüfen", "aktion": "Lernende lassen KI Gegenbegriffe zu einer These vorschlagen und prüfen, ob Gegenpositionen belegt sind; Ergebnis: belegte Positionenliste."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Suchvorschläge vergleichen", "aktion": "PGW: KI-Suchvorschläge mit Operator-Suche in amtlichen Quellen vergleichen; AuB: KI-Begriffe für eine Ausbildungssuche testen und Treffer vergleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Einseitige Suchbegriffe", "aktion": "Lernende lassen Suchbegriffe zu mehreren Religionen vorschlagen und prüfen sie auf Einseitigkeit; Ergebnis: ergänzte Begriffsliste."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bildsuche und Bildarchiv", "aktion": "Lernende vergleichen Treffer einer KI-Bildsuche mit denen eines Bildarchivs; Ergebnis: Tabelle mit Herkunftsangaben."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "Werkfassungen belegen", "aktion": "Lernende lassen Suchbegriffe für Werkfassungen vorschlagen und prüfen jede Angabe im Archiv; Ergebnis: belegte Fassungsliste."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Begriffe der Zeit prüfen", "aktion": "Lernende lassen sich Suchbegriffe für Quellen einer Epoche nennen und prüfen, ob sie zeitgenössisch sind; Ergebnis: bereinigte Liste."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Kartensuche mit KI-Begriffen", "aktion": "Lernende testen KI-Suchbegriffe für Karten und prüfen die Treffer; Ergebnis: Vergleich eigener und KI-gestützter Anfragen."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "Studien suchen", "aktion": "Lernende lassen sich Suchbegriffe für Studien nennen und testen sie in der Fachsuche; Ergebnis: Trefferprotokoll mit Urteil zur Eignung."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "Fachbegriffe am Datenblatt", "aktion": "Lernende lassen KI Fachbegriffe für Stoffdaten vorschlagen und prüfen jeden am Datenblatt; Ergebnis: Liste bestätigter Begriffe."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Suchstrategie mit Coach", "aktion": "Lernende lassen sich Suchbegriffe für ein Projekt vorschlagen, indem sie Frage und Ziel nennen; Ergebnis: Suchprotokoll mit Wirkung je Begriff."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine Suche in mehreren Schritten verbessern und die wirksame Änderung begründen.",
+  "sichtbar": {
+   "ergebnis": "Anfragen vor und nach jeder Änderung mit Trefferurteil liegen vor.",
+   "merkmale": [
+    "Mindestens drei Suchschritte: Begriff, Operator oder Filter geändert",
+    "Treffer je Schritt verglichen und bewertet",
+    "Wirksamste Änderung begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne zwei Suchoperatoren und einen Filter mit ihrer Wirkung auf die Trefferliste.", "nachweis": "Drei Nennungen mit Wirkung"},
+   {"afb": "II", "auftrag": "Suche zu einer vorgegebenen Frage und verbessere die Suche in drei Schritten; vergleiche die Treffer.", "nachweis": "Protokoll: drei Anfragen mit Trefferurteil"},
+   {"afb": "III", "auftrag": "Beurteile eine vorgelegte Suchstrategie und begründe, welche Änderung die Treffer am meisten verbessert.", "nachweis": "Urteil mit Bezug auf konkrete Treffer"}
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Suche verbessern vormachen",
+    "lernende": "Lernende verfolgen eine Suche, ändern Begriff, Operator und Filter und halten Anfrage und Trefferurteil fest.",
+    "methodik": "Lehrkraft zeigt die Verbesserung live, denkt laut und stellt eine Protokollvorlage bereit: Anfrage, Treffer, Urteil, nächste Änderung.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigene Suche weiterentwickeln",
+    "lernende": "Lernende verbessern zu einer neuen Frage die Suche in drei Schritten und protokollieren jede Anfrage.",
+    "methodik": "Lehrkraft stellt Fragekarten und Protokollvorlage bereit und gibt Rückmeldung zum Protokoll; Lernende überarbeiten ihre Schritte.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Transfer: Suche in anderem Fach",
+    "lernende": "Lernende verbessern eine Suche zu einer neuen Fachfrage und begründen, welche Änderung wirkte.",
+    "methodik": "Lehrkraft legt eine Frage aus einem anderen Fach vor; Lernende arbeiten allein, Paare vergleichen Wege und Urteile.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausdruck: Trefferlisten zu drei Anfragen derselben Frage, Antwortbogen",
+    "zugang": "Blätter werden ausgeteilt; keine Geräte nötig",
+    "abfolge": "Trefferlisten vergleichen, Änderungen benennen, nächste Anfrage formulieren, Wirkung begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Anfrage, Treffer, Urteil",
+    "nachweis": "Antwortbogen belegt Urteil und Begründung; das Bedienen der Suche bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Suchfrage und Protokollvorlage; vorab geprüfte Suchumgebung für alle gleich",
+    "zugang": "Suchumgebung und Vorlage über schulische Cloud oder Lernplattform",
+    "abfolge": "Frage lesen, Suche in drei Schritten verbessern, Anfragen und Trefferurteil protokollieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Protokoll zeigt Anfragen und Urteile; das Suchen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei Fachfragen und Dossiervorlage: Anfragen, Trefferqualität, Strategievergleich",
+    "zugang": "Vorlage in der Lernplattform; Zwischenstände im Dateiordner",
+    "abfolge": "Suchen in Phase 1, Zwischenstand sichern, Strategie überarbeiten in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Dossier mit Anfragen und Vergleich; Eigenleistung in der Live-Suche zu neuer Teilfrage"
+   }
+  },
+  "formatwahl": "Papier belegt Urteil und Begründung zu vorgelegten Treffern. Soll das Verbessern selbst geprüft werden, braucht es eine hybride Variante mit Suchphase."
+ },
+ "kel": {
+  "titel": "Suchstrategie-Dossier",
+  "ampel": "GELB",
+  "lernprodukt": "Dossier: eine Fachfrage mit drei Strategien gesucht, Trefferqualität verglichen, beste Strategie begründet",
+  "formativ": "Rückmeldung zu Suchprotokoll und Strategie im Prozess; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende verbessern live eine Suche zu einer neuen Teilfrage und begründen jeden Schritt.",
+  "prozessdokumente": "Das Suchprotokoll geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI darf Suchbegriffe vorschlagen; die Wirkung wird in der klassischen Suche getestet",
+   "material": "keine",
+   "live": "Live-KI erlaubt, nur für Begriffsvorschläge; Anfragen und Treffer prüfen die Lernenden",
+   "ohne_live": "Live-Suche zu einer neuen Teilfrage ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Suchen im Vergleich",
+  "ablauf": "Paare lösen dieselbe Suchaufgabe in drei Runden: nur Begriffe, mit Operatoren, mit Filtern. Sie zählen passende Treffer unter den ersten zehn.",
+  "moderation": "Ergebnisse an der Tafel sammeln. Nach dem Grund der Verbesserung fragen, nicht nach dem Tipp.",
+  "leitfrage": "Wie machen Sie die Weiterentwicklung der Suchstrategie für Ihre Lernenden sichtbar?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Operator-Syntax (z. B. Minus, UND/ODER) variiert je Suchdienst; vor Einsatz prüfen.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

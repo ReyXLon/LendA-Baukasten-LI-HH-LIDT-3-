@@ -1,272 +1,149 @@
 {
-  "nr": "2.4.3",
-  "titel": "Ethische Prinzipien bei der Kommunikation kennen und berücksichtigen, insbesondere hinsichtlich Transparenz, Fairness und Verantwortlichkeit beim Einsatz von KI-Anwendungen",
-  "satz": "Ich kann Beiträge auf Fairness prüfen und Hilfsmittel offenlegen.",
-  "erklaerung": "Ethische Kommunikation heißt: wahrhaftig sein, andere nicht herabsetzen, für eigene Beiträge einstehen. Lernende prüfen Texte auf Stereotype und Abwertung und überlegen, wer betroffen ist. Sie begründen ihr Handeln mit Prinzipien.",
-  "beispiel": "Ein Kurs prüft einen Beitrag zu Berufen auf Klischees. Er stellt fest: „Pflege“ wird nur weiblich dargestellt, und formuliert neutral um.",
-  "begriffe": [
-    [
-      "Transparenz",
-      "Offenlegen, wer oder was an einem Beitrag beteiligt war."
-    ],
-    [
-      "Fairness",
-      "Gleichbehandlung ohne Herabsetzung oder Stereotype."
-    ],
-    [
-      "Verantwortlichkeit",
-      "Einstehen für Inhalt und Wirkung des eigenen Beitrags."
-    ]
-  ],
-  "indikatoren": [
-    "erkennen stereotype oder abwertende Aussagen und benennen betroffene Gruppen.",
-    "begründen ein Kommunikationsverhalten mit mindestens einem Prinzip.",
-    "übernehmen Verantwortung, indem sie Fehler öffentlich korrigieren."
-  ],
-  "stolpersteine": [
-    [
-      "Meinung gleich Wahrheit",
-      "Persönliche Empfindung ersetzt die Prüfung der Wirkung auf andere."
-    ],
-    [
-      "Verantwortung abschieben",
-      "„Das war nur ein Witz“ oder „das hat die Maschine gesagt“ entlastet nicht."
-    ]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: Offenlegen, Bias prüfen, Verantwortung tragen",
-    "erklaerung": "KI-Texte können Vorurteile aus Trainingsdaten wiedergeben. Lernende legen KI-Unterstützung offen, prüfen Texte auf stereotype Aussagen und bleiben für die Veröffentlichung verantwortlich. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
-    "beispiel": "Ein Kurs lässt im KI-Chat Berufsporträts erzeugen. Er zählt Stereotype, vergleicht Varianten und schreibt eine Offenlegung dazu.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "legen KI-Unterstützung bei einem Beitrag sichtbar offen.",
-      "markieren stereotype oder abwertende KI-Aussagen und formulieren sie neutral um.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Informatik und Gesellschaft",
-      "aktion": "Lernende bewerten Verantwortung, indem sie an einem Fallbeispiel prüfen, wer für ein Software-Verhalten einsteht.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Interkulturelle Kompetenz",
-      "aktion": "Lernende prüfen Aussagen, indem sie englische Online-Kommentare auf Stereotype untersuchen und neutral umschreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Medien und Sprache reflektieren",
-      "aktion": "Lernende analysieren Sprache, indem sie in Forumsbeiträgen abwertende Wörter markieren und ersetzen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "5/6",
-      "stufe": 0,
-      "bp": "Fachkompetenz: Statistik und Argumentieren",
-      "aktion": "Lernende prüfen Darstellungen auf Fairness, indem sie irreführende Säulendiagramme erkennen und ehrlich neu zeichnen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Bewerten",
-      "aktion": "Lernende kommunizieren redlich, indem sie Messabweichungen und Unsicherheiten im Protokoll offen angeben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "S3",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Ethisch urteilen",
-      "aktion": "Lernende wenden ethische Prinzipien an, indem sie einen Online-Streitfall nach Verantwortung und Gerechtigkeit beurteilen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
-      "aktion": "Lernende prüfen Beiträge, indem sie Falschbehauptungen und Hetze in Social-Media-Posts erkennen und einordnen.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Ethisch urteilen",
-      "aktion": "Lernende wenden Goldene Regel an, indem sie Online-Beiträge auf Respekt prüfen und umformulieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Bildwirkung analysieren",
-      "aktion": "Lernende prüfen Bildaussagen, indem sie in Werbebildern Stereotype erkennen und in einer Collage umdeuten.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Musik in Kontexten",
-      "aktion": "Lernende prüfen Liedtexte, indem sie abwertende Aussagen erkennen und deren Wirkung im Kommentar begründen.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "karten_mit_ki": [
-    {
-      "fach": "Informatik",
-      "jg": "S1",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Maschinelles Lernen",
-      "aktion": "Lernende untersuchen Verzerrung, indem sie Trainingsdaten eines Modells prüfen und Folgen für Fairness beschreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Englisch",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Interkulturelle Kompetenz",
-      "aktion": "Lernende prüfen KI-Texte, indem sie im KI-Chat englische Beschreibungen auf Stereotype untersuchen und markieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Deutsch",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Medien reflektieren (unplugged)",
-      "aktion": "Lernende diskutieren Bias, indem sie an Fallkarten klären, warum eine Regel Personen unterschiedlich behandelt.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Mathematik",
-      "jg": "7/8",
-      "stufe": 1,
-      "bp": "Fachkompetenz: Muster erkennen (unplugged)",
-      "aktion": "Lernende erkunden Fairness, indem sie mit Karten Entscheidungsregeln testen und ungerechte Ergebnisse finden.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Physik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Bewerten",
-      "aktion": "Lernende legen KI-Nutzung offen, indem sie im Protokoll vermerken, welche Teile sie mit KI erklärt haben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Philosophie",
-      "jg": "S4",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Ethisch urteilen",
-      "aktion": "Lernende erörtern Verantwortung, indem sie prüfen, wer für Aussagen eines KI-Systems haftet.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "PGW",
-      "jg": "S2",
-      "stufe": 3,
-      "bp": "Fachkompetenz: Politische Urteilsfähigkeit",
-      "aktion": "Lernende beurteilen Transparenzpflichten, indem sie Kennzeichnung von KI-Inhalten in Medien diskutieren.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Religion",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Ethisch urteilen",
-      "aktion": "Lernende diskutieren Verantwortung, indem sie Menschenwürde auf KI-Entscheidungen über Personen anwenden.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Kunst",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Gestaltung reflektieren",
-      "aktion": "Lernende prüfen KI-Bilder, indem sie stereotype Darstellungen erkennen und deren Wirkung beschreiben.",
-      "quelle": "Empfehlung Referat"
-    },
-    {
-      "fach": "Musik",
-      "jg": "9/10",
-      "stufe": 2,
-      "bp": "Fachkompetenz: Musik reflektieren",
-      "aktion": "Lernende erörtern Fairness, indem sie bewerten, wie KI-generierte Musik Urhebern und Stilen gerecht wird.",
-      "quelle": "Empfehlung Referat"
-    }
-  ],
-  "fobi": {
-    "titel": "Offenlegen und Bias suchen",
-    "ablauf": "Gruppen (3–4) erhalten einen vorbereiteten KI-Text mit Stereotypen. In 6 Min. markieren sie Stellen und schreiben eine Offenlegung. Pitch: 60 Sek.",
-    "moderation": "Beispieltext vorab so wählen, dass der Bias erkennbar, aber nicht verletzend ist. Prinzipien benennen lassen.",
-    "leitfrage": "Wie machen Sie in Prüfungen Verantwortung für KI-gestützte Beiträge bewertbar?"
-  },
-  "pruefung": {
-    "muster_titel": "Beispiel 9/10 · Ethik der Kommunikation",
-    "muster": [
-      "Nenne zu [Thema deines Fachs] die Prinzipien Transparenz, Fairness, Verantwortlichkeit. (3 P · AFB I)",
-      "Markiere im vorgegebenen KI-Text zwei abwertende oder stereotype Aussagen. (4 P · AFB II)",
-      "Beurteile, wer für den veröffentlichten Beitrag Verantwortung trägt. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Drei Prinzipien kurz und richtig erläutert.",
-      "Zwei Stellen im KI-Text markiert und als Stereotyp oder Abwertung begründet.",
-      "Urteil nennt Verfasser als verantwortlich und begründet, auch bei KI-Hilfe."
-    ],
-    "stunden": [
-      [
-        "Beitrag prüfen",
-        "Paar: Beispielbeitrag im Forum der Lernplattform auf Fairness prüfen",
-        "GELB"
-      ],
-      [
-        "Im KA-Format üben",
-        "Einzeln, 20 Min: Text prüfen und beurteilen",
-        "ROT"
-      ],
-      [
-        "Transparenz",
-        "Raster am Beispiel anwenden; kein neuer Stoff",
-        "ROT"
-      ]
-    ]
-  },
-  "koennen": [
-    "wissen, was Transparenz, Fairness und Verantwortlichkeit in der Kommunikation bedeuten.",
-    "erkennen stereotype oder abwertende Aussagen und benennen betroffene Gruppen.",
-    "legen Hilfsmittel und KI-Unterstützung bei einem Beitrag sichtbar offen.",
-    "unterscheiden Absicht, Wirkung und Meinung bei einer Äußerung.",
-    "stehen für Inhalt und Wirkung ihres Beitrags ein, auch wenn eine Maschine mitgeschrieben hat.",
-    "beurteilen einen Beitrag begründet nach mindestens einem ethischen Prinzip.",
-    "begründen, ob ein Text mit KI-Hilfe veröffentlicht werden sollte."
-  ],
-  "kel": {
-    "titel": "Ethik-Check für einen eigenen Beitrag",
-    "produkt": "Veröffentlichungsreifer Beitrag mit Offenlegung, Stereotyp-Prüfung und Begründung nach einem Prinzip.",
-    "prozess": "Prüfprotokoll mit Überarbeitung nach Peer-Review; Lerntagebuch zu Entscheidungen.",
-    "summativ": "Bewertet wird das Lernprodukt: Beitrag, Offenlegung, Begründung (60 %).",
-    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Prüfprotokoll, Peer-Review, Lerntagebuch (40 %).",
-    "eigenleistung": "Kolloquium (5 Min.) zur Verantwortung für den Beitrag. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende; offengelegt im Beitrag selbst.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "Bildungsplanbezüge nur allgemein als Fachkompetenz formuliert, nicht gegen Hamburger Bildungspläne geprüft.",
-    "Jahrgangsbänder und Fachzuordnung sind Empfehlung Referat (Stufenmodell Entscheidung Leon, 08.12.2026); der KMK-Rahmen legt keine Jahrgänge fest.",
-    "KI-Regulierung Leitfach PGW (Votum Q2) nur angedeutet.",
-    "KI-Regulierung (Leitfach PGW, Votum Q2) nur angedeutet."
+ "nr": "2.4.3",
+ "titel": "Ethische Prinzipien bei der Kommunikation kennen und berücksichtigen, insbesondere hinsichtlich Transparenz, Fairness und Verantwortlichkeit beim Einsatz von KI-Anwendungen",
+ "satz": "Ich kann Beiträge nach Transparenz, Fairness und Verantwortung prüfen und beurteilen.",
+ "erklaerung": "Ethisch kommunizieren heißt: Mitwirkende offenlegen, niemanden herabsetzen, für den Beitrag einstehen. Lernende prüfen Beiträge auf Stereotype, fragen nach Betroffenen und begründen mit einem Prinzip.",
+ "beispiel": "Ein Kurs prüft einen Beitrag zu Berufen: „Pflege“ erscheint nur weiblich. Er formuliert neutral um und legt Hilfen offen.",
+ "begriffe": [
+  ["Transparenz", "Offenlegen, wer oder was an einem Beitrag beteiligt war."],
+  ["Fairness", "Gleichbehandlung ohne Herabsetzung oder Stereotype."],
+  ["Verantwortlichkeit", "Einstehen für Inhalt und Wirkung des eigenen Beitrags."]
+ ],
+ "indikatoren": [
+  "erkennen stereotype oder abwertende Aussagen und benennen betroffene Gruppen.",
+  "legen Hilfsmittel und Mitwirkende bei ihrem Beitrag sichtbar offen.",
+  "begründen ihr Urteil über einen Beitrag mit mindestens einem Prinzip."
+ ],
+ "stolpersteine": [
+  ["Meinung gleich Wahrheit", "Persönliches Empfinden ersetzt nicht die Prüfung der Wirkung auf andere."],
+  ["Verantwortung abschieben", "„Nur ein Witz“ oder „die Maschine hat es gesagt“ entlastet nicht."]
+ ],
+ "koennen": [
+  "wissen, was Transparenz, Fairness und Verantwortlichkeit in Beiträgen bedeuten.",
+  "erkennen stereotype oder abwertende Aussagen und benennen betroffene Gruppen.",
+  "legen Hilfsmittel und Mitwirkende bei einem Beitrag sichtbar offen.",
+  "unterscheiden Absicht, Wirkung und Meinung bei einer Äußerung.",
+  "stehen für Inhalt und Wirkung ihres Beitrags ein.",
+  "beurteilen einen Beitrag begründet nach mindestens einem ethischen Prinzip.",
+  "begründen, ob ein Beitrag in dieser Form veröffentlicht werden sollte."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Offenlegen, Bias prüfen, Verantwortung tragen",
+  "erklaerung": "KI-Texte geben Vorurteile wieder. Lernende kennzeichnen KI-Nutzung, prüfen auf Stereotype und tragen die Verantwortung.",
+  "beispiel": "Ein Kurs lässt Berufsporträts erzeugen, zählt Stereotype und schreibt eine Offenlegung mit Prompts und Änderungen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "legen KI-Unterstützung mit Prompt und eigener Änderung offen.",
+   "markieren stereotype KI-Aussagen und formulieren sie neutral um.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Auswahlregel auf Fairness prüfen", "aktion": "Lernende prüfen eine Auswahlregel für Bewerbungen, indem sie Beispielfälle durchspielen; Ergebnis: Liste benachteiligter Gruppen."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Stereotype in Social-Media-Posts", "aktion": "Lernende prüfen einen englischen Beitrag auf Stereotype, indem sie Wortwahl markieren; Ergebnis: neutral umgeschriebene Fassung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Klischees im Zeitungsbeitrag", "aktion": "Lernende prüfen einen Beitrag auf Klischees, indem sie wertende Wörter markieren; Ergebnis: sachliche Neufassung mit Begründung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Irreführende Grafik", "aktion": "Lernende prüfen eine Grafik auf irreführende Darstellung, indem sie Achsen und Ausschnitt untersuchen; Ergebnis: faire Neufassung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Hilfen im Versuchsbericht", "aktion": "Lernende legen in einem Versuchsbericht offen, welche Hilfen und Quellen sie nutzten; Ergebnis: Transparenzvermerk."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Prinzipien der Kommunikation", "aktion": "Lernende begründen ein Kommunikationsverhalten, indem sie Wahrhaftigkeit und Verantwortung auf einen Fall anwenden; Ergebnis: Urteil mit Prinzip."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Gleichbehandlung in Text und Anzeige", "aktion": "PGW: Werbebeitrag auf Gleichbehandlung und Stereotype prüfen; AuB: Stellenanzeige auf diskriminierende Formulierungen prüfen und neu fassen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Würde und Sprache", "aktion": "Lernende prüfen einen Beitrag auf Abwertung, indem sie Würde und Gleichbehandlung als Maßstab anlegen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bildsprache und Stereotype", "aktion": "Lernende untersuchen Werbebilder auf Stereotype, indem sie Rollenbilder markieren; Ergebnis: Analysebogen mit fairer Gegenversion als Skizze."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Vorlagen offenlegen", "aktion": "Lernende legen offen, welche Vorlagen sie für ein Arrangement nutzten, indem sie jede Quelle nennen; Ergebnis: Quellenvermerk."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Darstellung von Gruppen in Quellen", "aktion": "Lernende prüfen eine Quelle auf abwertende Darstellung einer Gruppe, indem sie Wortwahl belegen; Ergebnis: Quellenkritik mit Urteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Länderbilder prüfen", "aktion": "Lernende prüfen Länderbilder in einem Bericht auf Pauschalisierungen; Ergebnis: Liste und differenzierte Neufassung."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Fair debattieren: Tierversuche", "aktion": "Lernende prüfen eine Debatte zu Tierversuchen auf faire Darstellung aller Positionen; Ergebnis: Raster mit Verzerrungen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Werbeaussagen ehrlich prüfen", "aktion": "Lernende prüfen eine Produktwerbung auf irreführende Aussagen, indem sie diese an Daten belegen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Eigene und fremde Leistung", "aktion": "Lernende kennzeichnen in einer Projektskizze eigene und fremde Beiträge; Ergebnis: Transparenzvermerk zum Projekt."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Fairness eines KI-Klassifikators", "aktion": "Lernende prüfen die Entscheidungen eines Beispiel-Klassifikators an Fällen, indem sie Gruppen vergleichen; Ergebnis: Fairnessbericht."},
+  {"fach": "Englisch", "jg": "S1", "stufe": 3, "thema": "Bias in KI-Texten", "aktion": "Lernende lassen per KI Berufsporträts schreiben, indem sie Geschlechterbilder zählen; Ergebnis: Tabelle mit Beleg und Offenlegungsvermerk."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Text offenlegen", "aktion": "Lernende kennzeichnen einen mit KI entworfenen Text, indem sie Prompt, Antwort und Änderungen notieren; Ergebnis: Offenlegung im Anhang."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Aussagen zur Statistik", "aktion": "Lernende prüfen KI-Darstellungen einer Statistik, indem sie Datenbasis und Ausschnitt abgleichen; Ergebnis: Protokoll mit Urteil zur Fairness."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Hilfe im Bericht ausweisen", "aktion": "Lernende weisen KI-Hilfe in einem Bericht aus, indem sie Zweck und Änderung vermerken; Ergebnis: Kennzeichnungsabschnitt."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "Verantwortung für KI-Texte", "aktion": "Lernende erörtern, wer für einen KI-gestützten Text verantwortlich ist, indem sie Prinzipien auf Fälle anwenden; Ergebnis: Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "S2", "stufe": 3, "thema": "KI-Regeln und KI-Auswahl im Betrieb", "aktion": "PGW: schulische Kennzeichnungsregel und Art. 50 KI-VO an Fällen unterscheiden; AuB: KI-Vorauswahl bei Bewerbungen auf Fairness und Transparenz prüfen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Menschenbild in KI-Antworten", "aktion": "Lernende prüfen KI-Antworten zu Menschenbildern, indem sie abwertende Annahmen markieren; Ergebnis: Auswertung mit ethischer Begründung."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "Rollenbilder in KI-Bildern", "aktion": "Lernende vergleichen KI-Bilder zu Berufen, indem sie Rollenbilder auszählen; Ergebnis: Auswertung mit Offenlegungsvermerk."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Musik kennzeichnen", "aktion": "Lernende kennzeichnen ein mit KI erzeugtes Klangbeispiel, indem sie Werkzeugart, Eingabe und Änderung angeben; Ergebnis: Kennzeichnung."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Einseitige KI-Geschichtsbilder", "aktion": "Lernende prüfen KI-Texte zu einem Ereignis auf einseitige Darstellung, indem sie Perspektiven zählen; Ergebnis: ergänzte Fassung."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "Stereotype in KI-Länderbildern", "aktion": "Lernende vergleichen KI-Beschreibungen mehrerer Regionen, indem sie Pauschalisierungen markieren; Ergebnis: Vergleichstabelle."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Aussagen zur Ethik", "aktion": "Lernende prüfen KI-Argumente zu einem bioethischen Thema, indem sie fehlende Positionen ergänzen; Ergebnis: Liste und ergänzter Text."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Werbeaussagen prüfen", "aktion": "Lernende prüfen KI-formulierte Produktaussagen auf Überzeichnung, indem sie Belege suchen; Ergebnis: Korrekturliste mit Kennzeichnung."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "KI im Projekt transparent machen", "aktion": "Lernende dokumentieren KI-Nutzung im Projekt, indem sie Prompts, Änderungen und Verantwortung ausweisen; Ergebnis: Methodenabschnitt."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Einen Beitrag nach Transparenz, Fairness und Verantwortung prüfen und begründet überarbeiten.",
+  "sichtbar": {
+   "ergebnis": "Geprüfter und überarbeiteter Beitrag mit Offenlegung und Prinzipienbegründung liegt vor.",
+   "merkmale": [
+    "Stereotype oder Abwertung benannt, betroffene Gruppe genannt",
+    "Hilfen und Mitwirkende nachvollziehbar offengelegt",
+    "Urteil mit mindestens einem Prinzip begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Erkläre Transparenz, Fairness und Verantwortlichkeit mit je einem Beispiel aus Beiträgen.", "nachweis": "Drei Begriffe mit je einem Beispiel"},
+   {"afb": "II", "auftrag": "Prüfe den vorgelegten Beitrag auf Stereotype, markiere die Stellen und lege die Hilfen offen.", "nachweis": "Markierte Stellen und Offenlegungsvermerk"},
+   {"afb": "III", "auftrag": "Beurteile einen neuen Beitrag nach einem Prinzip und begründe, ob er so erscheinen sollte.", "nachweis": "Urteil mit Prinzip und Beleg"}
+  ],
+  "vorbereitung": [
+   {"titel": "Prüfen vormachen", "lernende": "Lernende markieren in einem fiktiven Beitrag Stereotype und notieren, wer betroffen ist und welches Prinzip verletzt ist.", "methodik": "Lehrkraft prüft einen Beitrag laut denkend und gibt ein Raster vor: Stelle, Betroffene, Prinzip, Neufassung.", "zeit": "45 Min"},
+   {"titel": "Selbstständig prüfen", "lernende": "Lernende prüfen zwei fiktive Beiträge allein, überarbeiten einen und schreiben eine Offenlegung dazu.", "methodik": "Lehrkraft stellt Beiträge in der Lernplattform bereit und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten erneut.", "zeit": "45 Min"},
+   {"titel": "Transfer an neuem Beitrag", "lernende": "Lernende prüfen einen Beitrag aus neuem Fachkontext und begründen ihr Urteil mit einem Prinzip.", "methodik": "Lehrkraft legt einen fiktiven Beitrag aus einem anderen Fach vor; Lernende sichern Prüfung, Offenlegung und Begründung schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckter fiktiver Beitrag, Prinzipienkarte, Antwortbogen",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Beitrag lesen, Stellen markieren, Prinzip zuordnen, Neufassung und Offenlegung schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Stelle, Prinzip, Neufassung",
+    "nachweis": "Antwortbogen belegt Prüfung und Urteil; digitale Kennzeichnung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Digitaler fiktiver Beitrag samt Verlauf der KI-Nutzung und Prüfvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform, für alle gleich",
+    "abfolge": "Beitrag öffnen, Stellen markieren, Offenlegung formulieren, Urteil begründen, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Markierungen und Offenlegung in der Vorlage sichtbar; Urteil begründet"
+   },
+   "kel_hybrid": {
+    "material": "Beitragsentwurf der Lernenden, Prüfraster und Vorlage für den Offenlegungsvermerk",
+    "zugang": "Material in der Lernplattform; Zwischenstand im Dateiordner",
+    "abfolge": "Prüfen in Phase 1, Zwischenstand sichern, Rückmeldung einarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Beitrag mit Offenlegung und Prüfprotokoll; Verantwortung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Prüfung, Offenlegung und Urteil. Soll auch die Kennzeichnung im digitalen Beitrag geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Ethik-Check für einen eigenen Beitrag",
+  "ampel": "GELB",
+  "lernprodukt": "Veröffentlichungsreifer Beitrag mit Offenlegung, Stereotyp-Prüfung und Begründung",
+  "formativ": "Rückmeldung zum Prüfprotokoll nach Raster und im Peer-Review; nicht benotet",
+  "eigenleistung": "Kommentierte Revision: einen Beitrag prüfen, überarbeiten und im Kurzgespräch begründen",
+  "prozessdokumente": "Das Prüfprotokoll geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf Texte entwerfen; Kennzeichnung und Prüfung auf Stereotype erfolgen selbst",
+   "material": "Ein vorgelegter KI-Text mit Stereotypen ist Material und wird geprüft",
+   "live": "Live-KI erlaubt, nur für Entwurf und Gegenvariante; Offenlegung ist Pflicht",
+   "ohne_live": "Kurzgespräch zu Verantwortung und Änderungen am Beitrag ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Offenlegen und Bias suchen",
+  "ablauf": "Gruppen (3–4) erhalten einen vorbereiteten KI-Text mit Stereotypen. In 6 Min. markieren sie Stellen und schreiben eine Offenlegung. Pitch: 60 Sek.",
+  "moderation": "Beispieltext vorab so wählen, dass der Bias erkennbar, aber nicht verletzend ist. Prinzipien benennen lassen.",
+  "leitfrage": "Wie machen Sie in Prüfungen Verantwortung für KI-gestützte Beiträge bewertbar?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Karte PGW / AuB (S2) nennt Art. 50 KI-VO nur im Rahmen von F7; Details und Fristen nicht ergänzt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

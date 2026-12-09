@@ -1,109 +1,181 @@
 {
-  "nr": "3.1.1",
-  "titel": "Verschiedene digitale und KI-gestützte Werkzeuge kennen und anwenden, unter anderem zur Ideenfindung und Gestaltung",
-  "satz": "Ich kann digitale Werkzeuge für Ideen und Gestaltung erproben und eines begründet auswählen.",
-  "erklaerung": "Werkzeuge für Bild, Text und Ton haben unterschiedliche Stärken. Lernende erproben mehrere am selben Entwurf und vergleichen Wirkung und Aufwand. Ideen entstehen zuerst analog: Skizze, Mindmap, Stichwortliste.",
-  "beispiel": "Ein Plakatentwurf entsteht als Skizze, als Bildbearbeitung und als Layout in Präsentationssoftware. Die Klasse vergleicht Wirkung und Aufwand.",
-  "begriffe": [
-    ["Entwurf", "Erste, veränderbare Fassung eines Produkts: Skizze, Rohtext, Rohschnitt."],
-    ["Gestaltungsmittel", "Mittel mit Wirkung: Farbe, Schrift, Bildausschnitt, Tempo, Klang."],
-    ["Werkzeugwahl", "Entscheidung für das Werkzeug, das Ziel und Zielgruppe am besten dient."]
-  ],
-  "indikatoren": [
-    "erproben ein Bild-, Text- oder Tonwerkzeug an einem eigenen Entwurf.",
-    "benennen zwei Funktionen, die ihre Gestaltungsidee verbessern.",
-    "begründen in einem Satz, warum sie ein Werkzeug gewählt haben."
-  ],
-  "stolpersteine": [
-    ["Werkzeug vor Idee", "Der erste Programmstart ersetzt die Skizze. Das Produkt folgt dem Werkzeug statt dem Ziel."],
-    ["Effekt statt Aussage", "Viele Filter und Schriften wirken bunt, aber die Kernaussage geht verloren."]
-  ],
-  "tool_mehrwert": [
-    {
-      "tool": "AiS.chat (Hamburg)",
-      "warum": "Datenschutzkonform und von der Lehrkraft einsehbar: Ideenvergleich mit KI gelingt, ohne personenbezogene Daten an kommerzielle Dienste zu geben.",
-      "wie": "Erst eigene Ideenliste anlegen, dann Vorschläge anfordern. Beide Listen nebeneinander nach Kriterien bewerten und Übernommenes markieren."
-    }
-  ],
-  "ki_block": {
-    "titel": "Mit KI: eigene und KI-generierte Gestaltungsideen vergleichen",
-    "erklaerung": "KI liefert schnell viele Ideen, aber ohne Kenntnis von Zielgruppe und Anlass. Lernende entwickeln zuerst eigene Ideen und vergleichen dann nach festen Kriterien. Die Wahl und die Begründung bleiben bei ihnen. Jg 5/6 unplugged Vorstufe, digitale KI ab 7/8.",
-    "beispiel": "Eine Schülerin skizziert drei Titelideen für ein Plakat. Der KI-Chat der Schule liefert drei weitere. Sie bewertet alle sechs nach Wirkung und Zielgruppe.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "legen vor dem KI-Einsatz eigene Ideen fest und kennzeichnen KI-Ideen.",
-      "begründen anhand von zwei Kriterien, warum sie eine Idee übernehmen oder verwerfen.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
+ "nr": "3.1.1",
+ "titel": "Verschiedene digitale und KI-gestützte Werkzeuge kennen und anwenden, unter anderem zur Ideenfindung und Gestaltung",
+ "satz": "Ich kann Werkzeuge am selben Entwurf erproben und eines begründet auswählen.",
+ "erklaerung": "Werkzeuge für Bild, Text und Ton haben unterschiedliche Stärken. Lernende erproben mehrere am selben Entwurf und vergleichen Wirkung und Aufwand. Ideen entstehen zuerst analog.",
+ "beispiel": "Ein Plakatentwurf entsteht als Skizze und in zwei Werkzeugen. Die Klasse vergleicht Wirkung und Aufwand.",
+ "begriffe": [
+  ["Entwurf", "Erste, veränderbare Fassung eines Produkts: Skizze, Rohtext, Rohschnitt."],
+  ["Gestaltungsmittel", "Mittel mit Wirkung: Farbe, Schrift, Bildausschnitt, Tempo, Klang."],
+  ["Werkzeugwahl", "Entscheidung für das Werkzeug, das Ziel und Zielgruppe am besten dient."]
+ ],
+ "indikatoren": [
+  "erproben denselben Entwurf in zwei Werkzeugen und notieren Wirkung und Aufwand.",
+  "benennen zwei Funktionen, die ihre Gestaltungsidee verbessern.",
+  "begründen die Werkzeugwahl mit Ziel und Zielgruppe."
+ ],
+ "stolpersteine": [
+  ["Werkzeug vor Idee", "Der Programmstart ersetzt die Skizze. Das Produkt folgt dem Werkzeug."],
+  ["Effekt statt Aussage", "Filter und Schriften wirken bunt. Die Kernaussage geht verloren."]
+ ],
+ "koennen": [
+  "unterscheiden Werkzeuge für Bild, Text und Ton nach Funktion und Einsatz.",
+  "bedienen ein Werkzeug sicher: Entwurf anlegen, Gestaltungsmittel ändern, speichern.",
+  "erproben dasselbe Ziel in zwei Werkzeugen und halten Wirkung und Aufwand fest.",
+  "beginnen Ideen analog, bevor sie ein Werkzeug öffnen.",
+  "wählen ein Werkzeug nach Ziel und Zielgruppe, nicht nach Gewohnheit.",
+  "beurteilen begründet, ob ein Effekt die Kernaussage stützt."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "AiS.chat (Hamburg)",
+   "warum": "Schulisch bereitgestellt, für Lehrkräfte einsehbar: Ideenvergleich ohne Personendaten bei Dritten.",
+   "wie": "Erst eigene Ideenliste anlegen, dann Vorschläge holen. Beide Listen nach Kriterien vergleichen."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: eigene und KI-generierte Gestaltungsideen vergleichen",
+  "erklaerung": "KI liefert viele Ideen, kennt aber Zielgruppe und Anlass nicht. Lernende sammeln zuerst eigene Ideen und vergleichen nach Kriterien.",
+  "beispiel": "Eine Schülerin skizziert drei Titelideen. Die KI liefert drei weitere. Sie bewertet alle sechs nach Wirkung und Zielgruppe.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "legen eigene Ideen vor dem KI-Einsatz fest und kennzeichnen KI-Ideen.",
+   "begründen mit zwei Kriterien, warum sie eine Idee übernehmen oder verwerfen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Grafik in zwei Werkzeugen", "aktion": "Lernende bauen dieselbe Grafik in zwei Werkzeugen nach, indem sie Funktionen testen; Ergebnis: Vergleichstabelle zu Wirkung und Aufwand."},
+  {"fach": "Englisch", "jg": "5/6", "stufe": 0, "thema": "Steckbrief gestalten", "aktion": "Lernende gestalten einen englischen Steckbrief, indem sie Layout für Bild und Text testen; Ergebnis: Entwurf mit Begründung der Wahl."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Ideen für einen Text sammeln", "aktion": "Lernende sammeln Textideen als Mindmap und als Gliederung, indem sie beides vergleichen; Ergebnis: begründet gewählte Ideenstruktur."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Funktionen darstellen", "aktion": "Lernende stellen eine Funktion in Tabellenkalkulation und Geometriesoftware dar, indem sie beide testen; Ergebnis: Vergleich der Darstellungen."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Messdaten visualisieren", "aktion": "Lernende zeichnen Messdaten in zwei Darstellungswerkzeugen, indem sie Achsen und Skalierung anpassen; Ergebnis: begründet gewähltes Diagramm."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Gedankenexperiment visualisieren", "aktion": "Lernende setzen ein Gedankenexperiment als Skizze und als Bildmontage um, indem sie beide vergleichen; Ergebnis: gewählte Fassung mit Begründung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Infografik und Berufsporträt", "aktion": "PGW: Infografik zu einer Wahl in zwei Werkzeugen entwerfen; AuB: Porträt eines Ausbildungsberufs als Flyer und als Kurzfolie gestalten."},
+  {"fach": "Religion", "jg": "5/6", "stufe": 0, "thema": "Bild zu einem Psalm", "aktion": "Lernende gestalten ein Bild zu einem Psalm, indem sie Bildbearbeitung und Textsatz kombinieren; Ergebnis: Bild mit kurzer Begründung."},
+  {"fach": "Kunst", "jg": "5/6", "stufe": 0, "thema": "Foto bearbeiten", "aktion": "Lernende verändern ein Foto durch Ausschnitt, Kontrast und Farbe, indem sie Wirkungen testen; Ergebnis: Vorher-Nachher-Paar mit Notiz."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Aufnahme schneiden", "aktion": "Lernende schneiden eine Aufnahme und vergleichen Effekte, indem sie zwei Fassungen erstellen; Ergebnis: gewählte Fassung mit Begründung."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Zeitleiste gestalten", "aktion": "Lernende gestalten eine Zeitleiste in zwei Werkzeugen, indem sie Ereignisse und Bilder anordnen; Ergebnis: Fassung mit Begründung der Wahl."},
+  {"fach": "Geographie", "jg": "5/6", "stufe": 0, "thema": "Karte skizzieren und zeichnen", "aktion": "Lernende stellen ihren Schulweg als Skizze und als digitale Karte dar, indem sie Zeichenfunktionen testen; Ergebnis: Vergleich beider Karten."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Tiersteckbrief gestalten", "aktion": "Lernende gestalten einen Steckbrief zu einem Tier als Zeichnung und am Gerät, indem sie Bild und Text anordnen; Ergebnis: Vergleich der Fassungen."},
+  {"fach": "Chemie", "jg": "7/8", "stufe": 1, "thema": "Versuchsaufbau darstellen", "aktion": "Lernende stellen einen Versuchsaufbau als Zeichnung und als beschriftetes Foto dar, indem sie beides testen; Ergebnis: gewählte Darstellung mit Begründung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektposter entwerfen", "aktion": "Lernende entwerfen ein Projektposter als Skizze und in zwei Werkzeugen, indem sie Wirkung und Aufwand vergleichen; Ergebnis: begründete Wahl."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Logoentwürfe vergleichen", "aktion": "Lernende vergleichen eigene und KI-generierte Logoentwürfe, indem sie Wirkung und Aufwand bewerten; Ergebnis: Kriterientabelle mit Entscheidung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Titelideen für einen Blog", "aktion": "Lernende lassen sich englische Titelideen vorschlagen, indem sie zuerst eigene notieren; Ergebnis: Ideenliste mit Markierung der übernommenen Ideen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Textanfänge vergleichen", "aktion": "Lernende vergleichen eigene und KI-erzeugte Textanfänge, indem sie Wirkung und Stil markieren; Ergebnis: begründete Wahl eines Anfangs."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Datendarstellung prüfen", "aktion": "Lernende lassen sich Darstellungsideen für Daten vorschlagen, indem sie prüfen, ob Achsen und Werte stimmen; Ergebnis: Prüfliste mit Entscheidung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Messreihen-Diagramm prüfen", "aktion": "Lernende prüfen KI-Vorschläge für Diagramme einer Messreihe, indem sie Achsen, Skalierung und Einheiten kontrollieren; Ergebnis: Korrekturvermerk."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Bildideen zur These", "aktion": "Lernende vergleichen eigene und KI-Bildideen zu einem Gedankenexperiment, indem sie die These prüfen; Ergebnis: begründete Entscheidung."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Slogans und Anzeigentexte", "aktion": "PGW: eigene und KI-Slogans einer Kampagne auf Wirkung und Einseitigkeit prüfen; AuB: KI-Entwurf einer Stellenanzeige mit eigener Fassung vergleichen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Bildideen zu einer Erzählung", "aktion": "Lernende vergleichen eigene Bildideen mit ausgedruckten KI-Bildern zu einer Erzählung, indem sie Unterschiede benennen; Ergebnis: Vergleichsnotiz."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Skizze gegen KI-Bild", "aktion": "Lernende vergleichen eigene Skizzen mit KI-Bildvorschlägen, indem sie Komposition und Bildwirkung analysieren; Ergebnis: Analysenotiz mit Entscheidung."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "Motive und Melodieideen", "aktion": "Lernende vergleichen eigene Motive mit KI-Melodieideen, indem sie beide anhören; Ergebnis: überarbeitetes Motiv mit Begründung der Änderung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Plakatideen zu einer Epoche", "aktion": "Lernende vergleichen eigene und KI-Ideen für ein Epochenplakat, indem sie sie auf Epochentreue prüfen; Ergebnis: Ideenliste mit Fehlermarkierung."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenideen vergleichen", "aktion": "Lernende vergleichen eigene und KI-Vorschläge für die Darstellung einer Region, indem sie Legende und Angaben prüfen; Ergebnis: Prüfprotokoll."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Darstellung eines Kreislaufs", "aktion": "Lernende vergleichen eigene und KI-Ideen zur Darstellung eines Stoffkreislaufs, indem sie fachliche Fehler markieren; Ergebnis: korrigierte Skizze."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Modellbilder prüfen", "aktion": "Lernende prüfen KI-Vorschläge für Teilchenmodelle, indem sie sie mit dem Unterrichtsmodell abgleichen; Ergebnis: Liste fachlicher Fehler."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Präsentationsideen für Projekt", "aktion": "Lernende vergleichen eigene und KI-Ideen für die Präsentation ihres Projekts, indem sie Kriterien anlegen; Ergebnis: begründete Entscheidung im Protokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Werkzeuge am selben Entwurf erproben und eines begründet auswählen.",
+  "sichtbar": {
+   "ergebnis": "Entwurf in zwei Werkzeugen, Vergleich und begründete Wahl liegen vor.",
+   "merkmale": [
+    "Entwurf analog angelegt: Skizze oder Stichwörter vor dem Werkzeug",
+    "Vergleich nach Kriterien: Wirkung und Aufwand beider Fassungen",
+    "Wahl begründet mit Ziel und Zielgruppe, nicht mit Geschmack"
+   ]
   },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Informationen darstellen", "aktion": "Lernende erproben Gestaltungswerkzeuge, indem sie dieselbe Grafik in Zeichen- und Präsentationssoftware nachbauen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Schreiben und Gestalten", "aktion": "Lernende gestalten einen englischen Steckbrief, indem sie Layout-Funktionen für Bild und Text testen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben – planen und überarbeiten", "aktion": "Lernende finden Ideen für einen Text, indem sie Mindmap- und Gliederungsfunktionen vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Darstellen", "aktion": "Lernende gestalten eine Funktionsdarstellung, indem sie Tabellenkalkulation und Geometriesoftware vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende gestalten ein Diagramm, indem sie Messdaten in zwei Darstellungswerkzeugen visualisieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Philosophisch darstellen", "aktion": "Lernende visualisieren ein Gedankenexperiment, indem sie es als Skizze und als Bildmontage umsetzen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Handeln und Darstellen", "aktion": "Lernende entwerfen eine Infografik zu einer Wahl, indem sie Diagramm- und Layoutfunktionen testen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Gestalten religiöser Themen", "aktion": "Lernende gestalten ein Bild zu einem Psalm, indem sie Bildbearbeitung und Textsatz kombinieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "5/6", "stufe": 0, "bp": "Fachkompetenz: Bildnerische Mittel erproben", "aktion": "Lernende erproben Bildbearbeitung, indem sie ein Foto durch Ausschnitt, Kontrast und Farbe verändern.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende erproben Tonbearbeitung, indem sie eine Aufnahme schneiden und Effekte vergleichen.", "quelle": "Empfehlung Referat"}
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Ordne drei Werkzeuge (Bild, Text, Ton) je einer Gestaltungsaufgabe zu und nenne je eine Funktion.",
+    "nachweis": "Drei Zuordnungen mit je einer Funktion"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Setze denselben Entwurf in zwei Werkzeugen um und notiere Wirkung und Aufwand in einer Tabelle.",
+    "nachweis": "Zwei Fassungen und ausgefüllte Vergleichstabelle"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile zwei vorgelegte Fassungen eines neuen Entwurfs und begründe, welches Werkzeug zum Ziel passt.",
+    "nachweis": "Begründete Wahl mit zwei Kriterien"
+   }
   ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informatiksysteme nutzen", "aktion": "Lernende vergleichen eigene und KI-generierte Logoentwürfe, indem sie Wirkung und Aufwand nach Kriterien bewerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Schreiben und Gestalten", "aktion": "Lernende lassen sich im KI-Chat der Schule englische Titelideen vorschlagen und wählen eigene begründet aus.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Schreiben – Texte überarbeiten", "aktion": "Lernende vergleichen eigene und KI-erzeugte Textanfänge, indem sie Wirkung und Stil markieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Darstellen", "aktion": "Lernende lassen sich Darstellungsideen für Daten vorschlagen und prüfen, ob sie die Daten korrekt zeigen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Kommunikation", "aktion": "Lernende prüfen KI-Vorschläge für Messreihen-Diagramme, indem sie Achsen, Skalierung und Einheiten kontrollieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Philosophisch darstellen", "aktion": "Lernende vergleichen eigene und KI-generierte Bildideen zu einem Gedankenexperiment und begründen, welche die These trifft.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Urteilen und Darstellen", "aktion": "Lernende vergleichen eigene und KI-generierte Slogans für eine Kampagne und prüfen Wirkung und Einseitigkeit.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Gestalten religiöser Themen", "aktion": "Lernende vergleichen eigene Bildideen mit ausgedruckten KI-Bildern zu einer Erzählung und benennen Unterschiede (unplugged).", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bildwirkung analysieren und gestalten", "aktion": "Lernende vergleichen eigene Skizzen mit KI-Bildvorschlägen, indem sie Komposition und Bildwirkung analysieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musik gestalten", "aktion": "Lernende vergleichen eigene Motive mit KI-generierten Melodieideen und überarbeiten die gewählte Idee begründet.", "quelle": "Empfehlung Referat"}
+  "vorbereitung": [
+   {
+    "titel": "Erproben vormachen",
+    "lernende": "Lernende beobachten einen Entwurf in zwei Werkzeugen und notieren Wirkung und Aufwand je Fassung.",
+    "methodik": "Lehrkraft setzt eine Skizze live in zwei Werkzeugen um und stellt ein Raster bereit: Ziel, Wirkung, Aufwand.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigenen Entwurf erproben",
+    "lernende": "Lernende skizzieren ein Ziel, setzen es in zwei Werkzeugen um und halten den Vergleich fest.",
+    "methodik": "Lehrkraft gibt Ziel und Werkzeugauswahl vor und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Wahl am neuen Fall begründen",
+    "lernende": "Lernende beurteilen zwei Fassungen eines neuen Entwurfs und wählen begründet ein Werkzeug aus.",
+    "methodik": "Lehrkraft legt zwei fiktive Fassungen zu einem neuen Ziel vor; Lernende sichern die Begründung schriftlich.",
+    "zeit": "45 Min"
+   }
   ],
-  "fobi": {
-    "titel": "Drei Wege, ein Entwurf",
-    "ablauf": "Paare erhalten ein Gestaltungsziel (z. B. Einladung). In 8 Min. entwerfen sie es analog, in Bild- und in Textwerkzeug. Galerie-Rundgang: Wirkung und Aufwand vergleichen.",
-    "moderation": "Idee zuerst, Werkzeug danach. Vergleich nach Kriterien führen, nicht nach Geschmack.",
-    "leitfrage": "Woran merken Ihre Lernenden, dass das Werkzeug dem Ziel dient und nicht umgekehrt?"
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckter Entwurfsauftrag und zwei Fassungen desselben Entwurfs",
+    "zugang": "Auftrag liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Fassungen vergleichen, Wirkung und Aufwand notieren, Wahl begründen",
+    "medium": "Papier: Antwortbogen mit Vergleichstabelle",
+    "nachweis": "Antwortbogen belegt Vergleich und Wahl; eigenes Erproben bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Entwurfsauftrag mit Zielgruppe; zwei freigegebene Werkzeuge der Schule",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dokument",
+    "abfolge": "Skizze anlegen, in zwei Werkzeugen umsetzen, Vergleich festhalten, Wahl begründen",
+    "medium": "Zwei digitale Fassungen und Dokumentationsvorlage im Abgabeordner",
+    "nachweis": "Fassungen und Vorlage belegen Vergleich und Wahl; die Bedienung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Gestaltungsziel mit Zielgruppe und Vorlage für das Vergleichsprotokoll",
+    "zugang": "Auftrag und Vorlage in der Lernplattform; Werkzeuge nach Schulfreigabe",
+    "abfolge": "Skizze, Umsetzung in zwei Werkzeugen, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Digitales Produkt, Protokoll und Skizzen im Abgabeordner",
+    "nachweis": "Produkt und Protokoll belegen die Wahl; Eigenleistung im Kurzgespräch"
+   }
   },
-  "pruefung": {
-    "muster_titel": "Jg 7/8 · Werkzeugwahl begründen",
-    "muster": [
-      "Skizziere zu [Thema deines Fachs] zwei Gestaltungsideen für ein Produkt. (4 P · AFB I–II)",
-      "Nenne zwei digitale Werkzeuge und je eine passende Funktion. (3 P · AFB I)",
-      "Material: ein vorgegebener KI-Titelvorschlag. Bewerte ihn für deine Zielgruppe und begründe deine Werkzeugwahl. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Zwei unterscheidbare Ideen, fachlich passend skizziert.",
-      "Zwei Werkzeuge, Funktionen korrekt und zur Idee passend.",
-      "Bewertung des KI-Vorschlags nennt Zielgruppe und Wirkung; Begründung verknüpft Ziel und Werkzeugfunktion."
-    ],
-    "stunden": [
-      ["Drei Wege, ein Entwurf", "Paar: Entwurf analog und digital, Wirkung vergleichen; KI-Idee als gekennzeichnetes Material bewerten", "GELB"],
-      ["Im KA-Format üben", "Einzeln, 20 Min: Ideen skizzieren, Werkzeug begründen", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "koennen": [
-    "wissen, dass Werkzeuge Mittel sind und Ziel und Zielgruppe die Wahl bestimmen.",
-    "bedienen grundlegende Funktionen eines Bild-, Text- oder Tonwerkzeugs an einem eigenen Entwurf.",
-    "unterscheiden Gestaltungsmittel wie Farbe, Schrift, Ausschnitt und Klang nach ihrer Wirkung.",
-    "skizzieren Ideen zuerst analog, bevor sie ein Werkzeug öffnen.",
-    "halten an der Kernaussage fest und streichen Effekte, die sie verdecken.",
-    "beurteilen begründet, welches Werkzeug Ziel und Zielgruppe am besten dient.",
-    "erkennen, dass auch KI-Vorschläge nur Entwürfe sind, die sie prüfen und verändern."
-  ],
-  "kel": {
-    "titel": "Gestaltungsmappe: ein Entwurf, drei Werkzeuge",
-    "produkt": "Fertiges Gestaltungsprodukt (z. B. Plakat oder Hörbeitrag) mit Vergleichsprotokoll zu zwei Werkzeugen und Quellen- und Rechtevermerk.",
-    "prozess": "Skizzen, Vorher-Nachher-Versionen und kurze Werkzeug-Begründung je Arbeitsschritt.",
-    "summativ": "Bewertet wird das Lernprodukt: Gestaltungsprodukt und Vergleichsprotokoll (60 %).",
-    "formativ": "Prozessorientiert bewertet wird der Lernprozess: Skizzen, Versionen, Begründungen (40 %).",
-    "eigenleistung": "Kurzgespräch zur Werkzeugwahl; Versionsverlauf. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe, Änderung durch Lernende.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Kurzformen sind Orientierungen, keine geprüften Bildplan-Zitate; vor Veröffentlichung gegen Hamburger Bildungspläne abgleichen.",
-    "Funktionsumfang und Einsehbarkeit des im Feld tool_mehrwert genannten Schul-KI-Chats vor Einsatz an der Schule bestätigen."  ]
+  "formatwahl": "Papier belegt Vergleich und Begründung. Soll auch das Erproben geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Gestaltungsmappe: ein Entwurf, zwei Werkzeuge",
+  "ampel": "GELB",
+  "lernprodukt": "Gestaltungsprodukt mit Vergleichsprotokoll zu zwei Werkzeugen und begründeter Wahl",
+  "formativ": "Rückmeldung zu Skizze und Zwischenfassung anhand des Rasters; nicht benotet",
+  "eigenleistung": "Demonstration im Kurzgespräch: Lernende erproben eine Funktion live und begründen die Wahl",
+  "prozessdokumente": "Skizzen und Fassungen gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI-Ideen dürfen in der Übung verglichen werden; eigene Ideen stehen zuerst",
+   "material": "Keine vorgelegten KI-Ausgaben",
+   "live": "Live-KI erlaubt, nur für zusätzliche Ideen; die Wahl treffen die Lernenden",
+   "ohne_live": "Kurzgespräch zur Werkzeugwahl und Demonstration ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Drei Wege, ein Entwurf",
+  "ablauf": "Paare erhalten ein Gestaltungsziel (z. B. Einladung). In 8 Min. entwerfen sie es analog, in Bild- und in Textwerkzeug. Galerie-Rundgang: Wirkung und Aufwand vergleichen.",
+  "moderation": "Idee zuerst, Werkzeug danach. Vergleich nach Kriterien führen, nicht nach Geschmack.",
+  "leitfrage": "Woran merken Ihre Lernenden, dass das Werkzeug dem Ziel dient und nicht umgekehrt?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Bildungsplan nicht belegt.",
+  "Einsehbarkeit der Verläufe des Schul-KI-Chats für Lehrkräfte vor Einsatz bestätigen.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }

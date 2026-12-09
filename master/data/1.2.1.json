@@ -1,104 +1,162 @@
 {
-  "nr": "1.2.1",
-  "titel": "Informationen und Daten analysieren, interpretieren und kritisch bewerten, einschließlich der reflektierten Einordnung KI-generierter Ergebnisse sowie möglicher Verzerrungen",
-  "satz": "Ich kann Informationen und Daten prüfen und ihre Grenzen benennen.",
-  "erklaerung": "Lernende prüfen Herkunft, Autorenschaft, Aktualität und Belegbarkeit einer Information. Bei Daten fragen sie nach Stichprobe, Darstellung und Aussagekraft. Sie erkennen Verzerrungen und benennen, was eine Aussage nicht belegt.",
-  "beispiel": "Ein Diagramm zu „Handynutzung“ zeigt eine abgeschnittene Achse. Die Lernenden benennen die Wirkung und fordern die Datenquelle an.",
-  "begriffe": [
-    ["Quellenkriterien", "Herkunft, Autorenschaft, Aktualität, Belegbarkeit: Prüffragen an jede Information."],
-    ["Verzerrung (Bias)", "Systematische Schieflage in Auswahl, Darstellung oder Deutung von Informationen."],
-    ["Aussagekraft", "Grenze dessen, was Daten tatsächlich belegen, etwa durch Stichprobe oder Zeitraum."]
-  ],
-  "indikatoren": [
-    "prüfen eine Information an vier Quellenkriterien und halten das Ergebnis fest.",
-    "erläutern bei einem Diagramm mindestens eine Grenze der Aussagekraft.",
-    "benennen eine mögliche Verzerrung und ihre Wirkung auf die Aussage."
-  ],
-  "stolpersteine": [
-    ["Glatt heißt nicht richtig", "Gut formulierte Texte und saubere Diagramme wirken glaubwürdig, ohne es zu sein."],
-    ["Zahl ohne Kontext", "Prozentwerte ohne Bezugsgröße, Zeitraum oder Stichprobe täuschen Genauigkeit vor."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: KI-Ergebnisse prüfen, Verzerrungen erkennen",
-    "erklaerung": "KI-Antworten klingen sicher, enthalten aber Fehler, erfundene Belege und einseitige Darstellungen. Lernende prüfen Aussagen an Quellen und benennen Schieflagen.",
-    "beispiel": "Ein Kurs erhält eine KI-Antwort zu einer Streitfrage. Er markiert unbelegte Aussagen, fehlende Perspektiven und prüft zwei Fundstellen.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "markieren in einer KI-Antwort belegte, unbelegte und einseitige Aussagen.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen und Daten bewerten", "aktion": "Lernende bewerten eine Webseite, indem sie Herkunft, Autorenschaft und Aktualität im Impressum prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Texte kritisch lesen und einordnen", "aktion": "Lernende prüfen einen englischen Nachrichtentext, indem sie Quelle, Ton und Belege markieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen aus Texten und Medien beurteilen", "aktion": "Lernende vergleichen zwei Berichte zum selben Ereignis, indem sie Wortwahl und Auslassungen untersuchen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Statistische Darstellungen kritisch lesen", "aktion": "Lernende beurteilen ein Diagramm, indem sie Achsen, Stichprobe und Bezugsgröße prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Messdaten und Aussagen bewerten", "aktion": "Lernende erläutern die Aussagekraft einer Messreihe, indem sie Streuung und Messfehler benennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Argumente und Medien kritisch prüfen", "aktion": "Lernende prüfen einen Medienbeitrag, indem sie Behauptungen, Belege und Fehlschlüsse markieren.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medien und Statistiken politisch einordnen", "aktion": "Lernende bewerten eine Umfrage, indem sie Auftraggeber, Stichprobe und Fragestellung prüfen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "7/8", "stufe": 1, "bp": "Fachkompetenz: Darstellungen von Religionen kritisch prüfen", "aktion": "Lernende prüfen eine Darstellung einer Religion, indem sie Absicht und fehlende Sichtweisen benennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Bilder und ihre Wirkung beurteilen", "aktion": "Lernende prüfen ein Pressebild, indem sie Ausschnitt, Bearbeitung und Bildunterschrift vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Musikalische Aussagen und Quellen beurteilen", "aktion": "Lernende prüfen Angaben zu einem Hit, indem sie Chartdaten, Herkunft und Interessen der Anbieter vergleichen.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Funktionsweise und Grenzen von KI-Systemen verstehen", "aktion": "Lernende untersuchen mit einer Beispiel-KI, wie Trainingsdaten Antworten verzerren.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Texte kritisch lesen und einordnen", "aktion": "Lernende vergleichen einen englischen KI-Text mit einem Zeitungsartikel und markieren Verzerrungen und Lücken.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationen aus Texten und Medien beurteilen", "aktion": "Lernende prüfen eine KI-Antwort auf Fehler und Einseitigkeit, indem sie Aussagen an Quellen abgleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Statistische Darstellungen kritisch lesen", "aktion": "Lernende prüfen eine KI-Auswertung, indem sie Rechenwege nachvollziehen und Grenzen der Stichprobe benennen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Messdaten und Aussagen bewerten", "aktion": "Lernende prüfen eine KI-Erklärung eines Experiments, indem sie Aussagen mit eigenen Messdaten vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Erkenntnis- und Wissensansprüche prüfen", "aktion": "Lernende beurteilen, ob KI-Antworten Wissen oder bloß plausible Behauptungen darstellen, und begründen ihr Urteil.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Medien und Statistiken politisch einordnen", "aktion": "Lernende prüfen eine KI-Zusammenfassung einer politischen Debatte auf fehlende Perspektiven.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Darstellungen von Religionen kritisch prüfen", "aktion": "Lernende prüfen KI-Texte zu Religionen auf Stereotype, indem sie sie mit Selbstdarstellungen vergleichen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Bilder und ihre Wirkung beurteilen", "aktion": "Lernende untersuchen KI-Bilder auf Stereotype in Darstellung und Auswahl und dokumentieren ihre Befunde.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Musikalische Aussagen und Quellen beurteilen", "aktion": "Lernende prüfen KI-Aussagen zu Stilen und Geschichte auf Verkürzung und Eurozentrismus.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Glaubwürdig oder glatt?",
-    "ablauf": "Gruppen prüfen drei Materialien: Text, Diagramm, KI-Antwort. Je zwei Prüffragen pro Material, Ergebnis als Ampel an die Wand.",
-    "moderation": "Nicht fragen, was stimmt. Fragen, woran sie es prüfen würden.",
-    "leitfrage": "Welche Prüffrage würden Ihre Lernenden bei einer KI-Antwort zuerst stellen?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 9/10 · Information und Daten bewerten",
-    "muster": [
-      "Prüfe die Quelle zu [Thema deines Fachs] an vier Kriterien. (4 P · AFB II)",
-      "Erläutere zwei Grenzen der Aussagekraft des Diagramms im Material. (3 P · AFB II)",
-      "Bewerte die vorgegebene KI-Antwort: Markiere Fehler und einseitige Aussagen. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Vier Kriterien angewendet, Urteil begründet.",
-      "Zwei zutreffende Grenzen, z. B. Stichprobe, Achse, Zeitraum.",
-      "Markiert belegbare Fehler und mindestens eine fehlende Perspektive."
-    ],
-    "stunden": [
-      ["Glaubwürdig oder glatt?", "Gruppe: Text, Diagramm und KI-Antwort prüfen", "GELB"],
-      ["Im KA-Format üben", "Einzeln, 20 Min.: neues Material bewerten", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [],
-  "koennen": [
-    "wissen, dass Herkunft, Autorenschaft, Aktualität und Belegbarkeit die Prüfkriterien sind.",
-    "lesen Diagramme kritisch und benennen Achse, Stichprobe und Bezugsgröße.",
-    "unterscheiden Warnsignale von harmlosen Auffälligkeiten.",
-    "erkennen Verzerrungen in Auswahl, Darstellung und Deutung.",
-    "bleiben bei Aussagen skeptisch, die zu gut passen, und prüfen sie gerade dann.",
-    "beurteilen, ob KI-Ausgaben belegt, einseitig oder erfunden sind.",
-    "begründen ihr Urteil über eine Information mit Kriterien."
-  ],
-  "kel": {
-    "titel": "Prüfbericht zu Information und KI-Ergebnis",
-    "produkt": "Prüfbericht: eine Fachaussage, ein Diagramm und eine KI-Antwort nach Kriterien bewertet, Grenzen benannt.",
-    "prozess": "Prüfprotokoll mit Vorher/Nachher-Einschätzung; Zwischenstand im Peer-Review.",
-    "summativ": "Bewertet wird das Lernprodukt: Prüfbericht mit Begründungen (60 %).",
-    "formativ": "Prozessorientiert bewertet: Prüfprotokoll, Korrektur der Erstbewertung (40 %).",
-    "eigenleistung": "Kolloquium zu einer Bewertungsentscheidung. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Prüfung bzw. Änderung der KI-Aussagen; KI-Reflexion ist Teil der Aufgabe.",
-    "ampel": "GRÜN"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
-    "Leitfach Geschichte fehlt in der Kartenreihe (Quellenkritik); über Deutsch, PGW, Philosophie abgebildet.",
-    "Leitfach Biologie fehlt für Datenbewertung (Studien); hier nicht ersetzt."
+ "nr": "1.2.1",
+ "titel": "Informationen und Daten analysieren, interpretieren und kritisch bewerten, einschließlich der reflektierten Einordnung KI-generierter Ergebnisse sowie möglicher Verzerrungen",
+ "satz": "Ich kann Informationen und Daten prüfen und ihre Grenzen benennen.",
+ "erklaerung": "Lernende prüfen Herkunft, Autorenschaft, Aktualität und Belegbarkeit. Bei Daten fragen sie nach Stichprobe, Darstellung und Aussagekraft. Sie erkennen Verzerrungen und benennen, was nicht belegt ist.",
+ "beispiel": "Ein Diagramm zu „Handynutzung“ hat eine abgeschnittene Achse. Lernende benennen die Wirkung und fordern die Datenquelle an.",
+ "begriffe": [
+  ["Quellenkriterien", "Herkunft, Autorenschaft, Aktualität, Belegbarkeit: Prüffragen an jede Information."],
+  ["Verzerrung (Bias)", "Systematische Schieflage in Auswahl, Darstellung oder Deutung von Informationen."],
+  ["Aussagekraft", "Grenze dessen, was Daten tatsächlich belegen, etwa durch Stichprobe oder Zeitraum."]
+ ],
+ "indikatoren": [
+  "prüfen eine Information an vier Quellenkriterien und halten das Ergebnis fest.",
+  "erläutern bei einem Diagramm mindestens eine Grenze der Aussagekraft.",
+  "benennen eine mögliche Verzerrung und ihre Wirkung auf die Aussage."
+ ],
+ "stolpersteine": [
+  ["Glatt heißt nicht richtig", "Gut formulierte Texte und saubere Diagramme wirken glaubwürdig, ohne es zu sein."],
+  ["Zahl ohne Kontext", "Prozentwerte ohne Bezugsgröße, Zeitraum oder Stichprobe täuschen Genauigkeit vor."]
+ ],
+ "koennen": [
+  "wissen, dass Herkunft, Autorenschaft, Aktualität und Belegbarkeit die Prüfkriterien sind.",
+  "lesen Diagramme kritisch und benennen Achse, Stichprobe und Bezugsgröße.",
+  "unterscheiden Warnsignale von harmlosen Auffälligkeiten.",
+  "erkennen Verzerrungen in Auswahl, Darstellung und Deutung.",
+  "bleiben bei Aussagen skeptisch, die zu gut passen, und prüfen sie gerade dann.",
+  "beurteilen begründet, ob eine Quelle für die Fragestellung belastbar genug ist.",
+  "begründen ihr Urteil über eine Information mit Kriterien."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: KI-Ergebnisse prüfen, Verzerrungen erkennen",
+  "erklaerung": "KI-Antworten klingen sicher, enthalten aber Fehler, erfundene Belege und Schieflagen. Lernende prüfen Aussagen an Quellen.",
+  "beispiel": "Ein Kurs markiert in einer KI-Antwort zu einer Streitfrage unbelegte Aussagen und fehlende Perspektiven und prüft zwei Fundstellen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "markieren in einer KI-Antwort belegte, unbelegte und einseitige Aussagen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
   ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Webseite bewerten", "aktion": "Lernende bewerten eine Webseite, indem sie Herkunft, Autorenschaft und Aktualität im Impressum prüfen; Ergebnis: Bewertungsbogen."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englischen Nachrichtentext prüfen", "aktion": "Lernende prüfen einen englischen Nachrichtentext, indem sie Quelle, Ton und Belege markieren; Ergebnis: Urteil mit zwei Belegen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Zwei Berichte vergleichen", "aktion": "Lernende vergleichen zwei Berichte zum selben Ereignis, indem sie Wortwahl und Auslassungen untersuchen; Ergebnis: Tabelle der Unterschiede."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Diagramm kritisch lesen", "aktion": "Lernende beurteilen ein Diagramm, indem sie Achsen, Stichprobe und Bezugsgröße prüfen; Ergebnis: Liste der Grenzen der Aussage."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messreihe bewerten", "aktion": "Lernende erläutern die Aussagekraft einer Messreihe, indem sie Streuung und Messfehler benennen; Ergebnis: begründetes Urteil."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Medienbeitrag prüfen", "aktion": "Lernende prüfen einen Medienbeitrag, indem sie Behauptungen, Belege und Fehlschlüsse markieren; Ergebnis: Argumentationsanalyse."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Umfrage und Stellenanzeige", "aktion": "PGW: Umfrage nach Auftraggeber, Stichprobe und Fragestellung prüfen; AuB: Stellenanzeige auf Angaben zu Arbeitsbedingungen und Lücken prüfen, Urteil begründen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Darstellung einer Religion", "aktion": "Lernende prüfen eine Darstellung einer Religion, indem sie Absicht und fehlende Sichtweisen benennen; Ergebnis: Befundliste."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Pressebild prüfen", "aktion": "Lernende prüfen ein Pressebild, indem sie Ausschnitt, Bearbeitung und Bildunterschrift vergleichen; Ergebnis: Urteil zur Glaubwürdigkeit."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Chartangaben prüfen", "aktion": "Lernende prüfen Angaben zu einem Hit, indem sie Chartdaten und Interessen der Anbieter vergleichen; Ergebnis: begründetes Urteil."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Quelle befragen", "aktion": "Lernende prüfen eine Quelle, indem sie Verfasser, Zeitpunkt und Absicht klären; Ergebnis: Quellenkritik mit Urteil zur Aussagekraft."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Karte auf Verzerrung prüfen", "aktion": "Lernende prüfen eine Karte, indem sie Klassengrenzen, Datenjahr und Darstellung vergleichen; Ergebnis: Liste möglicher Verzerrungen."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Studienmeldung bewerten", "aktion": "Lernende bewerten eine Studienmeldung, indem sie Stichprobe, Vergleichsgruppe und Aussage prüfen; Ergebnis: Urteil zur Aussagekraft."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Werbeaussage zu einem Stoff", "aktion": "Lernende prüfen eine Werbeaussage zu einem Stoff, indem sie Belege und Wortwahl untersuchen; Ergebnis: Urteil mit Begründung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Quellenbewertung im Projekt", "aktion": "Lernende bewerten drei Quellen ihres Projekts nach Kriterien, indem sie Datenlage und Interessen prüfen; Ergebnis: Bewertungsmatrix."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Trainingsdaten und Verzerrung", "aktion": "Lernende untersuchen mit einer Beispiel-KI, wie Trainingsdaten Antworten verzerren, indem sie Eingaben variieren; Ergebnis: Protokoll."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Text und Zeitungsartikel", "aktion": "Lernende vergleichen einen englischen KI-Text mit einem Zeitungsartikel, indem sie Verzerrungen und Lücken markieren; Ergebnis: Befundliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort prüfen", "aktion": "Lernende prüfen eine KI-Antwort auf Fehler und Einseitigkeit, indem sie Aussagen an Quellen abgleichen; Ergebnis: markierter Text."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Auswertung prüfen", "aktion": "Lernende prüfen eine KI-Auswertung, indem sie Rechenwege nachvollziehen und Grenzen der Stichprobe benennen; Ergebnis: Prüfbericht."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Erklärung zum Experiment", "aktion": "Lernende prüfen eine KI-Erklärung eines Experiments, indem sie Aussagen mit eigenen Messdaten vergleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "Wissen oder Behauptung", "aktion": "Lernende beurteilen, ob KI-Antworten Wissen oder bloß plausible Behauptungen darstellen, indem sie Begründungen prüfen; Ergebnis: Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Debatte, KI-Berufsauskunft", "aktion": "PGW: KI-Zusammenfassung einer politischen Debatte auf fehlende Perspektiven prüfen; AuB: KI-Auskunft zu Arbeitsbedingungen eines Berufs mit amtlichen Angaben vergleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Texte und Stereotype", "aktion": "Lernende prüfen KI-Texte zu Religionen auf Stereotype, indem sie sie mit Selbstdarstellungen vergleichen; Ergebnis: Befundliste."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "KI-Bilder und Stereotype", "aktion": "Lernende untersuchen KI-Bilder auf Stereotype, indem sie Serien zu einem Begriff vergleichen; Ergebnis: dokumentierte Befunde mit Beispielen."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Aussagen zu Stilen", "aktion": "Lernende prüfen KI-Aussagen zu Stilen und Geschichte auf Verkürzung und Eurozentrismus; Ergebnis: kommentierte Korrekturliste."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Darstellung gegen Quelle", "aktion": "Lernende prüfen eine KI-Darstellung eines Ereignisses an einer Quelle, indem sie Aussagen zuordnen; Ergebnis: gestützte und nicht gestützte Aussagen."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "KI-Raumbeschreibung prüfen", "aktion": "Lernende prüfen eine KI-Raumbeschreibung, indem sie Daten und Karten abgleichen; Ergebnis: Befund zu Verzerrungen und Lücken."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Studienbewertung prüfen", "aktion": "Lernende lassen KI eine Studie bewerten und prüfen die Bewertung an Methode und Stichprobe; Ergebnis: Protokoll mit Korrekturen."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Sicherheitsauskunft prüfen", "aktion": "Lernende prüfen eine KI-Auskunft zur Sicherheit eines Stoffs, indem sie Quellen abgleichen; Ergebnis: Befund mit Fehlern und Lücken."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Auskunft im Projekt", "aktion": "Lernende bewerten eine KI-Auskunft zur Projektfrage nach Quellenkriterien, indem sie Belege prüfen; Ergebnis: Bewertungsmatrix mit Urteil."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Information und Daten nach Kriterien prüfen, Verzerrungen benennen und das Urteil begründen.",
+  "sichtbar": {
+   "ergebnis": "Prüfbefund zu Quelle, Daten und KI-Antwort mit benannten Grenzen liegt begründet vor.",
+   "merkmale": [
+    "Prüfkriterien am Material angewendet: Herkunft, Aktualität, Belege",
+    "Grenze der Aussagekraft oder Verzerrung konkret benannt",
+    "Urteil begründet und auf Material gestützt, auch bei KI-Ausgaben"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne vier Prüfkriterien für eine Information und ordne jedem eine Prüffrage zu.", "nachweis": "Vier Kriterien mit Prüffrage"},
+   {"afb": "II", "auftrag": "Prüfe eine vorgelegte Quelle an den Kriterien und erläutere zwei Grenzen der Aussagekraft eines Diagramms.", "nachweis": "Prüfbefund mit zwei benannten Grenzen"},
+   {"afb": "III", "auftrag": "Beurteile die vorgelegte KI-Antwort: markiere unbelegte und einseitige Aussagen und begründe dein Urteil.", "nachweis": "Markierungen und Urteil mit Beleg"}
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Prüfen vormachen",
+    "lernende": "Lernende prüfen mit der Lehrkraft eine Quelle und ein Diagramm und notieren Kriterium, Befund und Grenze.",
+    "methodik": "Lehrkraft denkt laut vor und stellt Material und Prüfbogen bereit: Herkunft, Aktualität, Belege, Stichprobe, Achse.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Neues Material selbst prüfen",
+    "lernende": "Lernende prüfen eine neue Quelle und ein Diagramm allein und benennen Verzerrung und Grenze.",
+    "methodik": "Lehrkraft gibt Material und Prüfbogen aus und Rückmeldung anhand der Kriterien; Lernende korrigieren ihre Erstbewertung.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "KI-Antwort prüfen",
+    "lernende": "Lernende prüfen eine KI-Antwort an Quellen, markieren unbelegte und einseitige Aussagen und begründen das Urteil.",
+    "methodik": "Lehrkraft legt eine KI-Antwort und zwei Quellen vor; Lernende arbeiten allein und sichern Markierung und Urteil schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausdruck: Quellentext, Diagramm und eine KI-Antwort zur selben Frage",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Quelle prüfen, Diagramm lesen, KI-Antwort markieren, Urteil begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Kriterium, Befund, Grenze, Urteil",
+    "nachweis": "Antwortbogen belegt Prüfung und Urteil; eigenes Recherchieren und Erzeugen bleiben ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Digitale Sammlung: Quelle, Datensatz, KI-Antwort; Prüfbogen als Vorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Material öffnen, Kriterien anwenden, Diagramm prüfen, KI-Antwort markieren, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Prüfbogen mit Markierungen und Urteil; Prüfschritte am Material beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Eine Fachaussage, ein Diagramm und eine zu erzeugende KI-Antwort; Berichtsvorlage",
+    "zugang": "Vorlage in der Lernplattform; KI-Zugang über schulisch bereitgestelltes System",
+    "abfolge": "Prüfen in Phase 1, Zwischenstand sichern, Befund überarbeiten in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Prüfbericht mit Nutzungsnachweis; Eigenleistung im Kurzgespräch zu einer Bewertung"
+   }
+  },
+  "formatwahl": "Papier erfasst Prüfung und Urteil an vorgelegtem Material. Soll auch das Erzeugen und Prüfen einer KI-Antwort geprüft werden, braucht es eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Prüfbericht zu Information und KI-Ergebnis",
+  "ampel": "GRÜN",
+  "lernprodukt": "Prüfbericht: Fachaussage, Diagramm und KI-Antwort nach Kriterien bewertet, Grenzen und Verzerrungen benannt",
+  "formativ": "Rückmeldung zu Prüfbogen und Erstbewertung anhand der Kriterien; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende begründen eine Bewertungsentscheidung und prüfen live eine KI-Aussage an einer Quelle.",
+  "prozessdokumente": "Der Prüfbogen mit Erstbewertung und Korrektur geht als summativer Nachweis ein.",
+  "ki_regel": {
+   "uebung": "KI-Antworten erzeugen und prüfen; Prüfkriterien sind zuvor erarbeitet",
+   "material": "Vorgelegte KI-Antworten sind Material und Gegenstand der Prüfung",
+   "live": "Live-KI erforderlich: Lernende erzeugen eine KI-Antwort und prüfen sie",
+   "ohne_live": "Kurzgespräch zur Bewertungsentscheidung ohne KI",
+   "nachweis": "Verlangt, da Live-KI vorgesehen: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Glaubwürdig oder glatt?",
+  "ablauf": "Gruppen prüfen drei Materialien: Text, Diagramm, KI-Antwort. Je zwei Prüffragen pro Material, Ergebnis als Ampel an die Wand.",
+  "moderation": "Nicht fragen, was stimmt. Fragen, woran sie es prüfen würden.",
+  "leitfrage": "Welche Prüffrage würden Ihre Lernenden bei einer KI-Antwort zuerst stellen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }
