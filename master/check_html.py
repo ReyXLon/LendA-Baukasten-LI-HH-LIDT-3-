@@ -10,7 +10,7 @@ import io, os, re, sys, json, glob, collections
 
 M = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(M)
 BER = json.load(io.open(os.path.join(M, "bereiche.json"), encoding="utf-8"))
-VERSION = "v_0.3"
+VERSION = "v_0.3.1"
 NEU = ["Geschichte", "Geographie", "Biologie", "Chemie", "Seminar"]
 ALT = ["Prüfbaustein (10 P)", "Pflichtstunden", "3 Pflichtstunden vorher", "Testfassung", "LendA-Kompetenz-Template · Testfassung", "Hamburger Setzung",
        "Mini-Erwartungshorizont", "Digitale Klassenarbeit · 90 Min <span", "11/12", "Version 0.2", "v0.2", "v0.1"]
@@ -53,8 +53,9 @@ def main():
                 if s.count('class="afbchip"') != 3 or s.count('class="num"') != 3: bad.append((nr, "AFB-/1-3-Markierungen", ""))
         # Heft-Ebene
         if VERSION not in h or "Version %s" % VERSION not in h: bad.append((B, "Versionsangabe", ""))
+        hn = re.sub(r"<style.*?</style>", "", h, flags=re.S)
         for a in ALT:
-            if a in h: bad.append((B, "alter Begriff", a))
+            if a in hn: bad.append((B, "alter Begriff", a))
         if h.count('class="tkchip"') != len(info["teile"]): bad.append((B, "Uebersicht (Teilkompetenz-Chips)", h.count('class="tkchip"')))
         if 'class="cover"' not in h or "@page :first" not in h: bad.append((B, "Titelseite grau/first-page", ""))
         if re.search(r'<img\b|url\(|src="|href="(?!#)', h): bad.append((B, "externe Assets/Verweise", re.search(r'<img\b|url\(|src="|href="(?!#)', h).group(0)))

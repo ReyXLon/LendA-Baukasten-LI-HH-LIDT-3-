@@ -12,7 +12,7 @@ import io, os, re, sys, json, html, glob, subprocess
 
 M = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(M)
-VERSION = "v_0.3"
+VERSION = "v_0.3.1"
 STAND = "09.12.2026"
 EDGE = r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
 E = lambda s: html.escape(s or "", quote=False)
@@ -232,7 +232,8 @@ CSS_V3 = """
 .astit{background:#455a64;color:#fff;font-weight:800;font-size:9.4pt;padding:1.4mm 3mm}
 .asbody{display:grid;grid-template-columns:repeat(3,1fr)}.asc{padding:2.2mm 3mm;border-right:1px solid #d5dde1;font-size:8.8pt;line-height:1.3}.asc:last-child{border-right:none}.asc p{margin:1.4mm 0 0}
 /* Seitentyp PRUEFEN: blau */
-.tk.pseite{--org:#dbe6f2;--org-b:#123a63;min-height:268mm}
+.tk.pseite{--org:#1e4d7b;--org-b:#123a63;border-color:#123a63;min-height:268mm}
+.tk.pseite .tkhead{color:#fff}.tk.pseite .tkhead .ico{color:#fff}.tk.pseite .tkno{color:#123a63;border-color:#fff}
 .tk.pseite .sub{font-weight:400;font-size:10pt}
 /* Karten */
 .tk{margin-bottom:0;break-before:page;page-break-before:always;min-height:270mm}
