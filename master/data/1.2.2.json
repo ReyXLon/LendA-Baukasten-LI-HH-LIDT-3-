@@ -1,103 +1,370 @@
 {
-  "nr": "1.2.2",
-  "titel": "Informationsquellen auch im Abgleich mit Primärquellen analysieren und kritisch bewerten",
-  "satz": "Ich kann Aussagen mit der Primärquelle abgleichen.",
-  "erklaerung": "Sekundärquellen fassen zusammen, deuten und kürzen. Lernende suchen das Original, lesen die Stelle selbst und vergleichen sie mit der Aussage. Abweichungen halten sie fest und bewerten die Quelle neu.",
-  "beispiel": "Eine Webseite behauptet: „Studie belegt: Kaffee schadet.“ Die Lernenden lesen die Originalstudie und prüfen, was sie wirklich aussagt.",
-  "begriffe": [
-    ["Primärquelle", "Original aus der Zeit oder vom Urheber: Studie, Urkunde, Rohdaten, Rede."],
-    ["Sekundärquelle", "Darstellung oder Auswertung anderer Quellen: Zeitungsbericht, Lexikon, Lehrbuch."],
-    ["Abgleich", "Aussage und Originalstelle nebeneinanderlegen und Abweichungen benennen."]
+ "nr": "1.2.2",
+ "titel": "Informationsquellen auch im Abgleich mit Primärquellen analysieren und kritisch bewerten",
+ "satz": "Ich kann Aussagen mit der Originalstelle abgleichen und das Urteil begründen.",
+ "erklaerung": "Darstellungen fassen zusammen, deuten und kürzen. Lernende suchen die Originalstelle, lesen sie im Zusammenhang und legen sie neben die Aussage. Abweichungen halten sie mit Fundstelle fest und begründen ihr Urteil.",
+ "beispiel": "Eine Webseite meldet: „Studie belegt: Kaffee schadet.“ Lernende lesen die Originalstudie und prüfen, was die Stelle aussagt.",
+ "begriffe": [
+  [
+   "Primärquelle",
+   "Original aus der Zeit oder vom Urheber: Studie, Urkunde, Rohdaten, Rede."
   ],
-  "indikatoren": [
-    "ordnen vorgelegte Quellen als Primär- oder Sekundärquelle ein.",
-    "finden zu einer Behauptung die Originalstelle und zitieren sie.",
-    "benennen Abweichungen zwischen Behauptung und Original."
+  [
+   "Sekundärquelle",
+   "Darstellung oder Auswertung anderer Quellen: Zeitungsbericht, Lexikon, Lehrbuch."
   ],
-  "stolpersteine": [
-    ["Zitat aus zweiter Hand", "Wer nur Berichte über die Studie liest, übernimmt deren Verkürzungen."],
-    ["Original ohne Einordnung", "Auch Primärquellen haben Absicht und Perspektive und brauchen Kontext."]
-  ],
-  "ki_block": {
-    "titel": "Mit KI: KI-Quellenangaben am Original prüfen",
-    "erklaerung": "KI nennt Quellen, die falsch, verkürzt oder erfunden sein können. Lernende suchen das Original und gleichen Aussage und Angabe ab.",
-    "beispiel": "Ein Kurs erhält eine KI-Antwort mit drei Quellenangaben. Er sucht jedes Original und vermerkt: auffindbar, abweichend oder erfunden.",
-    "tools": [],
-    "ampel": "GELB",
-    "indikatoren_ki": [
-      "prüfen KI-Quellenangaben am Originaldokument und halten das Ergebnis fest.",
-      "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
-    ]
-  },
-  "karten_ohne_ki": [
-    {"fach": "Informatik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Informationsquellen und Originaldaten prüfen", "aktion": "Lernende prüfen eine Behauptung zu einem Dienst, indem sie die Datenschutzerklärung im Original lesen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Originaltexte erschließen und vergleichen", "aktion": "Lernende vergleichen eine englische Rede mit einem Zeitungsbericht darüber und benennen Verkürzungen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Textquellen analysieren und beurteilen", "aktion": "Lernende gleichen ein Zitat mit dem Originaltext ab, indem sie die Stelle im Kontext lesen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Statistische Aussagen an Rohdaten prüfen", "aktion": "Lernende prüfen eine Prozentangabe, indem sie die Rohdaten der Erhebung selbst auswerten.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Aussagen an Messdaten und Originalquellen prüfen", "aktion": "Lernende prüfen eine Zeitungsmeldung zu einer Entdeckung am Originalbericht und notieren Abweichungen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Primärtexte gegen Sekundärliteratur prüfen", "aktion": "Lernende gleichen eine Deutung in der Sekundärliteratur mit der Textstelle des Philosophen ab.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Politische Aussagen an Primärquellen prüfen", "aktion": "Lernende prüfen eine politische Behauptung am Gesetzestext oder Protokoll und halten Abweichungen fest.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Heilige Schriften und Deutungen unterscheiden", "aktion": "Lernende gleichen eine Deutung mit der Textstelle in der Schrift ab und beschreiben die Differenz.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Werke und Aussagen über Werke prüfen", "aktion": "Lernende prüfen eine Werkbeschreibung am digitalisierten Original und benennen, was die Beschreibung auslässt.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Aussagen über Werke an Noten und Aufnahme prüfen", "aktion": "Lernende prüfen eine Aussage über ein Werk an Notentext und Originalaufnahme.", "quelle": "Empfehlung Referat"}
-  ],
-  "karten_mit_ki": [
-    {"fach": "Informatik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Informationsquellen und Originaldaten prüfen", "aktion": "Lernende prüfen KI-Quellenangaben zu Normen und Standards am Originaldokument und protokollieren die Abweichung.", "quelle": "Empfehlung Referat"},
-    {"fach": "Englisch", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Originaltexte erschließen und vergleichen", "aktion": "Lernende suchen zu KI-Zitaten das englische Original und dokumentieren falsche oder fehlende Stellen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "bp": "Fachkompetenz: Textquellen analysieren und beurteilen", "aktion": "Lernende prüfen KI-Literaturangaben im Katalog und vermerken, welche nicht auffindbar sind.", "quelle": "Empfehlung Referat"},
-    {"fach": "Mathematik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Statistische Aussagen an Rohdaten prüfen", "aktion": "Lernende prüfen eine KI-Behauptung zu einer Statistik an den Rohdaten und halten Abweichungen fest.", "quelle": "Empfehlung Referat"},
-    {"fach": "Physik", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Aussagen an Messdaten und Originalquellen prüfen", "aktion": "Lernende suchen zu einer KI-genannten Studie das Original und prüfen, ob die Aussage dort steht.", "quelle": "Empfehlung Referat"},
-    {"fach": "Philosophie", "jg": "S3", "stufe": 3, "bp": "Fachkompetenz: Primärtexte gegen Sekundärliteratur prüfen", "aktion": "Lernende prüfen KI-Zitate eines Philosophen am Primärtext und benennen Verfälschungen.", "quelle": "Empfehlung Referat"},
-    {"fach": "PGW", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Politische Aussagen an Primärquellen prüfen", "aktion": "Lernende prüfen KI-Auskünfte zu Gesetzen am Gesetzestext und kennzeichnen Fehler.", "quelle": "Empfehlung Referat"},
-    {"fach": "Religion", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Heilige Schriften und Deutungen unterscheiden", "aktion": "Lernende prüfen KI-Schriftzitate an der Textausgabe und vermerken sinnentstellende Abweichungen.", "quelle": "Empfehlung Referat"},
-    {"fach": "Kunst", "jg": "S1", "stufe": 3, "bp": "Fachkompetenz: Werke und Aussagen über Werke prüfen", "aktion": "Lernende prüfen KI-Angaben zu Entstehung und Besitz eines Werks am Museumseintrag.", "quelle": "Empfehlung Referat"},
-    {"fach": "Musik", "jg": "S2", "stufe": 3, "bp": "Fachkompetenz: Aussagen über Werke an Noten und Aufnahme prüfen", "aktion": "Lernende prüfen KI-Angaben zu Besetzung und Entstehung eines Werks an Notenausgabe und Archiv.", "quelle": "Empfehlung Referat"}
-  ],
-  "fobi": {
-    "titel": "Original gegen Behauptung",
-    "ablauf": "Gruppen erhalten eine Behauptung und die Originalquelle. Sie markieren in 8 Min. Übereinstimmungen und Abweichungen und tragen sie vor.",
-    "moderation": "Abweichungen nach Art sortieren: gekürzt, verändert, erfunden. Kontext des Originals mitlesen.",
-    "leitfrage": "Wann lassen Sie Ihre Lernenden das Original lesen, statt eine Zusammenfassung zu geben?"
-  },
-  "pruefung": {
-    "muster_titel": "Jg 9/10 · Behauptung und Primärquelle abgleichen",
-    "muster": [
-      "Ordne vier Quellen zu [Thema deines Fachs] als primär oder sekundär ein. (3 P · AFB I)",
-      "Gleiche die Behauptung mit dem Auszug der Primärquelle ab. (4 P · AFB II)",
-      "Prüfe die vorgegebene KI-Quellenangabe und bewerte ihre Verlässlichkeit. (3 P · AFB III)"
-    ],
-    "eh": [
-      "Vier Einordnungen korrekt, Merkmal genannt.",
-      "Übereinstimmungen und Abweichungen am Text belegt.",
-      "Urteil stützt sich auf Auffindbarkeit und Abweichungen."
-    ],
-    "stunden": [
-      ["Original gegen Behauptung", "Gruppe: Behauptung am Original prüfen", "GELB"],
-      ["Im KA-Format üben", "Einzeln, 20 Min.: neue Behauptung, Auszug, Abgleich", "ROT"],
-      ["Transparenz", "Raster am Beispiel anwenden; kein neuer Stoff", "ROT"]
-    ]
-  },
-  "tool_mehrwert": [],
-  "koennen": [
-    "wissen, dass Primärquellen Originale sind und Sekundärquellen sie deuten oder kürzen.",
-    "finden zu einer Behauptung die Originalquelle und die genaue Stelle.",
-    "gleichen Aussage und Originalstelle ab und dokumentieren Abweichungen.",
-    "unterscheiden Kürzung, Umdeutung und Erfindung.",
-    "halten das Prüfen am Original für selbstverständlich, bevor sie eine Aussage weitergeben.",
-    "beurteilen begründet, ob eine Quellenangabe das Original wirklich stützt."
-  ],
-  "kel": {
-    "titel": "Abgleichsdossier Original und Darstellung",
-    "produkt": "Dossier: drei Behauptungen zu einem Fachthema mit Originalstelle, Abgleich und Gesamturteil.",
-    "prozess": "Prüfjournal: Suchweg zum Original, Hürden, Strategiewechsel; Zwischenstand im Peer-Review.",
-    "summativ": "Bewertet wird das Lernprodukt: Dossier und Gesamturteil (60 %).",
-    "formativ": "Prozessorientiert bewertet: Prüfjournal und Überarbeitung (40 %).",
-    "eigenleistung": "Kolloquium: Lernende führen einen Abgleich live an einer neuen Stelle vor. KI-Nutzungsnachweis: Tool-Art, Zweck, Eingabe und eigene Prüfung der KI-Quellenangaben.",
-    "ampel": "GELB"
-  },
-  "_unsicher": [
-    "bp-Zeilen sind generische Fachkompetenz-Formulierungen, nicht gegen Bildungspläne geprüft.",
-    "Leitfach Geschichte fehlt in der Kartenreihe (Primärquellen); über Deutsch, PGW, Religion, Philosophie abgebildet.",
-    "Leitfach Biologie fehlt für Originalstudien; hier nicht ersetzt."
+  [
+   "Fundstelle",
+   "Angabe, wo genau im Original die Stelle steht: Quelle, Seite oder Abschnitt."
   ]
+ ],
+ "indikatoren": [
+  "ordnen eine Quelle mit einem Merkmal als Primär- oder Sekundärquelle ein.",
+  "belegen eine Abweichung mit Fundstelle und zitiertem Wortlaut der Originalstelle.",
+  "begründen ihr Urteil und benennen, was es trägt und was nicht."
+ ],
+ "stolpersteine": [
+  [
+   "Zitat aus zweiter Hand",
+   "Wer nur Berichte über die Studie liest, übernimmt deren Verkürzungen."
+  ],
+  [
+   "Original ohne Einordnung",
+   "Auch Primärquellen haben Absicht und Perspektive und brauchen Kontext."
+  ]
+ ],
+ "koennen": [
+  "ordnen Quellen anhand bekannter Merkmale als Primär- oder Sekundärquelle ein.",
+  "wissen, dass Darstellungen das Original kürzen, deuten oder verändern können.",
+  "finden zu einer Aussage die Originalstelle und geben die Fundstelle an.",
+  "gleichen Aussage und Wortlaut der Originalstelle ab und dokumentieren Abweichungen.",
+  "unterscheiden Kürzung, Umdeutung und Erfindung.",
+  "halten den Blick ins Original für selbstverständlich, bevor sie eine Aussage weitergeben.",
+  "beurteilen begründet, was ihr Urteil trägt und was offen bleibt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: KI-Quellenangaben am Original prüfen",
+  "erklaerung": "KI nennt Quellen, die falsch, verkürzt oder erfunden sein können. Lernende suchen das Original und gleichen Aussage und Angabe ab.",
+  "beispiel": "Ein Kurs erhält eine KI-Antwort mit drei Quellenangaben. Er sucht jedes Original und vermerkt: auffindbar, abweichend oder erfunden.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen KI-Quellenangaben am Original und halten Fundstelle und Ergebnis fest.",
+   "kennzeichnen, welche Aussage der KI-Zusammenfassung das Original stützt und welche nicht.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {
+   "fach": "Informatik",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Datenschutzerklärung prüfen",
+   "aktion": "Lernende gleichen eine Werbeaussage mit der Datenschutzerklärung ab, indem sie Fundstellen notieren; Ergebnis: Tabelle aus Aussage, Stelle, Urteil."
+  },
+  {
+   "fach": "Englisch",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Rede gegen Zeitungsbericht",
+   "aktion": "Lernende vergleichen eine englische Rede mit einem Zeitungsbericht darüber, indem sie Zitate verorten; Ergebnis: Liste der Verkürzungen mit Fundstelle."
+  },
+  {
+   "fach": "Deutsch",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Zitat im Originaltext prüfen",
+   "aktion": "Lernende lesen eine zitierte Stelle im Originaltext samt Umfeld, indem sie Seite und Zeile angeben; Ergebnis: Urteil, ob das Zitat sinngemäß stimmt."
+  },
+  {
+   "fach": "Mathematik",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "Prozentangabe an Rohdaten",
+   "aktion": "Lernende werten die Rohdaten einer Erhebung selbst aus, indem sie die genannte Prozentangabe nachrechnen; Ergebnis: Rechnung und Urteil zur Meldung."
+  },
+  {
+   "fach": "Physik",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Entdeckungsmeldung gegen Fachbericht",
+   "aktion": "Lernende gleichen eine Zeitungsmeldung mit dem Originalbericht ab, indem sie Messwerte markieren; Ergebnis: Abweichungsliste mit Fundstellen."
+  },
+  {
+   "fach": "Philosophie",
+   "jg": "S2",
+   "stufe": 3,
+   "thema": "Deutung gegen Primärtext",
+   "aktion": "Lernende gleichen eine Deutung mit der Primärtextstelle ab, indem sie beide zitieren; Ergebnis: begründetes Urteil zur Reichweite."
+  },
+  {
+   "fach": "PGW / AuB",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Behauptung an Gesetz und Vertrag",
+   "aktion": "PGW: politische Behauptung am Gesetzestext prüfen, Fundstelle notieren; AuB: Aussage einer Stellenanzeige mit dem Muster eines Ausbildungsvertrags abgleichen."
+  },
+  {
+   "fach": "Religion",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Deutung und Schriftstelle",
+   "aktion": "Lernende gleichen eine Deutung mit der Textstelle der Schrift ab, indem sie Vers und Zusammenhang lesen; Ergebnis: Notiz zur Differenz mit Fundstelle."
+  },
+  {
+   "fach": "Kunst",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Werkbeschreibung am Original",
+   "aktion": "Lernende prüfen eine Werkbeschreibung an der Abbildung, indem sie Aussagen markieren; Ergebnis: Liste ausgelassener oder veränderter Details."
+  },
+  {
+   "fach": "Musik",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "Werkaussage an Notentext",
+   "aktion": "Lernende prüfen eine Aussage über ein Werk an Notentext und Aufnahme, indem sie Taktangaben nennen; Ergebnis: belegtes Urteil mit Fundstelle."
+  },
+  {
+   "fach": "Geschichte",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Edierte Quelle gegen Darstellung",
+   "aktion": "Lernende gleichen eine Aussage im Schulbuchtext mit der edierten Quelle ab, indem sie die Stelle zitieren; Ergebnis: Urteil zur Zuverlässigkeit der Darstellung."
+  },
+  {
+   "fach": "Geographie",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Statistik gegen Zeitungsartikel",
+   "aktion": "Lernende prüfen Zahlen eines Zeitungsartikels an der amtlichen Statistiktabelle, indem sie Zeile und Jahr angeben; Ergebnis: Liste abweichender Angaben."
+  },
+  {
+   "fach": "Biologie",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Originalstudie gegen Zeitungsmeldung",
+   "aktion": "Lernende gleichen die Schlagzeile einer Zeitungsmeldung mit der Originalstudie ab, indem sie Ergebnisteil und Stichprobe lesen; Ergebnis: Urteil mit Fundstelle."
+  },
+  {
+   "fach": "Chemie",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "Sicherheitsdatenblatt gegen Werbung",
+   "aktion": "Lernende prüfen eine Produktwerbung am Sicherheitsdatenblatt, indem sie Gefahrenangaben zitieren; Ergebnis: Tabelle aus Werbeaussage, Fundstelle und Urteil."
+  },
+  {
+   "fach": "Seminar",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "Primär- gegen Sekundärliteratur",
+   "aktion": "Lernende gleichen Sekundärliteratur mit der Primärstelle ab, indem sie beide belegen; Ergebnis: Urteil mit Reichweite für das Projekt."
+  }
+ ],
+ "karten_mit_ki": [
+  {
+   "fach": "Informatik",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Angaben zu Normen prüfen",
+   "aktion": "Lernende prüfen KI-Quellenangaben zu Normen am Originaldokument, indem sie Stellen suchen; Ergebnis: Protokoll: auffindbar, abweichend, erfunden."
+  },
+  {
+   "fach": "Englisch",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Zitate im englischen Original",
+   "aktion": "Lernende suchen zu KI-Zitaten das englische Original, indem sie Wortlaut vergleichen; Ergebnis: Tabelle mit falschen oder fehlenden Stellen und Fundstelle."
+  },
+  {
+   "fach": "Deutsch",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "KI-Literaturangaben im Katalog",
+   "aktion": "Lernende prüfen KI-Literaturangaben im Bibliothekskatalog, indem sie jeden Titel suchen; Ergebnis: Liste mit Vermerk, welche Angaben nicht auffindbar sind."
+  },
+  {
+   "fach": "Mathematik",
+   "jg": "S2",
+   "stufe": 3,
+   "thema": "KI-Behauptung zur Statistik",
+   "aktion": "Lernende prüfen eine KI-Behauptung zu einer Statistik an den Rohdaten, indem sie nachrechnen; Ergebnis: Protokoll mit Abweichungen und Urteil."
+  },
+  {
+   "fach": "Physik",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-genannte Studie am Original",
+   "aktion": "Lernende suchen zu einer von der KI genannten Studie das Original, indem sie die Aussage dort lokalisieren; Ergebnis: Vermerk, ob und wo die Aussage steht."
+  },
+  {
+   "fach": "Philosophie",
+   "jg": "S3",
+   "stufe": 3,
+   "thema": "KI-Zitate am Primärtext",
+   "aktion": "Lernende prüfen KI-Zitate eines Philosophen am Primärtext, indem sie Stellen vergleichen; Ergebnis: Markierung von Verfälschungen mit begründetem Urteil."
+  },
+  {
+   "fach": "PGW / AuB",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Auskünfte zu Gesetz und Beruf",
+   "aktion": "PGW: KI-Auskunft zu einem Gesetz am Gesetzestext prüfen, Fehler markieren; AuB: KI-Angaben zu einem Ausbildungsberuf an der Ausbildungsordnung prüfen."
+  },
+  {
+   "fach": "Religion",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Schriftzitate prüfen",
+   "aktion": "Lernende prüfen KI-Schriftzitate an der Textausgabe, indem sie Vers und Zusammenhang lesen; Ergebnis: Vermerk sinnentstellender Abweichungen mit Fundstelle."
+  },
+  {
+   "fach": "Kunst",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Angaben zu Werk und Besitz",
+   "aktion": "Lernende prüfen KI-Angaben zu Entstehung und Besitz eines Werks am Museumseintrag, indem sie Daten vergleichen; Ergebnis: Vergleichstabelle mit Urteil."
+  },
+  {
+   "fach": "Musik",
+   "jg": "S2",
+   "stufe": 3,
+   "thema": "KI-Angaben zu Besetzung",
+   "aktion": "Lernende prüfen KI-Angaben zu Besetzung und Entstehung eines Werks an Notenausgabe und Archiv, indem sie Stellen belegen; Ergebnis: Protokoll der Abweichungen."
+  },
+  {
+   "fach": "Geschichte",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Zusammenfassung gegen Quelle",
+   "aktion": "Lernende prüfen eine KI-Zusammenfassung am edierten Quellentext, indem sie Aussagen zuordnen; Ergebnis: gestützte und nicht gestützte Aussagen markiert."
+  },
+  {
+   "fach": "Geographie",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "KI-Zahlen gegen Statistikamt",
+   "aktion": "Lernende prüfen KI-Angaben zur Bevölkerungsentwicklung an der amtlichen Tabelle, indem sie Zahlen suchen; Ergebnis: Vergleichstabelle mit Abweichungen."
+  },
+  {
+   "fach": "Biologie",
+   "jg": "S1",
+   "stufe": 3,
+   "thema": "KI-Studienzusammenfassung prüfen",
+   "aktion": "Lernende prüfen eine KI-Zusammenfassung einer Studie am Original, indem sie Methode und Ergebnis lesen; Ergebnis: Protokoll mit Fundstellen."
+  },
+  {
+   "fach": "Chemie",
+   "jg": "9/10",
+   "stufe": 2,
+   "thema": "KI-Gefahrenhinweise prüfen",
+   "aktion": "Lernende prüfen KI-Auskünfte zu Gefahrenhinweisen eines Stoffs am Sicherheitsdatenblatt, indem sie Abschnitte zitieren; Ergebnis: Korrekturliste."
+  },
+  {
+   "fach": "Seminar",
+   "jg": "S3",
+   "stufe": 3,
+   "thema": "KI-Literaturliste für Projekt",
+   "aktion": "Lernende prüfen eine KI-Literaturliste im Katalog, indem sie jede Angabe suchen; Ergebnis: bereinigte Liste mit Fundprotokoll."
+  }
+ ],
+ "pruefung": {
+  "kernhandlung": "Aussagen einer Darstellung mit der Originalstelle abgleichen und das Urteil begründen.",
+  "sichtbar": {
+   "ergebnis": "Fundstelle, Abgleich und Urteil zu einer Aussage liegen nachvollziehbar vor.",
+   "merkmale": [
+    "Originalstelle nachvollziehbar: Quelle und Seite oder Abschnitt genannt",
+    "Abgleich materialgestützt: Aussage und Wortlaut gegenübergestellt",
+    "Urteil begründet, Reichweite erkennbar: was es trägt, was nicht"
+   ]
+  },
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Ordne zwei Quellenauszüge anhand eines bekannten Merkmals als Primär- oder Sekundärquelle ein.",
+    "nachweis": "Zwei Einordnungen mit je einem benannten Merkmal"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Finde zu einer Aussage die Originalstelle und gleiche beide nach den Kriterien ab: Fundstelle, Wortlaut, Abweichung.",
+    "nachweis": "Fundstelle, zitierter Wortlaut und benannte Abweichung"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile eine neue Darstellung am Original und begründe, was dein Urteil trägt und was nicht.",
+    "nachweis": "Urteil mit Beleg und Angabe der Reichweite"
+   }
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Abgleich vormachen",
+    "lernende": "Lernende legen zwei Quellenauszüge nebeneinander, markieren Aussage und Originalstelle und notieren Fundstelle und Abweichung.",
+    "methodik": "Lehrkraft macht einen Abgleich laut denkend vor und stellt Auszüge sowie ein Kriterienraster bereit: Fundstelle, Wortlaut, Abweichung, Urteil.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Neuen Fall selbstständig bearbeiten",
+    "lernende": "Lernende bearbeiten einen neuen Fall allein, finden die Originalstelle und halten Fundstelle, Abgleich und Urteil fest.",
+    "methodik": "Lehrkraft stellt den Fall mit Linkliste oder Auszügen bereit und gibt Rückmeldung anhand der Kriterien; Lernende überarbeiten ihre Notiz.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Zwei Urteile vergleichen",
+    "lernende": "Lernende vergleichen zwei begründete Urteile zu einem neuen Fall und halten fest, welches Urteil Belege und Reichweite besser ausweist.",
+    "methodik": "Lehrkraft legt zwei fiktive Urteile zu einem neuen Fall vor; Lernende prüfen sie anhand der Kriterien und sichern das Ergebnis schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Auszüge: Darstellung und Originalstelle mit Fundstellenangaben",
+    "zugang": "Auszüge liegen als Heft vor; keine Geräte nötig",
+    "abfolge": "Auszüge lesen, Aussage und Originalstelle abgleichen, Urteil schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Fundstelle, Abgleich, Urteil",
+    "nachweis": "Antwortbogen belegt Abgleich und Urteil; digitales Auffinden bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Vorab geprüfte Sammlung aus Dateien oder Links, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner oder Linkdokument",
+    "abfolge": "Quellen öffnen, Originalstelle finden, Fundstelle, Abgleich und Urteil dokumentieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Fundstelle, Abgleich und Urteil; das Auffinden ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei Fachaussagen und eine Vorlage für Fundstelle, Abgleich und Urteil",
+    "zugang": "Aussagen und Vorlage in der Lernplattform; Quellen frei oder aus Linkdokument",
+    "abfolge": "Bearbeiten in Phase 1, Zwischenstand sichern, Überarbeiten in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Ausgefüllte Vorlage mit Fundstellen, Abgleich, Urteil; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Antworten auf Papier belegen Abgleich und Urteil. Soll auch das digitale Auffinden geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Abgleich zweier Fachaussagen mit der Originalstelle",
+  "ampel": "GELB",
+  "lernprodukt": "Ausgefüllte Vorlage zu zwei Fachaussagen: Fundstelle, Abgleich und begründetes Urteil mit Reichweite",
+  "formativ": "Rückmeldung im Prozess anhand der Kriterien zum Zwischenstand; nicht benotet",
+  "eigenleistung": "Kommentierte Revision: Lernende überarbeiten einen Abgleich und erläutern im Kurzgespräch eine Fundstelle",
+  "prozessdokumente": "Die Vorlage mit Fundstellen geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf das Finden üben; jede Fundstelle wird am Original belegt",
+   "material": "Eine vorgelegte KI-Zusammenfassung ist Material; ihre Aussagen werden am Original geprüft",
+   "live": "Live-KI erlaubt, nur zum Auffinden möglicher Originalstellen; Beleg am Original",
+   "ohne_live": "Kurzgespräch zu einer Fundstelle und mündliche Begründung des Urteils ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Original gegen Behauptung",
+  "ablauf": "Gruppen erhalten eine Behauptung und die Originalquelle. Sie markieren in 8 Min. Übereinstimmungen und Abweichungen und tragen sie vor.",
+  "moderation": "Abweichungen nach Art sortieren: gekürzt, verändert, erfunden. Kontext des Originals mitlesen.",
+  "leitfrage": "Wann lassen Sie Ihre Lernenden das Original lesen, statt eine Zusammenfassung zu geben?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
 }
