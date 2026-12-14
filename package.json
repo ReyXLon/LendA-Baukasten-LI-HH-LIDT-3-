@@ -8,7 +8,7 @@
     "dev": "vite --port 5173 --strictPort",
     "migrate": "node scripts/migration/migrate.mjs",
     "validate": "node scripts/validation/validate.mjs",
-    "parity": "node scripts/validation/parity.mjs",
+    "parity": "node scripts/validation/parity.mjs && node scripts/validation/info-parity.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "test": "vitest run",
     "build": "npm run migrate && npm run validate && tsc --noEmit -p tsconfig.json && vite build",

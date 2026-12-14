@@ -432,3 +432,22 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .linklike { background: none; border: 0; padding: 0; color: var(--ka); text-decoration: underline; font: inherit; cursor: pointer; }
 @media print { .bk-sticky { display: none; } }
 .bk-overlay > .bk-row { flex-basis: 100%; }
+
+/* Gesamtansicht: Hintergrundinfo */
+.bk-info { margin: 6px 0 10px; }
+.bk-info .lab { display: block; font-size: 11px; font-weight: 800; letter-spacing: .5px; text-transform: uppercase; color: var(--mute); margin-bottom: 2px; }
+.bk-wort, .bk-satz { margin: 0 0 8px; }
+.bk-satz { font-weight: 600; }
+.bk-info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px 16px; }
+.bk-info-grid .cell { background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-2); padding: 10px 12px; }
+.bk-info-grid .cell.warn { border-color: #e2b46a; }
+.bk-info h5 { margin: 8px 0 4px; font-size: var(--fs-0); text-transform: uppercase; letter-spacing: .4px; color: var(--ka); }
+.bk-info .cell h5:first-child { margin-top: 0; }
+.bk-info small { text-transform: none; font-weight: 400; color: var(--mute); }
+.bk-info .tool-box, .bk-info .can-box, .bk-info .ampel-strip { margin-top: 10px; }
+.bk-info .tool-box h5 { background: #e0efec; margin: 0; padding: 8px var(--s-4); color: var(--kel); }
+.bk-info .ampel-strip h5 { margin-top: 0; }
+.bk-areainfo { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-2); padding: 8px 14px; margin: 0 0 12px; }
+.bk-areainfo > summary, .bk-sub > summary { cursor: pointer; font-weight: 700; color: var(--ka); }
+.bk-areainfo .bk-sub { margin: 8px 0 0 8px; }
+.bk-areainfo h5 { margin: 10px 0 4px; font-size: var(--fs-0); text-transform: uppercase; color: var(--ka); }

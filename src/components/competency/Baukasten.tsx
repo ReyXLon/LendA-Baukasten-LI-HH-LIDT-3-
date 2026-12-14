@@ -8,6 +8,9 @@ import { useStore } from '../../hooks/store';
 import { truncate } from '../../utils/text';
 import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
 import { FeedbackButton } from './CompetencyView';
+import { Blocks } from './Overviews';
+import { Inline } from '../common/Inline';
+import type { Area } from '../../types';
 
 const STEP = 6;
 
@@ -25,6 +28,56 @@ function MiniCards({ c, cards, ki }: { c: Competency; cards: ExampleCard[]; ki: 
           </div>
         </article>
       ))}
+    </div>
+  );
+}
+
+function AreaInfo({ area }: { area: Area }) {
+  return (
+    <details className="bk-areainfo">
+      <summary>Info zum Bereich {area.number}: Überblick, Stufenmodell, Hinweise</summary>
+      {area.orientation && <p className="orient">{area.orientation}</p>}
+      <p><Inline text={area.glance.intro} /></p>
+      <p><Inline text={area.glance.levelNote} /></p>
+      {area.glance.newInUpdate.length > 0 && <><h5>Neu seit dem KMK-KI-Update</h5><ul>{area.glance.newInUpdate.map((t, i) => <li key={i}>{t}</li>)}</ul></>}
+      {[...area.guide, ...area.closing].map((r) => <details className="bk-sub" key={r.title}><summary>{r.title}</summary><Blocks blocks={r.blocks} /></details>)}
+      <p className="filter-scope">{area.basis}</p>
+    </details>
+  );
+}
+
+function InfoBlock({ c, ohne, mit }: { c: Competency; ohne: boolean; mit: boolean }) {
+  const w = c.withoutAI, m = c.withAI;
+  return (
+    <div className="bk-info">
+      <p className="bk-wort"><span className="lab">KMK-Wortlaut</span>{c.kmkWording}</p>
+      <p className="bk-satz"><span className="lab">a · In einem Satz</span>„{c.statement}“</p>
+      {ohne && (
+        <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{w.headline}</h4>
+          <div className="bk-info-grid">
+            <div className="cell"><h5>b · Erklärung</h5><p>{w.explanation}</p><h5>f · Beispiel</h5><p className="example-box">{w.example}</p></div>
+            <div className="cell"><h5>c · Schlüsselbegriffe</h5><ul className="defs">{w.concepts.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
+            <div className="cell"><h5>d · Indikatoren <small>Lernende …</small></h5><ul className="checks">{w.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
+            <div className="cell warn"><h5>e · Stolpersteine</h5><ul className="defs">{w.pitfalls.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
+          </div>
+          {w.toolValue.length > 0 && <div className="tool-box"><h5>Werkzeug-Mehrwert: Warum dieses Tool – und wie korrekt nutzen?</h5>
+            {w.toolValue.map((t) => <div className="row" key={t.name}><strong>{t.name}</strong><p><strong>Warum:</strong> {t.why}</p><p style={{ margin: 0 }}><strong>Wie:</strong> {t.how}</p></div>)}</div>}
+          {w.can.length > 0 && <div className="can-box"><h5>Die Lernenden …</h5><ul>{w.can.map((t, i) => <li key={i}>{t}</li>)}</ul></div>}
+        </div>
+      )}
+      {mit && (
+        <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{m.headline} <AmpelBadge ampel={m.ampel} /></h4>
+          <div className="bk-info-grid two">
+            <div className="cell"><h5>Erklärung</h5><p>{m.explanation}</p><h5>Beispiel</h5><p className="example-box">{m.example}</p></div>
+            <div className="cell"><h5>Indikatoren <small>Lernende …</small></h5><ul className="checks">{m.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
+          </div>
+          <div className="ampel-strip"><h5>KI-Ampel: Einsatzbedingung im konkreten Szenario</h5>
+            <div className="row"><span className="ampel ampel-rot">ROT</span><p><strong>Nicht vorgesehen:</strong> Kompetenz ohne KI aufbauen und nachweisen. Keine „Ask-for-Answer“-Nutzung.</p></div>
+            <div className="row"><span className="ampel ampel-gelb">GELB</span><p><strong>Gerahmt:</strong> KI als Sparringspartner mit Kennzeichnung, Begründung und Quellenprüfung.</p></div>
+            <div className="row"><span className="ampel ampel-gruen">GRÜN</span><p><strong>Tutor oder Coach:</strong> Üben und Vertiefen, nachdem die Grundlagen eigenständig erarbeitet wurden.</p></div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
@@ -47,6 +100,7 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
         <span className="no">{c.id}</span>
         <h3 id={`bkh-${c.id}`}><a href={hrefFor({ kind: 'competency', id: c.id, tab: 'ohne-ki' })}>{c.title}</a></h3>
       </div>
+      {has('info') && <InfoBlock c={c} ohne={modeAllowed(f, 'ohneki')} mit={modeAllowed(f, 'mitki')} />}
       {showEx && ohne.length > 0 && <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{ohne.length} Fachbeispiele</h4><MiniCards c={c} cards={ohne} ki={false} /></div>}
       {showEx && mit.length > 0 && <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{mit.length} Fachbeispiele <AmpelBadge ampel={c.withAI.ampel} /></h4><MiniCards c={c} cards={mit} ki /></div>}
       {(has('bausteine') || has('vorbereitung') || has('pruefung')) && (
@@ -97,6 +151,7 @@ function Toggles({ view, idp, extra }: { view: 'voll' | 'beispiele'; idp: string
           </div></div>
         {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id={idp + 'lbl-parts'}>Inhalte</span>
           <div className="seg" role="group" aria-labelledby={idp + 'lbl-parts'}>
+            <Tog on={f.parts.includes('info')} onClick={() => set('parts', toggle(f.parts, 'info'))} title="Hintergrundinformationen: KMK-Wortlaut, Erklärung, Schlüsselbegriffe, Indikatoren, Stolpersteine">Info</Tog>
             <Tog on={f.parts.includes('beispiele')} onClick={() => set('parts', toggle(f.parts, 'beispiele'))}>Fachbeispiele</Tog>
             <Tog on={f.parts.includes('vorbereitung')} onClick={() => set('parts', toggle(f.parts, 'vorbereitung'))}>Aktivitäten</Tog>
             <Tog on={f.parts.includes('bausteine')} onClick={() => set('parts', toggle(f.parts, 'bausteine'))}>Prüfungsbausteine</Tog>
@@ -250,6 +305,7 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
         return (
           <div key={c.id}>
             {head && <h2 className="bk-area">{head.number} {head.name}</h2>}
+            {head && view === 'voll' && (!f.parts.length || f.parts.includes('info')) && <AreaInfo area={head} />}
             <Block c={c} view={view} />
           </div>
         );

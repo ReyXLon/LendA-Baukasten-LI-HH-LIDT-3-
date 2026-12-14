@@ -50,7 +50,7 @@ function CompCard({ c }: { c: Competency }) {
   );
 }
 
-function Blocks({ blocks }: { blocks: Block[] }) {
+export function Blocks({ blocks }: { blocks: Block[] }) {
   return <>{blocks.map((b, i) => b.type === 'p'
     ? <p key={i}><Inline text={b.text} /></p>
     : b.ordered
