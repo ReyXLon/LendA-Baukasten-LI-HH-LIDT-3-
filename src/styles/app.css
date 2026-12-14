@@ -25,10 +25,10 @@ mark { background: #ffe58a; color: inherit; border-radius: 3px; padding: 0 2px; 
 .btn.ghost:hover { background: var(--line-2); }
 .icon-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; min-height: 44px; padding: 0 10px; border: 1px solid transparent; background: transparent; border-radius: var(--r-pill); color: inherit; font-size: var(--fs-1); font-weight: 600; text-decoration: none; position: relative; }
 .icon-btn:hover { background: rgba(255,255,255,.14); }
-.count { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: var(--ohne-1); color: var(--ink); font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+.count { min-width: 20px; height: 20px; padding: 0 6px; border-radius: 10px; background: var(--ka-accent); color: var(--ink); font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
 
 /* ---- Kopfbereich ---- */
-.app-header { position: sticky; top: 0; z-index: 30; background: var(--ka); color: #fff; border-bottom: 3px solid var(--ohne-1); }
+.app-header { position: sticky; top: 0; z-index: 30; background: var(--ka); color: #fff; border-bottom: 3px solid var(--ka-accent); }
 .header-inner { display: flex; align-items: center; gap: var(--s-4); padding: 10px var(--s-5); }
 .brand { display: flex; flex-direction: column; text-decoration: none; color: #fff; min-width: 150px; line-height: 1.2; }
 .brand strong { font-size: var(--fs-3); letter-spacing: .2px; }
@@ -341,7 +341,7 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 /* ---- Startseite: Einstieg in die Gesamtansicht ---- */
 .hero { display: flex; gap: var(--s-6); align-items: center; }
 .hero-text { flex: 1; min-width: 0; }
-.hero-cta { flex: 0 0 min(420px, 44%); display: flex; flex-direction: column; gap: 10px; background: #fff; color: var(--ink); border-radius: var(--r-3); padding: var(--s-4); text-decoration: none; border: 3px solid var(--ohne-1); box-shadow: 0 6px 20px rgba(0,0,0,.25); }
+.hero-cta { flex: 0 0 min(420px, 44%); display: flex; flex-direction: column; gap: 10px; background: #fff; color: var(--ink); border-radius: var(--r-3); padding: var(--s-4); text-decoration: none; border: 3px solid var(--ka-accent); box-shadow: 0 6px 20px rgba(0,0,0,.25); }
 .hero-cta:hover { border-color: #fff; transform: translateY(-2px); }
 .hero-cta .thumb { width: 100%; height: auto; background: var(--bg); border-radius: var(--r-1); padding: 8px; }
 .hero-cta .cta-title { font-weight: 800; font-size: var(--fs-3); color: var(--ka); }
@@ -404,7 +404,7 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .jump a:hover { background: var(--ka-l); border-color: var(--ka-2); }
 .jump a.dim { opacity: .45; }
 .tree-main { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--r-2); background: var(--ka); color: #fff; font-weight: 800; text-decoration: none; margin-bottom: 6px; }
-.tree-main[aria-current="page"] { box-shadow: 0 0 0 3px var(--ohne-1); }
+.tree-main[aria-current="page"] { box-shadow: 0 0 0 3px var(--ka-accent); }
 .tog-individual { width: 100%; display: flex; align-items: center; gap: 6px; margin-top: var(--s-4); padding: 8px 10px; border: 1.5px solid var(--line); border-radius: var(--r-2); background: var(--surface-2); font-weight: 700; font-size: var(--fs-1); text-align: left; }
 .tog-individual .icon { transition: transform .15s; }
 .tog-individual[aria-expanded="true"] .icon { transform: rotate(90deg); }
