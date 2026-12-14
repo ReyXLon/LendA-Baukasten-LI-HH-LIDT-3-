@@ -49,36 +49,38 @@ function AreaInfo({ area }: { area: Area }) {
 function InfoBlock({ c, ohne, mit }: { c: Competency; ohne: boolean; mit: boolean }) {
   const w = c.withoutAI, m = c.withAI;
   return (
-    <div className="bk-info">
-      <p className="bk-wort"><span className="lab">KMK-Wortlaut</span>{c.kmkWording}</p>
-      <p className="bk-satz"><span className="lab">a · In einem Satz</span>„{c.statement}“</p>
+    <>
+      <div className="bk-sec info-lede">
+        <p><span className="lab">KMK-Wortlaut</span>{c.kmkWording}</p>
+        <p className="satz"><span className="lab">a · In einem Satz</span>„{c.statement}“</p>
+      </div>
       {ohne && (
         <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{w.headline}</h4>
-          <div className="bk-info-grid">
-            <div className="cell"><h5>b · Erklärung</h5><p>{w.explanation}</p><h5>f · Beispiel</h5><p className="example-box">{w.example}</p></div>
-            <div className="cell"><h5>c · Schlüsselbegriffe</h5><ul className="defs">{w.concepts.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
-            <div className="cell"><h5>d · Indikatoren <small>Lernende …</small></h5><ul className="checks">{w.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
-            <div className="cell warn"><h5>e · Stolpersteine</h5><ul className="defs">{w.pitfalls.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
+          <div className="bk-cols">
+            <div className="bk-cell"><h5>b · Erklärung</h5><p>{w.explanation}</p><h5>f · Beispiel</h5><p className="example-box">{w.example}</p></div>
+            <div className="bk-cell"><h5>c · Schlüsselbegriffe</h5><ul className="defs">{w.concepts.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
+            <div className="bk-cell"><h5>d · Indikatoren <small>Lernende …</small></h5><ul className="checks">{w.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
+            <div className="bk-cell warn"><h5>e · Stolpersteine</h5><ul className="defs">{w.pitfalls.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
           </div>
-          {w.toolValue.length > 0 && <div className="tool-box"><h5>Werkzeug-Mehrwert: Warum dieses Tool – und wie korrekt nutzen?</h5>
-            {w.toolValue.map((t) => <div className="row" key={t.name}><strong>{t.name}</strong><p><strong>Warum:</strong> {t.why}</p><p style={{ margin: 0 }}><strong>Wie:</strong> {t.how}</p></div>)}</div>}
-          {w.can.length > 0 && <div className="can-box"><h5>Die Lernenden …</h5><ul>{w.can.map((t, i) => <li key={i}>{t}</li>)}</ul></div>}
+          {w.toolValue.length > 0 && <div className="bk-box box-tool"><h5>Werkzeug-Mehrwert: Warum dieses Tool – und wie korrekt nutzen?</h5>
+            {w.toolValue.map((t) => <div className="row" key={t.name}><strong>{t.name}</strong><p><strong>Warum:</strong> {t.why}</p><p><strong>Wie:</strong> {t.how}</p></div>)}</div>}
+          {w.can.length > 0 && <div className="bk-box box-can"><h5>Die Lernenden …</h5><ul>{w.can.map((t, i) => <li key={i}>{t}</li>)}</ul></div>}
         </div>
       )}
       {mit && (
         <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{m.headline} <AmpelBadge ampel={m.ampel} /></h4>
-          <div className="bk-info-grid two">
-            <div className="cell"><h5>Erklärung</h5><p>{m.explanation}</p><h5>Beispiel</h5><p className="example-box">{m.example}</p></div>
-            <div className="cell"><h5>Indikatoren <small>Lernende …</small></h5><ul className="checks">{m.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
+          <div className="bk-cols">
+            <div className="bk-cell"><h5>Erklärung</h5><p>{m.explanation}</p><h5>Beispiel</h5><p className="example-box">{m.example}</p></div>
+            <div className="bk-cell"><h5>Indikatoren <small>Lernende …</small></h5><ul className="checks">{m.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
           </div>
-          <div className="ampel-strip"><h5>KI-Ampel: Einsatzbedingung im konkreten Szenario</h5>
+          <div className="bk-box box-ampel"><h5>KI-Ampel: Einsatzbedingung im konkreten Szenario</h5>
             <div className="row"><span className="ampel ampel-rot">ROT</span><p><strong>Nicht vorgesehen:</strong> Kompetenz ohne KI aufbauen und nachweisen. Keine „Ask-for-Answer“-Nutzung.</p></div>
             <div className="row"><span className="ampel ampel-gelb">GELB</span><p><strong>Gerahmt:</strong> KI als Sparringspartner mit Kennzeichnung, Begründung und Quellenprüfung.</p></div>
             <div className="row"><span className="ampel ampel-gruen">GRÜN</span><p><strong>Tutor oder Coach:</strong> Üben und Vertiefen, nachdem die Grundlagen eigenständig erarbeitet wurden.</p></div>
           </div>
         </div>
       )}
-    </div>
+    </>
   );
 }
 

@@ -4,3 +4,25 @@ Tokens in `src/styles/tokens.css`. Farben aus den v0.4-Heften übernommen: Ohne 
 
 Oberfläche (Orientierung an der KMK-Referenz, eigene Umsetzung ohne fremden Code): Grundschrift 16 px, Zeilenhöhe 1,6, Karten mit 12–16 px Radius und feinem Rahmen, Pillen-Buttons (min. 44 px), 4/8/12/16/24/32-Abstandsraster, ruhige helle Flächen, wenig Schatten. Informationen nie nur über Farbe: Ampel mit Text, Stufenbalken mit Beschriftung, AFB mit Text.
 Referenzmessung (Computed Styles, gelesen): Body 16/24 px Arial, Karten 18 px Radius und 0,8 px Rahmen, Bedienelemente Pille bzw. 10 px Radius.
+
+## Abstandsregel Gesamtansicht (v0.5)
+
+Eine Regel statt Einzelwerten; alle Werte stehen als CSS-Variablen in `src/styles/tokens.css`:
+
+| Variable | Wert | Verwendung |
+|---|---|---|
+| `--bk-pad-x` / `--bk-pad-y` | 16 px / 12 px | Innenpadding jedes Abschnitts (`.bk-sec`) und der Kompetenz-Kopfzeile (`.bk-head`) |
+| `--bk-gap` | 12 px | Abstand zwischen allen Elementen innerhalb eines Abschnitts und zwischen Karten |
+| `--bk-card-pad` | 12 px 16 px | Innenpadding von Karten und Boxen (`.bk-cell`, `.bk-box`, `.bk-mini > div`, `.bk-areainfo`) |
+| `--s-1` … `--s-2` | 4 / 8 px | nur innerhalb einer Karte (Überschrift zu Text, Listeneinträge) |
+
+Regeln:
+1. Jeder Abschnitt (`.bk-sec`) ist eine Spalte mit `gap: var(--bk-gap)`. Kinder setzen **keine eigenen Außenabstände** (`margin: 0`).
+2. Alle Elemente einer Kompetenz beginnen und enden an derselben Kante (links/rechts je `--bk-pad-x`): Wortlaut, Satz, Karten, Boxen, Tabellen.
+3. Beschriftungen (`.lab`, `h5`) sitzen 2–8 px über ihrem Text und haben nie eigenen Rand nach oben außer zwischen zwei Textblöcken einer Karte.
+4. Karten (Info b–e) fließen in **Spalten** (`.bk-cols`, `column-width: 270px`, `break-inside: avoid`), nicht im Raster. Damit entstehen keine leeren Rasterzellen, jede Karte behält ihre eigene Höhe, und die letzte Karte füllt die Spalte. Auf Schmalbildschirmen (≤ 600 px) eine Spalte.
+5. Boxen (`.bk-box`: Werkzeug-Mehrwert, Die Lernenden …, KI-Ampel) haben Kopfzeile mit `--bk-pad-x` und Zeilen mit `--bk-card-pad`.
+6. Klassennamen dürfen nicht mit Bausteinklassen kollidieren (z. B. `.ampel` ist das Badge, nicht die Box → `.box-ampel`).
+7. Toggle-Gruppen (`.seg`) brechen auf Schmalbildschirmen um und verbreitern die Seite nie.
+
+Geprüft bei 1920, 1440, 1024 und 390 px, Info an/aus: kein horizontaler Überlauf, gleiche Außenkanten (17 px) in den ersten Kompetenzen, keine Konsolenfehler.

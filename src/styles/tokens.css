@@ -5,6 +5,8 @@
   --fs-0: 0.8125rem; --fs-1: 0.9375rem; --fs-2: 1rem; --fs-3: 1.125rem; --fs-4: 1.375rem; --fs-5: 1.75rem;
   --lh: 1.6;
   --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+  /* Abstandsregel Gesamtansicht (siehe docs/design-system.md): ein Innenabstand, ein Zwischenabstand */
+  --bk-pad-x: var(--s-4); --bk-pad-y: var(--s-3); --bk-gap: var(--s-3); --bk-card-pad: var(--s-3) var(--s-4);
   --r-1: 8px; --r-2: 12px; --r-3: 16px; --r-pill: 999px;
 
   --ink: #1d2733; --mute: #4d5b6b; --line: #d5dbe2; --line-2: #e6eaee;

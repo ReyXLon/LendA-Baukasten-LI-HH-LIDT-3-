@@ -10,7 +10,7 @@ export const FORMATS = [
   { id: 'kel-hybrid', label: 'KEL hybrid' },
 ];
 export const PARTS: { id: import('../types').Part; label: string }[] = [
-  { id: 'info', label: 'Hintergrundinfo (KMK-Wortlaut, Erklärung, Indikatoren …)' }, { id: 'beispiele', label: 'Fachbeispiele' }, { id: 'vorbereitung', label: 'Vorbereitende Aktivitäten' },
+  { id: 'info', label: 'Hintergrundinfo' }, { id: 'beispiele', label: 'Fachbeispiele' }, { id: 'vorbereitung', label: 'Vorbereitende Aktivitäten' },
   { id: 'bausteine', label: 'Prüfungsbausteine (AFB)' }, { id: 'pruefung', label: 'Prüfungsaufbau und KEL' },
 ];
 export const AFB_LEVELS = ['I', 'II', 'III'] as const;
