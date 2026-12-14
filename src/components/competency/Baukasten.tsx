@@ -60,8 +60,9 @@ function InfoBlock({ c, ohne, mit }: { c: Competency; ohne: boolean; mit: boolea
             <div className="bk-cell"><h5>b · Erklärung</h5><p>{w.explanation}</p><h5>f · Beispiel</h5><p className="example-box">{w.example}</p></div>
             <div className="bk-cell"><h5>c · Schlüsselbegriffe</h5><ul className="defs">{w.concepts.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
             <div className="bk-cell"><h5>d · Indikatoren <small>Lernende …</small></h5><ul className="checks">{w.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
-            <div className="bk-cell warn"><h5>e · Stolpersteine</h5><ul className="defs">{w.pitfalls.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
           </div>
+          {w.pitfalls.length > 0 && <div className="bk-box box-pitfall"><h5>e · Stolpersteine</h5>
+            <div className="bk-split">{w.pitfalls.map((t) => <div className="item" key={t.term}><strong>{t.term}:</strong> {t.text}</div>)}</div></div>}
           {w.toolValue.length > 0 && <div className="bk-box box-tool"><h5>Werkzeug-Mehrwert: Warum dieses Tool – und wie korrekt nutzen?</h5>
             {w.toolValue.map((t) => <div className="row" key={t.name}><strong>{t.name}</strong><p><strong>Warum:</strong> {t.why}</p><p><strong>Wie:</strong> {t.how}</p></div>)}</div>}
           {w.can.length > 0 && <div className="bk-box box-can"><h5>Die Lernenden …</h5><ul>{w.can.map((t, i) => <li key={i}>{t}</li>)}</ul></div>}

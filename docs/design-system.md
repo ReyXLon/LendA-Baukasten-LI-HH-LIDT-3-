@@ -20,7 +20,8 @@ Regeln:
 1. Jeder Abschnitt (`.bk-sec`) ist eine Spalte mit `gap: var(--bk-gap)`. Kinder setzen **keine eigenen Außenabstände** (`margin: 0`).
 2. Alle Elemente einer Kompetenz beginnen und enden an derselben Kante (links/rechts je `--bk-pad-x`): Wortlaut, Satz, Karten, Boxen, Tabellen.
 3. Beschriftungen (`.lab`, `h5`) sitzen 2–8 px über ihrem Text und haben nie eigenen Rand nach oben außer zwischen zwei Textblöcken einer Karte.
-4. Karten (Info b–e) fließen in **Spalten** (`.bk-cols`, `column-width: 270px`, `break-inside: avoid`), nicht im Raster. Damit entstehen keine leeren Rasterzellen, jede Karte behält ihre eigene Höhe, und die letzte Karte füllt die Spalte. Auf Schmalbildschirmen (≤ 600 px) eine Spalte.
+4. Karten (Info b, c, d) liegen in einer Flex-Zeile (`.bk-cols`, Mindestbreite 270 px, `flex: 1 1`): Jede Zeile füllt die volle Breite, die letzte Karte streckt sich, Karten einer Zeile sind gleich hoch. So entstehen keine Lücken. Auf Schmalbildschirmen (≤ 600 px) stehen sie untereinander.
+   „e · Stolpersteine“ ist wie der Werkzeug-Block ein breiter Block (`.box-pitfall`); die Einträge stehen gleichmäßig nebeneinander (`.bk-split`, `repeat(auto-fit, minmax(260px, 1fr))`, 1 px Trennlinie) und bei Platzmangel untereinander.
 5. Boxen (`.bk-box`: Werkzeug-Mehrwert, Die Lernenden …, KI-Ampel) haben Kopfzeile mit `--bk-pad-x` und Zeilen mit `--bk-card-pad`.
 6. Klassennamen dürfen nicht mit Bausteinklassen kollidieren (z. B. `.ampel` ist das Badge, nicht die Box → `.box-ampel`).
 7. Toggle-Gruppen (`.seg`) brechen auf Schmalbildschirmen um und verbreitern die Seite nie.

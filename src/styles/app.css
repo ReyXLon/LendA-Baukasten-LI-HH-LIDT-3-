@@ -490,3 +490,14 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
   .bk-bar .seg, .bk-overlay .seg { flex-wrap: wrap; border-radius: var(--r-2); max-width: 100%; }
   .bk-bar .seg-btn, .bk-overlay .seg-btn { flex: 1 1 auto; justify-content: center; border-top: 1px solid #b8cce2; }
 }
+
+/* e · Stolpersteine: breiter Block, Einträge gleichmäßig nebeneinander (mobil untereinander) */
+.bk-box.box-pitfall { border-color: #e2b46a; background: #fffaf2; }
+.bk-box.box-pitfall > h5 { background: #fdf0de; color: var(--ohne-ink); border-bottom-color: #f0d6aa; }
+.bk-split { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1px; background: #f0d6aa; }
+.bk-split .item { padding: var(--bk-card-pad); background: #fffaf2; }
+
+/* Karten b/c/d: Zeilen füllen die volle Breite (letzte Karte einer Zeile streckt sich), Karten einer Zeile sind gleich hoch */
+.bk-cols { column-width: auto; columns: auto; display: flex; flex-wrap: wrap; gap: var(--bk-gap); margin-bottom: 0; }
+.bk-cols > .bk-cell { flex: 1 1 270px; margin: 0; min-width: 0; }
+@media (max-width: 600px) { .bk-cols > .bk-cell { flex-basis: 100%; } }
