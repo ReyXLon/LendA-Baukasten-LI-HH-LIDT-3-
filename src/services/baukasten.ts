@@ -30,7 +30,7 @@ export const takePendingJump = () => { const p = pending; pending = null; return
 export function jumpTo(id: string) {
   pending = id;
   lastJump = Date.now();
-  const onBk = /^#\/(baukasten)?\/?$/.test(window.location.hash) || window.location.hash === '';
-  if (!onBk) window.location.hash = '#/';
+  const onBk = /^#\/baukasten(\/beispiele)?\/?$/.test(window.location.hash);
+  if (!onBk) window.location.hash = '#/baukasten';
   window.dispatchEvent(new CustomEvent('bk-jump'));
 }

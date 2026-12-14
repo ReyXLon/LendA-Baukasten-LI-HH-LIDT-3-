@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import type { Area, Block, Competency, Group } from '../../types';
-import { areas, areaById, competencies, competencyById, allExamples, groupById } from '../../data';
+import { areas, areaById, competencyById, groupById } from '../../data';
 import { hrefFor } from '../../services/router';
 import { areaAllowed, cardMatches, matchingExampleCount, activeFilterCount, modeAllowed } from '../../services/filters';
 import { search, snippetSegments } from '../../services/search';
@@ -9,7 +9,7 @@ import { Icon } from '../common/Badges';
 import { Hl, Inline } from '../common/Inline';
 
 /** Vorschaugrafik, aus den Daten erzeugt: je Kompetenz eine Zeile mit Ohne KI, Mit KI und LendA. */
-function BaukastenThumb() {
+export function BaukastenThumb() {
   const colW = 54, gap = 8, rowH = 7;
   const maxRows = Math.max(...areas.map((a) => a.competencies.length));
   const w = areas.length * (colW + gap) - gap, h = 18 + maxRows * rowH;
@@ -68,37 +68,6 @@ function GroupBlock({ g, headingLevel = 2 }: { g: Group; headingLevel?: 2 | 1 })
       </H>
       <div className="overview-grid">{g.competencyIds.map((id) => <CompCard key={id} c={competencyById.get(id)!} />)}</div>
     </section>
-  );
-}
-
-export function Home() {
-  const { state } = useStore();
-  const vis = areas.filter((a) => areaAllowed(state.filters, a.id));
-  const last = state.lastCompetency ? competencyById.get(state.lastCompetency) : null;
-  return (
-    <div>
-      <div className="hero">
-        <div className="hero-text">
-        <h1>LendA-Baukasten</h1>
-        <p>Die digitalen Kompetenzen der KMK, ihre unterrichtliche Entwicklung mit und ohne KI, ihre fachbezogene Anwendung und ihre Überprüfung im Rahmen von Leistungsnachweisen mit digitalen Anteilen (LendA). Entwicklungsstand v0.5: Inhalte sind Entwurf und noch nicht fachlich freigegeben.</p>
-        <div className="stats"><div><strong>{areas.length}</strong>Kompetenzbereiche</div><div><strong>{competencies.length}</strong>Unterkompetenzen</div><div><strong>{allExamples.length}</strong>Fachbeispiele</div></div>
-        {last && <p style={{ marginTop: 16 }}><a className="btn" href={hrefFor({ kind: 'competency', id: last.id, tab: 'ohne-ki' })}>Zuletzt geöffnet: {last.id} {last.title}</a></p>}
-        </div>
-        <a className="hero-cta" href="#/baukasten">
-          <BaukastenThumb />
-          <span className="cta-title">Gesamten LendA-Baukasten öffnen</span>
-          <span className="cta-sub">Alle Kompetenzen, Aktivitäten und Prüfungsbausteine in einer Ansicht, mit Filtern für Fächer, Jahrgänge, KEL/KA und mehr</span>
-        </a>
-      </div>
-      <div className="overview-grid">
-        {vis.map((a) => (
-          <a key={a.id} className="ov-card" href={hrefFor({ kind: 'area', id: a.id })}>
-            <span className="no">{a.number}</span><h2>{a.name}</h2><span>{a.orientation}</span>
-            <span className="meta">{a.groups.length} Gruppen · {a.competencies.length} Unterkompetenzen</span>
-          </a>
-        ))}
-      </div>
-    </div>
   );
 }
 

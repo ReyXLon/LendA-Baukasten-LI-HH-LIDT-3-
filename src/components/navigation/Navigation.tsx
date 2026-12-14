@@ -39,7 +39,7 @@ export function Navigation({ route }: { route: Route }) {
   useEffect(() => { if (inIndividual) setIndividual(true); }, [inIndividual]);
   const bk = buildList(f);
   const shownIds = new Set(bk.items.map((x) => x.c.id));
-  const onBk = route.kind === 'home' || route.kind === 'baukasten';
+  const onBk = route.kind === 'baukasten';
   const [spy, setSpy] = useState<string | null>(null);
   useEffect(() => {
     if (!onBk) { setSpy(null); return; }
@@ -67,7 +67,7 @@ export function Navigation({ route }: { route: Route }) {
 
   return (
     <nav aria-label="Kompetenzbereiche" className="panel side nav-col">
-      <a className="tree-main" href="#/" aria-current={onBk ? 'page' : undefined}><span>LendA-Baukasten</span></a>
+      <a className="tree-main" href="#/baukasten" aria-current={onBk ? 'page' : undefined}><span>LendA-Baukasten</span></a>
       <p className="sr-only" aria-live="polite">{bk.items.length} von {total} Kompetenzen in der Gesamtansicht{activeFilterCount(f) > 0 ? ' (gefiltert)' : ''}.</p>
       {visibleAreas.map((a) => (
         <div key={a.id} className="jump-block">
@@ -81,7 +81,7 @@ export function Navigation({ route }: { route: Route }) {
                   const shown = shownIds.has(id);
                   return (
                     <li key={id}>
-                      <a href="#/" className={`${shown ? '' : 'dim'}${spy === id ? ' cur' : ''}`} aria-current={spy === id ? 'location' : undefined}
+                      <a href="#/baukasten" className={`${shown ? '' : 'dim'}${spy === id ? ' cur' : ''}`} aria-current={spy === id ? 'location' : undefined}
                         aria-label={`${id} ${c.title}${shown ? '' : ' (durch Filter ausgeblendet)'}`}
                         onClick={(e) => { e.preventDefault(); if (shown) jumpTo(id); }}>
                         <span className="no">{id}</span><span>{c.title}</span>

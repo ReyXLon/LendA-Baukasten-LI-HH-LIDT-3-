@@ -290,7 +290,7 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
       <div className="bk-bar" ref={barRef} role="region" aria-label="Ansicht und Inhalte wählen">
         <div className="bk-row">
           <div className="seg" role="group" aria-label="Ansicht">
-            <a href="#/" aria-current={view === 'voll' ? 'page' : undefined}>Gesamtansicht</a>
+            <a href="#/baukasten" aria-current={view === 'voll' ? 'page' : undefined}>Gesamtansicht</a>
             <a href="#/baukasten/beispiele" aria-current={view === 'beispiele' ? 'page' : undefined}>Beispielansicht</a>
           </div>
           <button className="seg-single" aria-pressed={toolNote} onClick={() => setToolNote((v) => !v)} title="Toolempfehlungen (in Vorbereitung)">Tools · folgt</button>

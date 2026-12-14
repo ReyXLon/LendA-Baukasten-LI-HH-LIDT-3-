@@ -6,6 +6,7 @@ import { competencies } from './data';
 import { jumpedRecently } from './services/baukasten';
 import { useStore } from './hooks/store';
 import { Header } from './components/common/Header';
+import { Landing } from './components/landing/Landing';
 import { Navigation } from './components/navigation/Navigation';
 import { FilterPanel } from './components/filters/FilterPanel';
 import { CompetencyView } from './components/competency/CompetencyView';
@@ -56,7 +57,7 @@ export function App() {
 
   let page;
   switch (route.kind) {
-    case 'home': page = <Baukasten view="voll" />; break;
+    case 'home': page = <Landing />; break;
     case 'area': page = <AreaOverview area={areaById.get(route.id)!} />; break;
     case 'group': page = <GroupOverview group={groupById.get(route.id)!} />; break;
     case 'competency': page = <CompetencyView c={competencyById.get(route.id)!} tab={route.tab} example={route.example} />; break;
@@ -74,7 +75,7 @@ export function App() {
         onSettings={() => setSettings(true)} onHelp={() => setHelp(true)}
         onToggleNav={() => setPrefs({ navOpen: !navOpen })} onToggleFilter={() => setPrefs({ filterOpen: !filterOpen })} />
       <div className={`backdrop${overlay ? ' on' : ''}`} onClick={() => setPrefs({ navOpen: veryNarrow() ? false : navOpen, filterOpen: false })} />
-      <div className={`layout${navOpen ? '' : ' nav-closed'}${filterOpen ? '' : ' filter-closed'}`}>
+      <div className={`layout${route.kind === 'home' ? ' is-home' : ''}${navOpen ? '' : ' nav-closed'}${filterOpen ? '' : ' filter-closed'}`}>
         <Navigation route={route} />
         <main id="main" tabIndex={-1} className="main" style={{ outline: 'none' }}>
           <div className="main-inner">{page}</div>
