@@ -32,6 +32,8 @@ jobs:
       - run: npm run build
         env:
           VITE_BASE: /LendA-Baukasten-LI-HH-LIDT-3-/
+          # Optional: Sammelstelle für Feedback (Repository-Variable FEEDBACK_ENDPOINT, kein Secret). Leer = nicht eingerichtet.
+          VITE_FEEDBACK_ENDPOINT: ${{ vars.FEEDBACK_ENDPOINT }}
       - run: cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v3
         with:

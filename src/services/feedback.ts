@@ -78,8 +78,48 @@ export function mailProvider(to: string): FeedbackProvider {
   };
 }
 
+/** Gültiger Endpunkt: https, oder http nur für lokale Entwicklung. Leer = nicht eingerichtet. */
+export function validEndpoint(u: string | undefined): string | null {
+  if (!u) return null;
+  try {
+    const url = new URL(u);
+    if (url.protocol === 'https:' || (url.protocol === 'http:' && ['localhost', '127.0.0.1'].includes(url.hostname))) return url.toString();
+  } catch { /* ungültig */ }
+  return null;
+}
+
+/**
+ * Zentrale Sammelstelle über einen konfigurierbaren HTTP-Endpunkt (VITE_FEEDBACK_ENDPOINT, beim Build gesetzt).
+ * Kein Token, kein Standardwert. Gesendet wird nur nach bewusster Aktion mit Einwilligung (Oberfläche).
+ * Erfolg gilt ausschließlich bei HTTP 2xx UND Antwort {"ok":true}; sonst bleibt der Eintrag lokal (Status „fehlgeschlagen“).
+ * Content-Type text/plain vermeidet einen CORS-Preflight (nötig z. B. für Google Apps Script).
+ */
+export function httpProvider(endpointRaw: string | undefined, timeoutMs = 15000): FeedbackProvider {
+  const endpoint = validEndpoint(endpointRaw);
+  return {
+    id: 'http', label: 'Zentral übermitteln', available: () => endpoint !== null,
+    async submit(entries) {
+      if (!endpoint) return { ok: false, status: 'failed', message: 'Keine Sammelstelle eingerichtet.' };
+      const payload = JSON.stringify({ kind: 'lenda-feedback', schemaVersion: 1, sentAt: new Date().toISOString(), entries: entries.map((e) => ({ ...e, status: 'local' })) });
+      const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), timeoutMs);
+      try {
+        const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: payload, mode: 'cors', credentials: 'omit', referrerPolicy: 'no-referrer', signal: ctl.signal });
+        if (!res.ok) return { ok: false, status: 'failed', message: `Die Sammelstelle hat die Übermittlung abgelehnt (HTTP ${res.status}). Die Rückmeldungen bleiben lokal gespeichert.` };
+        let body: { ok?: unknown } | null = null;
+        try { body = await res.json(); } catch { /* keine JSON-Antwort */ }
+        if (!body || body.ok !== true) return { ok: false, status: 'failed', message: 'Die Sammelstelle hat den Empfang nicht bestätigt. Die Rückmeldungen bleiben lokal gespeichert.' };
+        return { ok: true, status: 'submitted', message: `${entries.length} Rückmeldung(en) von der Sammelstelle bestätigt.` };
+      } catch (err) {
+        const aborted = err instanceof DOMException && err.name === 'AbortError';
+        return { ok: false, status: 'failed', message: aborted ? 'Zeitüberschreitung: keine Antwort der Sammelstelle. Die Rückmeldungen bleiben lokal gespeichert.' : 'Die Sammelstelle ist nicht erreichbar. Die Rückmeldungen bleiben lokal gespeichert.' };
+      } finally { clearTimeout(timer); }
+    },
+  };
+}
+export const HttpFeedbackProvider = httpProvider(import.meta.env.VITE_FEEDBACK_ENDPOINT);
+
 /** Platzhalter für spätere Wege. Bewusst nicht eingerichtet: keine Empfänger, Endpunkte oder Tokens im Repository. */
-export const unconfiguredProviders: FeedbackProvider[] = ['GitHubIssueProvider', 'InstitutionalFormProvider', 'HttpFeedbackProvider'].map((id) => ({
+export const unconfiguredProviders: FeedbackProvider[] = ['GitHubIssueProvider', 'InstitutionalFormProvider'].map((id) => ({
   id, label: id, available: () => false,
   async submit() { return { ok: false, status: 'failed' as const, message: `${id} ist nicht eingerichtet.` }; },
 }));

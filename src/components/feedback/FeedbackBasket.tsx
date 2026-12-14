@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import type { FeedbackEntry } from '../../types';
 import { useStore } from '../../hooks/store';
-import { STATUS_LABEL, toCsv, toJson, download, entryAsText, FileExportProvider, mailProvider, unconfiguredProviders } from '../../services/feedback';
+import { STATUS_LABEL, toCsv, toJson, download, entryAsText, FileExportProvider, HttpFeedbackProvider, mailProvider, unconfiguredProviders } from '../../services/feedback';
 import { Icon } from '../common/Badges';
 
 export function FeedbackBasket() {
@@ -22,6 +22,17 @@ export function FeedbackBasket() {
 
   const doJson = async () => { const r = await FileExportProvider.submit(chosen); setFeedbackStatus(chosen.map((e) => e.feedbackId), r.status); setMsg({ kind: 'ok', text: r.message }); };
   const doCsv = () => { download(`lenda-feedback-${stamp}.csv`, 'text/csv;charset=utf-8', toCsv(chosen)); setFeedbackStatus(chosen.map((e) => e.feedbackId), 'exported'); setMsg({ kind: 'ok', text: 'CSV-Datei erzeugt (Formeln in Zellen sind entschärft). Es hat keine Übermittlung stattgefunden.' }); };
+  const [consent, setConsent] = useState(false);
+  const [sending, setSending] = useState(false);
+  const pending = chosen.filter((e) => e.status !== 'submitted');
+  const doSend = async () => {
+    if (!consent || !pending.length) return;
+    setSending(true);
+    const r = await HttpFeedbackProvider.submit(pending);
+    setFeedbackStatus(pending.map((e) => e.feedbackId), r.status);
+    setSending(false); if (r.ok) setConsent(false);
+    setMsg({ kind: r.ok ? 'ok' : 'err', text: r.message });
+  };
   const doMail = async () => { const r = await mail.submit(chosen); if (r.ok) setFeedbackStatus(chosen.map((e) => e.feedbackId), r.status); setMsg({ kind: r.ok ? 'info' : 'err', text: r.message }); };
   const copyOne = async (e: FeedbackEntry) => { try { await navigator.clipboard.writeText(entryAsText(e)); setMsg({ kind: 'ok', text: 'Rückmeldung kopiert.' }); } catch { setMsg({ kind: 'err', text: 'Kopieren nicht möglich.' }); } };
 
@@ -35,9 +46,13 @@ export function FeedbackBasket() {
             <button className="btn small primary" onClick={doJson}>JSON exportieren ({noteScope})</button>
             <button className="btn small" onClick={doCsv}>CSV für Excel ({noteScope})</button>
             <button className="btn small" onClick={doMail} disabled={!mail.available()} title={mail.available() ? '' : 'Empfängeradresse in den Einstellungen festlegen'}>E-Mail vorbereiten</button>
+            {HttpFeedbackProvider.available() && <button className="btn small primary" onClick={doSend} disabled={!consent || sending || pending.length === 0} aria-describedby="send-consent">{sending ? 'Wird übermittelt …' : `Zentral übermitteln (${pending.length})`}</button>}
             <button className="btn small" onClick={() => window.print()}><Icon name="print" /> Drucken</button>
             <button className="btn small ghost" onClick={() => setSel(new Set(sel.size === feedback.length ? [] : feedback.map((e) => e.feedbackId)))}>{sel.size === feedback.length ? 'Auswahl aufheben' : 'Alle auswählen'}</button>
           </div>
+          {HttpFeedbackProvider.available() && (
+            <label className="check no-print" id="send-consent"><input type="checkbox" checked={consent} onChange={(e) => setConsent(e.target.checked)} />Ich willige ein, dass die {noteScope} Rückmeldung(en) an die zentrale Sammelstelle des Projekts gesendet werden. Es dürfen keine personenbezogenen Daten enthalten sein; bitte Texte vorher prüfen. Das Senden erfolgt nur auf diesen Klick.</label>
+          )}
           {!mail.available() && <p className="filter-scope no-print">E-Mail-Übergabe: In den Einstellungen eine Empfängeradresse eintragen. Weitere Wege ({unconfiguredProviders.map((p) => p.id.replace('Provider', '')).join(', ')}) sind vorbereitet, aber nicht eingerichtet.</p>}
         </>
       )}

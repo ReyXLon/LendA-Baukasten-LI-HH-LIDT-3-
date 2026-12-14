@@ -1,6 +1,7 @@
 import { areas, competencies, allExamples, subjects } from '../../data';
 import { hrefFor } from '../../services/router';
 import { BaukastenThumb } from '../competency/Overviews';
+import { HttpFeedbackProvider } from '../../services/feedback';
 import { GUIDE_DIMS } from './guideImages';
 
 const IMG = (name: string) => `${import.meta.env.BASE_URL}guide/${name}.png`;
@@ -103,9 +104,9 @@ export function Landing() {
             <li><strong>Auswählen:</strong> An Kompetenz, Fachbeispiel, Indikatoren oder Prüfungsbaustein auf „Feedback“ klicken. Kompetenz, Fach, Jahrgang und Modus werden automatisch mitgegeben.</li>
             <li><strong>Beschreiben:</strong> Kategorie wählen, Beobachtung und, wenn möglich, einen Verbesserungsvorschlag und eine Quelle eintragen.</li>
             <li><strong>Sammeln:</strong> Die Rückmeldung landet im <a href="#/feedback">Feedback-Sammelkorb</a>, gespeichert nur in diesem Browser.</li>
-            <li><strong>Weitergeben:</strong> Aus dem Sammelkorb als JSON oder CSV exportieren oder eine E-Mail vorbereiten (Empfängeradresse in den Einstellungen).</li>
+            <li><strong>Weitergeben:</strong> Aus dem Sammelkorb als JSON oder CSV exportieren, eine E-Mail vorbereiten (Empfängeradresse in den Einstellungen){HttpFeedbackProvider.available() ? ' oder nach Einwilligung an die zentrale Sammelstelle senden' : ''}.</li>
           </ol>
-          <p className="ld-note">Nichts wird automatisch übertragen. Der Status „übermittelt“ wird nur gesetzt, wenn eine Übermittlung technisch bestätigt wurde.</p>
+          <p className="ld-note">Nichts wird automatisch übertragen, gesendet wird nur nach deinem Klick. Der Status „übermittelt“ wird nur gesetzt, wenn eine Übermittlung technisch bestätigt wurde.</p>
         </div>
       </section>
 
