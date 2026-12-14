@@ -8,6 +8,30 @@ import { useStore } from '../../hooks/store';
 import { Icon } from '../common/Badges';
 import { Hl, Inline } from '../common/Inline';
 
+/** Vorschaugrafik, aus den Daten erzeugt: je Kompetenz eine Zeile mit Ohne KI, Mit KI und LendA. */
+function BaukastenThumb() {
+  const colW = 54, gap = 8, rowH = 7;
+  const maxRows = Math.max(...areas.map((a) => a.competencies.length));
+  const w = areas.length * (colW + gap) - gap, h = 18 + maxRows * rowH;
+  return (
+    <svg className="thumb" viewBox={`0 0 ${w} ${h}`} role="img" aria-label="Vorschau: sechs Spalten mit allen 65 Kompetenzen">
+      {areas.map((a, ai) => (
+        <g key={a.id} transform={`translate(${ai * (colW + gap)},0)`}>
+          <rect width={colW} height="12" rx="3" fill="#c4e8ad" stroke="#6fae4c" />
+          <text x={colW / 2} y="9" textAnchor="middle" fontSize="8" fontWeight="700" fill="#1d2733">{a.number}</text>
+          {a.competencies.map((c, i) => (
+            <g key={c.id} transform={`translate(0,${18 + i * rowH})`}>
+              <rect width={colW / 3 - 1} height={rowH - 2} rx="1.5" fill="#f6cf98" />
+              <rect x={colW / 3} width={colW / 3 - 1} height={rowH - 2} rx="1.5" fill="#6a3d9a" />
+              <rect x={(colW / 3) * 2} width={colW / 3 - 1} height={rowH - 2} rx="1.5" fill="#1e4d7b" />
+            </g>
+          ))}
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 function CompCard({ c }: { c: Competency }) {
   const { state, toggleFavorite } = useStore();
   const n = matchingExampleCount(c, state.filters);
@@ -54,10 +78,17 @@ export function Home() {
   return (
     <div>
       <div className="hero">
+        <div className="hero-text">
         <h1>LendA-Baukasten</h1>
         <p>Die digitalen Kompetenzen der KMK, ihre unterrichtliche Entwicklung mit und ohne KI, ihre fachbezogene Anwendung und ihre Überprüfung im Rahmen von Leistungsnachweisen mit digitalen Anteilen (LendA). Entwicklungsstand v0.5: Inhalte sind Entwurf und noch nicht fachlich freigegeben.</p>
         <div className="stats"><div><strong>{areas.length}</strong>Kompetenzbereiche</div><div><strong>{competencies.length}</strong>Unterkompetenzen</div><div><strong>{allExamples.length}</strong>Fachbeispiele</div></div>
         {last && <p style={{ marginTop: 16 }}><a className="btn" href={hrefFor({ kind: 'competency', id: last.id, tab: 'ohne-ki' })}>Zuletzt geöffnet: {last.id} {last.title}</a></p>}
+        </div>
+        <a className="hero-cta" href="#/baukasten">
+          <BaukastenThumb />
+          <span className="cta-title">Gesamten LendA-Baukasten öffnen</span>
+          <span className="cta-sub">Alle Kompetenzen, Aktivitäten und Prüfungsbausteine in einer Ansicht, mit Filtern für Fächer, Jahrgänge, KEL/KA und mehr</span>
+        </a>
       </div>
       <div className="overview-grid">
         {vis.map((a) => (

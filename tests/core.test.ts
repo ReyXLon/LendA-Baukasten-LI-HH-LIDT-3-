@@ -44,6 +44,8 @@ describe('Routing', () => {
     expect(parseHash('#/kompetenzen/1.2')).toEqual({ kind: 'group', id: '1.2' });
     expect(parseHash('#/kompetenzen/1.2.2/mit-ki')).toMatchObject({ kind: 'competency', id: '1.2.2', tab: 'mit-ki' });
     expect(parseHash('#/kompetenzen/9.9.9').kind).toBe('notfound');
+    expect(parseHash('#/baukasten/beispiele')).toEqual({ kind: 'baukasten', view: 'beispiele' });
+    expect(parseHash('#/baukasten')).toEqual({ kind: 'baukasten', view: 'voll' });
   });
   it('Rundlauf', () => {
     const r = parseHash('#/kompetenzen/1.2.2/lenda/1.2.2-lenda-afb2');

@@ -67,6 +67,7 @@ export type Route =
   | { kind: 'area'; id: string }
   | { kind: 'group'; id: string }
   | { kind: 'competency'; id: string; tab: TabKey; example?: string }
+  | { kind: 'baukasten'; view: 'voll' | 'beispiele' }
   | { kind: 'favorites' }
   | { kind: 'feedback' }
   | { kind: 'search'; q: string }

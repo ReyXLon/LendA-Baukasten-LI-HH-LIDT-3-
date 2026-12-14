@@ -90,6 +90,7 @@ export function Navigation({ route }: { route: Route }) {
         })}
       </ul>
       <ul className="nav-extra">
+        <li><a className="tree-link" href="#/baukasten" aria-current={route.kind === 'baukasten' ? 'page' : undefined}><span>Gesamtansicht Baukasten</span></a></li>
         <li><a className="tree-link" href="#/merkliste"><span>Merkliste</span><span className="n">{state.favorites.length}</span></a></li>
         <li><a className="tree-link" href="#/feedback"><span>Feedback-Sammelkorb</span></a></li>
       </ul>

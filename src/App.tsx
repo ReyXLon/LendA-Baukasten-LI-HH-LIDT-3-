@@ -9,6 +9,7 @@ import { Navigation } from './components/navigation/Navigation';
 import { FilterPanel } from './components/filters/FilterPanel';
 import { CompetencyView } from './components/competency/CompetencyView';
 import { Home, AreaOverview, GroupOverview, Favorites, SearchPage } from './components/competency/Overviews';
+import { Baukasten } from './components/competency/Baukasten';
 import { FeedbackBasket } from './components/feedback/FeedbackBasket';
 import { FeedbackDialog, SettingsDialog, HelpDialog } from './components/feedback/Dialogs';
 
@@ -58,6 +59,7 @@ export function App() {
     case 'area': page = <AreaOverview area={areaById.get(route.id)!} />; break;
     case 'group': page = <GroupOverview group={groupById.get(route.id)!} />; break;
     case 'competency': page = <CompetencyView c={competencyById.get(route.id)!} tab={route.tab} example={route.example} />; break;
+    case 'baukasten': page = <Baukasten view={route.view} />; break;
     case 'favorites': page = <Favorites />; break;
     case 'feedback': page = <FeedbackBasket />; break;
     case 'search': page = <SearchPage q={route.q} />; break;

@@ -9,6 +9,7 @@ export function parseHash(hash: string): Route {
   const [pathRaw, queryRaw = ''] = h.split('?');
   const parts = pathRaw.split('/').filter(Boolean).map(decodeURIComponent);
   if (parts.length === 0) return { kind: 'home' };
+  if (parts[0] === 'baukasten') return { kind: 'baukasten', view: parts[1] === 'beispiele' ? 'beispiele' : 'voll' };
   if (parts[0] === 'merkliste') return { kind: 'favorites' };
   if (parts[0] === 'feedback') return { kind: 'feedback' };
   if (parts[0] === 'suche') return { kind: 'search', q: new URLSearchParams(queryRaw).get('q') ?? '' };
@@ -31,6 +32,7 @@ export function hrefFor(route: Route): string {
     case 'group': return `#/kompetenzen/${route.id}`;
     case 'competency':
       return `#/kompetenzen/${route.id}/${route.tab}${route.example ? `/${route.example}` : ''}`;
+    case 'baukasten': return route.view === 'beispiele' ? '#/baukasten/beispiele' : '#/baukasten';
     case 'favorites': return '#/merkliste';
     case 'feedback': return '#/feedback';
     case 'search': return `#/suche?q=${encodeURIComponent(route.q)}`;
