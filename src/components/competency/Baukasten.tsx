@@ -174,7 +174,7 @@ function Toggles({ view, idp, extra }: { view: 'voll' | 'beispiele'; idp: string
             {GRADE_BANDS.map((g) => <Tog key={g.id} on={f.grades.includes(g.id)} onClick={() => set('grades', toggle(f.grades, g.id))}>{g.label}</Tog>)}
           </div></div>
       </div>
-      <p className="bk-hint">Keine Auswahl in einer Gruppe heißt: alles ist sichtbar. {extra ?? 'Fächer wählst du im Filterpanel rechts.'}</p>
+      {extra && <p className="bk-hint">{extra}</p>}
     </>
   );
 }
@@ -286,7 +286,7 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
 
   return (
     <div className={view === 'beispiele' ? 'bk-compact' : ''}>
-      <div className="page-intro"><h1>LendA-Baukasten</h1><p>{view === 'voll' ? 'Alle Kompetenzen mit Fachbeispielen, Aktivitäten, Prüfungsbausteinen und KEL in einer Ansicht. Entwurf, fachlich nicht freigegeben.' : 'Nur Kompetenzname und konkrete Fachbeispiele.'}</p></div>
+      <div className="page-intro"><h1>LendA-Baukasten</h1></div>
       <div className="bk-bar" ref={barRef} role="region" aria-label="Ansicht und Inhalte wählen">
         <div className="bk-row">
           <div className="seg" role="group" aria-label="Ansicht">

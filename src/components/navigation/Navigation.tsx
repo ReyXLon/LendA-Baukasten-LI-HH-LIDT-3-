@@ -68,7 +68,7 @@ export function Navigation({ route }: { route: Route }) {
   return (
     <nav aria-label="Kompetenzbereiche" className="panel side nav-col">
       <a className="tree-main" href="#/" aria-current={onBk ? 'page' : undefined}><span>LendA-Baukasten</span></a>
-      <p className="filter-scope" aria-live="polite">{bk.items.length} von {total} Kompetenzen in der Gesamtansicht{activeFilterCount(f) > 0 ? ' (gefiltert)' : ''}. Zum Anspringen anklicken:</p>
+      <p className="sr-only" aria-live="polite">{bk.items.length} von {total} Kompetenzen in der Gesamtansicht{activeFilterCount(f) > 0 ? ' (gefiltert)' : ''}.</p>
       {visibleAreas.map((a) => (
         <div key={a.id} className="jump-block">
           <div className="jump-area">{a.number} {a.name}</div>
