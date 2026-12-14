@@ -408,3 +408,27 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .tog-individual { width: 100%; display: flex; align-items: center; gap: 6px; margin-top: var(--s-4); padding: 8px 10px; border: 1.5px solid var(--line); border-radius: var(--r-2); background: var(--surface-2); font-weight: 700; font-size: var(--fs-1); text-align: left; }
 .tog-individual .icon { transition: transform .15s; }
 .tog-individual[aria-expanded="true"] .icon { transform: rotate(90deg); }
+
+/* Navigation: Sprungliste mit vollem Titel */
+.jump-block { margin-bottom: 4px; }
+.jump-group { display: flex; gap: 6px; font-size: 12px; font-weight: 700; color: var(--ka); margin: 8px 0 2px; line-height: 1.3; }
+.jump-group .no { flex: none; }
+.jump-list { list-style: none; margin: 0; padding: 0; }
+.jump-list a { display: flex; gap: 8px; align-items: baseline; padding: 5px 8px; border-radius: 8px; border-left: 3px solid transparent; font-size: 13.5px; line-height: 1.35; color: var(--ink); text-decoration: none; }
+.jump-list a .no { flex: none; min-width: 34px; font-weight: 800; color: var(--ka); }
+.jump-list a:hover { background: var(--ka-l); }
+.jump-list a.cur { background: var(--ka-bg); border-left-color: var(--ka); font-weight: 700; }
+.jump-list a.dim { opacity: .45; }
+
+/* Mitlaufende Kompaktleiste */
+.bk-sticky { position: sticky; top: var(--hdr, 70px); z-index: 25; height: 0; }
+.bk-compact-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; background: var(--surface); border: 1px solid var(--line); border-radius: 0 0 var(--r-2) var(--r-2); padding: 6px 12px; box-shadow: var(--shadow); min-height: 48px; }
+.bk-fbtn .count { margin-left: 2px; }
+.bk-sum { flex: 1 1 160px; min-width: 0; font-size: var(--fs-0); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bk-n { font-size: 12px; color: var(--mute); white-space: nowrap; }
+.bk-overlay { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-2); box-shadow: 0 12px 32px rgba(0,0,0,.22); padding: var(--s-3) var(--s-4); margin-top: 6px; max-height: calc(100vh - var(--hdr, 70px) - 80px); overflow: auto; display: flex; flex-wrap: wrap; gap: 10px 16px; }
+.bk-overlay .bk-hint { flex-basis: 100%; }
+.bk-ov-foot { flex-basis: 100%; display: flex; justify-content: flex-end; }
+.linklike { background: none; border: 0; padding: 0; color: var(--ka); text-decoration: underline; font: inherit; cursor: pointer; }
+@media print { .bk-sticky { display: none; } }
+.bk-overlay > .bk-row { flex-basis: 100%; }

@@ -3,7 +3,7 @@ import type { Competency, ExampleCard } from '../../types';
 import { areas, subjects } from '../../data';
 import { buildList, takePendingJump } from '../../services/baukasten';
 import { hrefFor } from '../../services/router';
-import { cardMatches, modeAllowed, activeFilterCount, FORMATS, GRADE_BANDS, AFB_LEVELS, toggle, emptyFilters } from '../../services/filters';
+import { cardMatches, modeAllowed, activeFilterCount, FORMATS, GRADE_BANDS, PARTS, AFB_LEVELS, toggle, emptyFilters } from '../../services/filters';
 import { useStore } from '../../hooks/store';
 import { truncate } from '../../utils/text';
 import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
@@ -80,17 +80,119 @@ function Tog({ on, onClick, children, dot, title }: { on: boolean; onClick: () =
   return <button type="button" className="seg-btn" aria-pressed={on} onClick={onClick} title={title}>{dot && <i className="dot" style={{ background: dot }} aria-hidden="true" />}{children}</button>;
 }
 
+function Toggles({ view, idp, extra }: { view: 'voll' | 'beispiele'; idp: string; extra?: React.ReactNode }) {
+  const { state, setFilters } = useStore();
+  const f = state.filters;
+  const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setFilters((c) => ({ ...c, [k]: v }));
+  const ka = f.formats.includes('ka-papier') && f.formats.includes('ka-hybrid');
+  const kel = f.formats.includes('kel-hybrid');
+  const toggleKa = () => set('formats', ka ? f.formats.filter((x) => !x.startsWith('ka-')) : [...new Set([...f.formats, 'ka-papier', 'ka-hybrid'])]);
+  return (
+    <>
+      <div className="bk-row">
+        <div className="seg-wrap"><span className="seg-label" id={idp + 'lbl-ki'}>Seitentyp</span>
+          <div className="seg" role="group" aria-labelledby={idp + 'lbl-ki'}>
+            <Tog on={f.modes.includes('ohneki')} onClick={() => set('modes', toggle(f.modes, 'ohneki'))} dot="var(--ohne-b2)">Ohne KI</Tog>
+            <Tog on={f.modes.includes('mitki')} onClick={() => set('modes', toggle(f.modes, 'mitki'))} dot="var(--ki)">Mit KI</Tog>
+          </div></div>
+        {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id={idp + 'lbl-parts'}>Inhalte</span>
+          <div className="seg" role="group" aria-labelledby={idp + 'lbl-parts'}>
+            <Tog on={f.parts.includes('beispiele')} onClick={() => set('parts', toggle(f.parts, 'beispiele'))}>Fachbeispiele</Tog>
+            <Tog on={f.parts.includes('vorbereitung')} onClick={() => set('parts', toggle(f.parts, 'vorbereitung'))}>Aktivitäten</Tog>
+            <Tog on={f.parts.includes('bausteine')} onClick={() => set('parts', toggle(f.parts, 'bausteine'))}>Prüfungsbausteine</Tog>
+            <Tog on={f.parts.includes('pruefung')} onClick={() => set('parts', toggle(f.parts, 'pruefung'))}>Prüfungsaufbau</Tog>
+          </div></div>}
+        {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id={idp + 'lbl-fmt'}>Format</span>
+          <div className="seg" role="group" aria-labelledby={idp + 'lbl-fmt'}>
+            <Tog on={ka} onClick={toggleKa} title="Klassenarbeit auf Papier und hybrid">KA</Tog>
+            <Tog on={kel} onClick={() => set('formats', toggle(f.formats, 'kel-hybrid'))} title="Klausurersatzleistung">KEL</Tog>
+          </div></div>}
+        {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id={idp + 'lbl-afb'}>AFB</span>
+          <div className="seg" role="group" aria-labelledby={idp + 'lbl-afb'}>
+            {AFB_LEVELS.map((a) => <Tog key={a} on={f.afb.includes(a)} onClick={() => set('afb', toggle(f.afb, a))}>{a}</Tog>)}
+          </div></div>}
+        <div className="seg-wrap"><span className="seg-label" id={idp + 'lbl-jg'}>Jahrgang</span>
+          <div className="seg" role="group" aria-labelledby={idp + 'lbl-jg'}>
+            {GRADE_BANDS.map((g) => <Tog key={g.id} on={f.grades.includes(g.id)} onClick={() => set('grades', toggle(f.grades, g.id))}>{g.label}</Tog>)}
+          </div></div>
+      </div>
+      <p className="bk-hint">Keine Auswahl in einer Gruppe heißt: alles ist sichtbar. {extra ?? 'Fächer wählst du im Filterpanel rechts.'}</p>
+    </>
+  );
+}
+
+function summary(f: import('../../types').Filters): string {
+  const out: string[] = [];
+  if (f.modes.length) out.push(f.modes.map((m) => (m === 'ohneki' ? 'Ohne KI' : 'Mit KI')).join(' + '));
+  if (f.parts.length) out.push(f.parts.map((x) => PARTS.find((p) => p.id === x)?.label ?? x).join(', '));
+  if (f.formats.length) out.push(f.formats.map((x) => FORMATS.find((p) => p.id === x)?.label ?? x).join(', '));
+  if (f.afb.length) out.push('AFB ' + f.afb.join('/'));
+  if (f.grades.length) out.push('Jg. ' + f.grades.map((g) => GRADE_BANDS.find((b) => b.id === g)?.label ?? g).join(', '));
+  if (f.subjects.length) out.push(f.subjects.length + (f.subjects.length === 1 ? ' Fach' : ' Fächer'));
+  return out.join(' · ');
+}
+
+/** Schlanke, mitwandernde Filterleiste; klappt die vollen Toggles als Overlay auf. */
+function CompactBar({ view, visible, count, cards, onTop }: { view: 'voll' | 'beispiele'; visible: boolean; count: number; cards: number; onTop: () => void }) {
+  const { state, setFilters, setPrefs } = useStore();
+  const f = state.filters;
+  const [open, setOpen] = useState(false);
+  const btn = useRef<HTMLButtonElement>(null);
+  const root = useRef<HTMLDivElement>(null);
+  const active = activeFilterCount(f);
+  useEffect(() => { if (!visible) setOpen(false); }, [visible]);
+  useEffect(() => {
+    if (!open) return;
+    const key = (e: KeyboardEvent) => { if (e.key === 'Escape') { setOpen(false); btn.current?.focus(); } };
+    const down = (e: MouseEvent) => { if (root.current && !root.current.contains(e.target as Node)) setOpen(false); };
+    document.addEventListener('keydown', key); document.addEventListener('mousedown', down);
+    return () => { document.removeEventListener('keydown', key); document.removeEventListener('mousedown', down); };
+  }, [open]);
+  if (!visible) return null;
+  const sum = summary(f);
+  return (
+    <div className="bk-sticky" ref={root}>
+      <div className="bk-compact-bar" role="region" aria-label="Filter (mitlaufend)">
+        <button ref={btn} type="button" className="btn small bk-fbtn" aria-expanded={open} aria-controls="bk-overlay" onClick={() => setOpen((v) => !v)}>
+          <Icon name="filter" /> Filter{active > 0 && <span className="count">{active}</span>}<span className="chev" aria-hidden="true">{open ? '▴' : '▾'}</span>
+        </button>
+        <span className="bk-sum" title={sum || undefined}>{sum || 'Keine Filter aktiv – alles sichtbar'}</span>
+        <span className="bk-n" role="status">{count} Kompetenzen · {cards} Beispiele</span>
+        {active > 0 && <button type="button" className="btn small ghost" onClick={() => setFilters(emptyFilters())}>Zurücksetzen</button>}
+        <button type="button" className="btn small ghost" onClick={onTop} title="Zur vollständigen Leiste am Seitenanfang">↑ Oben</button>
+      </div>
+      {open && (
+        <div id="bk-overlay" className="bk-overlay" role="dialog" aria-label="Filter anpassen">
+          <Toggles view={view} idp="o-" extra={<button type="button" className="linklike" onClick={() => { setPrefs({ filterOpen: true }); setOpen(false); }}>Fächer im Filterpanel wählen</button>} />
+          <div className="bk-ov-foot"><button type="button" className="btn small" onClick={() => { setOpen(false); btn.current?.focus(); }}>Schließen</button></div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
   const { state, setFilters } = useStore();
   const f = state.filters;
   const [limit, setLimit] = useState(STEP);
   const [toolNote, setToolNote] = useState(false);
   const sentinel = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
+  const [stuck, setStuck] = useState(false);
+  useEffect(() => {
+    const hdr = document.querySelector<HTMLElement>('.app-header');
+    const setVar = () => document.documentElement.style.setProperty('--hdr', (hdr?.offsetHeight ?? 70) + 'px');
+    setVar();
+    const ro = hdr ? new ResizeObserver(setVar) : null; if (hdr) ro?.observe(hdr);
+    return () => ro?.disconnect();
+  }, []);
+  useEffect(() => {
+    const el = barRef.current; if (!el) return;
+    const h = document.querySelector<HTMLElement>('.app-header')?.offsetHeight ?? 70;
+    const io = new IntersectionObserver(([e]) => setStuck(!e.isIntersecting && e.boundingClientRect.top < h), { rootMargin: `-${h}px 0px 0px 0px` });
+    io.observe(el); return () => io.disconnect();
+  }, []);
   const list = useMemo(() => buildList(f), [f]);
-  const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setFilters((c) => ({ ...c, [k]: v }));
-  const ka = f.formats.includes('ka-papier') && f.formats.includes('ka-hybrid');
-  const kel = f.formats.includes('kel-hybrid');
-  const toggleKa = () => set('formats', ka ? f.formats.filter((x) => !x.startsWith('ka-')) : [...new Set([...f.formats, 'ka-papier', 'ka-hybrid'])]);
 
   useEffect(() => setLimit(STEP), [f, view]);
   useEffect(() => {
@@ -127,7 +229,7 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
   return (
     <div className={view === 'beispiele' ? 'bk-compact' : ''}>
       <div className="page-intro"><h1>LendA-Baukasten</h1><p>{view === 'voll' ? 'Alle Kompetenzen mit Fachbeispielen, Aktivitäten, Prüfungsbausteinen und KEL in einer Ansicht. Entwurf, fachlich nicht freigegeben.' : 'Nur Kompetenzname und konkrete Fachbeispiele.'}</p></div>
-      <div className="bk-bar" role="region" aria-label="Ansicht und Inhalte wählen">
+      <div className="bk-bar" ref={barRef} role="region" aria-label="Ansicht und Inhalte wählen">
         <div className="bk-row">
           <div className="seg" role="group" aria-label="Ansicht">
             <a href="#/" aria-current={view === 'voll' ? 'page' : undefined}>Gesamtansicht</a>
@@ -138,36 +240,10 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
           <button className="btn small ghost" onClick={() => setFilters(emptyFilters())} disabled={active === 0}>Alle Filter zurücksetzen</button>
           <span className="info" role="status">{list.items.length} Kompetenzen · {list.cards} Fachbeispiele{list.hidden ? ` · ${list.hidden} ohne passendes Beispiel ausgeblendet` : ''}</span>
         </div>
-        <div className="bk-row">
-          <div className="seg-wrap"><span className="seg-label" id="lbl-ki">Seitentyp</span>
-            <div className="seg" role="group" aria-labelledby="lbl-ki">
-              <Tog on={f.modes.includes('ohneki')} onClick={() => set('modes', toggle(f.modes, 'ohneki'))} dot="var(--ohne-b2)">Ohne KI</Tog>
-              <Tog on={f.modes.includes('mitki')} onClick={() => set('modes', toggle(f.modes, 'mitki'))} dot="var(--ki)">Mit KI</Tog>
-            </div></div>
-          {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id="lbl-parts">Inhalte</span>
-            <div className="seg" role="group" aria-labelledby="lbl-parts">
-              <Tog on={f.parts.includes('beispiele')} onClick={() => set('parts', toggle(f.parts, 'beispiele'))}>Fachbeispiele</Tog>
-              <Tog on={f.parts.includes('vorbereitung')} onClick={() => set('parts', toggle(f.parts, 'vorbereitung'))}>Aktivitäten</Tog>
-              <Tog on={f.parts.includes('bausteine')} onClick={() => set('parts', toggle(f.parts, 'bausteine'))}>Prüfungsbausteine</Tog>
-              <Tog on={f.parts.includes('pruefung')} onClick={() => set('parts', toggle(f.parts, 'pruefung'))}>Prüfungsaufbau</Tog>
-            </div></div>}
-          {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id="lbl-fmt">Format</span>
-            <div className="seg" role="group" aria-labelledby="lbl-fmt">
-              <Tog on={ka} onClick={toggleKa} title="Klassenarbeit auf Papier und hybrid">KA</Tog>
-              <Tog on={kel} onClick={() => set('formats', toggle(f.formats, 'kel-hybrid'))} title="Klausurersatzleistung">KEL</Tog>
-            </div></div>}
-          {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id="lbl-afb">AFB</span>
-            <div className="seg" role="group" aria-labelledby="lbl-afb">
-              {AFB_LEVELS.map((a) => <Tog key={a} on={f.afb.includes(a)} onClick={() => set('afb', toggle(f.afb, a))}>{a}</Tog>)}
-            </div></div>}
-          <div className="seg-wrap"><span className="seg-label" id="lbl-jg">Jahrgang</span>
-            <div className="seg" role="group" aria-labelledby="lbl-jg">
-              {GRADE_BANDS.map((g) => <Tog key={g.id} on={f.grades.includes(g.id)} onClick={() => set('grades', toggle(f.grades, g.id))}>{g.label}</Tog>)}
-            </div></div>
-        </div>
-        <p className="bk-hint">Keine Auswahl in einer Gruppe heißt: alles ist sichtbar. Fächer wählst du im Filterpanel rechts.</p>
+        <Toggles view={view} idp="" />
         {toolNote && <div className="notice info" style={{ margin: '8px 0 0' }} role="status">Toolempfehlungen sind für einen späteren Schritt vorgesehen. Dann lassen sich je Kompetenz Tools, Plattformen und Websites ein- und ausblenden. Bisher sind keine Inhalte hinterlegt.</div>}
       </div>
+      <CompactBar view={view} visible={stuck} count={list.items.length} cards={list.cards} onTop={() => barRef.current?.scrollIntoView({ block: 'start' })} />
       {list.items.length === 0 && <p className="empty">Keine Kompetenz passt zur Filterauswahl. Filter anpassen oder zurücksetzen.</p>}
       {shown.map(({ c }) => {
         const head = c.areaId !== lastArea ? (lastArea = c.areaId, areas.find((a) => a.id === c.areaId)!) : null;

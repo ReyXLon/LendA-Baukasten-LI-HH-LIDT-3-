@@ -40,20 +40,58 @@ export function Navigation({ route }: { route: Route }) {
   const bk = buildList(f);
   const shownIds = new Set(bk.items.map((x) => x.c.id));
   const onBk = route.kind === 'home' || route.kind === 'baukasten';
+  const [spy, setSpy] = useState<string | null>(null);
+  useEffect(() => {
+    if (!onBk) { setSpy(null); return; }
+    let raf = 0;
+    const calc = () => {
+      raf = 0;
+      let cur: string | null = null;
+      for (const el of document.querySelectorAll<HTMLElement>('.bk-comp')) {
+        if (el.getBoundingClientRect().top <= 200) cur = el.id.slice(3); else break;
+      }
+      setSpy((p) => (p === cur ? p : cur));
+    };
+    const on = () => { if (!raf) raf = requestAnimationFrame(calc); };
+    window.addEventListener('scroll', on, { passive: true });
+    on();
+    return () => { window.removeEventListener('scroll', on); if (raf) cancelAnimationFrame(raf); };
+  }, [onBk]);
+  useEffect(() => {
+    const el = document.querySelector<HTMLElement>('.jump-list a.cur');
+    const box = el?.closest<HTMLElement>('.nav-col');
+    if (!el || !box) return;
+    const er = el.getBoundingClientRect(), br = box.getBoundingClientRect();
+    if (er.top < br.top + 40 || er.bottom > br.bottom - 20) box.scrollTop += er.top - br.top - br.height / 3;
+  }, [spy]);
 
   return (
     <nav aria-label="Kompetenzbereiche" className="panel side nav-col">
       <a className="tree-main" href="#/" aria-current={onBk ? 'page' : undefined}><span>LendA-Baukasten</span></a>
-      <p className="filter-scope" aria-live="polite">{bk.items.length} von {total} Kompetenzen in der Gesamtansicht{activeFilterCount(f) > 0 ? ' (gefiltert)' : ''}. Zum Anspringen wählen:</p>
-      {areas.filter((a) => areaAllowed(f, a.id)).map((a) => (
-        <div key={a.id}>
+      <p className="filter-scope" aria-live="polite">{bk.items.length} von {total} Kompetenzen in der Gesamtansicht{activeFilterCount(f) > 0 ? ' (gefiltert)' : ''}. Zum Anspringen anklicken:</p>
+      {visibleAreas.map((a) => (
+        <div key={a.id} className="jump-block">
           <div className="jump-area">{a.number} {a.name}</div>
-          <div className="jump">
-            {a.competencies.map((c) => (
-              <a key={c.id} href="#/" className={shownIds.has(c.id) ? '' : 'dim'} title={`${c.id} ${c.title}`} aria-label={`${c.id} ${c.title}${shownIds.has(c.id) ? '' : ' (durch Filter ausgeblendet)'}`}
-                onClick={(e) => { e.preventDefault(); if (shownIds.has(c.id)) jumpTo(c.id); }}>{c.id}</a>
-            ))}
-          </div>
+          {a.groups.map((g) => (
+            <div key={g.id}>
+              <div className="jump-group"><span className="no">{g.id}</span><span>{g.title}</span></div>
+              <ul className="jump-list">
+                {g.competencyIds.map((id) => {
+                  const c = competencyById.get(id)!;
+                  const shown = shownIds.has(id);
+                  return (
+                    <li key={id}>
+                      <a href="#/" className={`${shown ? '' : 'dim'}${spy === id ? ' cur' : ''}`} aria-current={spy === id ? 'location' : undefined}
+                        aria-label={`${id} ${c.title}${shown ? '' : ' (durch Filter ausgeblendet)'}`}
+                        onClick={(e) => { e.preventDefault(); if (shown) jumpTo(id); }}>
+                        <span className="no">{id}</span><span>{c.title}</span>
+                      </a>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
         </div>
       ))}
       <button type="button" className="tog-individual" aria-expanded={individual} aria-controls="tree-individual" onClick={() => setIndividual((v) => !v)}>
