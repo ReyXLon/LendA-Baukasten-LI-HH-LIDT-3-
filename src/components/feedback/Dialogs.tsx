@@ -11,10 +11,10 @@ import { Icon } from '../common/Badges';
 
 export function Modal({ title, onClose, children, foot, labelId }: { title: string; onClose: () => void; children: ReactNode; foot?: ReactNode; labelId: string }) {
   const ref = useRef<HTMLDialogElement>(null);
-  useEffect(() => { const d = ref.current; if (d && !d.open) d.showModal(); return () => { if (d?.open) d.close(); }; }, []);
+  useEffect(() => { const d = ref.current; if (d && !d.open) d.showModal(); }, []);
   return (
-    <dialog ref={ref} aria-labelledby={labelId} onClose={onClose} onCancel={onClose}>
-      <div className="dlg-head"><h2 id={labelId}>{title}</h2><button className="icon-btn" aria-label="Schließen" onClick={onClose}><Icon name="close" /></button></div>
+    <dialog ref={ref} aria-labelledby={labelId} onClose={() => { if (ref.current && !ref.current.open) onClose(); }}>
+      <div className="dlg-head"><h2 id={labelId}>{title}</h2><button className="icon-btn" aria-label="Schließen" onClick={() => ref.current?.close()}><Icon name="close" /></button></div>
       {children}
       {foot && <div className="dlg-foot">{foot}</div>}
     </dialog>
