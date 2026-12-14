@@ -12,6 +12,7 @@ export function parseHash(hash: string): Route {
   if (parts[0] === 'baukasten') return { kind: 'baukasten', view: parts[1] === 'beispiele' ? 'beispiele' : 'voll' };
   if (parts[0] === 'merkliste') return { kind: 'favorites' };
   if (parts[0] === 'feedback') return { kind: 'feedback' };
+  if (parts[0] === 'impressum' || parts[0] === 'datenschutz') return { kind: 'legal', page: parts[0] };
   if (parts[0] === 'suche') return { kind: 'search', q: new URLSearchParams(queryRaw).get('q') ?? '' };
   if (parts[0] === 'kompetenzen' && parts[1]) {
     const id = parts[1];
@@ -35,6 +36,7 @@ export function hrefFor(route: Route): string {
     case 'baukasten': return route.view === 'beispiele' ? '#/baukasten/beispiele' : '#/baukasten';
     case 'favorites': return '#/merkliste';
     case 'feedback': return '#/feedback';
+    case 'legal': return `#/${route.page}`;
     case 'search': return `#/suche?q=${encodeURIComponent(route.q)}`;
     default: return '#/';
   }

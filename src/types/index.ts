@@ -70,6 +70,7 @@ export type Route =
   | { kind: 'baukasten'; view: 'voll' | 'beispiele' }
   | { kind: 'favorites' }
   | { kind: 'feedback' }
+  | { kind: 'legal'; page: 'impressum' | 'datenschutz' }
   | { kind: 'search'; q: string }
   | { kind: 'notfound'; hash: string };
 
