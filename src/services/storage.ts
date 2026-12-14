@@ -30,7 +30,7 @@ export function migrateState(raw: any): UserState {
     schemaVersion: SCHEMA_VERSION,
     filters: {
       subjects: arr(f.subjects), grades: arr(f.grades) as Filters['grades'], modes: arr(f.modes) as Filters['modes'],
-      areas: arr(f.areas), formats: arr(f.formats), afb: arr(f.afb) as Filters['afb'],
+      areas: arr(f.areas), formats: arr(f.formats), afb: arr(f.afb) as Filters['afb'], parts: arr(f.parts) as Filters['parts'],
     },
     lastCompetency: typeof s.lastCompetency === 'string' ? s.lastCompetency : null,
     favorites: arr(s.favorites),

@@ -1,6 +1,6 @@
 import type { Filters } from '../../types';
 import { areas, subjects } from '../../data';
-import { GRADE_BANDS, FORMATS, AFB_LEVELS, activeFilterCount, toggle } from '../../services/filters';
+import { PARTS, GRADE_BANDS, FORMATS, AFB_LEVELS, activeFilterCount, toggle } from '../../services/filters';
 import { useStore } from '../../hooks/store';
 import { Icon } from '../common/Badges';
 
@@ -42,6 +42,7 @@ export function FilterPanel({ matchCount, onClose }: Props) {
     ...f.modes.map((id) => ({ key: 'm' + id, label: id === 'ohneki' ? 'Ohne KI' : 'Mit KI', remove: () => set('modes', f.modes.filter((x) => x !== id)) })),
     ...f.areas.map((id) => ({ key: 'a' + id, label: 'Bereich ' + id.replace('F', ''), remove: () => set('areas', f.areas.filter((x) => x !== id)) })),
     ...f.formats.map((id) => ({ key: 'f' + id, label: FORMATS.find((x) => x.id === id)?.label ?? id, remove: () => set('formats', f.formats.filter((x) => x !== id)) })),
+    ...f.parts.map((id) => ({ key: 'p' + id, label: PARTS.find((x) => x.id === id)?.label ?? id, remove: () => set('parts', f.parts.filter((x) => x !== id)) })),
     ...f.afb.map((id) => ({ key: 'b' + id, label: 'AFB ' + id, remove: () => set('afb', f.afb.filter((x) => x !== id)) })),
   ];
 
@@ -66,6 +67,7 @@ export function FilterPanel({ matchCount, onClose }: Props) {
       <Group title="Jahrgangsstufen" options={GRADE_BANDS} selected={f.grades} onChange={(v) => set('grades', v)} />
       <Group title="Ohne KI / Mit KI" options={[{ id: 'ohneki', label: 'Ohne KI' }, { id: 'mitki', label: 'Mit KI' }] as { id: 'ohneki' | 'mitki'; label: string }[]} selected={f.modes} onChange={(v) => set('modes', v)} />
       <Group title="Kompetenzbereiche" options={areas.map((a) => ({ id: a.id, label: `${a.number} ${a.name}` }))} selected={f.areas} onChange={(v) => set('areas', v)} />
+      <Group title="Angezeigte Inhalte" hint="Gesamtansicht: nur gewählte Bausteine zeigen" options={PARTS} selected={f.parts} onChange={(v) => set('parts', v)} />
       <Group title="LendA-Formate" hint="wirkt auf den Reiter LendA" options={FORMATS} selected={f.formats} onChange={(v) => set('formats', v)} />
       <Group title="AFB" hint="wirkt auf Prüfungsbausteine" options={AFB_LEVELS.map((a) => ({ id: a, label: 'AFB ' + a }))} selected={f.afb} onChange={(v) => set('afb', v)} />
       <p className="filter-scope">Innerhalb einer Gruppe gilt ODER, zwischen Gruppen UND. Fach und Jahrgang beziehen sich auf dieselbe Beispielkarte.</p>

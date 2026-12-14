@@ -9,12 +9,16 @@ export const FORMATS = [
   { id: 'ka-hybrid', label: 'KA hybrid' },
   { id: 'kel-hybrid', label: 'KEL hybrid' },
 ];
+export const PARTS: { id: import('../types').Part; label: string }[] = [
+  { id: 'beispiele', label: 'Fachbeispiele' }, { id: 'vorbereitung', label: 'Vorbereitende Aktivitäten' },
+  { id: 'bausteine', label: 'Prüfungsbausteine (AFB)' }, { id: 'pruefung', label: 'Prüfungsaufbau und KEL' },
+];
 export const AFB_LEVELS = ['I', 'II', 'III'] as const;
 
-export const emptyFilters = (): Filters => ({ subjects: [], grades: [], modes: [], areas: [], formats: [], afb: [] });
+export const emptyFilters = (): Filters => ({ subjects: [], grades: [], modes: [], areas: [], formats: [], afb: [], parts: [] });
 
 export function activeFilterCount(f: Filters): number {
-  return f.subjects.length + f.grades.length + f.modes.length + f.areas.length + f.formats.length + f.afb.length;
+  return f.subjects.length + f.grades.length + f.modes.length + f.areas.length + f.formats.length + f.afb.length + f.parts.length;
 }
 
 /** Fach und Jahrgang beziehen sich immer auf dieselbe Karte (UND); innerhalb einer Gruppe ODER. */

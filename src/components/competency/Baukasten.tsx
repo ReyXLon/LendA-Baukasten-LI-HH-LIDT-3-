@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Competency, ExampleCard } from '../../types';
 import { areas, subjects } from '../../data';
+import { buildList, takePendingJump } from '../../services/baukasten';
 import { hrefFor } from '../../services/router';
-import { cardMatches, modeAllowed, areaAllowed, activeFilterCount, FORMATS, GRADE_BANDS } from '../../services/filters';
+import { cardMatches, modeAllowed, activeFilterCount, FORMATS, GRADE_BANDS, AFB_LEVELS, toggle, emptyFilters } from '../../services/filters';
 import { useStore } from '../../hooks/store';
 import { truncate } from '../../utils/text';
 import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
@@ -37,34 +38,37 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
   const comps = a.components.filter((x) => !f.afb.length || f.afb.includes(x.afb));
   const vars = a.variants.filter((v) => !v.id.endsWith('kel-hybrid') && (!f.formats.length || f.formats.some((x) => v.id.endsWith(x))));
   const showKel = !f.formats.length || f.formats.includes('kel-hybrid');
-  const full = view === 'voll';
+  const has = (p: import('../../types').Part) => view === 'voll' && (!f.parts.length || f.parts.includes(p));
+  const showEx = view === 'beispiele' || !f.parts.length || f.parts.includes('beispiele');
+  const formatSel = f.formats.length > 0;
   return (
     <section className="bk-comp" id={`bk-${c.id}`} aria-labelledby={`bkh-${c.id}`}>
       <div className="bk-head">
         <span className="no">{c.id}</span>
         <h3 id={`bkh-${c.id}`}><a href={hrefFor({ kind: 'competency', id: c.id, tab: 'ohne-ki' })}>{c.title}</a></h3>
       </div>
-      {ohne.length > 0 && <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{ohne.length} Fachbeispiele</h4><MiniCards c={c} cards={ohne} ki={false} /></div>}
-      {mit.length > 0 && <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{mit.length} Fachbeispiele <AmpelBadge ampel={c.withAI.ampel} /></h4><MiniCards c={c} cards={mit} ki /></div>}
-      {full && (
+      {showEx && ohne.length > 0 && <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{ohne.length} Fachbeispiele</h4><MiniCards c={c} cards={ohne} ki={false} /></div>}
+      {showEx && mit.length > 0 && <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{mit.length} Fachbeispiele <AmpelBadge ampel={c.withAI.ampel} /></h4><MiniCards c={c} cards={mit} ki /></div>}
+      {(has('bausteine') || has('vorbereitung') || has('pruefung')) && (
         <div className="bk-sec lenda">
           <h4><span className="tag">LENDA</span>Vorbereiten und Prüfen</h4>
-          {comps.length > 0 && (
+          {has('bausteine') && comps.length > 0 && (
             <table className="afb-table"><tbody>{comps.map((x) => (
               <tr key={x.id}><td><AfbChip afb={x.afb} /></td><td><span className="lbl">Auftrag</span>{x.task}</td><td><span className="lbl">Nachweis</span>{x.evidence}</td></tr>
             ))}</tbody></table>
           )}
-          <div className="bk-mini">
+          {has('vorbereitung') && <div className="bk-mini">
             {a.preparation.map((p) => <div key={p.id}><div className="prep-title"><span className="num">{p.number}</span><span>{p.title}<span className="zt">{p.duration}</span></span></div><p style={{ margin: 0 }}>{p.learners}</p></div>)}
-          </div>
-          <div className="bk-mini">
+          </div>}
+          {has('pruefung') && <div className="bk-mini">
             {vars.map((v) => <div key={v.id}><div className="vtitle">{v.title}</div><dl className="dl">{v.fields.slice(0, 5).map((x) => <FragmentRow key={x.label} l={x.label} t={x.text} />)}</dl></div>)}
             {showKel && (
               <div className="kel"><div className="vtitle" style={{ color: 'var(--kel)' }}>KEL: {a.kel.title} <AmpelBadge ampel={a.kel.ampel} /></div>
                 {a.kel.products.map((p) => <p key={p.label} style={{ margin: '0 0 6px' }}><span className="lbl">{p.label}</span>{p.text}</p>)}
                 {a.kel.aiRules.map((r) => <p key={r.label} style={{ margin: '0 0 6px', fontSize: 'var(--fs-0)' }}><span className="lbl">KI-Regel · {r.label}</span>{r.text}</p>)}</div>
             )}
-          </div>
+          </div>}
+          {formatSel && !has('pruefung') && <p className="filter-scope" style={{ margin: '8px 0 0' }}>Formatfilter aktiv: „Prüfungsaufbau und KEL“ unter „Inhalte“ einblenden.</p>}
         </div>
       )}
     </section>
@@ -72,26 +76,21 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
 }
 function FragmentRow({ l, t }: { l: string; t: string }) { return <><dt>{l}</dt><dd>{t}</dd></>; }
 
+function Tog({ on, onClick, children, dot, title }: { on: boolean; onClick: () => void; children: React.ReactNode; dot?: string; title?: string }) {
+  return <button type="button" className="seg-btn" aria-pressed={on} onClick={onClick} title={title}>{dot && <i className="dot" style={{ background: dot }} aria-hidden="true" />}{children}</button>;
+}
+
 export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
-  const { state } = useStore();
+  const { state, setFilters } = useStore();
   const f = state.filters;
   const [limit, setLimit] = useState(STEP);
+  const [toolNote, setToolNote] = useState(false);
   const sentinel = useRef<HTMLDivElement>(null);
-  const filtering = f.subjects.length + f.grades.length > 0;
-
-  const list = useMemo(() => {
-    const out: { c: Competency; n: number }[] = [];
-    let hidden = 0;
-    for (const a of areas) {
-      if (!areaAllowed(f, a.id)) continue;
-      for (const c of a.competencies) {
-        const n = (modeAllowed(f, 'ohneki') ? c.withoutAI.examples.filter((e) => cardMatches(e, f)).length : 0) + (modeAllowed(f, 'mitki') ? c.withAI.examples.filter((e) => cardMatches(e, f)).length : 0);
-        if (filtering && n === 0) { hidden++; continue; }
-        out.push({ c, n });
-      }
-    }
-    return { items: out, hidden, cards: out.reduce((s, x) => s + x.n, 0) };
-  }, [f, filtering]);
+  const list = useMemo(() => buildList(f), [f]);
+  const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setFilters((c) => ({ ...c, [k]: v }));
+  const ka = f.formats.includes('ka-papier') && f.formats.includes('ka-hybrid');
+  const kel = f.formats.includes('kel-hybrid');
+  const toggleKa = () => set('formats', ka ? f.formats.filter((x) => !x.startsWith('ka-')) : [...new Set([...f.formats, 'ka-papier', 'ka-hybrid'])]);
 
   useEffect(() => setLimit(STEP), [f, view]);
   useEffect(() => {
@@ -103,33 +102,73 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
     const before = () => setLimit(Infinity);
     window.addEventListener('beforeprint', before); return () => window.removeEventListener('beforeprint', before);
   }, []);
+  // Sprungnavigation aus der Seitenleiste: Ziel merken, Liste bis dorthin rendern, dann scrollen
+  const [target, setTarget] = useState<string | null>(null);
+  useEffect(() => {
+    const go = () => { const id = takePendingJump(); if (id) setTarget(id); };
+    go(); window.addEventListener('bk-jump', go); return () => window.removeEventListener('bk-jump', go);
+  }, []);
+  const targetIdx = target ? list.items.findIndex((x) => x.c.id === target) : -1;
+  const effLimit = Math.max(limit, targetIdx >= 0 ? targetIdx + STEP : 0);
+  useEffect(() => {
+    if (!target) return;
+    if (targetIdx < 0) { setTarget(null); return; }
+    const timers = [60, 350, 800, 1100].map((ms) => setTimeout(() => document.getElementById(`bk-${target}`)?.scrollIntoView({ block: 'start' }), ms));
+    const done = setTimeout(() => { document.getElementById(`bk-${target}`)?.scrollIntoView({ block: 'start' }); document.getElementById(`bk-${target}`)?.querySelector<HTMLElement>('a')?.focus({ preventScroll: true }); setLimit((l) => Math.max(l, targetIdx + STEP)); setTarget(null); }, 1300);
+    return () => { timers.forEach(clearTimeout); clearTimeout(done); };
+  }, [target, targetIdx]);
 
-  const shown = list.items.slice(0, limit);
-  const summary = [
-    ...f.subjects.map((id) => subjects.find((s) => s.id === id)?.label ?? id),
-    ...f.grades.map((g) => 'Jg ' + GRADE_BANDS.find((x) => x.id === g)?.label),
-    ...f.modes.map((m) => (m === 'ohneki' ? 'Ohne KI' : 'Mit KI')),
-    ...f.formats.map((x) => FORMATS.find((y) => y.id === x)?.label),
-    ...f.afb.map((x) => 'AFB ' + x),
-    ...f.areas.map((x) => 'Bereich ' + x.replace('F', '')),
-  ].join(' · ');
+  const shown = list.items.slice(0, effLimit);
   let lastArea = '';
+  const active = activeFilterCount(f);
+  const GRADE_DOT = undefined;
+  void GRADE_DOT; void subjects; void cardMatches; void modeAllowed; void FORMATS; void GRADE_BANDS;
 
   return (
     <div className={view === 'beispiele' ? 'bk-compact' : ''}>
-      <div className="overview-head"><h1>{view === 'voll' ? 'LendA-Baukasten: Gesamtansicht' : 'LendA-Baukasten: Beispielansicht'}</h1>
-        <p style={{ margin: 0 }}>{view === 'voll'
-          ? 'Alle Kompetenzen mit Fachbeispielen, vorbereitenden Aktivitäten, Prüfungsbausteinen und KEL in einer Ansicht. Filter wirken auf die Karten und die LendA-Bausteine.'
-          : 'Nur Kompetenzname und konkrete Fachbeispiele.'}</p></div>
-      <div className="bk-bar" role="region" aria-label="Ansicht und Filterstand">
-        <div className="seg" role="group" aria-label="Ansicht wählen">
-          <a href="#/baukasten" aria-current={view === 'voll' ? 'page' : undefined}>Gesamtansicht</a>
-          <a href="#/baukasten/beispiele" aria-current={view === 'beispiele' ? 'page' : undefined}>Beispielansicht</a>
+      <div className="page-intro"><h1>LendA-Baukasten</h1><p>{view === 'voll' ? 'Alle Kompetenzen mit Fachbeispielen, Aktivitäten, Prüfungsbausteinen und KEL in einer Ansicht. Entwurf, fachlich nicht freigegeben.' : 'Nur Kompetenzname und konkrete Fachbeispiele.'}</p></div>
+      <div className="bk-bar" role="region" aria-label="Ansicht und Inhalte wählen">
+        <div className="bk-row">
+          <div className="seg" role="group" aria-label="Ansicht">
+            <a href="#/" aria-current={view === 'voll' ? 'page' : undefined}>Gesamtansicht</a>
+            <a href="#/baukasten/beispiele" aria-current={view === 'beispiele' ? 'page' : undefined}>Beispielansicht</a>
+          </div>
+          <button className="seg-single" aria-pressed={toolNote} onClick={() => setToolNote((v) => !v)} title="Toolempfehlungen (in Vorbereitung)">Tools · folgt</button>
+          <button className="btn small" onClick={() => { setLimit(Infinity); setTimeout(() => window.print(), 150); }}><Icon name="print" /> Drucken</button>
+          <button className="btn small ghost" onClick={() => setFilters(emptyFilters())} disabled={active === 0}>Alle Filter zurücksetzen</button>
+          <span className="info" role="status">{list.items.length} Kompetenzen · {list.cards} Fachbeispiele{list.hidden ? ` · ${list.hidden} ohne passendes Beispiel ausgeblendet` : ''}</span>
         </div>
-        <button className="btn small" onClick={() => { setLimit(Infinity); setTimeout(() => window.print(), 150); }}><Icon name="print" /> Drucken</button>
-        <span className="info" role="status">{list.items.length} Kompetenzen · {list.cards} Fachbeispiele{activeFilterCount(f) ? ` · Filter: ${summary}` : ' · keine Filter aktiv'}{list.hidden ? ` · ${list.hidden} ohne passendes Beispiel ausgeblendet` : ''}</span>
+        <div className="bk-row">
+          <div className="seg-wrap"><span className="seg-label" id="lbl-ki">Seitentyp</span>
+            <div className="seg" role="group" aria-labelledby="lbl-ki">
+              <Tog on={f.modes.includes('ohneki')} onClick={() => set('modes', toggle(f.modes, 'ohneki'))} dot="var(--ohne-b2)">Ohne KI</Tog>
+              <Tog on={f.modes.includes('mitki')} onClick={() => set('modes', toggle(f.modes, 'mitki'))} dot="var(--ki)">Mit KI</Tog>
+            </div></div>
+          {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id="lbl-parts">Inhalte</span>
+            <div className="seg" role="group" aria-labelledby="lbl-parts">
+              <Tog on={f.parts.includes('beispiele')} onClick={() => set('parts', toggle(f.parts, 'beispiele'))}>Fachbeispiele</Tog>
+              <Tog on={f.parts.includes('vorbereitung')} onClick={() => set('parts', toggle(f.parts, 'vorbereitung'))}>Aktivitäten</Tog>
+              <Tog on={f.parts.includes('bausteine')} onClick={() => set('parts', toggle(f.parts, 'bausteine'))}>Prüfungsbausteine</Tog>
+              <Tog on={f.parts.includes('pruefung')} onClick={() => set('parts', toggle(f.parts, 'pruefung'))}>Prüfungsaufbau</Tog>
+            </div></div>}
+          {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id="lbl-fmt">Format</span>
+            <div className="seg" role="group" aria-labelledby="lbl-fmt">
+              <Tog on={ka} onClick={toggleKa} title="Klassenarbeit auf Papier und hybrid">KA</Tog>
+              <Tog on={kel} onClick={() => set('formats', toggle(f.formats, 'kel-hybrid'))} title="Klausurersatzleistung">KEL</Tog>
+            </div></div>}
+          {view === 'voll' && <div className="seg-wrap"><span className="seg-label" id="lbl-afb">AFB</span>
+            <div className="seg" role="group" aria-labelledby="lbl-afb">
+              {AFB_LEVELS.map((a) => <Tog key={a} on={f.afb.includes(a)} onClick={() => set('afb', toggle(f.afb, a))}>{a}</Tog>)}
+            </div></div>}
+          <div className="seg-wrap"><span className="seg-label" id="lbl-jg">Jahrgang</span>
+            <div className="seg" role="group" aria-labelledby="lbl-jg">
+              {GRADE_BANDS.map((g) => <Tog key={g.id} on={f.grades.includes(g.id)} onClick={() => set('grades', toggle(f.grades, g.id))}>{g.label}</Tog>)}
+            </div></div>
+        </div>
+        <p className="bk-hint">Keine Auswahl in einer Gruppe heißt: alles ist sichtbar. Fächer wählst du im Filterpanel rechts.</p>
+        {toolNote && <div className="notice info" style={{ margin: '8px 0 0' }} role="status">Toolempfehlungen sind für einen späteren Schritt vorgesehen. Dann lassen sich je Kompetenz Tools, Plattformen und Websites ein- und ausblenden. Bisher sind keine Inhalte hinterlegt.</div>}
       </div>
-      {list.items.length === 0 && <p className="empty">Keine Kompetenz passt zur Filterauswahl. Filter rechts anpassen oder zurücksetzen.</p>}
+      {list.items.length === 0 && <p className="empty">Keine Kompetenz passt zur Filterauswahl. Filter anpassen oder zurücksetzen.</p>}
       {shown.map(({ c }) => {
         const head = c.areaId !== lastArea ? (lastArea = c.areaId, areas.find((a) => a.id === c.areaId)!) : null;
         return (
@@ -139,8 +178,8 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
           </div>
         );
       })}
-      {limit < list.items.length && <div ref={sentinel} className="bk-sentinel" aria-hidden="true" />}
-      {limit < list.items.length && <p className="empty">Weitere Kompetenzen werden beim Scrollen geladen. <button className="btn small" onClick={() => setLimit(Infinity)}>Alle sofort anzeigen</button></p>}
+      {effLimit < list.items.length && <div ref={sentinel} className="bk-sentinel" aria-hidden="true" />}
+      {effLimit < list.items.length && <p className="empty">Weitere Kompetenzen werden beim Scrollen geladen. <button className="btn small" onClick={() => setLimit(Infinity)}>Alle sofort anzeigen</button></p>}
     </div>
   );
 }

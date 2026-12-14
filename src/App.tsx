@@ -3,12 +3,13 @@ import { useRoute } from './services/router';
 import { competencyById, areaById, groupById } from './data';
 import { cardMatches, matchingExampleCount, modeAllowed } from './services/filters';
 import { competencies } from './data';
+import { jumpedRecently } from './services/baukasten';
 import { useStore } from './hooks/store';
 import { Header } from './components/common/Header';
 import { Navigation } from './components/navigation/Navigation';
 import { FilterPanel } from './components/filters/FilterPanel';
 import { CompetencyView } from './components/competency/CompetencyView';
-import { Home, AreaOverview, GroupOverview, Favorites, SearchPage } from './components/competency/Overviews';
+import { AreaOverview, GroupOverview, Favorites, SearchPage } from './components/competency/Overviews';
 import { Baukasten } from './components/competency/Baukasten';
 import { FeedbackBasket } from './components/feedback/FeedbackBasket';
 import { FeedbackDialog, SettingsDialog, HelpDialog } from './components/feedback/Dialogs';
@@ -31,7 +32,7 @@ export function App() {
   useEffect(() => {
     if (veryNarrow()) setPrefs({ navOpen: false });
     if (narrow()) setPrefs({ filterOpen: false });
-    if (route.kind !== 'competency' || !route.example) window.scrollTo({ top: 0 });
+    if ((route.kind !== 'competency' || !route.example) && !jumpedRecently()) window.scrollTo({ top: 0 });
     const title = route.kind === 'competency' ? `${route.id} ${competencyById.get(route.id)?.title}` : route.kind === 'area' ? areaById.get(route.id)?.name : route.kind === 'group' ? groupById.get(route.id)?.title : '';
     document.title = `${title ? title + ' · ' : ''}LendA-Baukasten · v0.5 · Entwicklungsstand`;
     document.getElementById('main')?.focus({ preventScroll: true });
@@ -55,7 +56,7 @@ export function App() {
 
   let page;
   switch (route.kind) {
-    case 'home': page = <Home />; break;
+    case 'home': page = <Baukasten view="voll" />; break;
     case 'area': page = <AreaOverview area={areaById.get(route.id)!} />; break;
     case 'group': page = <GroupOverview group={groupById.get(route.id)!} />; break;
     case 'competency': page = <CompetencyView c={competencyById.get(route.id)!} tab={route.tab} example={route.example} />; break;

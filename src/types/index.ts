@@ -80,7 +80,9 @@ export interface Filters {
   areas: string[];         // areaId, leer = alle
   formats: string[];       // ka-papier | ka-hybrid | kel-hybrid
   afb: ('I' | 'II' | 'III')[];
+  parts: Part[];           // sichtbare Bausteine in der Gesamtansicht, leer = alle
 }
+export type Part = 'beispiele' | 'vorbereitung' | 'bausteine' | 'pruefung';
 
 export type FeedbackStatus = 'local' | 'exported' | 'mail-handed-over' | 'submitted' | 'failed';
 export interface FeedbackEntry {

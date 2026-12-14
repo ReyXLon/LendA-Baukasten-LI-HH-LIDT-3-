@@ -5,6 +5,7 @@ import { hrefFor } from '../../services/router';
 import { areaAllowed, matchingExampleCount, activeFilterCount } from '../../services/filters';
 import { useStore } from '../../hooks/store';
 import { Icon } from '../common/Badges';
+import { buildList, jumpTo } from '../../services/baukasten';
 
 function pathOf(route: Route): { area?: string; group?: string; comp?: string } {
   if (route.kind === 'area') return { area: route.id };
@@ -33,13 +34,32 @@ export function Navigation({ route }: { route: Route }) {
   const toggle = (id: string) => setOpen((o) => { const n = new Set(o); if (n.has(id)) n.delete(id); else n.add(id); return n; });
   const visibleAreas = areas.filter((a) => areaAllowed(f, a.id));
   const total = visibleAreas.reduce((n, a) => n + a.competencies.length, 0);
+  const inIndividual = route.kind === 'area' || route.kind === 'group' || route.kind === 'competency';
+  const [individual, setIndividual] = useState(inIndividual);
+  useEffect(() => { if (inIndividual) setIndividual(true); }, [inIndividual]);
+  const bk = buildList(f);
+  const shownIds = new Set(bk.items.map((x) => x.c.id));
+  const onBk = route.kind === 'home' || route.kind === 'baukasten';
 
   return (
     <nav aria-label="Kompetenzbereiche" className="panel side nav-col">
-      <h2>Kompetenzbereiche</h2>
-      <p className="filter-scope" aria-live="polite">
-        {activeFilterCount(f) > 0 ? `${visibleAreas.length} von ${areas.length} Bereichen · ${total} Unterkompetenzen` : `${areas.length} Bereiche · ${total} Unterkompetenzen`}
-      </p>
+      <a className="tree-main" href="#/" aria-current={onBk ? 'page' : undefined}><span>LendA-Baukasten</span></a>
+      <p className="filter-scope" aria-live="polite">{bk.items.length} von {total} Kompetenzen in der Gesamtansicht{activeFilterCount(f) > 0 ? ' (gefiltert)' : ''}. Zum Anspringen wählen:</p>
+      {areas.filter((a) => areaAllowed(f, a.id)).map((a) => (
+        <div key={a.id}>
+          <div className="jump-area">{a.number} {a.name}</div>
+          <div className="jump">
+            {a.competencies.map((c) => (
+              <a key={c.id} href="#/" className={shownIds.has(c.id) ? '' : 'dim'} title={`${c.id} ${c.title}`} aria-label={`${c.id} ${c.title}${shownIds.has(c.id) ? '' : ' (durch Filter ausgeblendet)'}`}
+                onClick={(e) => { e.preventDefault(); if (shownIds.has(c.id)) jumpTo(c.id); }}>{c.id}</a>
+            ))}
+          </div>
+        </div>
+      ))}
+      <button type="button" className="tog-individual" aria-expanded={individual} aria-controls="tree-individual" onClick={() => setIndividual((v) => !v)}>
+        <Icon name="chev" /><span>Digitale Kompetenzen individuell</span>
+      </button>
+      <div id="tree-individual" hidden={!individual} style={{ marginTop: 8 }}>
       <ul className="tree">
         {visibleAreas.map((a) => {
           const aOpen = open.has(a.id);
@@ -89,8 +109,8 @@ export function Navigation({ route }: { route: Route }) {
           );
         })}
       </ul>
+      </div>
       <ul className="nav-extra">
-        <li><a className="tree-link" href="#/baukasten" aria-current={route.kind === 'baukasten' ? 'page' : undefined}><span>Gesamtansicht Baukasten</span></a></li>
         <li><a className="tree-link" href="#/merkliste"><span>Merkliste</span><span className="n">{state.favorites.length}</span></a></li>
         <li><a className="tree-link" href="#/feedback"><span>Feedback-Sammelkorb</span></a></li>
       </ul>
