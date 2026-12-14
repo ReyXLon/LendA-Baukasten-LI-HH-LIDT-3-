@@ -82,7 +82,7 @@ export interface Filters {
   afb: ('I' | 'II' | 'III')[];
   parts: Part[];           // sichtbare Bausteine in der Gesamtansicht, leer = alle
 }
-export type Part = 'info' | 'beispiele' | 'vorbereitung' | 'bausteine' | 'pruefung';
+export type Part = 'info' | 'ampel' | 'beispiele' | 'vorbereitung' | 'bausteine' | 'pruefung';
 
 export type FeedbackStatus = 'local' | 'exported' | 'mail-handed-over' | 'submitted' | 'failed';
 export interface FeedbackEntry {

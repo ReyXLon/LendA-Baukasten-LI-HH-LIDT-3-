@@ -501,3 +501,16 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .bk-cols { column-width: auto; columns: auto; display: flex; flex-wrap: wrap; gap: var(--bk-gap); margin-bottom: 0; }
 .bk-cols > .bk-cell { flex: 1 1 270px; margin: 0; min-width: 0; }
 @media (max-width: 600px) { .bk-cols > .bk-cell { flex-basis: 100%; } }
+
+/* KI-Ampel: zutreffende Stufe(n) hervorgehoben, übrige blass; Beschriftung bleibt immer Text */
+.bk-box.box-ampel .row.off { opacity: .42; }
+.bk-box.box-ampel .row.on { background: var(--surface); border-left: 4px solid var(--ka); }
+.bk-box.box-ampel .row.on:has(.ampel-rot) { border-left-color: var(--rot); background: #fdf1f0; }
+.bk-box.box-ampel .row.on:has(.ampel-gelb) { border-left-color: var(--gelb); background: #fdf8e3; }
+.bk-box.box-ampel .row.on:has(.ampel-gruen) { border-left-color: var(--gruen); background: #eef7f1; }
+.bk-box.box-ampel .row.on p { font-weight: 500; }
+.al-flag { font-size: var(--fs-0); font-weight: 700; color: var(--mute); }
+.bk-box.box-ampel.compact { border-color: var(--line); }
+.ampel-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-4); padding: var(--s-2) var(--bk-pad-x); }
+.ampel-line .al-title { font-size: var(--fs-0); text-transform: uppercase; letter-spacing: .4px; color: var(--ka); }
+.ampel-line .al-item { display: inline-flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; }

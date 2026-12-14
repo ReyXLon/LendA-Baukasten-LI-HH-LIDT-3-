@@ -1,3 +1,4 @@
+import { AmpelBox } from '../common/AmpelBox';
 import { Fragment, useEffect, useState } from 'react';
 import type { Competency, ExampleCard, FeedbackTarget, Route, TabKey, AiMode } from '../../types';
 import { areaById, groupById } from '../../data';
@@ -105,11 +106,7 @@ function MitPanel({ c, targetId }: { c: Competency; targetId?: string }) {
           <div className="block"><h3>Indikatoren <small style={{ textTransform: 'none', fontWeight: 400 }}>Lernende …</small></h3><ul className="checks">{m.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul>
             <FeedbackButton target={tgt(c, `${c.id}-mitki-indikatoren`, 'indikatoren', 'Kompetenzindikatoren (mit KI)', m.indicators.join(' '), { aiMode: 'mit KI' })} label="Feedback zu Indikatoren" /></div>
         </div>
-        <div className="ampel-strip"><h3>KI-Ampel: Einsatzbedingung im konkreten Szenario</h3>
-          <div className="row"><span className="ampel ampel-rot">ROT</span><p><strong>Nicht vorgesehen:</strong> Kompetenz ohne KI aufbauen und nachweisen. Keine „Ask-for-Answer“-Nutzung.</p></div>
-          <div className="row"><span className="ampel ampel-gelb">GELB</span><p><strong>Gerahmt:</strong> KI als Sparringspartner mit Kennzeichnung, Begründung und Quellenprüfung.</p></div>
-          <div className="row"><span className="ampel ampel-gruen">GRÜN</span><p><strong>Tutor oder Coach:</strong> Üben und Vertiefen, nachdem die Grundlagen eigenständig erarbeitet wurden.</p></div>
-        </div>
+        <AmpelBox ampel={m.ampel} full />
       </div>
       <Cards c={c} cards={m.examples} mode="mitki" targetId={targetId} />
     </section>
