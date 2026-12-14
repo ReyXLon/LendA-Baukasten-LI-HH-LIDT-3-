@@ -1,0 +1,28 @@
+/* Designsystem LendA-Baukasten v0.5
+   Farben stammen aus den v0.4-Heften; Abstände/Lesbarkeit orientieren sich an einer ruhigen, modularen Oberfläche. */
+:root {
+  --font: "Segoe UI", system-ui, -apple-system, Arial, "DejaVu Sans", sans-serif;
+  --fs-0: 0.8125rem; --fs-1: 0.9375rem; --fs-2: 1rem; --fs-3: 1.125rem; --fs-4: 1.375rem; --fs-5: 1.75rem;
+  --lh: 1.6;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+  --r-1: 8px; --r-2: 12px; --r-3: 16px; --r-pill: 999px;
+
+  --ink: #1d2733; --mute: #4d5b6b; --line: #d5dbe2; --line-2: #e6eaee;
+  --bg: #f4f6f8; --surface: #ffffff; --surface-2: #f8fafb;
+  --focus: #0b5fd6;
+
+  /* Ohne KI: Gelb-Orange */
+  --ohne-1: #fde36b; --ohne-b: #c9a400; --ohne-2: #f6cf98; --ohne-b2: #d98b2b; --ohne-l: #fdf0de; --ohne-ink: #5a3a0a;
+  /* Mit KI: Violett */
+  --ki: #6a3d9a; --ki-d: #4b2b73; --ki-l: #f1eafa; --ki-2: #e7dcf6; --ki-b: #b79ddb; --ki-bg: #fcfaff; --ki-ink: #3f1d6b;
+  /* LendA: Blau */
+  --ka: #123a63; --ka-2: #1e4d7b; --ka-l: #e3ebf4; --ka-bg: #f3f7fb;
+  /* Unterrichtsvorbereitung: Grün */
+  --gr: #c4e8ad; --gr-b: #6fae4c; --gr-bg: #f5fbf1; --gr-ink: #2d5a1a;
+  /* KEL */
+  --kel: #0c5a52; --kel-l: #e9f3f1;
+  /* Ampel */
+  --rot: #b3261e; --gelb: #c9a400; --gruen: #3e7c59;
+  --shadow: 0 1px 2px rgba(18, 33, 51, .06);
+}
+:root[data-text="large"] { font-size: 112.5%; }
