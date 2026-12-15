@@ -42,16 +42,12 @@ function Cards({ c, cards, mode, targetId }: { c: Competency; cards: ExampleCard
         <div className="cards">
           {shown.map((e) => (
             <article key={e.id} id={e.id} className={`card${ki ? ' ki' : ''}${targetId === e.id ? ' target' : ''}`} aria-label={`${e.subject}, ${e.topic}`}>
-              <div className="card-head"><span className="fach">{e.subject}</span><span className="jg" title={`Original: ${e.gradeOriginal}`}>{e.gradeOriginal}</span></div>
+              <div className="card-head"><span className="fach">{e.subject}</span><span className="jg" title={`Original: ${e.gradeOriginal}`}>{e.gradeOriginal}</span><span className="card-act"><FeedbackButton target={tgt(c, e.id, ki ? 'fachbeispiel-ki' : 'fachbeispiel', `Fachbeispiel ${e.subject}: ${e.topic}`, `${e.topic}. ${e.action}`, { subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI' })} label="" /> <CopyLink route={{ kind: 'competency', id: c.id, tab: ki ? 'mit-ki' : 'ohne-ki', example: e.id }} /></span></div>
               <Level level={e.level} title={e.levelTitle} />
               <h4 className="thema" style={{ margin: 0 }}>{e.topic}</h4>
               <p className="act" style={{ margin: 0 }}>{e.action}</p>
               <div className="card-foot">
                 <CurricularRef e={e} /><RevMark e={e} />
-                <span className="card-act">
-                <FeedbackButton target={tgt(c, e.id, ki ? 'fachbeispiel-ki' : 'fachbeispiel', `Fachbeispiel ${e.subject}: ${e.topic}`, `${e.topic}. ${e.action}`, { subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI' })} label="" />
-                <CopyLink route={{ kind: 'competency', id: c.id, tab: ki ? 'mit-ki' : 'ohne-ki', example: e.id }} />
-                </span>
               </div>
             </article>
           ))}
