@@ -1,0 +1,149 @@
+{
+ "nr": "5.5.3",
+ "titel": "Eine strukturierte, algorithmische Sequenz zur Lösung eines Problems planen und verwenden",
+ "satz": "Ich kann für ein Problem einen Ablauf planen, testen und umsetzen.",
+ "erklaerung": "Lernende zerlegen ein Problem in Schritte, Bedingungen und Wiederholungen und planen den Ablauf als Flussdiagramm oder Pseudocode. Sie testen mit Grenzfällen, überarbeiten und belegen die Änderung.",
+ "beispiel": "Für „Welche Note brauche ich für ein Zeugnisziel?“ planen Lernende Eingabe, Bedingung und Ausgabe und testen mit drei Fällen.",
+ "begriffe": [
+  ["Flussdiagramm", "Zeichnung eines Ablaufs mit Start, Schritten, Entscheidungen und Ende."],
+  ["Pseudocode", "Schrittfolge in knappen Sätzen, noch ohne Programmiersprache."],
+  ["Grenzfall", "Eingabe am Rand des erlaubten Bereichs, bei der Abläufe oft scheitern."]
+ ],
+ "indikatoren": [
+  "planen einen Ablauf mit Eingabe, Bedingung und Wiederholung und setzen ihn um.",
+  "testen mit mindestens drei Eingaben, darunter ein Grenzfall, und protokollieren.",
+  "überarbeiten den Ablauf nach dem Test und belegen Vorher, Nachher und Grund."
+ ],
+ "stolpersteine": [
+  ["Sofort codieren", "Wer ohne Plan programmiert, verliert den Überblick und findet Fehler schwer."],
+  ["Nur den Normalfall testen", "Grenzfälle bleiben ungetestet; der Ablauf versagt bei besonderen Eingaben."]
+ ],
+ "koennen": [
+  "wissen, dass ein Ablauf aus Eingabe, Verarbeitung und Ausgabe besteht.",
+  "planen eine Lösung als Flussdiagramm oder Pseudocode, bevor sie programmieren.",
+  "bedienen eine Blockprogrammierung oder textbasierte Sprache und setzen den Ablauf um.",
+  "testen mit mehreren Eingaben und prüfen Grenzfälle.",
+  "beheben Fehler schrittweise, ohne den ganzen Ablauf zu verwerfen.",
+  "dokumentieren Änderungen am Ablauf mit Vorher, Nachher und Grund.",
+  "beurteilen begründet, ob ein Ablauf das Problem vollständig löst."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Entwurf prüfen, Ablauf selbst verantworten",
+  "erklaerung": "KI kann Ablaufideen oder Code vorschlagen. Lernende erklären jeden Schritt, testen mit Grenzfällen und verbessern selbst. In 5/6 nur unplugged.",
+  "beispiel": "Lernende lassen einen Ablauf vorschlagen, testen mit drei Eingaben, finden einen Grenzfallfehler und korrigieren ihn selbst.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "erklären jeden Schritt eines KI-Vorschlags in eigenen Worten.",
+   "testen KI-Vorschläge mit Grenzfällen und dokumentieren Fehler.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Flussdiagramm und Blockprogramm", "aktion": "Lernende lösen ein Problem, indem sie ein Flussdiagramm planen und in Blockprogrammierung umsetzen; Ergebnis: Diagramm und lauffähiges Programm."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Pseudocode auf Englisch", "aktion": "Lernende schreiben einen Ablauf als englischen Pseudocode, indem sie if-then-else-Sätze formulieren; Ergebnis: getesteter Pseudocode."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Spielanleitung als Ablauf", "aktion": "Lernende planen eine Schrittfolge, indem sie eine Spielanleitung mit Bedingungen und Wiederholungen aufschreiben; Ergebnis: im Spiel getestete Anleitung."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Rechenverfahren als Diagramm", "aktion": "Lernende planen einen Algorithmus, indem sie ein Rechenverfahren als Flussdiagramm darstellen und testen; Ergebnis: Diagramm mit Testfällen."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messsteuerung planen", "aktion": "Lernende planen eine Messsteuerung, indem sie Bedingungen und Wiederholungen für einen Sensor entwerfen; Ergebnis: Ablaufplan mit Testfällen."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Entscheidungsablauf bei Dilemma", "aktion": "Lernende planen einen Entscheidungsablauf für ein Dilemma, indem sie Bedingungen formulieren und Grenzfälle prüfen; Ergebnis: Ablaufdiagramm."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Entscheidung als Ablauf", "aktion": "PGW: Kaufentscheidung als Ablauf mit Bedingungen für Preis und Datenschutz planen; AuB: Arbeitsablauf (Bestellung bearbeiten) als Flussdiagramm planen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Ablauf bei Konfliktsituation", "aktion": "Lernende planen einen Entscheidungsablauf zu einer Konfliktsituation, indem sie Bedingungen benennen; Ergebnis: Ablauf mit Diskussion der Grenzen."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Muster per Ablauf erzeugen", "aktion": "Lernende erzeugen ein Muster, indem sie einen Ablauf mit Wiederholung planen und umsetzen; Ergebnis: Muster mit Ablaufplan."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Melodiefolge per Ablauf", "aktion": "Lernende erzeugen eine Melodiefolge, indem sie einen Ablauf mit Wiederholung planen und umsetzen; Ergebnis: Melodie mit Ablaufplan."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Ablauf der Quellenprüfung", "aktion": "Lernende planen einen Ablauf zur Quellenprüfung mit Bedingungen, indem sie ihn an zwei Quellen testen; Ergebnis: Flussdiagramm mit Testprotokoll."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Ablauf zur Standortwahl", "aktion": "Lernende planen einen Ablauf zur Standortwahl mit Bedingungen, indem sie ihn an zwei Beispielen testen; Ergebnis: Flussdiagramm."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Bestimmungsablauf planen", "aktion": "Lernende planen einen Bestimmungsablauf als Flussdiagramm, indem sie ihn an drei Karten testen; Ergebnis: Diagramm mit Testergebnis."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Ablauf zur Stoffidentifikation", "aktion": "Lernende planen einen Ablauf zur Stoffidentifikation mit Bedingungen, indem sie ihn an Fallkarten testen; Ergebnis: Ablaufplan."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Ablauf zur Datenauswertung", "aktion": "Lernende planen einen Ablauf zur Auswertung von Umfragedaten, indem sie Schritte und Grenzfälle festlegen; Ergebnis: Plan mit Testfällen und Überarbeitung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Codevorschläge testen", "aktion": "Lernende testen KI-Codevorschläge, indem sie diese mit Grenzfällen prüfen und Fehler selbst beheben; Ergebnis: Testprotokoll."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Pseudocode prüfen", "aktion": "Lernende prüfen einen KI-Pseudocode auf Englisch, indem sie jeden Schritt erklären; Ergebnis: ergänzter Pseudocode."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Ablaufbeschreibung prüfen", "aktion": "Lernende prüfen KI-Ablaufbeschreibungen, indem sie Schritte nachspielen; Ergebnis: Liste unklarer Schritte."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "KI-Algorithmus testen", "aktion": "Lernende prüfen KI-Algorithmen, indem sie diese mit Zahlenbeispielen und Grenzfällen testen; Ergebnis: Testtabelle."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Simulationscode prüfen", "aktion": "Lernende prüfen KI-Simulationscode, indem sie ihn mit bekannten Messwerten abgleichen; Ergebnis: Abgleichsprotokoll."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Ratgeber-Rollenspiel", "aktion": "Lernende prüfen einen Ablauf im Rollenspiel „Ratgeber“, indem sie Wenn-dann-Karten ziehen (unplugged); Ergebnis: Fehlerliste."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Entscheidungsabläufe prüfen", "aktion": "PGW: KI-Entscheidungsabläufe nach Bedingungen und Datenschutzfolgen bewerten; AuB: KI-Ablauf für einen Arbeitsprozess an einem Fall prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Verantwortung für KI-Vorschläge", "aktion": "Lernende analysieren ein Fallbeispiel, indem sie klären, wer für einen KI-Ablaufvorschlag Verantwortung trägt; Ergebnis: begründete Zuordnung."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Gestaltungsregeln prüfen", "aktion": "Lernende prüfen KI-Vorschläge für Gestaltungsregeln, indem sie diese umsetzen und verändern; Ergebnis: Muster vorher und nachher."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musikabläufe prüfen", "aktion": "Lernende prüfen KI-Vorschläge für Musikabläufe, indem sie diese hören und ändern; Ergebnis: Fassung vorher und nachher mit Begründung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Ablauf zur Quellenprüfung", "aktion": "Lernende prüfen einen KI-Ablauf zur Quellenprüfung, indem sie die Schritte an einer Quelle ausführen; Ergebnis: korrigierter Ablauf."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Ablauf zur Standortwahl", "aktion": "Lernende prüfen einen KI-Entscheidungsablauf zur Standortwahl, indem sie ihn an Gegenbeispielen testen; Ergebnis: Fehlerliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Bestimmungsablauf prüfen", "aktion": "Lernende prüfen einen KI-Bestimmungsablauf, indem sie ihn an Artkarten testen; Ergebnis: korrigierter Ablauf mit Begründung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Sicherheitsschritte im KI-Ablauf", "aktion": "Lernende prüfen einen KI-Ablauf zur Stoffidentifikation auf fehlende Sicherheitsschritte, indem sie ihn ergänzen; Ergebnis: ergänzter Ablauf."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Ablauf zur Datenauswertung", "aktion": "Lernende prüfen einen KI-Ablaufvorschlag zur Datenauswertung, indem sie Schritte begründen und testen; Ergebnis: Ablauf mit Nutzungsvermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Einen Ablauf planen, mit Grenzfällen testen und nach dem Test überarbeiten.",
+  "sichtbar": {
+   "ergebnis": "Ablaufplan, Testprotokoll und überarbeitete Fassung mit Begründung liegen vor.",
+   "merkmale": [
+    "Plan vollständig: Start, Eingabe, Bedingung, Wiederholung, Ende",
+    "Test nachvollziehbar: mindestens drei Eingaben, ein Grenzfall",
+    "Überarbeitung belegt: Vorher, Nachher und Begründung der Änderung"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne in einem vorgelegten Flussdiagramm Start, Entscheidung, Wiederholung und Ende zu.", "nachweis": "Vier Elemente korrekt benannt"},
+   {"afb": "II", "auftrag": "Plane einen Ablauf als Flussdiagramm, setze ihn in der digitalen Phase um und teste mit drei Eingaben.", "nachweis": "Diagramm, lauffähige Umsetzung, Testprotokoll; Durchführung beobachtbar"},
+   {"afb": "III", "auftrag": "Beurteile deinen Ablauf nach dem Test und überarbeite ihn; begründe Vorher, Nachher und Änderung.", "nachweis": "Vorher-Fassung, Nachher-Fassung, Begründung der Änderung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Ablauf planen und testen", "lernende": "Lernende planen einen Ablauf als Flussdiagramm, testen ihn mit drei Eingaben und notieren Fehler.", "methodik": "Lehrkraft plant ein Beispiel laut denkend und stellt ein Raster bereit: Eingabe, Bedingung, Wiederholung, Testfälle.", "zeit": "45 Min"},
+   {"titel": "Umsetzen und überarbeiten", "lernende": "Lernende setzen den Ablauf um, finden einen Fehler, überarbeiten ihn und halten Vorher, Nachher und Grund fest.", "methodik": "Lehrkraft stellt Programmierumgebung und Änderungsprotokoll bereit und gibt Rückmeldung nach dem Raster.", "zeit": "45 Min"},
+   {"titel": "Transfer: neues Problem", "lernende": "Lernende planen für ein neues Problem Ablauf und Testfälle und überarbeiten den Ablauf nach dem Test.", "methodik": "Lehrkraft legt ein neues Problem aus anderem Fach vor; Paare tauschen Testfälle; Sicherung im Raster.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktives Problem; Ablaufplan mit verstecktem Fehler im Grenzfall; Antwortbogen",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Ablauf planen, mit Eingaben durchspielen, Fehler finden, Ablauf überarbeiten, begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Plan, Testfälle, Vorher, Nachher, Grund",
+    "nachweis": "Antwortbogen belegt Plan, Test und Überarbeitung; die Umsetzung am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Problemstellung, Programmierumgebung und Dokumentationsvorlage, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Ablauf planen, umsetzen, mit drei Eingaben testen, überarbeiten, Vorher und Nachher sichern",
+    "medium": "Programmierumgebung und Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Plan, Programm, Testprotokoll und Fassungen; die Umsetzung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Problemstellung, Planvorlage, Testprotokollvorlage und Änderungsprotokoll",
+    "zugang": "Vorlagen in der Lernplattform; Zwischenstände im Dateiordner",
+    "abfolge": "Planen und Umsetzen in Phase 1, Zwischenstand sichern, Testen und Überarbeiten in Phase 2",
+    "medium": "Projektmappe im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Plan, Umsetzung, Testprotokoll, Vorher-Nachher; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Plan, Test und Überarbeitung am Fall. Soll die Umsetzung am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Phase."
+ },
+ "kel": {
+  "titel": "Ablaufprojekt mit Testprotokoll",
+  "ampel": "ROT",
+  "lernprodukt": "Projektmappe: Problem, Flussdiagramm, Umsetzung, Testprotokoll, überarbeitete Fassung",
+  "formativ": "Rückmeldung zu Plan und Testfällen im Zwischenstand; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende erläutern, wie sie den Ablauf geplant und nach dem Test überarbeitet haben",
+  "prozessdokumente": "Entwicklungstagebuch mit Vorher und Nachher geht als summativer Leistungsnachweis ein.",
+  "ki_regel": {
+   "uebung": "KI nicht vorgesehen; Fehlersuche gemeinsam mit Mitlernenden",
+   "material": "keine",
+   "live": "Nicht vorgesehen: keine Live-KI in diesem Szenario",
+   "ohne_live": "Gesamte Erarbeitung und das Kurzgespräch ohne KI",
+   "nachweis": "entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Ablauf planen, testen, brechen",
+  "ablauf": "Paare planen in 8 Min. einen Ablauf als Flussdiagramm. Das andere Paar sucht Grenzfälle, die ihn zum Scheitern bringen.",
+  "moderation": "Erst planen, dann umsetzen. Grenzfälle als Teil der Aufgabe fordern.",
+  "leitfrage": "Woran erkennen Sie, dass Ihre Lernenden den Ablauf verstanden haben und nicht nur Code besitzen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungsplänen geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Kunst-/Musik-Karten mit Ablaufplanung fachlich auf Machbarkeit prüfen.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

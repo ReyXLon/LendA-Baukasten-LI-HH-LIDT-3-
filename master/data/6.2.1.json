@@ -1,0 +1,153 @@
+{
+ "nr": "6.2.1",
+ "titel": "Vorteile und Risiken digitaler Geschäftsaktivitäten und Services kennen und beurteilen",
+ "satz": "Ich kann Nutzen, Kosten und Datenverwendung digitaler Dienste vergleichen und begründet beurteilen.",
+ "erklaerung": "Viele Dienste sind „kostenlos“ und finanzieren sich über Werbung, Abos oder Daten. Lernende vergleichen Nutzen, Kosten und Datenverwendung und beurteilen das Modell.",
+ "beispiel": "Eine Klasse vergleicht einen werbefinanzierten mit einem Abo-Dienst in einer Tabelle: Nutzen, Kosten, Daten.",
+ "begriffe": [
+  ["Geschäftsmodell", "Art, wie ein Dienst Geld verdient: Werbung, Abo oder Datenverwertung."],
+  ["Datenverwendung", "Wofür Anbieter erhobene Daten nutzen: Dienst, Werbung, Weitergabe."],
+  ["Nutzen-Kosten-Abwägung", "Vergleich von Vorteilen mit Preis, Daten, Zeit und Abhängigkeit."]
+ ],
+ "indikatoren": [
+  "ordnen einen Dienst einem Geschäftsmodell zu und begründen es.",
+  "vergleichen Nutzen, Kosten und Datenverwendung zweier Dienste in einer Tabelle.",
+  "beurteilen begründet, ob sie den Dienst nutzen, und nennen Bedingungen."
+ ],
+ "stolpersteine": [
+  ["Kostenlos heißt gratis", "Bezahlt wird oft mit Daten und Aufmerksamkeit. Die Gegenleistung benennen."],
+  ["Nur Risiken sehen", "Dienste haben echten Nutzen. Das Urteil wägt beides ab."]
+ ],
+ "koennen": [
+  "wissen, dass Dienste sich über Werbung, Abos oder Datenverwertung finanzieren.",
+  "öffnen das Datenschutzmenü des Geräts und lesen die Berechtigungen einer App.",
+  "begrenzen Berechtigungen auf das, was die Funktion braucht.",
+  "vergleichen Nutzen, Kosten und Datenverwendung zweier Dienste in einer Tabelle.",
+  "nehmen Datensparsamkeit als eigene Schutzmaßnahme ernst.",
+  "beurteilen begründet, ob ein Geschäftsmodell aus Nutzersicht fair ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Datenschutz- und Berechtigungsmenü des Betriebssystems",
+   "warum": "Lernende sehen, welche Daten eine App anfragt, und beurteilen Datenverwendung am eigenen Gerät.",
+   "wie": "Berechtigungen einer Beispiel-App öffnen, dem Nutzen zuordnen, überflüssige Rechte begründet abschalten."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Geschäftsmodelle KI-gestützter Dienste prüfen",
+  "erklaerung": "KI-Dienste brauchen Daten und Rechenleistung. Lernende fragen: Wer zahlt, was wird gespeichert, wozu? Unplugged: Fallkarten.",
+  "beispiel": "Lernende markieren in einem fiktiven Nutzungsbedingungs-Auszug die Datenverwendung und entscheiden, was sie nie eingeben.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "benennen sensible Eingaben bei KI-Diensten und begründen, warum.",
+   "erklären, wie sich ein KI-Dienst finanziert und was das für Nutzende heißt.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "App-Berechtigungen prüfen", "aktion": "Lernende prüfen die Berechtigungen einer Beispiel-App, indem sie jede dem Nutzen zuordnen; Ergebnis: Liste nötiger und überflüssiger Rechte."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Terms of Service lesen", "aktion": "Lernende lesen englische Nutzungsbedingungen im Auszug, indem sie Datenklauseln markieren; Ergebnis: Tabelle Nutzen, Kosten, Daten."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Werbetext „kostenlos“", "aktion": "Lernende analysieren einen Werbetext für einen „kostenlosen“ Dienst, indem sie Auslassungen markieren; Ergebnis: Gegentext mit Klartext."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Abo-Kosten berechnen", "aktion": "Lernende berechnen die Jahreskosten eines Abos, indem sie Tarife vergleichen; Ergebnis: Tabelle mit Kosten, Daten und Empfehlung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messdaten von Fitnessgeräten", "aktion": "Lernende prüfen, welche Messdaten ein Fitnessgerät erhebt, indem sie Sensoren zuordnen; Ergebnis: Liste Nutzen, Datenverwendung, Risiko."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Daten gegen Nutzen: fair?", "aktion": "Lernende prüfen, ob Daten gegen Nutzen ein fairer Tausch sind, indem sie Kriterien anwenden; Ergebnis: begründetes Urteil."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Geschäftsmodelle und Betrieb", "aktion": "PGW: Geschäftsmodell eines Dienstes beschreiben, Verbraucherrechte erörtern; AuB: digitale Dienste im Betrieb nach Nutzen und Datenverwendung prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Aufmerksamkeit als Preis", "aktion": "Lernende erörtern, was Aufmerksamkeit wert ist, indem sie Zeit und Nutzen eines Dienstes bilanzieren; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bildrechte bei Bilderdiensten", "aktion": "Lernende prüfen, was ein Bilderdienst mit hochgeladenen Werken darf, indem sie Bedingungen markieren; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Streaming oder Einzelkauf", "aktion": "Lernende vergleichen Streaming-Abo und Einzelkauf von Musik, indem sie Kosten und Daten notieren; Ergebnis: Vergleichstabelle mit Urteil."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Werbefinanzierung im Wandel", "aktion": "Lernende vergleichen Zeitungswerbung früher mit heutiger Online-Werbung, indem sie Geschäftsmodelle ordnen; Ergebnis: Tabelle zu Wandel und Folgen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Standortdaten im Kartendienst", "aktion": "Lernende prüfen, welche Standortdaten ein Kartendienst erhebt, indem sie Einstellungen lesen; Ergebnis: Nutzen-Risiko-Tabelle."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Gesundheits-App (fiktiv)", "aktion": "Lernende prüfen eine fiktive Gesundheits-App, indem sie Datenarten zuordnen; Ergebnis: Urteil zu Nutzen und Datenverwendung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Stoff-App und Rechte", "aktion": "Lernende prüfen eine fiktive Stoffdatenbank-App, indem sie Berechtigungen zuordnen; Ergebnis: Liste nötiger und überflüssiger Rechte."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Rechercheangebote vergleichen", "aktion": "Lernende vergleichen zwei Rechercheangebote, indem sie Kosten, Zugang und Datenverwendung notieren; Ergebnis: Entscheidung für das Projekt."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Datenfluss eines KI-Dienstes", "aktion": "Lernende zeichnen den Datenfluss eines KI-Dienstes, indem sie Eingaben und Speicherorte markieren; Ergebnis: Diagramm mit Risikoeinschätzung."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Nutzungsbedingungen", "aktion": "Lernende markieren in einem fiktiven englischen KI-Nutzungsbedingungs-Auszug die Datenverwendung; Ergebnis: Klartext-Zusammenfassung mit Urteil."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Eingaben in KI-Chats", "aktion": "Lernende sortieren Eingaben an einen KI-Dienst in sensibel und unkritisch, indem sie Fallkarten begründen; Ergebnis: Regelkarte."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Tarife KI-gestützter Dienste", "aktion": "Lernende vergleichen Tarife KI-gestützter Dienste, indem sie Kosten je Nutzung berechnen; Ergebnis: Tabelle mit Empfehlung und Datenhinweis."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Energiebedarf von KI-Diensten", "aktion": "Lernende schätzen mit vorgegebenen Werten den Energiebedarf einer KI-Anfrage, indem sie rechnen; Ergebnis: Abwägung Nutzen gegen Ressourcen."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Nutzen und Datenpreis der KI", "aktion": "Lernende wägen Nutzen und Datenpreis eines KI-Dienstes ab, indem sie Kriterien anwenden; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Dienste: Schutz und Betrieb", "aktion": "PGW: Verbraucherschutz bei KI-Diensten prüfen, Geschäftsmodell benennen; AuB: KI-Dienste im Betrieb nach Datenverwendung bewerten, Eingaberegel aufstellen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Vertrauen in KI-Dienste", "aktion": "Lernende erörtern, wem sie persönliche Eingaben anvertrauen, indem sie Kriterien nutzen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Rechte an KI-Bildeingaben", "aktion": "Lernende prüfen Bedingungen eines fiktiven KI-Bilddienstes, indem sie Rechte an Eingaben markieren; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musikdienst prüfen", "aktion": "Lernende prüfen einen fiktiven KI-Musikdienst, indem sie Finanzierung und Datennutzung notieren; Ergebnis: Tabelle mit Urteil."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Datensammlung und Macht", "aktion": "Lernende prüfen KI-Dienste auf Datensammlung und vergleichen mit historischer Erfassung; Ergebnis: Urteil zu Nutzen und Risiko."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Routendienst (fiktiv)", "aktion": "Lernende prüfen einen fiktiven KI-Routendienst, indem sie Standortdaten und Nutzen zuordnen; Ergebnis: Abwägung mit Entscheidung."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Gesundheitsdienst", "aktion": "Lernende prüfen einen fiktiven KI-Gesundheitsdienst, indem sie Gesundheitsdaten und Nutzen abwägen; Ergebnis: begründete Entscheidung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Dienst für Protokolle", "aktion": "Lernende prüfen einen fiktiven KI-Dienst für Versuchsprotokolle, indem sie Eingaben markieren; Ergebnis: Regel, welche Daten sie eingeben."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "KI-Rechercheassistent prüfen", "aktion": "Lernende prüfen einen fiktiven KI-Rechercheassistenten, indem sie Nutzen, Kosten und Datenverwendung vergleichen; Ergebnis: Nutzungsentscheidung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Digitale Dienste vergleichen: Nutzen, Kosten und Datenverwendung abwägen, begründet entscheiden.",
+  "sichtbar": {
+   "ergebnis": "Vergleichstabelle und begründete Entscheidung zu einem Dienst liegen vor.",
+   "merkmale": [
+    "Nutzen, Kosten und Datenverwendung vollständig benannt",
+    "Geschäftsmodell richtig zugeordnet und begründet",
+    "Entscheidung mit Bedingungen: nutzen, begrenzen, meiden"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne drei digitale Dienste ihrem Geschäftsmodell zu; nenne je ein Merkmal.", "nachweis": "Drei Zuordnungen mit Merkmal"},
+   {"afb": "II", "auftrag": "Prüfe die Berechtigungen einer Beispiel-App, ordne sie dem Nutzen zu und begrenze überflüssige Rechte.", "nachweis": "Berechtigungsliste mit Zuordnung; Einstellung nachvollziehbar"},
+   {"afb": "III", "auftrag": "Vergleiche zwei neue Dienste in Nutzen, Kosten und Daten und entscheide begründet: nutzen, begrenzen, meiden.", "nachweis": "Tabelle und begründete Entscheidung mit Bedingungen"}
+  ],
+  "vorbereitung": [
+   {"titel": "Digitale Dienste vergleichen", "lernende": "Lernende vergleichen mit der Lehrkraft einen digitalen Dienst in einer Tabelle.", "methodik": "Lehrkraft zeigt den Vergleich laut denkend; Steckbrief und Raster: Nutzen, Kosten, Daten, Entscheidung.", "zeit": "45 Min"},
+   {"titel": "Berechtigungen selbst prüfen", "lernende": "Lernende prüfen Berechtigungen eines digitalen Dienstes (Beispiel-App) und begrenzen sie.", "methodik": "Lehrkraft stellt ein Schulgerät mit Beispiel-App bereit und rückmeldet die Zuordnung von Nutzen und Recht.", "zeit": "45 Min"},
+   {"titel": "Neue Dienste: Entscheidung", "lernende": "Lernende vergleichen zwei neue digitale Dienste (fiktiv) und entscheiden begründet.", "methodik": "Lehrkraft legt zwei Steckbriefe vor; Entscheidung wird schriftlich gesichert und im Gespräch geprüft.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Steckbriefe zweier fiktiver Dienste, Auszug Berechtigungsliste, Vergleichsraster",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Dienste zuordnen, Tabelle ausfüllen, Entscheidung begründen",
+    "medium": "Papier: Antwortbogen mit Tabelle und Entscheidungsfeld",
+    "nachweis": "Bogen belegt Vergleich und Entscheidung; Prüfen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Schulgerät mit Beispiel-App, Steckbriefe, Vergleichsvorlage",
+    "zugang": "Aufgabe in der Lernplattform; Geräte im Prüfraum eingerichtet",
+    "abfolge": "Berechtigungen prüfen und begrenzen, Tabelle ausfüllen, entscheiden",
+    "medium": "Digitale Vorlage mit Feld für Bildschirmfoto; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Vergleich und Einstellung; Durchführung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei Dienststeckbriefe, Vergleichsvorlage, Berechtigungsliste",
+    "zugang": "Material in der Lernplattform; Prüfung an Schulgeräten",
+    "abfolge": "Vergleichen in Phase 1, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Vorlage mit Vergleich und Entscheidung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Vergleich und Entscheidung. Soll das Prüfen und Begrenzen von Berechtigungen geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Dienstvergleich mit begründeter Entscheidung",
+  "ampel": "GELB",
+  "lernprodukt": "Vergleichstabelle zu zwei Diensten mit begründeter Entscheidung: nutzen, begrenzen, meiden",
+  "formativ": "Rückmeldung zum Zwischenstand: Vollständigkeit und Begründung; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende vergleichen live einen digitalen Dienst, begründen die Entscheidung",
+  "ki_regel": {
+   "uebung": "KI darf in der Übung Fragen zu Geschäftsmodellen beantworten; Aussagen werden geprüft",
+   "material": "Ein vorgelegter KI-Dienststeckbrief ist Material und wird geprüft",
+   "live": "Live-KI erlaubt, um Fragen zum Dienst zu klären; Prüfung am Steckbrief",
+   "ohne_live": "Kurzgespräch zur Entscheidung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Was kostet „kostenlos“?",
+  "ablauf": "Gruppen (3–4) erhalten Steckbriefe fiktiver Dienste. In 8 Min. füllen sie eine Nutzen-Kosten-Daten-Tabelle aus und entscheiden: nutzen, begrenzen oder meiden. Entscheidung in 60 Sek. begründen.",
+  "moderation": "Nicht moralisieren. Abwägung mit Kriterien statt „gut“ und „böse“ einfordern.",
+  "leitfrage": "Welche Daten würden Ihre Lernenden für welchen Nutzen abgeben – und wer entscheidet das bei Ihnen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte.",
+  "Menüwege des Berechtigungsmenüs je Betriebssystem nicht belegt; Lehrkraft prüft am Schulgerät."
+ ]
+}

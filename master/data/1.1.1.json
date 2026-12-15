@@ -1,0 +1,167 @@
+{
+ "nr": "1.1.1",
+ "titel": "Arbeits- und Suchinteressen klären und festlegen",
+ "satz": "Ich kann vor dem Suchen klären, was ich wissen will.",
+ "erklaerung": "Gute Suche beginnt vor dem Suchfeld. Lernende machen aus einem Thema eine eingegrenzte Leitfrage und notieren Teilfragen. So erkennen sie später passende Treffer.",
+ "beispiel": "Aus „Plastik im Meer“ wird: „Wie gelangt Mikroplastik aus Haushalten in Flüsse?“ Dazu drei Teilfragen.",
+ "begriffe": [
+  ["Leitfrage", "Eingegrenzte, offene Frage (Zeit, Ort, Aspekt), die Quellen beantworten können."],
+  ["Suchliste", "Notiz vor der Suche: Teilfragen, benötigte Infos, erste Suchbegriffe."],
+  ["Suchinteresse", "Zweck der Suche: Wofür brauche ich die Information, wie tief?"]
+ ],
+ "indikatoren": [
+  "formulieren eine eingegrenzte Leitfrage, die Quellen beantworten können.",
+  "notieren vor der Suche drei bis fünf Teilfragen.",
+  "begründen in einem Satz, wofür sie die Informationen brauchen."
+ ],
+ "stolpersteine": [
+  ["Thema statt Frage", "„Klimawandel“ als Suchauftrag liefert endlose, beliebige Trefferlisten."],
+  ["Suche ohne Zweck", "Wer Ziel und Tiefe nicht klärt, sammelt viel und nutzt wenig."]
+ ],
+ "koennen": [
+  "wissen, dass eine gute Suche mit der eigenen Frage beginnt.",
+  "unterscheiden ein Thema von einer recherchierbaren Leitfrage.",
+  "legen vor der Suche eine Suchliste mit Teilfragen und Zweck an.",
+  "grenzen Fragen nach Zeit, Ort und Aspekt ein und prüfen ihre Beantwortbarkeit.",
+  "bleiben bei ihrer eigenen Frage und lassen sich das Fragen nicht abnehmen.",
+  "beurteilen begründet, ob eine Frage für den Auftrag eng oder weit genug ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "AiS.chat (Hamburg)",
+   "warum": "Von der Schule bereitgestellter KI-Chat: Rückfragen üben ohne eigenes kommerzielles Konto.",
+   "wie": "Auftrag „Stelle drei Rückfragen, antworte nicht selbst“; Lernende bewerten die Rückfragen danach."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Frage schärfen, ohne die Frage abzugeben",
+  "erklaerung": "KI stellt Rückfragen und schlägt Teilfragen vor. Die Leitfrage wählen die Lernenden selbst.",
+  "beispiel": "Eine Schülerin lässt sich vom KI-Chat der Schule drei Rückfragen stellen, wählt eine eigene Leitfrage und markiert Übernommenes.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "benennen, welche KI-Rückfrage ihre Frage verbessert hat und welche nicht.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Suchinteresse klären", "aktion": "Lernende klären vor einer Abfrage ihr Suchinteresse, indem sie drei Auswahlkriterien notieren; Ergebnis: Kriterienkarte."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englische Leitfrage eingrenzen", "aktion": "Lernende formulieren eine englische Leitfrage, indem sie Thema, Ort und Aspekt eingrenzen; Ergebnis: Frage mit drei Teilfragen."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Referat planen", "aktion": "Lernende planen ein Referat, indem sie Teilfragen und gesuchte Textsorten sammeln; Ergebnis: Suchliste mit Zweck."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Statistische Fragestellung", "aktion": "Lernende präzisieren eine statistische Frage, indem sie Gruppe, Merkmal und Zeitraum festlegen; Ergebnis: Frage mit Begründung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Fehlende Daten klären", "aktion": "Lernende klären vor der Messreihe fehlende Daten, indem sie Vorwissen und Lücken trennen; Ergebnis: Suchliste mit Größen und Einheiten."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Alltagsfrage schärfen", "aktion": "Lernende schärfen eine Alltagsfrage, indem sie Begriffe klären; Ergebnis: philosophische Leitfrage mit zwei Teilfragen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Problem eingrenzen", "aktion": "PGW: Problem durch Akteure, Region und Zeitraum eingrenzen, Leitfrage notieren; AuB: Informationsbedarf zu einem Ausbildungsberuf als Suchliste festlegen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Leitfrage zu einem Glaubensthema", "aktion": "Lernende formulieren zu einem Glaubensthema eine Leitfrage, indem sie Teilfragen je Quellenart sammeln; Ergebnis: Suchliste."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bildinteresse klären", "aktion": "Lernende klären ihr Bildinteresse, indem sie Epoche, Technik und Verwendungszweck notieren; Ergebnis: Leitfrage zum Werk."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Hörfrage klären", "aktion": "Lernende klären ihr Suchinteresse, indem sie Epoche, Gattung und Hörzweck festhalten; Ergebnis: Hörfrage mit Suchbegriffen."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Frage an eine Epoche", "aktion": "Lernende formulieren eine historische Leitfrage, indem sie Zeit, Ort und Akteure eingrenzen; Ergebnis: Frage mit benötigten Quellenarten."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Raumfrage eingrenzen", "aktion": "Lernende grenzen eine Raumfrage ein, indem sie Region, Maßstab und Zeitraum festlegen; Ergebnis: Leitfrage und Liste benötigter Karten und Daten."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Frage zu einem Lebensraum", "aktion": "Lernende formulieren zu einem Lebensraum eine untersuchbare Frage, indem sie Art, Ort und Aspekt eingrenzen; Ergebnis: Leitfrage mit Teilfragen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Frage zu einem Stoff", "aktion": "Lernende klären ihr Informationsziel zu einem Stoff, indem sie Eigenschaft, Verwendung und Gefahr trennen; Ergebnis: Suchliste mit Teilfragen."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektfrage entwickeln", "aktion": "Lernende entwickeln eine Projektfrage, indem sie ein Oberthema schrittweise eingrenzen; Ergebnis: Leitfrage mit Teilfragen und Zielbeschreibung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Rückfragen vom KI-Chat", "aktion": "Lernende lassen sich vom KI-Chat der Schule Rückfragen zu einem Thema stellen; Ergebnis: Liste, welche Rückfrage sie übernehmen und warum."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Englische Rückfragen nutzen", "aktion": "Lernende lassen sich englische Rückfragen zu ihrem Thema stellen; Ergebnis: selbst gewählte Leitfrage, Übernommenes markiert."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Leitfragen vergleichen", "aktion": "Lernende vergleichen ihre Leitfrage mit KI-Vorschlägen, indem sie Unterschiede markieren; Ergebnis: begründete Wahl einer Leitfrage."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Fragestellung ergänzen", "aktion": "Lernende prüfen KI-vorgeschlagene Fragestellungen, indem sie Merkmal und Grundgesamtheit ergänzen; Ergebnis: überarbeitete Fragestellung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Messfragen sichten", "aktion": "Lernende lassen KI Messfragen vorschlagen und streichen jene, die kein Experiment beantwortet; Ergebnis: Liste mit Streichgründen."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "KI-Rückfragen zur Ethik", "aktion": "Lernende prüfen KI-Rückfragen zu einer ethischen Frage, indem sie Begriffe und Annahmen offenlegen; Ergebnis: Annahmenliste."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Fragerichtung prüfen", "aktion": "PGW: eigene Suchfragen mit KI-Vorschlägen vergleichen, Verzerrung der Fragerichtung markieren; AuB: KI-Fragen zur Berufswahl auf fehlende Aspekte prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Rückfragen zum Glauben", "aktion": "Lernende bewerten KI-Rückfragen zu einem Glaubensthema, indem sie Wertungen und Lücken kennzeichnen; Ergebnis: Bewertungstabelle."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "Bildthema schärfen", "aktion": "Lernende lassen sich Rückfragen zum Bildthema stellen und notieren, was sie übernehmen; Ergebnis: eigene Leitfrage mit Herkunftsvermerk."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Hörfrage mit KI-Rückfragen", "aktion": "Lernende nutzen KI-Rückfragen zur Hörfrage; Ergebnis: Protokoll übernommener und verworfener Vorschläge mit Grund."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Teilfragen zur Epoche", "aktion": "Lernende prüfen KI-Teilfragen zu einer Epoche, indem sie Quellenbezug und Wertungen markieren; Ergebnis: überarbeitete Leitfrage."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Teilfragen zum Raumthema", "aktion": "Lernende lassen KI Teilfragen zu einem Raumthema vorschlagen und streichen jene ohne Datenlage; Ergebnis: Suchliste mit Begründung."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "Untersuchbare Fragen wählen", "aktion": "Lernende prüfen KI-Fragevorschläge zu einer Studie, indem sie Untersuchbarkeit abwägen; Ergebnis: Vermerk, welche Fragen eine Studie beantwortet."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "Fragen zu einer Reaktion", "aktion": "Lernende lassen KI Fragen zu einer Reaktion vorschlagen und prüfen sie auf Beantwortbarkeit; Ergebnis: begründete Auswahl."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Rückfragen zum Projekt", "aktion": "Lernende lassen sich Rückfragen zum Projektthema stellen, indem sie Entwurf und Ziel nennen; Ergebnis: Leitfrage mit Übernahmeprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine Leitfrage eingrenzen, Teilfragen festlegen und das Suchinteresse begründen.",
+  "sichtbar": {
+   "ergebnis": "Leitfrage, Teilfragen und Begründung zu einem Thema liegen schriftlich vor.",
+   "merkmale": [
+    "Leitfrage eingegrenzt: Zeit, Ort oder Aspekt benannt",
+    "Teilfragen vor der Suche notiert und mit Quellen beantwortbar",
+    "Zweck und Tiefe der Suche begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Unterscheide bei zwei Angaben Thema und Leitfrage und nenne das Merkmal der Eingrenzung.", "nachweis": "Zwei Zuordnungen mit je einem Merkmal"},
+   {"afb": "II", "auftrag": "Formuliere zu einem Thema Leitfrage und vier Teilfragen; begründe in einem Satz, wofür du die Informationen brauchst.", "nachweis": "Leitfrage, vier Teilfragen, Zweck in einem Satz"},
+   {"afb": "III", "auftrag": "Beurteile zwei Leitfragen zu einem neuen Thema und begründe, welche besser eingegrenzt und beantwortbar ist.", "nachweis": "Urteil mit Bezug auf Eingrenzung und Zweck"}
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Eingrenzen vormachen",
+    "lernende": "Lernende verfolgen, wie aus einem Thema eine Leitfrage wird, und notieren Teilfragen und Zweck.",
+    "methodik": "Lehrkraft denkt laut vor, grenzt ein Thema Schritt für Schritt ein und stellt ein Raster bereit: Zeit, Ort, Aspekt, Zweck.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigene Leitfrage entwickeln",
+    "lernende": "Lernende legen zu einem neuen Thema Leitfrage und Suchliste an und überarbeiten sie nach Rückmeldung.",
+    "methodik": "Lehrkraft stellt Themenkarten bereit und gibt Rückmeldung anhand des Rasters; Paare tauschen Fragen und prüfen die Beantwortbarkeit.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Transfer an neuem Fachthema",
+    "lernende": "Lernende legen in einem anderen Fach Leitfrage und Suchliste an und begründen das Suchinteresse.",
+    "methodik": "Lehrkraft legt ein neues Fachthema vor; Lernende arbeiten allein und sichern Frage, Liste und Begründung schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Gedrucktes Themenblatt mit Auftrag und Antwortbogen",
+    "zugang": "Blätter werden ausgeteilt; keine Geräte nötig",
+    "abfolge": "Thema lesen, Leitfrage formulieren, Suchliste anlegen, Zweck begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Leitfrage, Teilfragen, Begründung",
+    "nachweis": "Antwortbogen belegt Eingrenzung und Planung vollständig"
+   },
+   "ka_hybrid": {
+    "material": "Themenkarte und digitale Vorlage für Leitfrage, Suchliste und Zweck",
+    "zugang": "Vorlage über schulische Cloud oder Lernplattform; Speichern im Dateiordner",
+    "abfolge": "Thema lesen, Leitfrage in der Vorlage formulieren, Suchliste anlegen, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Leitfrage, Teilfragen und Zweck; Entwurf und Endfassung getrennt"
+   },
+   "kel_hybrid": {
+    "material": "Themenauswahl und Journalvorlage: Ausgangsfrage, Überarbeitung, Grund",
+    "zugang": "Vorlage in der Lernplattform; Zwischenstände im Dateiordner",
+    "abfolge": "Frage entwerfen, Rückmeldung einholen, überarbeiten, Zwischenstand sichern, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Fragenmappe mit Journal; Eigenleistung im Kurzgespräch zur Eingrenzung"
+   }
+  },
+  "formatwahl": "Papier erfasst Eingrenzung und Planung vollständig. Eine digitale Arbeitsphase ist nur nötig, wenn Vorlage oder Entwurfsverlauf geprüft werden sollen."
+ },
+ "kel": {
+  "titel": "Fragenmappe über drei Sitzungen",
+  "ampel": "GELB",
+  "lernprodukt": "Fragenmappe: Leitfrage, Teilfragen und Suchliste mit begründeter Eingrenzung zu einem Unterrichtsthema",
+  "formativ": "Rückmeldung zu Leitfrage und Zwischenstand anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende legen live eine Leitfrage fest und begründen die Eingrenzung.",
+  "prozessdokumente": "Das Fragenjournal geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Schul-KI-Chat darf Rückfragen stellen; die Leitfrage formulieren die Lernenden selbst",
+   "material": "keine",
+   "live": "Live-KI erlaubt, nur für Rückfragen; Leitfrage und Teilfragen schreiben Lernende selbst",
+   "ohne_live": "Kurzgespräch zur Eingrenzung der Leitfrage ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Frage-Werkstatt",
+  "ablauf": "Gruppen (3–4) erhalten ein breites Thema. In 6 Min. entwickeln sie drei eingegrenzte Leitfragen, wählen die beste und pitchen sie in 60 Sek.",
+  "moderation": "Erst Frage, dann Werkzeug. Auf den Unterschied zwischen Thema und Leitfrage bestehen.",
+  "leitfrage": "Woran erkennen Ihre Lernenden, dass sie selbst gefragt haben – und nicht eine KI für sie?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Verfügbarkeit und Funktionen des schulischen KI-Chats je Schule prüfen; Zeitangaben sind Richtwerte."
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "nr": "5.5.2",
+ "titel": "Algorithmische Strukturen in genutzten digitalen Anwendungen erkennen",
+ "satz": "Ich kann in Anwendungen Regeln, Bedingungen und Wiederholungen erkennen und beschreiben.",
+ "erklaerung": "Anwendungen folgen Abläufen aus Schritten, Bedingungen und Wiederholungen. Lernende beobachten eine Funktion, etwa Sortieren, ändern Eingaben und beschreiben die Regeln als Wenn-dann-Sätze oder Ablaufplan.",
+ "beispiel": "Beim Sortieren nach Datum vergleicht die Gruppe zwei Einträge; ist der erste später, tauscht sie; sie wiederholt bis fertig.",
+ "begriffe": [
+  ["Bedingung", "Wenn-dann-Regel: Ein Schritt läuft nur, wenn eine Aussage zutrifft."],
+  ["Wiederholung (Schleife)", "Schritte, die mehrfach oder bis zu einer Bedingung ausgeführt werden."],
+  ["Variable", "Benannter Speicherplatz für einen Wert, der sich im Ablauf ändern kann."]
+ ],
+ "indikatoren": [
+  "beschreiben die Regeln einer Funktion in eigenen Worten.",
+  "erkennen an Beispielen eine Bedingung und eine Wiederholung.",
+  "stellen das Beobachtete als Ablaufplan oder in Wenn-dann-Sätzen dar."
+ ],
+ "stolpersteine": [
+  ["Ergebnis statt Ablauf", "Lernende beschreiben, was erscheint, nicht, wie es entsteht."],
+  ["Zufall vermuten", "Feste Regeln wirken wie Zufall, wenn man Eingaben nicht gezielt ändert."]
+ ],
+ "koennen": [
+  "wissen, dass Anwendungen nach Schritten, Bedingungen und Wiederholungen arbeiten.",
+  "beschreiben die Regeln einer Sortierfunktion in eigenen Worten.",
+  "ändern gezielt Eingaben und beobachten, wie sich die Ausgabe ändert.",
+  "stellen einen beobachteten Ablauf als Ablaufplan oder Wenn-dann-Sätze dar.",
+  "unterscheiden feste Regeln von Zufall.",
+  "beurteilen begründet, ob eine Regelbeschreibung alle beobachteten Fälle erklärt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Feste Regeln und gelernte Muster unterscheiden",
+  "erklaerung": "Manche Anwendungen leiten Regeln aus Daten ab, etwa Empfehlungen. Lernende vergleichen feste Regeln mit gelernten Mustern. In 5/6 nur unplugged.",
+  "beispiel": "Ein Kurs ändert Eingaben bei einem Vorschlagsdienst und notiert, welche Regel erkennbar ist und welche nicht.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "unterscheiden feste Regeln von gelernten Mustern an einem Beispiel.",
+   "benennen, was sich von außen nicht erkennen lässt.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Sortierregeln beschreiben", "aktion": "Lernende beschreiben die Regeln einer Sortierfunktion, indem sie Wenn-dann-Sätze und Ablaufplan notieren; Ergebnis: Regelbeschreibung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "If-then in einer Anwendung", "aktion": "Lernende beschreiben auf Englisch einen Ablauf in einer Anwendung, indem sie if-then-Sätze verfassen; Ergebnis: Regeln als Satzliste."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Rechtschreibhilfe als Regel", "aktion": "Lernende beschreiben eine Rechtschreibhilfe, indem sie Auslöser und Folge als Regel formulieren; Ergebnis: Regelkarte."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Rechenfunktion in Schritten", "aktion": "Lernende erkennen den Algorithmus einer Rechenfunktion, indem sie das Vorgehen in Schritten notieren; Ergebnis: Schrittfolge."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Sensor-Schalter", "aktion": "Lernende erkennen Bedingungen, indem sie bei einem Sensor-Schalter Wenn-dann-Regeln aufschreiben; Ergebnis: Regeltabelle."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Wenn-dann-Aussagen prüfen", "aktion": "Lernende prüfen Wenn-dann-Aussagen, indem sie diese an Beispielen und Gegenbeispielen testen; Ergebnis: Urteil mit Gegenbeispiel."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Regeln einer Anwendung", "aktion": "PGW: Regeln einer Preisanzeige durch geänderte Eingaben erkennen; AuB: Regeln einer Zeiterfassung oder Dienstplanung beschreiben."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Regeln in Anwendungen", "aktion": "Lernende vergleichen Regeln in Anwendungen mit ethischen Regeln, indem sie Unterschiede beschreiben; Ergebnis: Gegenüberstellung."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Muster mit Wiederholung", "aktion": "Lernende erzeugen ein Muster, indem sie eine Wiederholungsregel festlegen und anwenden; Ergebnis: Muster mit Regelbeschreibung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Wiederholungen in Musiksoftware", "aktion": "Lernende erkennen Wiederholungen in einer Musikanwendung, indem sie Wiederholungsfunktionen beschreiben; Ergebnis: Ablaufskizze."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Sortierregeln einer Zeitleiste", "aktion": "Lernende erkennen Regeln einer Zeitleistenfunktion, indem sie Einträge ändern und die Sortierung beobachten; Ergebnis: Regelbeschreibung."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Warnanzeige und Bedingung", "aktion": "Lernende beschreiben, wie eine Warnanzeige auf Werte reagiert, indem sie Beispiele durchspielen; Ergebnis: Wenn-dann-Regeln."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Bestimmungsschlüssel als Ablauf", "aktion": "Lernende zerlegen einen Bestimmungsschlüssel in Bedingungen, indem sie ihn als Ablaufplan zeichnen; Ergebnis: Ablaufplan."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Analyseverfahren als Ablauf", "aktion": "Lernende beschreiben ein Analyseverfahren mit Bedingungen und Wiederholung, indem sie es als Ablaufplan zeichnen; Ergebnis: Ablaufplan."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Suchlogik eines Katalogs", "aktion": "Lernende erkennen die Suchlogik eines Katalogs, indem sie Suchbegriffe und Operatoren variieren; Ergebnis: Regelbeschreibung mit Belegen."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Empfehlung: Regel oder Muster?", "aktion": "Lernende vergleichen feste Regeln mit gelernten Mustern, indem sie ein Empfehlungsbeispiel testen; Ergebnis: Beschreibung beider Fälle."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Vorschläge bei neuer Eingabe", "aktion": "Lernende beobachten Vorschläge eines Dienstes, indem sie Eingaben auf Englisch ändern; Ergebnis: Mustertabelle."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Vorschlagsregeln nachspielen", "aktion": "Lernende untersuchen Vorschlagsregeln, indem sie den Ablauf im Rollenspiel mit Regelkarten nachspielen (unplugged); Ergebnis: Ablaufkarte."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Vorhersagen vergleichen", "aktion": "Lernende prüfen Vorhersagen, indem sie diese an Beispieldaten qualitativ vergleichen; Ergebnis: Notiz zu Treffern und Fehlern."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Mustererkennung an Messreihen", "aktion": "Lernende untersuchen eine automatische Mustererkennung, indem sie Messreihen und erkannte Muster vergleichen; Ergebnis: Abweichungsliste."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Unsichtbare Regeln", "aktion": "Lernende erörtern, ob unsichtbare Regeln Entscheidungen legitimieren, indem sie ein Beispiel prüfen; Ergebnis: Erörterung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Vorschlagsregeln untersuchen", "aktion": "PGW: Vorschlagsregeln eines Dienstes durch Eingabeänderung untersuchen, Interessen benennen; AuB: Vorauswahl von Stellenanzeigen prüfen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Wer legt Regeln fest?", "aktion": "Lernende erörtern, wer Regeln festlegt, indem sie Beispiele für Vorschläge und Folgen diskutieren; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "Bild und Algorithmus", "aktion": "Lernende reflektieren generative Bildverfahren, indem sie Regeln und Datenbasis von Ergebnissen untersuchen; Ergebnis: Analyse mit Belegen."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Musikempfehlungen", "aktion": "Lernende untersuchen Musikempfehlungen, indem sie Eingaben ändern; Ergebnis: Beschreibung von Vorschlagsmustern."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Archivsuche: Regel oder Muster?", "aktion": "Lernende vergleichen die Trefferfolge einer Archivsuche, indem sie Suchbegriffe ändern; Ergebnis: Notiz zu erkennbaren und unklaren Regeln."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Routenvorschläge vergleichen", "aktion": "Lernende vergleichen Routenvorschläge nach geänderten Eingaben, indem sie Unterschiede notieren; Ergebnis: Vermutung zu Regel oder Muster."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Bestimmungs-App testen", "aktion": "Lernende testen eine Bestimmungs-App mit Fotos, indem sie Aufnahmen ändern und Treffer notieren; Ergebnis: Notiz zu sicheren und unsicheren Fällen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Vorhersage gegen Messwert", "aktion": "Lernende vergleichen Eigenschaftsvorhersagen für Stoffe mit gemessenen Werten, indem sie Abweichungen notieren; Ergebnis: Vergleichstabelle."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Vorschläge von Recherchediensten", "aktion": "Lernende untersuchen Vorschläge eines Recherchedienstes, indem sie Suchbegriffe ändern; Ergebnis: Notiz zu erkennbaren Regeln und Verzerrung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Algorithmische Strukturen einer Anwendung erkennen und als Ablauf beschreiben.",
+  "sichtbar": {
+   "ergebnis": "Beobachtete Reaktionen und eine Ablaufbeschreibung mit Bedingung und Wiederholung liegen vor.",
+   "merkmale": [
+    "Systematisch beobachtet: Eingaben gezielt geändert, Reaktionen notiert",
+    "Struktur erkannt: Bedingung und Wiederholung benannt",
+    "Ablauf vollständig: Wenn-dann-Sätze oder Plan mit Start und Ende"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Benenne in einer vorgelegten Ablaufbeschreibung Bedingung und Wiederholung.", "nachweis": "Beide Strukturen markiert und benannt"},
+   {"afb": "II", "auftrag": "Ändere in der digitalen Phase Eingaben einer Funktion, notiere Reaktionen und erkenne die algorithmische Struktur.", "nachweis": "Beobachtungstabelle; Durchführung beobachtbar"},
+   {"afb": "III", "auftrag": "Beurteile, ob deine Ablaufbeschreibung alle Beobachtungen erklärt, und nenne einen Grenzfall.", "nachweis": "Urteil mit Grenzfall und Begründung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Regeln erraten vormachen", "lernende": "Lernende testen eine Funktion mit drei Eingaben und notieren Reaktion und vermutete Regel.", "methodik": "Lehrkraft macht Beobachten und Vermuten laut denkend vor und stellt ein Raster bereit: Eingabe, Reaktion, Regel.", "zeit": "45 Min"},
+   {"titel": "Eigene Funktion beschreiben", "lernende": "Lernende untersuchen eine Funktion, erkennen die algorithmische Struktur und zeichnen einen Ablaufplan.", "methodik": "Lehrkraft stellt Funktion und Raster bereit und gibt Rückmeldung nach dem Raster; Lernende überarbeiten den Plan.", "zeit": "45 Min"},
+   {"titel": "Transfer: neue Anwendung", "lernende": "Lernende beschreiben die Regeln einer neuen Anwendung und prüfen, ob die Beschreibung alle Fälle trägt.", "methodik": "Lehrkraft legt Beobachtungen zu einer neuen Anwendung vor; Lernende prüfen nach dem Raster und sichern schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Beobachtungstabelle einer Funktion (Eingabe, Reaktion); Antwortbogen",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Tabelle lesen, Bedingung und Wiederholung erkennen, Ablaufplan zeichnen, Urteil schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Regel, Ablaufplan, Urteil",
+    "nachweis": "Antwortbogen belegt Erkennen und Beschreiben; das Ändern von Eingaben bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Eine bereitgestellte Funktion und Dokumentationsvorlage, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Linkdokument",
+    "abfolge": "Eingaben ändern, Reaktionen notieren, Regeln erkennen, Ablaufplan erstellen",
+    "medium": "Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Beobachtung und Ablaufplan; das Ändern der Eingaben ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Drei Funktionen einer Anwendung und Vorlage für Regelbeschreibung und Ablaufplan",
+    "zugang": "Vorlage in der Lernplattform; Anwendung über Linkdokument",
+    "abfolge": "Beobachten in Phase 1, Zwischenstand sichern, Ablaufpläne und Grenzfälle in Phase 2",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Beobachtungen, Pläne, Grenzfälle; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Erkennen und Beschreiben an Tabellen. Soll das gezielte Ändern von Eingaben geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Algorithmen-Tagebuch einer Anwendung",
+  "ampel": "ROT",
+  "lernprodukt": "Dokumentation: drei beobachtete Funktionen, Regelbeschreibung, Ablaufplan, Grenzfälle",
+  "formativ": "Rückmeldung zu Beobachtungen und Ablaufplan im Zwischenstand; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende erkennen die algorithmische Struktur einer neuen Funktion und erklären sie",
+  "prozessdokumente": "Das Beobachtungsjournal geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI nicht vorgesehen; Rückmeldung zu Ablaufplänen kommt von Mitlernenden",
+   "material": "keine",
+   "live": "Nicht vorgesehen: keine Live-KI in diesem Szenario",
+   "ohne_live": "Gesamte Erarbeitung und das Kurzgespräch ohne KI",
+   "nachweis": "entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Regeln erraten",
+  "ablauf": "Paare erhalten eine Funktion als Black Box. In 8 Min. testen sie Eingaben, vermuten Regeln und zeichnen einen Ablaufplan.",
+  "moderation": "Erst beobachten, dann vermuten. Bedingung und Wiederholung farbig markieren.",
+  "leitfrage": "Wo können Ihre Lernenden Regeln in genutzten Anwendungen sichtbar machen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Funktionen konkreter Anwendungen (Zeiterfassung, Warnanzeige, Bestimmungs-App) nur als Beispieltypen genannt, nicht geprüft.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

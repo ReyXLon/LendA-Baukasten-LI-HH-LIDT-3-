@@ -1,0 +1,5292 @@
+{
+ "schemaVersion": 1,
+ "id": "F6",
+ "number": 6,
+ "name": "Analysieren und Reflektieren",
+ "orientation": "Mit KI bewusst umgehen",
+ "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+ "sourceMeta": [
+  "LendA · Kompetenz-Template",
+  "Version v_0.4 · Stand 09.12.2026",
+  "Leon Reymann · LI Hamburg, Referat Medienbildung · LendA-Team"
+ ],
+ "basis": "Grundlage: KMK-Kompetenzrahmen „Bildung in der digitalen Welt“; Aktualisierung im Kontext Künstlicher Intelligenz (Beschluss vom 16.10.2026)",
+ "glance": {
+  "intro": "Analysieren und Reflektieren heißt: Lernende untersuchen Gestaltung, Logik und Wirkung digitaler Medien, beurteilen Geschäftsmodelle und Meinungsbildung und fragen nach Teilhabe. Jede Kompetenz wird zuerst **ohne KI** eigenständig aufgebaut. Danach folgt **mit KI**: Nutzung oder Reflexion, immer begründet und gekennzeichnet.",
+  "levelNote": "**Stufenmodell:** Jg 5/6 unplugged Vorstufe (digitale Grundlagen ohne KI) · Jg 7/8 Grundlegend (erste geführte KI-Nutzung) · Jg 9/10 Fortgeschritten · S1–S4 Vertieft.",
+  "newInUpdate": [
+   "6.1.2 und 6.1.3: algorithmisch beeinflusste Sichtbarkeit und Informationsumgebungen.",
+   "6.2.4 (NEU): Sensibilität gegenüber Deepfakes und KI-verstärkter Desinformation.",
+   "Orientierung des Feldes: „Mit KI bewusst umgehen“.",
+   "Wortlaut der übrigen Kompetenzen unverändert; Struktur und Geltung der KMK-Bereiche bleiben gleich."
+  ]
+ },
+ "guide": [
+  {
+   "title": "Lesehilfe: So ist jede Seite gebaut",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "**OHNE KI** **gelb-orange:** Aufbau der digitalen Kompetenz eigenständig. a In einem Satz (Ich-Form) · b–f Erklärung, Schlüsselbegriffe, Indikatoren, Stolpersteine, Beispiel · g 15 Fächerkarten ohne KI · „Die Lernenden …“."
+    },
+    {
+     "type": "p",
+     "text": "**MIT KI** **violett:** Aufbau der Kompetenz unter Nutzung oder Reflexion von KI. Erklärung, Beispiel, Indikatoren, KI-Ampel · h 15 Fächerkarten mit KI oder KI-Reflexion. Das Label bezeichnet den Seitentyp; die KI-Ampel regelt die konkrete Einsatzbedingung."
+    },
+    {
+     "type": "p",
+     "text": "**PRÜFEN** **blau:** Prüfen und Vorbereiten. Fächerübergreifend und Woran die Kompetenz sichtbar wird · Bausteine für den digitalen Anteil (AFB I–III) · Vorbereitende Unterrichtsaktivitäten (1–3: Lernende, Methodik) · Prüfungsaufbau LendA: KA auf Papier, KA hybrid, KEL hybrid · Formatwahl · KEL konkret."
+    },
+    {
+     "type": "p",
+     "text": "**Stufenbalken:** Vorstufe Jg 5/6 unplugged · Grundlegend Jg 7/8 · Fortgeschritten Jg 9/10 · Vertieft S1–S4"
+    },
+    {
+     "type": "p",
+     "text": "**KI-Ampel** (Walter 2026, CC BY 4.0) beschreibt die Einsatzbedingung in einem konkreten Szenario, etwa auf der Kompetenzseite oder in der KEL: **ROT** KI-Einsatz nicht vorgesehen · **GELB** gerahmt, mit Kennzeichnung und Quellenprüfung · **GRÜN** Tutor, Coach oder Teil der Aufgabe nach erarbeiteten Grundlagen. In der KEL steht die **KI-Regel** dazu: Übung, vorgelegtes KI-Material, Live-KI, Phasen ohne Live-KI, Nutzungsnachweis."
+    },
+    {
+     "type": "p",
+     "text": "**Einordnung:** Der KMK-Rahmen legt keine Jahrgänge fest und versteht KI-Kompetenz als Querschnittsaufgabe aller Fächer. Fächer-, Jahrgangs- und Themenangaben dieser Seiten sind **didaktische Vorschläge des Referats**. **Hamburger Vorgabe** (Bildungsplan Teil C, S. 8): In jeder Jahrgangsstufe mindestens vier Leistungsnachweise mit digitalen Anteilen, davon mindestens zwei Klassenarbeiten bzw. Klausuren; die weiteren können entsprechende Leistungen (KEL) sein."
+    }
+   ]
+  },
+  {
+   "title": "Werkzeuge: nur mit Mehrwert",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Diese Seiten nennen Software nur dort, wo sie den Kompetenzerwerb tatsächlich stützt. Dann steht im Kasten **Werkzeug-Mehrwert** auf der Seite „Ohne KI“, **warum** dieses Werkzeug und **wie** es korrekt genutzt wird. Sonst beschreiben die Seiten Funktionen (schulische Cloud, Lernplattform, Dateiordner). Verfügbarkeit, Freigabe und Datenschutz klärt jede Schule selbst. Personenbezogene Daten gehören nie in nicht freigegebene KI-Systeme."
+    }
+   ]
+  }
+ ],
+ "closing": [
+  {
+   "title": "Gelingensbedingungen im Unterricht",
+   "blocks": [
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "**Erst eigenständig, dann mit KI:** Jede Kompetenz zuerst ohne KI üben; KI-Phase gerahmt und gekennzeichnet.",
+      "**Vorbereitung:** Übung und Prüfung nutzen dieselbe Kernhandlung, aber neues Material.",
+      "**Transparenz:** Kriterien und Erwartungshorizont vorab offenlegen.",
+      "**Eigenleistung sichtbar:** Entscheidungen begründen und dokumentieren. Keine echten Konten, Passwörter oder Personendaten verwenden.",
+      "**KI-Nutzung kennzeichnen:** Hamburger KI-Leitlinie (Kap. 4.2): Prompts, Antworten und eigene Änderungen nachvollziehbar angeben.",
+      "**Technik testen:** Zugänge, Rechte und Abgabe vorher prüfen, Ausfallplan festlegen."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quellen",
+   "blocks": [
+    {
+     "type": "list",
+     "ordered": true,
+     "items": [
+      "KMK (2026): Kompetenzrahmen „Bildung in der digitalen Welt“, Aktualisierung im Kontext KI, Beschluss der Bildungsministerkonferenz vom 16.10.2026.",
+      "L. Reymann: KMK Digitale Kompetenzen – Oktober 2026 Update, aufgeschlüsselt v1 (06.11.2026), Feld 6.",
+      "Landkarte KMK-Rahmen und Reflexionskarten „KI-Kompetenzen“ (Hrsg. Sekretariat der Kultusministerkonferenz), Texte CC BY 4.0; Abgleich: Gutachten Referat Medienbildung (08.12.2026).",
+      "F. Walter (2026): Die KI-Ampel. LI Hamburg, CC BY 4.0.",
+      "Hamburg: Leitlinien für den Einsatz von KI-Systemen in Schule und Unterricht (27.10.2026), Kap. 4.2 und 4.3.",
+      "Hamburg: Bildungsplan Teil C Leistungsbewertung, Nr. 3 a (S. 8–9); BSFB: Leistungsnachweise mit digitalen Anteilen (08/2024). · LendA-Qualitätskriterien (02.11.2026); Glossar LendA (02.11.2026).",
+      "Verordnung (EU) 2024/1689 (KI-Verordnung), Art. 50."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Arbeitsfassung v_0.4 zur Abnahme. Didaktische Empfehlungen, keine behördliche Regelung. Fächer-, Jahrgangs- und Themenangaben sind didaktische Vorschläge des Referats; Bildungsplanbezüge je Schule prüfen."
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "6.1",
+   "title": "Digitale Medien und Medienlogiken analysieren und bewerten",
+   "areaId": "F6",
+   "iconSvg": "<svg viewBox=\"0 0 24 24\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"></circle><path d=\"M15.5 15.5L21 21\"></path><path d=\"M7.5 10.5h6M10.5 7.5v6\"></path></svg>",
+   "competencyIds": [
+    "6.1.1",
+    "6.1.2",
+    "6.1.3"
+   ]
+  },
+  {
+   "id": "6.2",
+   "title": "Gesellschaftliche Wirkungen digitaler Medien verstehen und reflektieren",
+   "areaId": "F6",
+   "iconSvg": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"></path></svg>",
+   "competencyIds": [
+    "6.2.1",
+    "6.2.2",
+    "6.2.3",
+    "6.2.4",
+    "6.2.5"
+   ]
+  }
+ ],
+ "competencies": [
+  {
+   "id": "6.1.1",
+   "areaId": "F6",
+   "groupId": "6.1",
+   "title": "Gestaltungsmittel und Darstellungsformen analysieren",
+   "kmkWording": "Gestaltungsmittel und Darstellungsformen digitaler Medienangebote erkennen, analysieren und bewerten",
+   "statement": "Ich kann Gestaltungsmittel benennen, ihre Wirkung belegen und die Gestaltung bewerten.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Medien wirken durch Gestaltung: Ausschnitt, Schnitt, Ton, Farbe, Schrift, Achsen. Lernende benennen Mittel, belegen die Wirkung und bewerten, ob sie informiert, lenkt oder überredet.",
+    "example": "Zwei Ausschnitte desselben Fotos zeigen eine Menschenmenge: einmal leer, einmal dicht. Lernende vergleichen Wirkung und Absicht.",
+    "concepts": [
+     {
+      "term": "Gestaltungsmittel",
+      "text": "Bewusst gewählt: Ausschnitt, Perspektive, Schnitt, Ton, Farbe, Schrift, Skalierung."
+     },
+     {
+      "term": "Darstellungsform",
+      "text": "Art der Präsentation: Kurzvideo, Infografik, Diagramm, Beitrag, Podcast."
+     },
+     {
+      "term": "Wirkungsabsicht",
+      "text": "Ziel der Gestaltung: informieren, unterhalten, überzeugen oder verkaufen."
+     }
+    ],
+    "indicators": [
+     "benennen drei Gestaltungsmittel eines Beitrags mit Fachbegriffen.",
+     "belegen die Wirkung eines Mittels am Material.",
+     "begründen, ob die Gestaltung sachgerecht oder lenkend ist."
+    ],
+    "pitfalls": [
+     {
+      "term": "Eindruck statt Analyse",
+      "text": "„Wirkt cool“ nennt kein Mittel. Erst benennen, dann deuten, dann bewerten."
+     },
+     {
+      "term": "Gestaltung gleich Manipulation",
+      "text": "Jede Gestaltung wirkt. Täuschung zeigt sich erst an Absicht und Belegen."
+     }
+    ],
+    "toolValue": [],
+    "can": [
+     "wissen, dass jedes Medienangebot durch Auswahl und Gestaltung Wirkung erzeugt.",
+     "benennen Ausschnitt, Schnitt, Ton, Farbe und Skalierung mit Fachbegriffen.",
+     "vergleichen zwei Fassungen desselben Inhalts und beschreiben die Wirkung.",
+     "prüfen Diagramme auf Achsenbeginn, Skalierung und Ausschnitt.",
+     "erkennen die Wirkungsabsicht eines Beitrags und belegen sie am Material.",
+     "nehmen die eigene Wahrnehmung als beeinflussbar ernst.",
+     "beurteilen begründet, ob Gestaltung informiert, lenkt oder überredet."
+    ],
+    "examples": [
+     {
+      "id": "6.1.1-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Diagramm-Achsen und Wirkung",
+      "action": "Lernende vergleichen ein Diagramm mit gekappter und mit voller Achse, indem sie Skalierung benennen; Ergebnis: Tabelle Mittel, Wirkung, Absicht."
+     },
+     {
+      "id": "6.1.1-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Werbeclip: Bild und Ton",
+      "action": "Lernende analysieren einen englischen Werbeclip, indem sie Schnitt, Musik und Schrift benennen; Ergebnis: Wirkungstabelle mit Belegen."
+     },
+     {
+      "id": "6.1.1-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Schlagzeile und Bildwahl",
+      "action": "Lernende vergleichen zwei Beiträge zum selben Ereignis, indem sie Bildwahl und Überschrift markieren; Ergebnis: begründetes Urteil zur Lenkung."
+     },
+     {
+      "id": "6.1.1-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Skalierung in Statistiken",
+      "action": "Lernende zeichnen dieselben Daten mit zwei Skalierungen, indem sie Achsen verändern; Ergebnis: Vergleich der Wirkung beider Diagramme."
+     },
+     {
+      "id": "6.1.1-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Messdiagramm: Ausschnitt",
+      "action": "Lernende bewerten ein Messdiagramm mit gewähltem Ausschnitt, indem sie den Achsenbereich prüfen; Ergebnis: Urteil, ob der Ausschnitt lenkt."
+     },
+     {
+      "id": "6.1.1-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Gefühl statt Argument",
+      "action": "Lernende analysieren einen Beitrag, der Gefühle statt Argumente nutzt, indem sie Mittel markieren; Ergebnis: Trennung von Wirkung und Begründung."
+     },
+     {
+      "id": "6.1.1-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Kampagnenclip und Stellenanzeige",
+      "action": "PGW: Clip eines fiktiven Vereins auf Mittel und Wirkungsabsicht prüfen; AuB: Imagevideo und Stellenanzeige eines Betriebs auf Gestaltung und Absicht prüfen."
+     },
+     {
+      "id": "6.1.1-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Bildsprache zu Glaubensthemen",
+      "action": "Lernende analysieren ein Kurzvideo zu einem Glaubensthema, indem sie Musik und Bildwahl benennen; Ergebnis: Notiz zu Wirkung und Absicht."
+     },
+     {
+      "id": "6.1.1-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Bildausschnitt und Perspektive",
+      "action": "Lernende fotografieren ein Motiv mit zwei Ausschnitten, indem sie die Perspektive wechseln; Ergebnis: Wirkungsvergleich mit Fachbegriffen."
+     },
+     {
+      "id": "6.1.1-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Filmmusik und Wirkung",
+      "action": "Lernende hören eine Filmszene mit zwei Tonspuren, indem sie Tempo und Klang beschreiben; Ergebnis: Tabelle zur Wirkung auf die Szene."
+     },
+     {
+      "id": "6.1.1-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Propagandaplakat analysieren",
+      "action": "Lernende analysieren ein historisches Plakat, indem sie Farbe, Schrift und Bildaufbau benennen; Ergebnis: Deutung der Wirkungsabsicht."
+     },
+     {
+      "id": "6.1.1-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Karte, Klassen und Farben",
+      "action": "Lernende vergleichen zwei Karten derselben Daten, indem sie Farbskala und Klassen benennen; Ergebnis: Urteil, welche Karte lenkt."
+     },
+     {
+      "id": "6.1.1-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Tierdoku: Bild und Ton",
+      "action": "Lernende analysieren eine Tierdokumentation, indem sie Musik, Ton und Schnitt benennen; Ergebnis: Notiz, wie Wirkung Sachaussagen färbt."
+     },
+     {
+      "id": "6.1.1-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Produktwerbung und Sachlage",
+      "action": "Lernende analysieren eine Reinigerwerbung, indem sie Bildsprache und Fachwörter markieren; Ergebnis: Tabelle Mittel, Wirkung, Sachaussage."
+     },
+     {
+      "id": "6.1.1-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Darstellung in Projektquellen",
+      "action": "Lernende analysieren Diagramme und Bilder ihrer Projektquellen, indem sie Gestaltungsmittel benennen; Ergebnis: Quellenvermerk zur Wirkung."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: Gestaltung KI-erzeugter Medien analysieren",
+    "ampel": "GELB",
+    "explanation": "KI-Bilder und -Texte wirken glatt und typisch. Lernende wenden ihre Analysemittel an und vergleichen mit menschlicher Gestaltung.",
+    "example": "Lernende vergleichen ein KI-erzeugtes mit einem selbst gestalteten Plakat und benennen Mittel und sichtbare Absicht.",
+    "indicators": [
+     "benennen Mittel und Wirkung an einem KI-erzeugten Medium.",
+     "begründen, warum glatte Gestaltung kein Echtheitsbeleg ist.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.1.1-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Bilder: typische Muster",
+      "action": "Lernende vergleichen mehrere KI-Bilder zum selben Auftrag, indem sie Gestaltungsmuster zählen; Ergebnis: Protokoll typischer Mittel und Absicht."
+     },
+     {
+      "id": "6.1.1-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Werbetext analysieren",
+      "action": "Lernende analysieren einen KI-erzeugten englischen Werbetext, indem sie Wortwahl und Tonfall markieren; Ergebnis: Wirkungsliste mit Belegen."
+     },
+     {
+      "id": "6.1.1-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Text und Menschentext",
+      "action": "Lernende vergleichen KI- und Menschentext zum selben Thema, indem sie Stilmittel markieren; Ergebnis: Tabelle zu Gestaltung und Absicht."
+     },
+     {
+      "id": "6.1.1-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Diagramm prüfen",
+      "action": "Lernende prüfen ein KI-erzeugtes Diagramm, indem sie Achsen gegen die Daten abgleichen; Ergebnis: Korrektur mit Urteil zur Wirkung."
+     },
+     {
+      "id": "6.1.1-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Grafik zu Messreihe",
+      "action": "Lernende prüfen eine KI-Grafik zu einer Messreihe, indem sie Skala und Ausschnitt nachprüfen; Ergebnis: Vermerk, ob die Grafik lenkt."
+     },
+     {
+      "id": "6.1.1-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Bildwelten zu „Glück“",
+      "action": "Lernende analysieren KI-Bilder zu „Glück“, indem sie Mittel benennen; Ergebnis: Urteil, welche Vorstellungen die Gestaltung nahelegt."
+     },
+     {
+      "id": "6.1.1-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Plakat und KI-Anzeige",
+      "action": "PGW: KI-erzeugtes Plakat zu einem Gemeinwohlthema auf Mittel prüfen; AuB: KI-erzeugte Stellenanzeige auf Lenkung und Aussagekraft prüfen."
+     },
+     {
+      "id": "6.1.1-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Bilder zu Glaubensthemen",
+      "action": "Lernende prüfen KI-Bilder zu einem Glaubensthema, indem sie Motive benennen; Ergebnis: Urteil, welche Sichtweise die Gestaltung bevorzugt."
+     },
+     {
+      "id": "6.1.1-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Bild und eigene Skizze",
+      "action": "Lernende vergleichen ein KI-Bild und eine eigene Skizze zum selben Motiv, indem sie Komposition benennen; Ergebnis: Analyse mit Fachbegriffen."
+     },
+     {
+      "id": "6.1.1-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Musik und Komposition",
+      "action": "Lernende hören KI-Musik und ein komponiertes Stück zur selben Szene, indem sie Mittel beschreiben; Ergebnis: Wirkungsvergleich."
+     },
+     {
+      "id": "6.1.1-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Bild historischer Szene",
+      "action": "Lernende prüfen ein KI-Bild einer historischen Szene, indem sie Details gegen Quellen abgleichen; Ergebnis: Urteil zu Wirkung und Belegbarkeit."
+     },
+     {
+      "id": "6.1.1-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Karte und Datentabelle",
+      "action": "Lernende prüfen eine KI-erzeugte Karte, indem sie Klassen und Farben gegen die Datentabelle abgleichen; Ergebnis: Urteil zur Lenkung."
+     },
+     {
+      "id": "6.1.1-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Bild eines Lebensraums",
+      "action": "Lernende prüfen ein KI-Bild eines Lebensraums, indem sie Gestaltung und Sachrichtigkeit vergleichen; Ergebnis: Liste der Wirkungsmittel."
+     },
+     {
+      "id": "6.1.1-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Infografik zu Stoffen",
+      "action": "Lernende prüfen eine KI-Infografik zu einem Stoff, indem sie Aussagen und Darstellung abgleichen; Ergebnis: Urteil, ob die Gestaltung lenkt."
+     },
+     {
+      "id": "6.1.1-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Abbildungen im Projekt",
+      "action": "Lernende bewerten KI-erzeugte Abbildungen für ihr Projekt, indem sie Wirkung und Belegbarkeit prüfen; Ergebnis: begründete Verwendungsentscheidung."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Gestaltungsmittel eines Medienbeitrags analysieren: benennen, Wirkung belegen, Gestaltung bewerten.",
+    "visible": {
+     "result": "Analyse mit Mitteln, belegter Wirkung und begründeter Bewertung liegt vor.",
+     "features": [
+      "Mittel mit Fachbegriffen benannt und am Material verortet",
+      "Wirkung beschrieben und am Beispiel belegt",
+      "Bewertung begründet: informiert, lenkt oder überredet"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.1.1-lenda-afb1",
+      "afb": "I",
+      "task": "Benenne drei Gestaltungsmittel an einem vorgelegten Beitrag mit Fachbegriffen.",
+      "evidence": "Drei Mittel mit Fachbegriff und Fundort im Material"
+     },
+     {
+      "id": "6.1.1-lenda-afb2",
+      "afb": "II",
+      "task": "Analysiere zwei Fassungen desselben Inhalts: Mittel, Wirkung, Beleg. Prüfe das Diagramm auf Achse und Ausschnitt.",
+      "evidence": "Vergleichstabelle mit Mitteln, Wirkung und Belegen"
+     },
+     {
+      "id": "6.1.1-lenda-afb3",
+      "afb": "III",
+      "task": "Bewerte einen neuen Beitrag: Informiert, lenkt oder überredet die Gestaltung? Begründe mit Belegen.",
+      "evidence": "Bewertung mit Begründung und zwei Belegen"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.1.1-lenda-preparation-01",
+      "number": 1,
+      "title": "Analyse vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende benennen an einem Beitrag Gestaltungsmittel und halten Wirkung und Absicht fest.",
+      "method": "Lehrkraft analysiert laut denkend einen Beitrag und stellt ein Raster bereit: Mittel, Wirkung, Beleg, Bewertung."
+     },
+     {
+      "id": "6.1.1-lenda-preparation-02",
+      "number": 2,
+      "title": "Eigene Analyse mit Rückmeldung",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren die Gestaltung eines neuen Beitrags allein; Mittel, Wirkung, Bewertung.",
+      "method": "Lehrkraft stellt Beitrag und Diagrammpaar bereit und gibt Rückmeldung am Raster; Lernende überarbeiten."
+     },
+     {
+      "id": "6.1.1-lenda-preparation-03",
+      "number": 3,
+      "title": "Transfer: neue Darstellungsform",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren Gestaltungsmittel einer ungeübten Darstellungsform und bewerten begründet.",
+      "method": "Lehrkraft legt eine unbekannte Form vor, etwa ein Podcast-Transkript; Ergebnisse werden schriftlich gesichert."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.1.1-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Ausgedruckter Beitrag, zwei Fassungen, Diagrammpaar, Raster"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material liegt als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Mittel benennen, Wirkung belegen, Gestaltung bewerten"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Feldern für Mittel, Wirkung, Bewertung"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt die Analyse; digitales Prüfen von Medien bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.1.1-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Vorab geprüfte Beiträge als Dateien oder Links, für alle gleich"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Beitrag öffnen, Mittel benennen, Wirkung belegen, bewerten, dokumentieren"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt die Analyse; Arbeit am digitalen Beitrag ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.1.1-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Zwei Medienbeiträge zum selben Thema und Analysevorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Beiträge und Vorlage in der Lernplattform"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Analysieren in Phase 1, Zwischenstand sichern, überarbeiten in Phase 2, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Analyse; Eigenleistung im Kurzgespräch zu einem Mittel"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Analyse und Bewertung. Soll die Arbeit an digitalen Beiträgen geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.1.1-lenda-kel",
+     "title": "Analyse zweier Beiträge zum selben Thema",
+     "ampel": "ROT",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Analysevorlage zu zwei Beiträgen: Mittel, belegte Wirkung, begründete Bewertung"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand am Raster; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende analysieren live ein Gestaltungsmittel und begründen ihre Bewertung"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "Keine eigene KI-Nutzung; Übung an vorgelegten Beiträgen"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Keine; die Beiträge sind von Menschen gestaltet"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Nicht vorgesehen: keine Live-KI"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Analyse und Kurzgespräch vollständig ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Entfällt, keine Live-KI"
+      }
+     ]
+    },
+    "trainingQuestion": "Welches Gestaltungsmittel bewerten Ihre Lernenden bisher nur nach Gefühl – und wie machen Sie es benennbar?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.1.2",
+   "areaId": "F6",
+   "groupId": "6.1",
+   "title": "Algorithmisch beeinflusste Sichtbarkeit beurteilen",
+   "kmkWording": "Interessengeleitete sowie algorithmisch beeinflusste Setzung, Verbreitung und Sichtbarkeit von Themen in digitalen Umgebungen erkennen und beurteilen",
+   "statement": "Ich kann Beobachtung und Vermutung zu Feed-Unterschieden trennen und begründet beurteilen.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Feeds und Trefferlisten sind ausgewählt und sortiert. Lernende protokollieren Unterschiede als Beobachtung und kennzeichnen Ursachen als begründete Vermutung.",
+    "example": "Zwei Lernende suchen denselben Begriff. Sie protokollieren Reihenfolge und Anzeigen und markieren Vermutungen.",
+    "concepts": [
+     {
+      "term": "Ranking",
+      "text": "Reihenfolge von Treffern oder Beiträgen nach Regeln des Anbieters."
+     },
+     {
+      "term": "Personalisierung",
+      "text": "Anpassung von Angeboten an bisheriges Verhalten und Profildaten."
+     },
+     {
+      "term": "Vermutung",
+      "text": "Mögliche Ursache ohne Beleg; sie wird begründet und als Vermutung markiert."
+     }
+    ],
+    "indicators": [
+     "halten drei Unterschiede zweier Feeds als Beobachtung im Protokoll fest.",
+     "kennzeichnen jede Ursache als begründete Vermutung und nennen den Grund.",
+     "benennen, welche Themen fehlen könnten und wie sie diese suchen."
+    ],
+    "pitfalls": [
+     {
+      "term": "Beobachtung gleich Erklärung",
+      "text": "„Er sieht mehr Sport, weil …“ ist Deutung. Erst beschreiben, dann vermuten."
+     },
+     {
+      "term": "Verschwörung statt Analyse",
+      "text": "„Alles wird gesteuert“ erklärt nichts. Vermutung am Beispiel begründen."
+     }
+    ],
+    "toolValue": [
+     {
+      "name": "Browser-Einstellungen (privates Fenster, Verlauf, Cookies)",
+      "why": "Lernende erzeugen weniger und stärker personalisierte Suche selbst und sehen Unterschiede.",
+      "how": "Dieselbe Suche normal und privat ausführen, Treffer und Anzeigen protokollieren; Ursachen nur vermuten."
+     }
+    ],
+    "can": [
+     "wissen, dass Trefferlisten und Feeds ausgewählt und sortiert sind.",
+     "führen dieselbe Suche im normalen und privaten Fenster durch und protokollieren sie.",
+     "unterscheiden Anzeigen, bezahlte Platzierungen und redaktionelle Treffer.",
+     "trennen Beobachtung im Protokoll von Vermutung über Ursachen.",
+     "suchen gezielt nach fehlenden Themen und Sichtweisen.",
+     "beurteilen begründet, ob ein Feed vielfältig oder einseitig informiert."
+    ],
+    "examples": [
+     {
+      "id": "6.1.2-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Suchmaschinen-Ranking",
+      "action": "Lernende vergleichen Trefferlisten zweier Suchen zum selben Begriff, indem sie Abweichungen zählen; Ergebnis: Protokoll Beobachtung und Vermutung."
+     },
+     {
+      "id": "6.1.2-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Treffer auf Englisch und Deutsch",
+      "action": "Lernende suchen einen Begriff auf Englisch und Deutsch, indem sie Treffer vergleichen; Ergebnis: Protokoll der Unterschiede, Vermutungen markiert."
+     },
+     {
+      "id": "6.1.2-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Nachrichtenfeeds vergleichen",
+      "action": "Lernende vergleichen zwei vorbereitete Feeds, indem sie Themen und Reihenfolge notieren; Ergebnis: Tabelle mit Beobachtung und Vermutung."
+     },
+     {
+      "id": "6.1.2-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Themenanteile in Feeds",
+      "action": "Lernende zählen Themenanteile in zwei Feeds, indem sie Strichlisten führen; Ergebnis: Diagramm; Ursachen nur als Vermutung gekennzeichnet."
+     },
+     {
+      "id": "6.1.2-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Treffer zu Energiefragen",
+      "action": "Lernende vergleichen Treffer zu einer Energiefrage aus zwei Suchen, indem sie Quellenarten ordnen; Ergebnis: Protokoll, Vermutungen markiert."
+     },
+     {
+      "id": "6.1.2-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Beobachtung und Erklärung",
+      "action": "Lernende unterscheiden an einem Feedvergleich Beschreibung und Erklärung, indem sie Sätze sortieren; Ergebnis: Satzliste Beobachtung oder Vermutung."
+     },
+     {
+      "id": "6.1.2-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Feeds und Berufssuche",
+      "action": "PGW: Feeds zu einem Schulthema vergleichen, Beobachtung von Vermutung trennen; AuB: Treffer zu einem Ausbildungsberuf vergleichen, Anzeigen kennzeichnen."
+     },
+     {
+      "id": "6.1.2-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Treffer zu Glaubensfragen",
+      "action": "Lernende vergleichen Trefferlisten zu einer Glaubensfrage, indem sie Anbieterarten notieren; Ergebnis: Protokoll mit markierten Vermutungen."
+     },
+     {
+      "id": "6.1.2-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Bildersuche vergleichen",
+      "action": "Lernende vergleichen Bildtreffer zu einem Begriff aus zwei Suchen, indem sie Motive zählen; Ergebnis: Tabelle, Ursachen als Vermutung."
+     },
+     {
+      "id": "6.1.2-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Musikempfehlungen vergleichen",
+      "action": "Lernende vergleichen Empfehlungslisten zweier fiktiver Profile, indem sie Genres notieren; Ergebnis: Protokoll mit begründeten Vermutungen."
+     },
+     {
+      "id": "6.1.2-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Treffer zu einem Ereignis",
+      "action": "Lernende vergleichen Trefferlisten zu einem Ereignis, indem sie Quellenarten ordnen; Ergebnis: Protokoll, welche Sichtweisen fehlen könnten."
+     },
+     {
+      "id": "6.1.2-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Ortssuche zweier Profile",
+      "action": "Lernende vergleichen Treffer einer Ortssuche zweier Profile, indem sie Reihenfolge und Anzeigen notieren; Ergebnis: Vergleichsprotokoll."
+     },
+     {
+      "id": "6.1.2-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Gesundheitsthemen im Feed",
+      "action": "Lernende vergleichen Feeds zu einem Gesundheitsthema, indem sie Behauptungen zählen; Ergebnis: Protokoll, Vermutungen zur Auswahl markiert."
+     },
+     {
+      "id": "6.1.2-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Treffer zu einem Stoff",
+      "action": "Lernende vergleichen Treffer zu einem Stoff, indem sie Anzeigen und Fachquellen trennen; Ergebnis: Tabelle mit Beobachtung und Vermutung."
+     },
+     {
+      "id": "6.1.2-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Recherche-Ergebnisse vergleichen",
+      "action": "Lernende vergleichen Trefferlisten zweier Recherchewege, indem sie Quellenarten zählen; Ergebnis: Notiz zu Lücken für das Projekt."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: Empfehlungen und KI-Antworten vergleichen",
+    "ampel": "GELB",
+    "explanation": "Empfehlungssysteme und KI-Antworten wählen aus und gewichten. Lernende protokollieren Unterschiede und vermuten Ursachen begründet.",
+    "example": "Eine Klasse stellt dieselbe Frage dem schulischen KI-Chat und einer Suchmaschine. Sie protokolliert Themen und Gewichtung.",
+    "indicators": [
+     "trennen Beobachtung (Themen, Gewichtung) von Vermutung über Ursachen.",
+     "benennen fehlende Perspektiven einer KI-Antwort und belegen sie mit Quellen.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.1.2-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Empfehlungssystem modellieren",
+      "action": "Lernende modellieren ein Empfehlungssystem aus Klickdaten, indem sie Regeln aufschreiben; Ergebnis: Skizze, Ursachen als Vermutung markiert."
+     },
+     {
+      "id": "6.1.2-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Antwort und Suchtreffer",
+      "action": "Lernende stellen dieselbe Frage einer KI und einer Suche, indem sie Themen notieren; Ergebnis: Vergleichstabelle der Perspektiven."
+     },
+     {
+      "id": "6.1.2-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Antwort: fehlende Sichtweisen",
+      "action": "Lernende markieren in einer KI-Antwort zu einem Streitthema fehlende Sichtweisen, indem sie Quellen suchen; Ergebnis: Protokoll."
+     },
+     {
+      "id": "6.1.2-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Empfehlungsdaten auswerten",
+      "action": "Lernende werten simulierte Klickdaten aus, indem sie Empfehlungsanteile berechnen; Ergebnis: Auswertung, Ursachen als Vermutung markiert."
+     },
+     {
+      "id": "6.1.2-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antwort zu Energiefrage",
+      "action": "Lernende vergleichen eine KI-Antwort zu einer Energiefrage mit zwei Quellen, indem sie Gewichtung notieren; Ergebnis: Protokoll fehlender Aspekte."
+     },
+     {
+      "id": "6.1.2-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Erklärung für Feeds prüfen",
+      "action": "Lernende prüfen eine KI-Erklärung für Feed-Unterschiede, indem sie Behauptungen sortieren; Ergebnis: Urteil, was belegt und was vermutet ist."
+     },
+     {
+      "id": "6.1.2-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antworten und Berufsinfos",
+      "action": "PGW: KI-Antwort zu einer Streitfrage mit Quellen abgleichen, Lücken benennen; AuB: KI-Berufsempfehlungen mit Informationsportalen vergleichen."
+     },
+     {
+      "id": "6.1.2-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antwort zu Weltbildern",
+      "action": "Lernende prüfen eine KI-Antwort zu Weltbildern, indem sie Perspektiven zählen; Ergebnis: Protokoll fehlender Sichtweisen."
+     },
+     {
+      "id": "6.1.2-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Bildempfehlung und KI-Bild",
+      "action": "Lernende vergleichen Bildempfehlungen mit KI-Bildvorschlägen zu einem Begriff, indem sie Motive notieren; Ergebnis: Tabelle der Unterschiede."
+     },
+     {
+      "id": "6.1.2-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Playlist und eigene Liste",
+      "action": "Lernende vergleichen eine KI-Playlist mit ihrer eigenen Liste, indem sie Stile notieren; Ergebnis: Protokoll, Vermutungen zur Auswahl markiert."
+     },
+     {
+      "id": "6.1.2-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antwort und Fachbuch",
+      "action": "Lernende vergleichen KI-Antwort und Fachbuch zu einem Ereignis, indem sie Perspektiven notieren; Ergebnis: Liste ausgelassener Sichtweisen."
+     },
+     {
+      "id": "6.1.2-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Antwort zu einer Region",
+      "action": "Lernende fragen eine KI nach Vor- und Nachteilen einer Region, indem sie Aspekte zählen; Ergebnis: Protokoll fehlender Themen."
+     },
+     {
+      "id": "6.1.2-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antworten zu Ernährung",
+      "action": "Lernende vergleichen KI-Antworten zu Ernährung mit Fachquellen, indem sie Gewichtung notieren; Ergebnis: Protokoll; Ursachen nur vermutet."
+     },
+     {
+      "id": "6.1.2-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antwort und Fachquellen",
+      "action": "Lernende vergleichen KI-Antwort und Fachquellen zu einem Stoff, indem sie Aspekte notieren; Ergebnis: Protokoll fehlender Aspekte."
+     },
+     {
+      "id": "6.1.2-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Recherche und Lücken",
+      "action": "Lernende vergleichen KI-Recherche und Datenbanksuche zur Projektfrage, indem sie Quellen zählen; Ergebnis: Protokoll der Lücken."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Beobachtete Feed-Unterschiede von Vermutungen über Ursachen unterscheiden.",
+    "visible": {
+     "result": "Vergleichsprotokoll trennt Beobachtung und begründete Vermutung.",
+     "features": [
+      "Unterschiede belegbar festgehalten: was, wo, in welcher Reihenfolge",
+      "Vermutungen als solche gekennzeichnet und begründet",
+      "Fehlende Themen benannt, Suchweg dazu genannt"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.1.2-lenda-afb1",
+      "afb": "I",
+      "task": "Ordne vier Aussagen zu zwei Feeds als Beobachtung oder Vermutung ein.",
+      "evidence": "Vier Zuordnungen mit je einem Merkmal"
+     },
+     {
+      "id": "6.1.2-lenda-afb2",
+      "afb": "II",
+      "task": "Führe die Suche in zwei Einstellungen durch und erstelle ein Vergleichsprotokoll mit drei Unterschieden.",
+      "evidence": "Protokoll mit drei Beobachtungen; Suche nachvollziehbar"
+     },
+     {
+      "id": "6.1.2-lenda-afb3",
+      "afb": "III",
+      "task": "Beurteile eine Erklärung für Feed-Unterschiede: Was ist belegt, was Vermutung? Begründe.",
+      "evidence": "Urteil mit Beleg und gekennzeichneter Vermutung"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.1.2-lenda-preparation-01",
+      "number": 1,
+      "title": "Protokoll vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende vergleichen zwei Feeds, notieren Beobachtungen und markieren Vermutungen.",
+      "method": "Lehrkraft zeigt den Vergleich laut denkend und stellt ein Raster bereit: Beobachtung, Vermutung, Grund."
+     },
+     {
+      "id": "6.1.2-lenda-preparation-02",
+      "number": 2,
+      "title": "Eigene Suche protokollieren",
+      "duration": "45 Min",
+      "learners": "Lernende führen eine Suche in zwei Einstellungen durch und protokollieren Unterschiede.",
+      "method": "Lehrkraft gibt Suchbegriff und Raster vor und rückmeldet, ob Beobachtung und Vermutung getrennt sind."
+     },
+     {
+      "id": "6.1.2-lenda-preparation-03",
+      "number": 3,
+      "title": "Fremde Erklärung prüfen",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen eine Erklärung zu neuen Feed-Daten und trennen Beleg und Vermutung.",
+      "method": "Lehrkraft legt ein fiktives Protokoll mit gemischten Aussagen vor; Lernende markieren und sichern schriftlich."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.1.2-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Ausgedruckte fiktive Feed-Auszüge, Raster Beobachtung oder Vermutung"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Auszüge liegen als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Auszüge vergleichen, Beobachtungen notieren, Vermutungen kennzeichnen"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Protokollbogen mit Feldern für Beobachtung und Vermutung"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen zeigt die Trennung; eigenes Suchen in Einstellungen bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.1.2-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Suchauftrag, Protokollvorlage, Hinweise zu zwei Browser-Einstellungen"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Aufgabe in der Lernplattform; Schulgeräte mit Browser, ohne persönliche Konten"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Suche in zwei Einstellungen, Treffer protokollieren, Ursachen als Vermutung kennzeichnen"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Protokollvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Protokoll zeigt Beobachtung und Vermutung; Durchführung ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.1.2-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Feed-Vergleichsauftrag zu einem Thema und Protokollvorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Auftrag und Vorlage in der Lernplattform; Suche an Schulgeräten"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Suche und Protokoll in Phase 1, Zwischenstand sichern, überarbeiten, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Protokoll mit Beobachtung und Vermutung; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt das Trennen von Beobachtung und Vermutung. Soll die Suche selbst geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.1.2-lenda-kel",
+     "title": "Vergleichsprotokoll zweier Feeds",
+     "ampel": "GELB",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Vergleichsprotokoll: drei Beobachtungen, gekennzeichnete Vermutungen, Urteil zu fehlenden Themen"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Trennung von Beobachtung und Vermutung; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende unterscheiden an ihrem Protokoll Beobachtung und Vermutung und begründen"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "KI-Antworten dürfen in der Übung mit Suchtreffern verglichen werden"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Eine vorgelegte KI-Antwort ist Vergleichsmaterial"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Live-KI erlaubt, zum Vergleich einer KI-Antwort mit Suchtreffern"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Kurzgespräch zu Beobachtung und Vermutung ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+      }
+     ]
+    },
+    "trainingQuestion": "Welche Themen sehen Ihre Lernenden nie – und woran würden sie das bemerken?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.1.3",
+   "areaId": "F6",
+   "groupId": "6.1",
+   "title": "Wirkungen medialer Darstellungsmuster reflektieren",
+   "kmkWording": "Wirkungen digitaler Medien, medialer Darstellungsmuster und algorithmisch geprägter Informationsumgebungen analysieren, reflektieren und konstruktiv damit umgehen",
+   "statement": "Ich kann Darstellungsmuster analysieren und daraus eigene Umgangsregeln begründet ableiten.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Medien zeigen Menschen in wiederkehrenden Mustern, etwa Rollenbildern. Empfehlungen können sie verstärken. Lernende analysieren Wirkungen, reflektieren die eigene Nutzung und planen Gegenmaßnahmen.",
+    "example": "Eine Klasse zählt, wie Berufe und Geschlechter in Beiträgen vorkommen, und leitet drei Regeln für die eigene Nutzung ab.",
+    "concepts": [
+     {
+      "term": "Rollenbild",
+      "text": "Wiederkehrende Darstellung, wie bestimmte Gruppen angeblich sind oder sein sollen."
+     },
+     {
+      "term": "Filterblase",
+      "text": "Informationsumgebung, in der Empfehlungen vor allem Bekanntes und Passendes zeigen."
+     },
+     {
+      "term": "Darstellungsmuster",
+      "text": "Typische Art, ein Thema oder Menschen immer ähnlich zu zeigen."
+     }
+    ],
+    "indicators": [
+     "belegen ein Rollenbild durch Auszählen von mindestens drei Beispielen.",
+     "benennen eine mögliche Wirkung auf Selbstbild oder Meinung.",
+     "formulieren drei konkrete Umgangsregeln und begründen sie."
+    ],
+    "pitfalls": [
+     {
+      "term": "Medien als Schuldige",
+      "text": "Wirkung ist nicht automatisch. Nutzung, Alter und Umfeld spielen mit."
+     },
+     {
+      "term": "Regeln ohne Plan",
+      "text": "„Ich schaue weniger“ ist unkonkret. Besser: Quelle, Zeit und Gegenprobe festlegen."
+     }
+    ],
+    "toolValue": [],
+    "can": [
+     "wissen, dass Medien Menschen in wiederkehrenden Mustern zeigen.",
+     "erkennen Rollenbilder und belegen sie durch Auszählen von Beispielen.",
+     "unterscheiden mögliche von gesicherter Wirkung.",
+     "stellen Empfehlungen um, indem sie Interessen löschen oder Einstellungen ändern.",
+     "nehmen die Wirkung von Medien auf das eigene Selbstbild ernst.",
+     "beurteilen begründet, ob ein Informationsumfeld vielfältig oder einseitig ist.",
+     "legen Quelle, Zeit und Gegenprobe als eigene Umgangsregel fest."
+    ],
+    "examples": [
+     {
+      "id": "6.1.3-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Empfehlungen und Interessen",
+      "action": "Lernende stellen in einem Testprofil Interessen um, indem sie Empfehlungen protokollieren; Ergebnis: Regelkarte gegen einseitige Vorschläge."
+     },
+     {
+      "id": "6.1.3-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Rollenbilder in Werbung",
+      "action": "Lernende zählen Rollen in englischer Werbung, indem sie Strichlisten führen; Ergebnis: Bericht zu Rollenbild und eigener Umgangsregel."
+     },
+     {
+      "id": "6.1.3-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Figuren in Kurzvideos",
+      "action": "Lernende analysieren Figurendarstellung in Kurzvideo-Skripten, indem sie Merkmale auszählen; Ergebnis: Text zu Muster und Wirkung."
+     },
+     {
+      "id": "6.1.3-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Häufigkeiten von Rollen",
+      "action": "Lernende zählen Rollen in einer Beitragssammlung, indem sie Häufigkeiten tabellieren; Ergebnis: Säulendiagramm mit Deutung."
+     },
+     {
+      "id": "6.1.3-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Wer erklärt Physik?",
+      "action": "Lernende zählen, wer in Physikbeiträgen auftritt, indem sie Sprecherrollen erfassen; Ergebnis: Auswertung mit Schluss zur Wirkung."
+     },
+     {
+      "id": "6.1.3-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Schönheitsideale und Selbstbild",
+      "action": "Lernende prüfen ein Schönheitsideal in Beiträgen, indem sie Begründungen sammeln; Ergebnis: Pro-Kontra-Urteil zur Wirkung auf das Selbstbild."
+     },
+     {
+      "id": "6.1.3-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Gruppen und Berufe im Bild",
+      "action": "PGW: Darstellung von Gruppen in Beitragskarten auszählen, Wirkung erörtern; AuB: Berufe in Beitragskarten zählen, Rollenbilder mit Berufswahl verknüpfen."
+     },
+     {
+      "id": "6.1.3-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Rollenbilder und Glaube",
+      "action": "Lernende vergleichen mediale Darstellungen religiöser Gruppen, indem sie Muster auszählen; Ergebnis: Notiz zu Wirkung und Umgangsregel."
+     },
+     {
+      "id": "6.1.3-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Körperbilder und Bearbeitung",
+      "action": "Lernende vergleichen ein Beispielfoto vor und nach Bearbeitung, indem sie Eingriffe markieren; Ergebnis: Notiz zur Wirkung auf das Selbstbild."
+     },
+     {
+      "id": "6.1.3-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Rollenbilder in Videoclips",
+      "action": "Lernende analysieren Rollen in Videoausschnitten, indem sie Darstellungsmuster zählen; Ergebnis: Bericht zu Wirkung und Gegenprobe."
+     },
+     {
+      "id": "6.1.3-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Frauenbilder auf Plakaten",
+      "action": "Lernende vergleichen Rollenbilder auf Plakaten zweier Epochen, indem sie Darstellungen zählen; Ergebnis: Vergleich mit Deutung."
+     },
+     {
+      "id": "6.1.3-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Bilder von Regionen",
+      "action": "Lernende prüfen, wie eine Region in Beiträgen gezeigt wird, indem sie Motive zählen; Ergebnis: Muster und mögliche Folgen für Vorurteile."
+     },
+     {
+      "id": "6.1.3-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Körperideale und Gesundheit",
+      "action": "Lernende vergleichen Körperideale in Beiträgen mit biologischen Daten, indem sie Aussagen prüfen; Ergebnis: Urteil zur Wirkung."
+     },
+     {
+      "id": "6.1.3-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Bild der Chemie im Film",
+      "action": "Lernende analysieren, wie Chemie in Filmszenen gezeigt wird, indem sie Muster sammeln; Ergebnis: Liste mit Sachprüfung und Wirkung."
+     },
+     {
+      "id": "6.1.3-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Informationsumgebung im Projekt",
+      "action": "Lernende reflektieren ihre Informationsumgebung bei der Projektrecherche, indem sie Quellen zählen; Ergebnis: drei Regeln gegen Einseitigkeit."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: Rollenbilder in KI-Ausgaben prüfen",
+    "ampel": "GELB",
+    "explanation": "KI lernt aus vorhandenen Daten und kann Rollenbilder wiederholen. Lernende prüfen Ausgaben auf Muster. Unplugged: Fallkarten genügen.",
+    "example": "Lernende lassen Bildbeschreibungen zu „Pflegekraft“ und „Ingenieur“ erzeugen, zählen Rollenmuster und vermuten Ursachen.",
+    "indicators": [
+     "benennen Rollenmuster in KI-Ausgaben und vermuten begründet die Ursache.",
+     "formulieren eine Regel, wie sie KI-Ausgaben gegenprüfen.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.1.3-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Trainingsdaten und Muster",
+      "action": "Lernende erklären an Beispieldaten, wie Verzerrung entsteht, indem sie Trainingsdaten auszählen; Ergebnis: Skizze zur Musterwiederholung."
+     },
+     {
+      "id": "6.1.3-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Beschreibungen von Berufen",
+      "action": "Lernende lassen KI englische Berufsbeschreibungen erzeugen, indem sie Pronomen zählen; Ergebnis: Auszählung mit Deutung der Muster."
+     },
+     {
+      "id": "6.1.3-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Geschichten und Figuren",
+      "action": "Lernende lassen KI Kurzgeschichten schreiben, indem sie Figurenrollen zählen; Ergebnis: Protokoll der Rollenmuster, Ursachen als Vermutung."
+     },
+     {
+      "id": "6.1.3-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Rollen in KI-Ausgaben zählen",
+      "action": "Lernende erfassen Rollen in 20 KI-Ausgaben, indem sie Häufigkeiten tabellieren; Ergebnis: Diagramm mit Deutung."
+     },
+     {
+      "id": "6.1.3-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Beschreibungen von Forschenden",
+      "action": "Lernende lassen KI Forschende beschreiben, indem sie Merkmale zählen; Ergebnis: Protokoll mit Vermutung zu den Datenquellen."
+     },
+     {
+      "id": "6.1.3-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Vorurteile in KI-Antworten",
+      "action": "Lernende prüfen KI-Antworten auf Vorurteile, indem sie Aussagen sammeln; Ergebnis: begründetes Urteil, ob Gleichbehandlung vorliegt."
+     },
+     {
+      "id": "6.1.3-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Rollenmuster in KI-Ausgaben",
+      "action": "PGW: KI-Beschreibungen von Gruppen auf Rollenmuster prüfen; AuB: KI-Berufsbeschreibungen auf Rollenbilder prüfen, Gegenprobe mit Berufsinfos."
+     },
+     {
+      "id": "6.1.3-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Bilder religiöser Gruppen",
+      "action": "Lernende prüfen KI-Beschreibungen religiöser Gruppen, indem sie Zuschreibungen markieren; Ergebnis: Protokoll mit Ursachenvermutung."
+     },
+     {
+      "id": "6.1.3-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Porträts und Ideale",
+      "action": "Lernende vergleichen KI-Porträts zu „schön“, indem sie Merkmale sammeln; Ergebnis: Notiz zu Idealbildern und Gegenentwurf."
+     },
+     {
+      "id": "6.1.3-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Songtexte und Rollen",
+      "action": "Lernende prüfen KI-Songtexte auf Rollenbilder, indem sie Zuschreibungen markieren; Ergebnis: Vergleich mit selbst geschriebenem Text."
+     },
+     {
+      "id": "6.1.3-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Erzählungen über Gruppen",
+      "action": "Lernende prüfen KI-Beschreibungen historischer Gruppen, indem sie Zuschreibungen markieren; Ergebnis: Urteil mit Quellenabgleich."
+     },
+     {
+      "id": "6.1.3-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Bilder von Ländern",
+      "action": "Lernende lassen KI Länder beschreiben, indem sie Klischees markieren; Ergebnis: Protokoll mit Gegenprobe an Daten."
+     },
+     {
+      "id": "6.1.3-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI und Körperbilder",
+      "action": "Lernende prüfen KI-Ausgaben zu Körper und Gesundheit, indem sie Annahmen markieren; Ergebnis: Korrektur mit Fachbezug."
+     },
+     {
+      "id": "6.1.3-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Bild des Labors",
+      "action": "Lernende lassen KI Laborszenen beschreiben, indem sie Klischees markieren; Ergebnis: Vergleich mit realer Laborarbeit."
+     },
+     {
+      "id": "6.1.3-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Vorschläge und Einseitigkeit",
+      "action": "Lernende prüfen KI-Vorschläge zur Projektfrage auf Einseitigkeit, indem sie Perspektiven zählen; Ergebnis: Entscheidung zur Nutzung."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Mediale Darstellungsmuster analysieren und eigene Umgangsregeln begründet ableiten.",
+    "visible": {
+     "result": "Auszählung, gedeutete Wirkung und begründete Umgangsregeln liegen vor.",
+     "features": [
+      "Muster belegt: Beispiele ausgezählt",
+      "Wirkung als Möglichkeit formuliert, nicht als Gewissheit",
+      "Regeln konkret: Quelle, Zeit und Gegenprobe benannt"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.1.3-lenda-afb1",
+      "afb": "I",
+      "task": "Benenne ein Darstellungsmuster in vorgelegten medialen Beiträgen; nenne zwei Beispiele.",
+      "evidence": "Muster mit zwei Belegen"
+     },
+     {
+      "id": "6.1.3-lenda-afb2",
+      "afb": "II",
+      "task": "Analysiere mediale Beitragskarten: Zähle Rollen aus, werte die Häufigkeiten in einer Tabelle aus.",
+      "evidence": "Auszählung mit Tabelle und benanntem Muster"
+     },
+     {
+      "id": "6.1.3-lenda-afb3",
+      "afb": "III",
+      "task": "Leite drei Umgangsregeln gegen einseitige Empfehlungen ab und begründe sie.",
+      "evidence": "Drei Regeln mit Begründung; Wirkung als Möglichkeit"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.1.3-lenda-preparation-01",
+      "number": 1,
+      "title": "Muster auszählen vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende zählen Rollen in medialen Beitragskarten aus und halten das Muster fest.",
+      "method": "Lehrkraft zählt eine Kartenreihe laut denkend aus und stellt Karten und Zählraster bereit."
+     },
+     {
+      "id": "6.1.3-lenda-preparation-02",
+      "number": 2,
+      "title": "Eigene Analyse und Regeln",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren neue mediale Karten allein und leiten Umgangsregeln ab.",
+      "method": "Lehrkraft stellt Karten bereit und gibt Rückmeldung zu Beleg und Schärfe der Regeln."
+     },
+     {
+      "id": "6.1.3-lenda-preparation-03",
+      "number": 3,
+      "title": "Transfer auf ein neues Medium",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren ein ungeübtes mediales Angebot auf Darstellungsmuster; Regeln begründen.",
+      "method": "Lehrkraft legt eine andere Beitragsform vor; das Ergebnis wird schriftlich gesichert."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.1.3-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Ausgedruckte fiktive Beitragskarten und Zählraster"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Karten liegen als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Rollen auszählen, Muster benennen, Regeln ableiten"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Zähltabelle und Regelfeld"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt Analyse und Regeln; digitale Einstellungen bleiben ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.1.3-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Fiktive Beitragssammlung als Datei, Tabellenvorlage zum Auszählen"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Sammlung öffnen, Rollen auszählen, Muster benennen, Regeln ableiten"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Tabellenvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt Auszählung und Regeln; Arbeit am Material ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.1.3-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Beitragssammlung zu einem Thema, Auszählvorlage, Regelraster"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Sammlung und Vorlage in der Lernplattform"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Auszählen in Phase 1, Zwischenstand sichern, Regeln überarbeiten, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Auszählung und Regeln; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Auszählung, Deutung und Regeln. Soll die Arbeit an digitalen Sammlungen geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.1.3-lenda-kel",
+     "title": "Muster auszählen und Umgangsregeln ableiten",
+     "ampel": "ROT",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Auszählung zu einem Darstellungsmuster mit Deutung und drei begründeten Umgangsregeln"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Belege und Schärfe der Regeln; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende analysieren ein mediales Muster ihrer Auszählung, begründen eine Regel"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "Keine eigene KI-Nutzung; Übung an Beitragskarten"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Keine"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Nicht vorgesehen: keine Live-KI"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Analyse und Regelbegründung vollständig ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Entfällt, keine Live-KI"
+      }
+     ]
+    },
+    "trainingQuestion": "Woran erkennen Ihre Lernenden einen konstruktiven Umgang – und nicht nur Medienverzicht?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.2.1",
+   "areaId": "F6",
+   "groupId": "6.2",
+   "title": "Vorteile und Risiken digitaler Services beurteilen",
+   "kmkWording": "Vorteile und Risiken digitaler Geschäftsaktivitäten und Services kennen und beurteilen",
+   "statement": "Ich kann Nutzen, Kosten und Datenverwendung digitaler Dienste vergleichen und begründet beurteilen.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Viele Dienste sind „kostenlos“ und finanzieren sich über Werbung, Abos oder Daten. Lernende vergleichen Nutzen, Kosten und Datenverwendung und beurteilen das Modell.",
+    "example": "Eine Klasse vergleicht einen werbefinanzierten mit einem Abo-Dienst in einer Tabelle: Nutzen, Kosten, Daten.",
+    "concepts": [
+     {
+      "term": "Geschäftsmodell",
+      "text": "Art, wie ein Dienst Geld verdient: Werbung, Abo oder Datenverwertung."
+     },
+     {
+      "term": "Datenverwendung",
+      "text": "Wofür Anbieter erhobene Daten nutzen: Dienst, Werbung, Weitergabe."
+     },
+     {
+      "term": "Nutzen-Kosten-Abwägung",
+      "text": "Vergleich von Vorteilen mit Preis, Daten, Zeit und Abhängigkeit."
+     }
+    ],
+    "indicators": [
+     "ordnen einen Dienst einem Geschäftsmodell zu und begründen es.",
+     "vergleichen Nutzen, Kosten und Datenverwendung zweier Dienste in einer Tabelle.",
+     "beurteilen begründet, ob sie den Dienst nutzen, und nennen Bedingungen."
+    ],
+    "pitfalls": [
+     {
+      "term": "Kostenlos heißt gratis",
+      "text": "Bezahlt wird oft mit Daten und Aufmerksamkeit. Die Gegenleistung benennen."
+     },
+     {
+      "term": "Nur Risiken sehen",
+      "text": "Dienste haben echten Nutzen. Das Urteil wägt beides ab."
+     }
+    ],
+    "toolValue": [
+     {
+      "name": "Datenschutz- und Berechtigungsmenü des Betriebssystems",
+      "why": "Lernende sehen, welche Daten eine App anfragt, und beurteilen Datenverwendung am eigenen Gerät.",
+      "how": "Berechtigungen einer Beispiel-App öffnen, dem Nutzen zuordnen, überflüssige Rechte begründet abschalten."
+     }
+    ],
+    "can": [
+     "wissen, dass Dienste sich über Werbung, Abos oder Datenverwertung finanzieren.",
+     "öffnen das Datenschutzmenü des Geräts und lesen die Berechtigungen einer App.",
+     "begrenzen Berechtigungen auf das, was die Funktion braucht.",
+     "vergleichen Nutzen, Kosten und Datenverwendung zweier Dienste in einer Tabelle.",
+     "nehmen Datensparsamkeit als eigene Schutzmaßnahme ernst.",
+     "beurteilen begründet, ob ein Geschäftsmodell aus Nutzersicht fair ist."
+    ],
+    "examples": [
+     {
+      "id": "6.2.1-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "App-Berechtigungen prüfen",
+      "action": "Lernende prüfen die Berechtigungen einer Beispiel-App, indem sie jede dem Nutzen zuordnen; Ergebnis: Liste nötiger und überflüssiger Rechte."
+     },
+     {
+      "id": "6.2.1-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Terms of Service lesen",
+      "action": "Lernende lesen englische Nutzungsbedingungen im Auszug, indem sie Datenklauseln markieren; Ergebnis: Tabelle Nutzen, Kosten, Daten."
+     },
+     {
+      "id": "6.2.1-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Werbetext „kostenlos“",
+      "action": "Lernende analysieren einen Werbetext für einen „kostenlosen“ Dienst, indem sie Auslassungen markieren; Ergebnis: Gegentext mit Klartext."
+     },
+     {
+      "id": "6.2.1-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Abo-Kosten berechnen",
+      "action": "Lernende berechnen die Jahreskosten eines Abos, indem sie Tarife vergleichen; Ergebnis: Tabelle mit Kosten, Daten und Empfehlung."
+     },
+     {
+      "id": "6.2.1-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Messdaten von Fitnessgeräten",
+      "action": "Lernende prüfen, welche Messdaten ein Fitnessgerät erhebt, indem sie Sensoren zuordnen; Ergebnis: Liste Nutzen, Datenverwendung, Risiko."
+     },
+     {
+      "id": "6.2.1-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Daten gegen Nutzen: fair?",
+      "action": "Lernende prüfen, ob Daten gegen Nutzen ein fairer Tausch sind, indem sie Kriterien anwenden; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.1-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Geschäftsmodelle und Betrieb",
+      "action": "PGW: Geschäftsmodell eines Dienstes beschreiben, Verbraucherrechte erörtern; AuB: digitale Dienste im Betrieb nach Nutzen und Datenverwendung prüfen."
+     },
+     {
+      "id": "6.2.1-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Aufmerksamkeit als Preis",
+      "action": "Lernende erörtern, was Aufmerksamkeit wert ist, indem sie Zeit und Nutzen eines Dienstes bilanzieren; Ergebnis: begründete Stellungnahme."
+     },
+     {
+      "id": "6.2.1-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Bildrechte bei Bilderdiensten",
+      "action": "Lernende prüfen, was ein Bilderdienst mit hochgeladenen Werken darf, indem sie Bedingungen markieren; Ergebnis: Entscheidung mit Begründung."
+     },
+     {
+      "id": "6.2.1-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Streaming oder Einzelkauf",
+      "action": "Lernende vergleichen Streaming-Abo und Einzelkauf von Musik, indem sie Kosten und Daten notieren; Ergebnis: Vergleichstabelle mit Urteil."
+     },
+     {
+      "id": "6.2.1-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Werbefinanzierung im Wandel",
+      "action": "Lernende vergleichen Zeitungswerbung früher mit heutiger Online-Werbung, indem sie Geschäftsmodelle ordnen; Ergebnis: Tabelle zu Wandel und Folgen."
+     },
+     {
+      "id": "6.2.1-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Standortdaten im Kartendienst",
+      "action": "Lernende prüfen, welche Standortdaten ein Kartendienst erhebt, indem sie Einstellungen lesen; Ergebnis: Nutzen-Risiko-Tabelle."
+     },
+     {
+      "id": "6.2.1-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Gesundheits-App (fiktiv)",
+      "action": "Lernende prüfen eine fiktive Gesundheits-App, indem sie Datenarten zuordnen; Ergebnis: Urteil zu Nutzen und Datenverwendung."
+     },
+     {
+      "id": "6.2.1-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Stoff-App und Rechte",
+      "action": "Lernende prüfen eine fiktive Stoffdatenbank-App, indem sie Berechtigungen zuordnen; Ergebnis: Liste nötiger und überflüssiger Rechte."
+     },
+     {
+      "id": "6.2.1-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Rechercheangebote vergleichen",
+      "action": "Lernende vergleichen zwei Rechercheangebote, indem sie Kosten, Zugang und Datenverwendung notieren; Ergebnis: Entscheidung für das Projekt."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: Geschäftsmodelle KI-gestützter Dienste prüfen",
+    "ampel": "GELB",
+    "explanation": "KI-Dienste brauchen Daten und Rechenleistung. Lernende fragen: Wer zahlt, was wird gespeichert, wozu? Unplugged: Fallkarten.",
+    "example": "Lernende markieren in einem fiktiven Nutzungsbedingungs-Auszug die Datenverwendung und entscheiden, was sie nie eingeben.",
+    "indicators": [
+     "benennen sensible Eingaben bei KI-Diensten und begründen, warum.",
+     "erklären, wie sich ein KI-Dienst finanziert und was das für Nutzende heißt.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.2.1-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Datenfluss eines KI-Dienstes",
+      "action": "Lernende zeichnen den Datenfluss eines KI-Dienstes, indem sie Eingaben und Speicherorte markieren; Ergebnis: Diagramm mit Risikoeinschätzung."
+     },
+     {
+      "id": "6.2.1-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Nutzungsbedingungen",
+      "action": "Lernende markieren in einem fiktiven englischen KI-Nutzungsbedingungs-Auszug die Datenverwendung; Ergebnis: Klartext-Zusammenfassung mit Urteil."
+     },
+     {
+      "id": "6.2.1-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Eingaben in KI-Chats",
+      "action": "Lernende sortieren Eingaben an einen KI-Dienst in sensibel und unkritisch, indem sie Fallkarten begründen; Ergebnis: Regelkarte."
+     },
+     {
+      "id": "6.2.1-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Tarife KI-gestützter Dienste",
+      "action": "Lernende vergleichen Tarife KI-gestützter Dienste, indem sie Kosten je Nutzung berechnen; Ergebnis: Tabelle mit Empfehlung und Datenhinweis."
+     },
+     {
+      "id": "6.2.1-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Energiebedarf von KI-Diensten",
+      "action": "Lernende schätzen mit vorgegebenen Werten den Energiebedarf einer KI-Anfrage, indem sie rechnen; Ergebnis: Abwägung Nutzen gegen Ressourcen."
+     },
+     {
+      "id": "6.2.1-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Nutzen und Datenpreis der KI",
+      "action": "Lernende wägen Nutzen und Datenpreis eines KI-Dienstes ab, indem sie Kriterien anwenden; Ergebnis: begründete Stellungnahme."
+     },
+     {
+      "id": "6.2.1-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Dienste: Schutz und Betrieb",
+      "action": "PGW: Verbraucherschutz bei KI-Diensten prüfen, Geschäftsmodell benennen; AuB: KI-Dienste im Betrieb nach Datenverwendung bewerten, Eingaberegel aufstellen."
+     },
+     {
+      "id": "6.2.1-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Vertrauen in KI-Dienste",
+      "action": "Lernende erörtern, wem sie persönliche Eingaben anvertrauen, indem sie Kriterien nutzen; Ergebnis: begründete Stellungnahme."
+     },
+     {
+      "id": "6.2.1-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Rechte an KI-Bildeingaben",
+      "action": "Lernende prüfen Bedingungen eines fiktiven KI-Bilddienstes, indem sie Rechte an Eingaben markieren; Ergebnis: Entscheidung mit Begründung."
+     },
+     {
+      "id": "6.2.1-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Musikdienst prüfen",
+      "action": "Lernende prüfen einen fiktiven KI-Musikdienst, indem sie Finanzierung und Datennutzung notieren; Ergebnis: Tabelle mit Urteil."
+     },
+     {
+      "id": "6.2.1-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Datensammlung und Macht",
+      "action": "Lernende prüfen KI-Dienste auf Datensammlung und vergleichen mit historischer Erfassung; Ergebnis: Urteil zu Nutzen und Risiko."
+     },
+     {
+      "id": "6.2.1-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Routendienst (fiktiv)",
+      "action": "Lernende prüfen einen fiktiven KI-Routendienst, indem sie Standortdaten und Nutzen zuordnen; Ergebnis: Abwägung mit Entscheidung."
+     },
+     {
+      "id": "6.2.1-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Gesundheitsdienst",
+      "action": "Lernende prüfen einen fiktiven KI-Gesundheitsdienst, indem sie Gesundheitsdaten und Nutzen abwägen; Ergebnis: begründete Entscheidung."
+     },
+     {
+      "id": "6.2.1-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Dienst für Protokolle",
+      "action": "Lernende prüfen einen fiktiven KI-Dienst für Versuchsprotokolle, indem sie Eingaben markieren; Ergebnis: Regel, welche Daten sie eingeben."
+     },
+     {
+      "id": "6.2.1-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S3",
+      "gradeBands": [
+       "S3-S4"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Rechercheassistent prüfen",
+      "action": "Lernende prüfen einen fiktiven KI-Rechercheassistenten, indem sie Nutzen, Kosten und Datenverwendung vergleichen; Ergebnis: Nutzungsentscheidung."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Digitale Dienste vergleichen: Nutzen, Kosten und Datenverwendung abwägen, begründet entscheiden.",
+    "visible": {
+     "result": "Vergleichstabelle und begründete Entscheidung zu einem Dienst liegen vor.",
+     "features": [
+      "Nutzen, Kosten und Datenverwendung vollständig benannt",
+      "Geschäftsmodell richtig zugeordnet und begründet",
+      "Entscheidung mit Bedingungen: nutzen, begrenzen, meiden"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.2.1-lenda-afb1",
+      "afb": "I",
+      "task": "Ordne drei digitale Dienste ihrem Geschäftsmodell zu; nenne je ein Merkmal.",
+      "evidence": "Drei Zuordnungen mit Merkmal"
+     },
+     {
+      "id": "6.2.1-lenda-afb2",
+      "afb": "II",
+      "task": "Prüfe die Berechtigungen einer Beispiel-App, ordne sie dem Nutzen zu und begrenze überflüssige Rechte.",
+      "evidence": "Berechtigungsliste mit Zuordnung; Einstellung nachvollziehbar"
+     },
+     {
+      "id": "6.2.1-lenda-afb3",
+      "afb": "III",
+      "task": "Vergleiche zwei neue Dienste in Nutzen, Kosten und Daten und entscheide begründet: nutzen, begrenzen, meiden.",
+      "evidence": "Tabelle und begründete Entscheidung mit Bedingungen"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.2.1-lenda-preparation-01",
+      "number": 1,
+      "title": "Digitale Dienste vergleichen",
+      "duration": "45 Min",
+      "learners": "Lernende vergleichen mit der Lehrkraft einen digitalen Dienst in einer Tabelle.",
+      "method": "Lehrkraft zeigt den Vergleich laut denkend; Steckbrief und Raster: Nutzen, Kosten, Daten, Entscheidung."
+     },
+     {
+      "id": "6.2.1-lenda-preparation-02",
+      "number": 2,
+      "title": "Berechtigungen selbst prüfen",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen Berechtigungen eines digitalen Dienstes (Beispiel-App) und begrenzen sie.",
+      "method": "Lehrkraft stellt ein Schulgerät mit Beispiel-App bereit und rückmeldet die Zuordnung von Nutzen und Recht."
+     },
+     {
+      "id": "6.2.1-lenda-preparation-03",
+      "number": 3,
+      "title": "Neue Dienste: Entscheidung",
+      "duration": "45 Min",
+      "learners": "Lernende vergleichen zwei neue digitale Dienste (fiktiv) und entscheiden begründet.",
+      "method": "Lehrkraft legt zwei Steckbriefe vor; Entscheidung wird schriftlich gesichert und im Gespräch geprüft."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.2.1-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Steckbriefe zweier fiktiver Dienste, Auszug Berechtigungsliste, Vergleichsraster"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material liegt als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Dienste zuordnen, Tabelle ausfüllen, Entscheidung begründen"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Tabelle und Entscheidungsfeld"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt Vergleich und Entscheidung; Prüfen am Gerät bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.2.1-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Schulgerät mit Beispiel-App, Steckbriefe, Vergleichsvorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Aufgabe in der Lernplattform; Geräte im Prüfraum eingerichtet"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Berechtigungen prüfen und begrenzen, Tabelle ausfüllen, entscheiden"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage mit Feld für Bildschirmfoto; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt Vergleich und Einstellung; Durchführung ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.2.1-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Zwei Dienststeckbriefe, Vergleichsvorlage, Berechtigungsliste"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material in der Lernplattform; Prüfung an Schulgeräten"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Vergleichen in Phase 1, Zwischenstand sichern, überarbeiten, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Vergleich und Entscheidung; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Vergleich und Entscheidung. Soll das Prüfen und Begrenzen von Berechtigungen geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.2.1-lenda-kel",
+     "title": "Dienstvergleich mit begründeter Entscheidung",
+     "ampel": "GELB",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Vergleichstabelle zu zwei Diensten mit begründeter Entscheidung: nutzen, begrenzen, meiden"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Vollständigkeit und Begründung; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende vergleichen live einen digitalen Dienst, begründen die Entscheidung"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "KI darf in der Übung Fragen zu Geschäftsmodellen beantworten; Aussagen werden geprüft"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Ein vorgelegter KI-Dienststeckbrief ist Material und wird geprüft"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Live-KI erlaubt, um Fragen zum Dienst zu klären; Prüfung am Steckbrief"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Kurzgespräch zur Entscheidung ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+      }
+     ]
+    },
+    "trainingQuestion": "Welche Daten würden Ihre Lernenden für welchen Nutzen abgeben – und wer entscheidet das bei Ihnen?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.2.2",
+   "areaId": "F6",
+   "groupId": "6.2",
+   "title": "Wirtschaftlichen Wandel und Zielkonflikte erfassen",
+   "kmkWording": "Den durch digitale Technologien hervorgerufenen wirtschaftlichen Wandel erfassen, die Folgen reflektieren und Zielkonflikte erkennen",
+   "statement": "Ich kann Wandel durch digitale Technik analysieren und Zielkonflikte begründet abwägen.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Digitale Technik verändert Berufe, Abläufe und Märkte. Automatisierung spart Zeit, ersetzt oder verändert aber Tätigkeiten. Lernende ordnen Tätigkeiten, benennen Folgen und wägen Zielkonflikte ab.",
+    "example": "Lernende ordnen Tätigkeiten eines fiktiven Verwaltungsberufs vor und nach Automatisierung: bleibt, verändert sich, entfällt.",
+    "concepts": [
+     {
+      "term": "Automatisierung",
+      "text": "Maschinen oder Software übernehmen Tätigkeiten, die Menschen erledigten."
+     },
+     {
+      "term": "Strukturwandel",
+      "text": "Dauerhafte Verschiebung von Branchen, Berufen und Arbeitsorten."
+     },
+     {
+      "term": "Zielkonflikt",
+      "text": "Zwei erwünschte Ziele, die sich nicht zugleich ganz erreichen lassen."
+     }
+    ],
+    "indicators": [
+     "ordnen Tätigkeiten eines Berufs: bleibt, verändert sich, entfällt.",
+     "benennen Folgen für mindestens zwei Gruppen, etwa Beschäftigte und Betriebe.",
+     "formulieren einen Zielkonflikt und begründen ein abgewogenes Urteil."
+    ],
+    "pitfalls": [
+     {
+      "term": "Technik ersetzt alles",
+      "text": "Meist verändern sich Tätigkeiten, Berufe verschwinden selten ganz."
+     },
+     {
+      "term": "Eine Perspektive",
+      "text": "Betrieb, Beschäftigte und Kundschaft sehen Folgen verschieden. Perspektiven wechseln."
+     }
+    ],
+    "toolValue": [],
+    "can": [
+     "wissen, dass digitale Technik Berufe eher verändert als ganz ersetzt.",
+     "zerlegen einen Beruf in Tätigkeiten und ordnen sie: bleibt, verändert, entfällt.",
+     "unterscheiden Folgen für Beschäftigte, Betriebe und Kundschaft.",
+     "recherchieren Zahlen zum Berufswandel und prüfen Quelle und Aktualität.",
+     "betrachten eigene Berufsperspektiven offen und ohne Panik.",
+     "beurteilen begründet einen Zielkonflikt zwischen Effizienz und Beschäftigung.",
+     "beurteilen, ob Prognosen zur Arbeitswelt belegt sind."
+    ],
+    "examples": [
+     {
+      "id": "6.2.2-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Automatisierung im Betrieb",
+      "action": "Lernende zerlegen einen Betriebsablauf in Schritte, indem sie Automatisierbares markieren; Ergebnis: Ablaufdiagramm mit Folgenabschätzung."
+     },
+     {
+      "id": "6.2.2-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Jobs of the future",
+      "action": "Lernende lesen einen englischen Bericht über Berufswandel, indem sie Tätigkeiten sammeln; Ergebnis: Tabelle bleibt, verändert sich, entfällt."
+     },
+     {
+      "id": "6.2.2-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Streitgespräch Automatisierung",
+      "action": "Lernende führen ein Streitgespräch zu Automatisierung, indem sie Rollen vertreten; Ergebnis: Argumentliste mit benanntem Zielkonflikt."
+     },
+     {
+      "id": "6.2.2-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Zahlen zum Berufswandel",
+      "action": "Lernende werten eine Berufsstatistik aus, indem sie Entwicklungen berechnen; Ergebnis: Diagramm mit Urteil zur Aussagekraft."
+     },
+     {
+      "id": "6.2.2-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Sensorik verändert Prüfarbeit",
+      "action": "Lernende untersuchen, wie Sensorik Prüftätigkeiten verändert, indem sie Abläufe vergleichen; Ergebnis: Skizze, was bleibt und entfällt."
+     },
+     {
+      "id": "6.2.2-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Arbeit und Sinn",
+      "action": "Lernende erörtern, was Arbeit über Einkommen hinaus bedeutet, indem sie Positionen vergleichen; Ergebnis: Stellungnahme zum Zielkonflikt."
+     },
+     {
+      "id": "6.2.2-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Digitalisierung und Berufe",
+      "action": "PGW: Folgen der Automatisierung für Beschäftigte und Betriebe abwägen; AuB: Tätigkeiten eines Ausbildungsberufs vor und nach Digitalisierung ordnen."
+     },
+     {
+      "id": "6.2.2-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Würde der Arbeit",
+      "action": "Lernende erörtern Arbeit und Würde bei Automatisierung, indem sie Positionen gegenüberstellen; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.2-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Kreativberufe im Wandel",
+      "action": "Lernende untersuchen einen Kreativberuf vor und nach Digitalisierung, indem sie Tätigkeiten ordnen; Ergebnis: Poster mit Folgen."
+     },
+     {
+      "id": "6.2.2-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Musikproduktion im Wandel",
+      "action": "Lernende vergleichen Musikproduktion früher und heute, indem sie Tätigkeiten ordnen; Ergebnis: Tabelle mit Folgen für Berufe."
+     },
+     {
+      "id": "6.2.2-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Industrialisierung und Digitales",
+      "action": "Lernende vergleichen Industrialisierung und Digitalisierung, indem sie Berufswandel ordnen; Ergebnis: Tabelle mit Gemeinsamkeiten und Unterschieden."
+     },
+     {
+      "id": "6.2.2-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Onlinehandel und Innenstadt",
+      "action": "Lernende untersuchen, wie Onlinehandel Innenstädte verändert, indem sie Standortdaten auswerten; Ergebnis: Karte mit Zielkonflikt."
+     },
+     {
+      "id": "6.2.2-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Automatisierung im Labor",
+      "action": "Lernende ordnen Tätigkeiten im Labor vor und nach Automatisierung, indem sie Abläufe vergleichen; Ergebnis: Tabelle mit Folgen."
+     },
+     {
+      "id": "6.2.2-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Automatisierte Analytik",
+      "action": "Lernende vergleichen manuelle und automatisierte Analyse, indem sie Arbeitsschritte ordnen; Ergebnis: Tabelle mit Nutzen und Folgen."
+     },
+     {
+      "id": "6.2.2-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Wandel eines Berufsfelds",
+      "action": "Lernende untersuchen den Wandel eines Berufsfelds für ihr Projekt, indem sie Quellen auswerten; Ergebnis: Kurzbericht mit Zielkonflikt."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: Automatisierung kognitiver Tätigkeiten",
+    "ampel": "GELB",
+    "explanation": "KI übernimmt auch Schreib-, Analyse- und Planungsaufgaben. Lernende prüfen, was KI unterstützt und wo menschliche Verantwortung bleibt.",
+    "example": "Lernende zerlegen einen fiktiven Beruf in Tätigkeiten und markieren, wo KI hilft und wo Menschen verantworten.",
+    "indicators": [
+     "trennen Tätigkeiten mit KI-Unterstützung von solchen mit menschlicher Verantwortung.",
+     "benennen einen Zielkonflikt beim KI-Einsatz im Beruf und gewichten Argumente.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.2.2-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Assistenz beim Programmieren",
+      "action": "Lernende prüfen, welche Entwicklertätigkeiten KI-Assistenz übernimmt, indem sie Aufgaben sortieren; Ergebnis: Tabelle mit Verantwortung."
+     },
+     {
+      "id": "6.2.2-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "AI at work",
+      "action": "Lernende vergleichen zwei englische Texte zu KI am Arbeitsplatz, indem sie Argumente markieren; Ergebnis: Zielkonflikt-Tabelle."
+     },
+     {
+      "id": "6.2.2-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Bewerbungsschreiben",
+      "action": "Lernende prüfen einen KI-erzeugten Bewerbungstext, indem sie Stärken und Schwächen markieren; Ergebnis: Überarbeitung mit Begründung."
+     },
+     {
+      "id": "6.2.2-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Prognose prüfen",
+      "action": "Lernende prüfen eine KI-Prognose zu Berufszahlen, indem sie Datenbasis und Annahmen nachrechnen; Ergebnis: Urteil zur Belastbarkeit."
+     },
+     {
+      "id": "6.2.2-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI in der Qualitätsprüfung",
+      "action": "Lernende bewerten KI-gestützte Qualitätsprüfung, indem sie Fehlerquoten und Verantwortung abwägen; Ergebnis: Stellungnahme."
+     },
+     {
+      "id": "6.2.2-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Verantwortung bei KI-Urteilen",
+      "action": "Lernende wägen Verantwortung bei KI-gestützten Berufsentscheidungen ab, indem sie Fälle bewerten; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.2-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI am Arbeitsmarkt",
+      "action": "PGW: Folgen von KI am Arbeitsmarkt abwägen, Zielkonflikt benennen; AuB: KI-Hilfe bei Bewerbungen im Betrieb prüfen, Chancen und Grenzen notieren."
+     },
+     {
+      "id": "6.2.2-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Mensch und Maschine",
+      "action": "Lernende erörtern, was Menschen im Beruf unersetzlich macht, indem sie KI-Ausgaben und Positionen vergleichen; Ergebnis: Stellungnahme."
+     },
+     {
+      "id": "6.2.2-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI und Kreativberufe",
+      "action": "Lernende vergleichen KI-Bild und selbst gestaltetes Bild, indem sie Arbeitsanteile ordnen; Ergebnis: Urteil zu Folgen für Kreativberufe."
+     },
+     {
+      "id": "6.2.2-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Komposition und Berufe",
+      "action": "Lernende vergleichen KI-Komposition und eigene Komposition, indem sie Arbeitsschritte ordnen; Ergebnis: Abwägung für Musikberufe."
+     },
+     {
+      "id": "6.2.2-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Technikwandel früher und heute",
+      "action": "Lernende prüfen KI-Prognosen zur Arbeitswelt an historischen Beispielen, indem sie Parallelen suchen; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.2-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI und Standortentscheidungen",
+      "action": "Lernende prüfen, wie KI-gestützte Logistik Standorte verändert, indem sie Fallbeispiele auswerten; Ergebnis: Karte mit Zielkonflikt."
+     },
+     {
+      "id": "6.2.2-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI in der Diagnostik",
+      "action": "Lernende prüfen KI-gestützte Auswertung von Messdaten, indem sie Tätigkeiten und Verantwortung ordnen; Ergebnis: Abwägung für Berufe."
+     },
+     {
+      "id": "6.2.2-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI und Laborarbeit",
+      "action": "Lernende prüfen, welche Laborschritte KI-Auswertung übernehmen kann, indem sie Tätigkeiten ordnen; Ergebnis: Tabelle mit Verantwortung."
+     },
+     {
+      "id": "6.2.2-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Prognose im Projekt",
+      "action": "Lernende prüfen eine KI-Prognose zu ihrem Berufsfeld an Quellen, indem sie Aussagen belegen; Ergebnis: bewertete Prognose."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Wandel eines Berufs analysieren: Tätigkeiten ordnen, Folgen benennen, Zielkonflikt abwägen.",
+    "visible": {
+     "result": "Tätigkeitsordnung, Folgen und abgewogenes Urteil zu einem Beruf liegen vor.",
+     "features": [
+      "Tätigkeiten nachvollziehbar zugeordnet: bleibt, verändert sich, entfällt",
+      "Folgen für mindestens zwei Gruppen benannt",
+      "Zielkonflikt klar benannt, Urteil abgewogen und begründet"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.2.2-lenda-afb1",
+      "afb": "I",
+      "task": "Analysiere den Wandel eines fiktiven Berufs: Ordne zehn Tätigkeiten zu (bleibt, verändert sich, entfällt).",
+      "evidence": "Zehn Zuordnungen, zwei davon begründet"
+     },
+     {
+      "id": "6.2.2-lenda-afb2",
+      "afb": "II",
+      "task": "Analysiere Folgen der Automatisierung für Beschäftigte und Betriebe und benenne einen Zielkonflikt.",
+      "evidence": "Folgenliste zu zwei Gruppen mit Zielkonflikt"
+     },
+     {
+      "id": "6.2.2-lenda-afb3",
+      "afb": "III",
+      "task": "Wäge den Zielkonflikt beim Wandel eines neuen Berufs ab und begründe dein Urteil.",
+      "evidence": "Urteil mit Argumenten beider Seiten"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.2.2-lenda-preparation-01",
+      "number": 1,
+      "title": "Wandel eines Berufs vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende ordnen Tätigkeitskarten, analysieren den Wandel eines Berufs, halten Folgen fest.",
+      "method": "Lehrkraft ordnet laut denkend; Karten und Raster: bleibt, verändert sich, entfällt, Folgen."
+     },
+     {
+      "id": "6.2.2-lenda-preparation-02",
+      "number": 2,
+      "title": "Neuen Beruf selbst analysieren",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren den Wandel eines neuen Berufs allein: Tätigkeiten, Folgen, Zielkonflikt.",
+      "method": "Lehrkraft stellt einen Berufssteckbrief bereit und rückmeldet die Abwägung."
+     },
+     {
+      "id": "6.2.2-lenda-preparation-03",
+      "number": 3,
+      "title": "Transfer: anderes Berufsfeld",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren den Wandel in einem ungeübten Berufsfeld und wägen den Zielkonflikt ab.",
+      "method": "Lehrkraft legt eine Fallbeschreibung vor; Lernende sichern ihr Urteil schriftlich."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.2.2-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Fiktiver Berufssteckbrief, Tätigkeitskarten, Raster für Folgen"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material liegt als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Tätigkeiten ordnen, Folgen benennen, Zielkonflikt abwägen"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Ordnungstabelle und Urteilsfeld"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt Analyse und Urteil; digitale Recherche bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.2.2-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Steckbrief, Statistik und Zeitungstext als Dateien, für alle gleich"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Material öffnen, Tätigkeiten ordnen, Quelle prüfen, Zielkonflikt abwägen"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt Ordnung und Urteil; Umgang mit Quellen ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.2.2-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Berufssteckbrief, Quellenauswahl, Vorlage für Tätigkeiten, Folgen, Urteil"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material in der Lernplattform; Quellen aus dem Linkdokument"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Analysieren in Phase 1, Zwischenstand sichern, überarbeiten, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Ordnung, Folgen, Urteil; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Analyse und Abwägung. Soll auch die Quellenarbeit zu Berufswandel geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.2.2-lenda-kel",
+     "title": "Berufswandel: Tätigkeiten, Folgen, Zielkonflikt",
+     "ampel": "GELB",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Analyse eines Berufs: geordnete Tätigkeiten, Folgen und abgewogenes Urteil zum Zielkonflikt"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Zuordnung und Abwägung; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende analysieren den Wandel einer Tätigkeit und wägen den Zielkonflikt ab"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "KI darf Tätigkeiten eines Berufs auflisten; Lernende prüfen die Liste"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Eine vorgelegte KI-Prognose zum Beruf ist Material und wird an Quellen geprüft"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Live-KI erlaubt, um Tätigkeiten eines Berufs zu sammeln"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Kurzgespräch zur Abwägung ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+      }
+     ]
+    },
+    "trainingQuestion": "Welche Tätigkeiten in Ihrem Beruf werden sich verändern – und was bleibt Ihr menschlicher Kern?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.2.3",
+   "areaId": "F6",
+   "groupId": "6.2",
+   "title": "Politische Meinungsbildung und digitale Medien",
+   "kmkWording": "Die Auswirkungen digitaler Medien auf die politische Meinungsbildung und Entscheidungsfindung kennen und reflektieren",
+   "statement": "Ich kann den Weg einer Aussage verfolgen und Beteiligungswege begründet vergleichen.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Politische Aussagen verbreiten sich digital schnell und emotionalisiert. Lernende verfolgen Herkunft und Weg einer Aussage, vergleichen Beteiligungswege und urteilen selbst. Kontroverses bleibt kontrovers.",
+    "example": "Eine Klasse verfolgt eine erfundene Schulaussage über drei Stationen und vergleicht Petition, Umfrage und Schülervertretung.",
+    "concepts": [
+     {
+      "term": "Meinungsbildung",
+      "text": "Prozess, in dem sich Menschen mit Informationen und Austausch eine Haltung bilden."
+     },
+     {
+      "term": "Beteiligungsweg",
+      "text": "Möglichkeit, Einfluss zu nehmen: Petition, Anhörung, Umfrage, Schülervertretung."
+     },
+     {
+      "term": "Emotionalisierung",
+      "text": "Gestaltung, die Gefühle anspricht, damit Aussagen Aufmerksamkeit bekommen."
+     }
+    ],
+    "indicators": [
+     "verfolgen eine Aussage zur Quelle zurück und beschreiben den Verbreitungsweg.",
+     "unterscheiden Information, Meinung und Aufruf in einem Beitrag.",
+     "vergleichen zwei Beteiligungswege nach Aufwand und Einflussmöglichkeit."
+    ],
+    "pitfalls": [
+     {
+      "term": "Haltung vorgeben",
+      "text": "Urteil bildet jeder selbst. Kontroverses wird kontrovers dargestellt."
+     },
+     {
+      "term": "Reaktionen gleich Mehrheit",
+      "text": "Hohe Reichweite sagt wenig über Mehrheiten. Stichprobe und Quelle prüfen."
+     }
+    ],
+    "toolValue": [],
+    "can": [
+     "wissen, dass sich Aussagen digital schnell, verkürzt und emotionalisiert verbreiten.",
+     "verfolgen eine Aussage durch Suche und Quellenvergleich zum Ursprung zurück.",
+     "unterscheiden Information, Meinung und Aufruf in einem Beitrag.",
+     "vergleichen Petition, Umfrage und Schülervertretung nach Einfluss und Aufwand.",
+     "nehmen Kontroverses als Anlass, mehrere Positionen zu prüfen.",
+     "beurteilen begründet, was Reichweite über Zustimmung aussagt.",
+     "beurteilen, ob KI-erzeugte Inhalte die Einschätzung von Mehrheiten verzerren."
+    ],
+    "examples": [
+     {
+      "id": "6.2.3-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Weitergabe im Netzwerkmodell",
+      "action": "Lernende simulieren die Weitergabe einer Aussage im Netzwerkmodell, indem sie Knoten und Wege zeichnen; Ergebnis: Diagramm der Reichweite."
+     },
+     {
+      "id": "6.2.3-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Schulpetition auf Englisch",
+      "action": "Lernende analysieren eine fiktive englische Schulpetition, indem sie Appell und Belege trennen; Ergebnis: Notiz zu Information, Meinung, Aufruf."
+     },
+     {
+      "id": "6.2.3-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Information, Meinung, Aufruf",
+      "action": "Lernende sortieren Sätze eines Beitrags in Information, Meinung und Aufruf, indem sie markieren; Ergebnis: Textanalyse mit Beleg."
+     },
+     {
+      "id": "6.2.3-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Umfragen und Reichweite",
+      "action": "Lernende prüfen eine Online-Umfrage zu einem Schulthema auf Stichprobe, indem sie Teilnehmende einordnen; Ergebnis: Urteil zur Aussagekraft."
+     },
+     {
+      "id": "6.2.3-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Messdaten in Debatten",
+      "action": "Lernende prüfen eine Aussage einer öffentlichen Debatte an Messdaten, indem sie Quelle und Skala klären; Ergebnis: belegtes Urteil."
+     },
+     {
+      "id": "6.2.3-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Meinungsfreiheit und Grenzen",
+      "action": "Lernende erörtern Meinungsfreiheit und ihre Grenzen an Fallbeispielen, indem sie Positionen gegenüberstellen; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.3-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Beteiligungswege vergleichen",
+      "action": "PGW: Beteiligungswege (Petition, Schülervertretung, Anhörung) vergleichen; AuB: Wege der Mitbestimmung im Betrieb erkunden und mit der Schule vergleichen."
+     },
+     {
+      "id": "6.2.3-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Streitkultur zu Wertfragen",
+      "action": "Lernende üben respektvollen Streit zu einer Wertfrage, indem sie Positionen wechseln; Ergebnis: Protokoll der Argumente beider Seiten."
+     },
+     {
+      "id": "6.2.3-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Aufruf-Plakat analysieren",
+      "action": "Lernende analysieren ein fiktives Aufruf-Plakat zu einem Schulthema, indem sie Mittel benennen; Ergebnis: Notiz zu Emotionalisierung."
+     },
+     {
+      "id": "6.2.3-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Protestlieder",
+      "action": "Lernende analysieren ein Protestlied, indem sie Text, Klang und Aufruf trennen; Ergebnis: Notiz zur Wirkung auf Meinungsbildung."
+     },
+     {
+      "id": "6.2.3-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Flugblatt und Online-Aufruf",
+      "action": "Lernende vergleichen ein Flugblatt mit einem heutigen Online-Aufruf, indem sie Verbreitungswege ordnen; Ergebnis: Vergleich mit Urteil."
+     },
+     {
+      "id": "6.2.3-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Bürgerbeteiligung im Stadtteil",
+      "action": "Lernende untersuchen ein Bauvorhaben im Stadtteil, indem sie Beteiligungswege sammeln; Ergebnis: Vergleich nach Aufwand und Einfluss."
+     },
+     {
+      "id": "6.2.3-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Studien in Debatten",
+      "action": "Lernende prüfen, wie eine Studie in einer Debatte verkürzt wird, indem sie Aussage und Original vergleichen; Ergebnis: Urteil."
+     },
+     {
+      "id": "6.2.3-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Emotionalisierte Umweltmeldung",
+      "action": "Lernende analysieren eine emotionalisierte Umweltmeldung, indem sie Behauptungen von Belegen trennen; Ergebnis: Tabelle."
+     },
+     {
+      "id": "6.2.3-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Debatte im Projekt kartieren",
+      "action": "Lernende kartieren Positionen einer Debatte, indem sie Quellen und Interessen ordnen; Ergebnis: Positionenkarte ohne eigene Wertung."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: KI-Inhalte und Meinungsbildung",
+    "ampel": "GELB",
+    "explanation": "KI erzeugt Texte schnell und massenhaft. Das erschwert die Einschätzung, wer spricht und wie viele dahinterstehen.",
+    "example": "Lernende vergleichen zwei Texte zu einem erfundenen Schulthema, einen menschlichen, einen KI-erzeugten, und prüfen Quelle und Absicht.",
+    "indicators": [
+     "erklären, warum KI-Texte Meinungsäußerungen größer erscheinen lassen können.",
+     "nennen zwei Prüfschritte, die unabhängig vom Schreibstil funktionieren.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.2.3-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Automatisierte Reichweite",
+      "action": "Lernende analysieren, wie automatisierte Konten Reichweite vortäuschen können, indem sie ein Modell zeichnen; Ergebnis: Skizze mit Prüfhinweisen."
+     },
+     {
+      "id": "6.2.3-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Kommentarspalte prüfen",
+      "action": "Lernende prüfen englische Kommentare, ob viele Stimmen echt wirken, indem sie Muster markieren; Ergebnis: Notiz zur Aussagekraft von Reichweite."
+     },
+     {
+      "id": "6.2.3-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Leserbrief prüfen",
+      "action": "Lernende prüfen einen KI-erzeugten Leserbrief zu einem Schulthema, indem sie Herkunft und Belege klären; Ergebnis: Prüfprotokoll."
+     },
+     {
+      "id": "6.2.3-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Texte und Stimmungsbild",
+      "action": "Lernende simulieren, wie viele KI-Texte ein Stimmungsbild verzerren, indem sie Anteile berechnen; Ergebnis: Diagramm mit Urteil."
+     },
+     {
+      "id": "6.2.3-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Antwort in der Sachdebatte",
+      "action": "Lernende prüfen eine KI-Antwort zu einer Sachfrage einer Debatte an Quellen, indem sie Belege suchen; Ergebnis: Prüfprotokoll."
+     },
+     {
+      "id": "6.2.3-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S3",
+      "gradeBands": [
+       "S3-S4"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI und Meinungsbildung",
+      "action": "Lernende erörtern, wie massenhaft erzeugte KI-Texte die Meinungsbildung berühren, indem sie Argumente abwägen; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.3-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Beitrag und Mitteilungen",
+      "action": "PGW: KI-erzeugten Beitrag zu einem Schulthema auf Herkunft prüfen, Beteiligungswege nennen; AuB: KI-Hilfe bei betrieblichen Mitteilungen prüfen, Absender kennzeichnen."
+     },
+     {
+      "id": "6.2.3-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Texte zu Wertfragen",
+      "action": "Lernende vergleichen KI-Texte zu einer Wertfrage, indem sie Positionen markieren; Ergebnis: Notiz, welche Sichtweisen fehlen."
+     },
+     {
+      "id": "6.2.3-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Aufruf-Plakat",
+      "action": "Lernende analysieren ein KI-erzeugtes Aufruf-Plakat, indem sie Emotionalisierung markieren; Ergebnis: Urteil zu Wirkung und Kennzeichnung."
+     },
+     {
+      "id": "6.2.3-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Protestlied prüfen",
+      "action": "Lernende prüfen ein KI-erzeugtes Protestlied auf Herkunft und Aufruf, indem sie Text und Klang trennen; Ergebnis: Prüfnotiz."
+     },
+     {
+      "id": "6.2.3-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Propaganda und KI-Texte",
+      "action": "Lernende vergleichen historische Propaganda mit KI-erzeugten Texten, indem sie Wirkungsmittel ordnen; Ergebnis: Urteil zu Parallelen und Unterschieden."
+     },
+     {
+      "id": "6.2.3-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Texte zu Bauvorhaben",
+      "action": "Lernende prüfen KI-Texte zu einem Bauvorhaben, indem sie Interessen und Belege markieren; Ergebnis: Protokoll."
+     },
+     {
+      "id": "6.2.3-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Text zu einer Studie",
+      "action": "Lernende prüfen einen KI-Text zu einer Studie aus einer Debatte, indem sie Aussagen am Original abgleichen; Ergebnis: Liste."
+     },
+     {
+      "id": "6.2.3-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Umweltmeldung prüfen",
+      "action": "Lernende prüfen eine KI-erzeugte Umweltmeldung, indem sie Behauptungen an Quellen belegen; Ergebnis: Prüfprotokoll."
+     },
+     {
+      "id": "6.2.3-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Texte in der Quellenlage",
+      "action": "Lernende prüfen, ob KI-Texte in ihrer Quellenlage als Stimmen zählen, indem sie Herkunft klären; Ergebnis: begründete Entscheidung."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Verbreitungsweg einer Aussage analysieren und Beteiligungswege vergleichen.",
+    "visible": {
+     "result": "Verbreitungsweg, Einordnung der Aussage und Wegvergleich liegen nachvollziehbar vor.",
+     "features": [
+      "Weg zur Quelle belegt: Stationen benannt",
+      "Information, Meinung und Aufruf getrennt eingeordnet",
+      "Beteiligungswege nach Aufwand und Einfluss verglichen; Urteil eigenständig"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.2.3-lenda-afb1",
+      "afb": "I",
+      "task": "Ordne Sätze eines Beitrags als Information, Meinung oder Aufruf ein; prüfe, was sich verbreitet.",
+      "evidence": "Fünf Zuordnungen mit Textbeleg"
+     },
+     {
+      "id": "6.2.3-lenda-afb2",
+      "afb": "II",
+      "task": "Analysiere Stationskarten einer erfundenen Aussage und rekonstruiere den Verbreitungsweg.",
+      "evidence": "Wegskizze mit Stationen und Quelle"
+     },
+     {
+      "id": "6.2.3-lenda-afb3",
+      "afb": "III",
+      "task": "Vergleiche zwei Beteiligungswege zu einem Schulthema und begründe dein eigenes Urteil.",
+      "evidence": "Vergleich nach Aufwand und Einfluss, Urteil begründet"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.2.3-lenda-preparation-01",
+      "number": 1,
+      "title": "Verbreitungsweg vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende verfolgen den Verbreitungsweg einer Aussage über Stationskarten und halten ihn fest.",
+      "method": "Lehrkraft rekonstruiert laut denkend; Stationskarten und Raster: Quelle, Station, Veränderung."
+     },
+     {
+      "id": "6.2.3-lenda-preparation-02",
+      "number": 2,
+      "title": "Eigenen Fall analysieren",
+      "duration": "45 Min",
+      "learners": "Lernende analysieren den Verbreitungsweg einer neuen erfundenen Aussage allein.",
+      "method": "Lehrkraft stellt Stationskarten bereit und rückmeldet; Kontroverses bleibt kontrovers, ohne eigene Haltung."
+     },
+     {
+      "id": "6.2.3-lenda-preparation-03",
+      "number": 3,
+      "title": "Beteiligungswege vergleichen",
+      "duration": "45 Min",
+      "learners": "Lernende vergleichen Verbreitung und Beteiligungswege zu einem neuen Thema; Urteil begründen.",
+      "method": "Lehrkraft legt Wegbeschreibungen vor; Ergebnis schriftlich sichern; Positionen gleichwertig darstellen."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.2.3-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Erfundene Stationskarten, Beitragsauszug, Raster für den Wegvergleich"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material liegt als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Sätze einordnen, Weg rekonstruieren, Wege vergleichen, Urteil schreiben"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Wegskizze und Vergleichstabelle"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt Einordnung und Vergleich; Rückverfolgen online bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.2.3-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Erfundene Beitragskette als Linkdokument oder Dateien, Dokumentationsvorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Beiträge öffnen, Weg zur Quelle verfolgen, Wege vergleichen, Urteil schreiben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt Weg und Vergleich; das Rückverfolgen ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.2.3-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Erfundene Aussage mit Beitragskette, Vorlage für Weg und Wegvergleich"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material in der Lernplattform; Beiträge im Linkdokument"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Rückverfolgen in Phase 1, Zwischenstand sichern, überarbeiten, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Weg und Wegvergleich; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Einordnung und Wegvergleich. Soll das Rückverfolgen digitaler Beiträge geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.2.3-lenda-kel",
+     "title": "Weg einer Aussage und Beteiligungswege",
+     "ampel": "GELB",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Wegskizze einer erfundenen Aussage und Vergleich zweier Beteiligungswege mit eigenem Urteil"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Belege und Ausgewogenheit; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende analysieren den Verbreitungsweg an einer Station und begründen ihr Urteil"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "KI darf Beitragsformen erklären; Lernende prüfen jede Aussage"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Ein vorgelegter KI-Text zum Schulthema ist Material der Herkunftsprüfung"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Live-KI erlaubt, um Gegenpositionen zu sammeln; Prüfung an Quellen"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Kurzgespräch zum eigenen Urteil ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+      }
+     ]
+    },
+    "trainingQuestion": "Wie stellen Sie sicher, dass Ihre Lernenden urteilen und nicht Ihre Haltung übernehmen?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.2.4",
+   "areaId": "F6",
+   "groupId": "6.2",
+   "title": "Sensibel gegenüber Deepfakes und Desinformation",
+   "kmkWording": "Sensibilität gegenüber Deepfakes und KI-verstärkter Desinformation entwickeln",
+   "statement": "Ich kann bei unklarer Evidenz Herkunft prüfen und eine Handlung begründet entscheiden.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Fälschungen werden besser; Bildfehler suchen reicht nicht. Lernende prüfen Herkunft, Kontext, Plausibilität. Bei offener Evidenz entscheiden sie: zurückstellen, weiter prüfen, melden.",
+    "example": "Gedruckter Beitrag mit erfundener Sprecherin: Lernende prüfen Herkunft und Kontext und entscheiden über Weitergabe.",
+    "concepts": [
+     {
+      "term": "Desinformation",
+      "text": "Absichtlich falsche oder irreführende Information, die täuschen oder beeinflussen soll."
+     },
+     {
+      "term": "Deepfake",
+      "text": "Mit KI erzeugtes oder verändertes Bild, Video oder Audio, das echt wirken soll."
+     },
+     {
+      "term": "Herkunftscheck",
+      "text": "Prüfung: wer zuerst veröffentlichte, in welchem Kontext, mit welcher Absicht."
+     }
+    ],
+    "indicators": [
+     "führen einen Herkunftscheck an einem fiktiven Beitrag durch und protokollieren ihn.",
+     "begründen, warum „Fehler im Bild suchen“ allein nicht reicht.",
+     "entscheiden begründet: Weitergabe zurückstellen, weiter prüfen oder melden."
+    ],
+    "pitfalls": [
+     {
+      "term": "Auge als Prüfinstanz",
+      "text": "Wer nur Bildfehler sucht, wird unsicher oder falsch sicher. Herkunft zählt."
+     },
+     {
+      "term": "Alles ist Fake",
+      "text": "Pauschales Misstrauen entwertet echte Belege. Prüfen statt abwinken."
+     }
+    ],
+    "toolValue": [
+     {
+      "name": "AiS.chat (Hamburg)",
+      "why": "Lernende erleben: KI-Antworten klingen sicher, müssen aber belegt werden.",
+      "how": "Sachfrage stellen, Aussagen mit Quellen abgleichen, Unbelegtes markieren; keine echten Personen."
+     }
+    ],
+    "can": [
+     "wissen, dass Bilder, Töne und Videos täuschend echt erzeugt oder verändert sein können.",
+     "führen einen Herkunftscheck durch: Erstveröffentlichung, Urheber, Kontext, Weg.",
+     "gleichen Beiträge mit unabhängigen Quellen und Faktenprüfungen ab.",
+     "halten Zweifel aus und geben Unbestätigtes nicht weiter.",
+     "entscheiden bei offener Evidenz: zurückstellen, weiter prüfen oder melden.",
+     "beurteilen begründet, ob ein Beitrag glaubwürdig, unbestätigt oder widerlegt ist."
+    ],
+    "examples": [
+     {
+      "id": "6.2.4-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Metadaten und Herkunft",
+      "action": "Lernende lesen Metadaten einer fiktiven Datei, indem sie Urheber und Datum prüfen; Ergebnis: Herkunftsprotokoll mit Entscheidung zur Weitergabe."
+     },
+     {
+      "id": "6.2.4-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Englische Meldung prüfen",
+      "action": "Lernende prüfen eine fiktive englische Meldung mit erfundener Sprecherin, indem sie die Erstquelle suchen; Ergebnis: Entscheidung mit Begründung."
+     },
+     {
+      "id": "6.2.4-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Meldung: Herkunft prüfen",
+      "action": "Lernende prüfen einen fiktiven Beitrag, indem sie Urheber, Datum und Kontext notieren; Ergebnis: Zwischenergebnis „unbestätigt“ mit nächstem Schritt."
+     },
+     {
+      "id": "6.2.4-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Zahlenmeldung prüfen",
+      "action": "Lernende prüfen eine fiktive Zahlenmeldung, indem sie Quelle und Berechnung klären; Ergebnis: Entscheidung zur Weitergabe mit Begründung."
+     },
+     {
+      "id": "6.2.4-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Experimentvideo prüfen",
+      "action": "Lernende prüfen ein fiktives Experimentvideo, indem sie Herkunft und Plausibilität klären; Ergebnis: Protokoll mit Entscheidung."
+     },
+     {
+      "id": "6.2.4-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Wann genügt Evidenz?",
+      "action": "Lernende erörtern, wann Evidenz zum Urteil genügt, indem sie Fälle abwägen; Ergebnis: begründete Regel für Weitergabe und Zweifel."
+     },
+     {
+      "id": "6.2.4-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Gerücht und Anzeige prüfen",
+      "action": "PGW: fiktive Gerüchtmeldung zu einem Schulthema prüfen, Handlung wählen; AuB: fiktive Stellenanzeige auf Herkunft prüfen, Meldeweg nennen."
+     },
+     {
+      "id": "6.2.4-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Gerüchte über Gruppen",
+      "action": "Lernende prüfen ein fiktives Gerücht über eine Gruppe, indem sie Herkunft klären; Ergebnis: Entscheidung mit Blick auf Folgen für Betroffene."
+     },
+     {
+      "id": "6.2.4-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Bildherkunft recherchieren",
+      "action": "Lernende recherchieren die Herkunft eines vorgelegten Fotos, indem sie die Erstveröffentlichung suchen; Ergebnis: Herkunftsprotokoll."
+     },
+     {
+      "id": "6.2.4-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Audio-Statement prüfen",
+      "action": "Lernende prüfen ein fiktives Audio-Statement einer erfundenen Sängerin, indem sie die Quelle klären; Ergebnis: Zwischenergebnis und nächster Schritt."
+     },
+     {
+      "id": "6.2.4-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Historisches Foto prüfen",
+      "action": "Lernende prüfen ein historisches Foto auf Herkunft und Kontext, indem sie die Entstehung klären; Ergebnis: Urteil belegt, unbestätigt oder widerlegt."
+     },
+     {
+      "id": "6.2.4-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Katastrophenfoto prüfen",
+      "action": "Lernende prüfen ein fiktives Katastrophenfoto, indem sie Ort, Datum und Erstquelle klären; Ergebnis: Entscheidung zur Weitergabe."
+     },
+     {
+      "id": "6.2.4-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Tier-Sensationsmeldung",
+      "action": "Lernende prüfen eine fiktive Sensationsmeldung zu einem Tier, indem sie Erstquelle und Plausibilität klären; Ergebnis: Entscheidung mit Begründung."
+     },
+     {
+      "id": "6.2.4-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Experimentvideo zu Stoffen",
+      "action": "Lernende prüfen ein fiktives Video zu einem Stoff auf Herkunft und Plausibilität; Ergebnis: Entscheidung mit Sicherheitshinweis, ohne Nachahmung."
+     },
+     {
+      "id": "6.2.4-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Quellenlage bei Zweifel",
+      "action": "Lernende entscheiden bei unvollständiger Evidenz über die Verwendung einer Quelle, indem sie Herkunft prüfen; Ergebnis: Vermerk im Projekt."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: KI-verstärkte Desinformation einschätzen",
+    "ampel": "GELB",
+    "explanation": "KI macht Täuschung billiger und schneller. Auch KI-Erkennungswerkzeuge irren. Herkunft und Quellen entscheiden, das Urteil bleibt offen.",
+    "example": "Fiktive Fallkarten: Text, Bild, Tonspur. Lernende prüfen Herkunft, Kontext, Plausibilität und entscheiden über Weitergabe.",
+    "indicators": [
+     "erläutern, warum visuelle Erkennung unzuverlässig ist und Herkunftschecks zentral bleiben.",
+     "bewerten die Ausgabe eines Erkennungswerkzeugs als Hinweis, nicht als Beweis.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.2.4-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Grenzen von Erkennungswerkzeugen",
+      "action": "Lernende prüfen mit Testfällen die Verlässlichkeit eines Erkennungswerkzeugs, indem sie Fehlalarme notieren; Ergebnis: Urteil: Hinweis, kein Beweis."
+     },
+     {
+      "id": "6.2.4-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Englischer KI-Text prüfen",
+      "action": "Lernende prüfen einen fiktiven englischen KI-Text mit erfundener Autorin, indem sie Belege suchen; Ergebnis: Protokoll und Entscheidung."
+     },
+     {
+      "id": "6.2.4-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Meldung prüfen",
+      "action": "Lernende prüfen eine fiktive KI-erzeugte Meldung, indem sie Quellenangaben nachsuchen; Ergebnis: Entscheidung: zurückstellen, prüfen, melden."
+     },
+     {
+      "id": "6.2.4-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Erkennungsquote und Irrtum",
+      "action": "Lernende berechnen mit gegebenen Werten, wie oft ein Erkennungswerkzeug irrt, indem sie Fehlalarme auswerten; Ergebnis: Urteil zur Aussagekraft."
+     },
+     {
+      "id": "6.2.4-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Erklärvideo prüfen",
+      "action": "Lernende prüfen ein fiktives KI-Erklärvideo zu Physik, indem sie Quellen und Plausibilität klären; Ergebnis: Entscheidung zur Weitergabe."
+     },
+     {
+      "id": "6.2.4-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Vertrauen in Belege",
+      "action": "Lernende erörtern, wie KI-Bilder das Vertrauen in Belege verändern, indem sie Positionen abwägen; Ergebnis: begründete Handlungsregel."
+     },
+     {
+      "id": "6.2.4-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Meldung und Firmenmitteilung",
+      "action": "PGW: fiktive KI-Meldung zu einem Schulthema prüfen, Meldeweg wählen; AuB: fiktive KI-Firmenmeldung auf Herkunft prüfen, Entscheidung begründen."
+     },
+     {
+      "id": "6.2.4-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Zitat einer Autorität",
+      "action": "Lernende prüfen ein fiktives KI-Zitat einer erfundenen Autorität, indem sie Herkunft klären; Ergebnis: Urteil mit Blick auf Folgen."
+     },
+     {
+      "id": "6.2.4-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Herkunft eines KI-Fotos",
+      "action": "Lernende prüfen ein fiktives KI-erzeugtes Foto auf Herkunft und Kontext, indem sie die Erstveröffentlichung suchen; Ergebnis: Herkunftsprotokoll."
+     },
+     {
+      "id": "6.2.4-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Stimme und Herkunft",
+      "action": "Lernende prüfen ein fiktives KI-Audio einer erfundenen Sängerin, indem sie Herkunft und Kontext klären; Ergebnis: Entscheidung mit Begründung."
+     },
+     {
+      "id": "6.2.4-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Fälschungen früher und heute",
+      "action": "Lernende vergleichen historische Fälschungen mit KI-Fälschungen, indem sie Prüfwege ordnen; Ergebnis: Urteil zur Herkunftsprüfung."
+     },
+     {
+      "id": "6.2.4-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Satellitenmeldung prüfen",
+      "action": "Lernende prüfen eine fiktive KI-Satellitenmeldung, indem sie Quelle und Plausibilität klären; Ergebnis: Entscheidung zur Weitergabe."
+     },
+     {
+      "id": "6.2.4-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Gesundheitsmeldung prüfen",
+      "action": "Lernende prüfen eine fiktive KI-Gesundheitsmeldung, indem sie Studien suchen; Ergebnis: Entscheidung zur Weitergabe mit Begründung."
+     },
+     {
+      "id": "6.2.4-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Warnmeldung zu Stoffen",
+      "action": "Lernende prüfen eine fiktive KI-Warnmeldung zu einem Stoff, indem sie Herkunft und Datenblatt klären; Ergebnis: Entscheidung mit Begründung."
+     },
+     {
+      "id": "6.2.4-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Quelle im Projekt prüfen",
+      "action": "Lernende prüfen eine KI-erzeugte Quelle für ihr Projekt, indem sie Herkunft klären; Ergebnis: Entscheidung: verwenden, weiter prüfen, verwerfen."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Bei offener Evidenz Herkunft prüfen und eine begründete Handlungsentscheidung treffen.",
+    "visible": {
+     "result": "Herkunftsprotokoll und begründete Handlungsentscheidung zu einem Beitrag liegen vor.",
+     "features": [
+      "Herkunft, Kontext und Plausibilität geprüft und belegt",
+      "Zwischenergebnis ehrlich: belegt, unbestätigt oder widerlegt",
+      "Handlung begründet: zurückstellen, weiter prüfen oder melden"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.2.4-lenda-afb1",
+      "afb": "I",
+      "task": "Nenne drei Prüfschritte der Herkunftsprüfung und ordne sie einem fiktiven Beitrag zu.",
+      "evidence": "Drei Schritte mit Bezug zum Beitrag"
+     },
+     {
+      "id": "6.2.4-lenda-afb2",
+      "afb": "II",
+      "task": "Prüfe einen fiktiven Beitrag auf Herkunft, Kontext und Plausibilität und protokolliere Fundstellen.",
+      "evidence": "Herkunftsprotokoll mit Fundstellen"
+     },
+     {
+      "id": "6.2.4-lenda-afb3",
+      "afb": "III",
+      "task": "Entscheide bei offener Evidenz: zurückstellen, prüfen, melden; begründe, warum Fehler im Bild suchen nicht reicht.",
+      "evidence": "Entscheidung mit Begründung und nächstem Schritt"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.2.4-lenda-preparation-01",
+      "number": 1,
+      "title": "Herkunftsprüfung vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen einen fiktiven Beitrag Schritt für Schritt und halten Zwischenergebnisse fest.",
+      "method": "Lehrkraft prüft laut denkend; Fallkarte und Raster: Herkunft, Kontext, Plausibilität, Entscheidung."
+     },
+     {
+      "id": "6.2.4-lenda-preparation-02",
+      "number": 2,
+      "title": "Eigenen Fall prüfen",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen einen neuen fiktiven Beitrag allein und entscheiden begründet.",
+      "method": "Lehrkraft stellt eine Fallkarte bereit und rückmeldet Belege; „unbestätigt“ gilt als gültiges Ergebnis."
+     },
+     {
+      "id": "6.2.4-lenda-preparation-03",
+      "number": 3,
+      "title": "Fall mit offener Evidenz",
+      "duration": "45 Min",
+      "learners": "Lernende entscheiden an einem Fall mit offener Evidenz über die nächste Handlung.",
+      "method": "Lehrkraft legt einen Fall ohne Auflösung vor; Lernende sichern Entscheidung und Begründung schriftlich."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.2.4-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Fiktive Fallkarte mit Beitragsauszug, Quellenhinweisen, Prüfraster"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material liegt als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Herkunft, Kontext, Plausibilität prüfen, entscheiden, begründen"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Prüfraster und Entscheidungsfeld"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt Prüfung und Entscheidung; eigene Recherche bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.2.4-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Fiktiver Beitrag mit Linkdokument zu Quellen, Dokumentationsvorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Beitrag öffnen, Herkunft recherchieren, Fundstellen notieren, entscheiden"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt Prüfung und Entscheidung; Recherche ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.2.4-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Zwei fiktive Fälle, einer mit offener Evidenz; Prüfvorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Fälle und Vorlage in der Lernplattform; Quellen aus dem Linkdokument"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Prüfen in Phase 1, Zwischenstand sichern, überarbeiten, entscheiden, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Prüfung und Entscheidung; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Prüfung und Entscheidung am vorgelegten Fall. Soll die eigene Herkunftsrecherche geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.2.4-lenda-kel",
+     "title": "Herkunftsprüfung und Handlungsentscheidung",
+     "ampel": "GELB",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Prüfprotokoll zu zwei fiktiven Fällen mit Zwischenergebnis und begründeter Handlungsentscheidung"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Belege und Zwischenergebnis; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende prüfen einen Schritt ihres Protokolls und begründen ihre Entscheidung"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "KI darf Prüfschritte erklären; Lernende belegen jede Aussage an Quellen"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Eine vorgelegte KI-Auskunft zum Fall ist Material und wird geprüft"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Live-KI erlaubt, nur um Prüfschritte zu üben; keine Echtheitsurteile"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Kurzgespräch zur Entscheidung ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+      }
+     ]
+    },
+    "trainingQuestion": "Welche Prüfschritte beherrschen Ihre Lernenden, wenn kein Bildfehler zu sehen ist?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  },
+  {
+   "id": "6.2.5",
+   "areaId": "F6",
+   "groupId": "6.2",
+   "title": "Soziale Integration und Teilhabe reflektieren",
+   "kmkWording": "Potenziale der Digitalisierung im Sinne sozialer Integration und sozialer Teilhabe erkennen, analysieren und reflektieren",
+   "statement": "Ich kann digitale Angebote auf Barrieren prüfen und Verbesserungen für Teilhabe vorschlagen.",
+   "withoutAI": {
+    "headline": "Die digitale Kompetenz eigenständig beherrschen",
+    "explanation": "Digitale Angebote erleichtern Teilhabe, etwa durch Untertitel oder Vorlesen. Barrieren entstehen durch Sprache, Technik, Kosten, Gestaltung. Lernende prüfen Angebote und entwickeln Verbesserungen.",
+    "example": "Eine Klasse prüft die Schulwebsite per Checkliste (Kontrast, Sprache, Bedienung ohne Maus) und schlägt drei Verbesserungen vor.",
+    "concepts": [
+     {
+      "term": "Teilhabe",
+      "text": "Möglichkeit, am gesellschaftlichen Leben gleichberechtigt mitzuwirken."
+     },
+     {
+      "term": "Barrierefreiheit",
+      "text": "Angebote sind für unterschiedliche Voraussetzungen ohne fremde Hilfe nutzbar."
+     },
+     {
+      "term": "Digitale Kluft",
+      "text": "Unterschiede beim Zugang zu Geräten, Netz, Wissen und passenden Angeboten."
+     }
+    ],
+    "indicators": [
+     "prüfen ein Angebot per Checkliste auf mindestens vier Barrieren.",
+     "ordnen Barrieren zu: Sprache, Technik, Kosten, Gestaltung.",
+     "entwickeln zwei begründete Verbesserungen für zugänglichere Beteiligung."
+    ],
+    "pitfalls": [
+     {
+      "term": "Nur eigene Perspektive",
+      "text": "Was mir leichtfällt, hindert andere. Sicht Betroffener einbeziehen."
+     },
+     {
+      "term": "Digital gleich besser",
+      "text": "Digitale Wege schließen manche aus. Analoge Alternativen mitdenken."
+     }
+    ],
+    "toolValue": [],
+    "can": [
+     "wissen, dass digitale Angebote Teilhabe erleichtern, aber auch ausschließen können.",
+     "aktivieren Zugänglichkeitseinstellungen: Schriftgröße, Kontrast, Vorlesefunktion.",
+     "prüfen ein Angebot per Checkliste auf Barrieren.",
+     "unterscheiden Barrieren durch Sprache, Technik, Kosten und Gestaltung.",
+     "beziehen die Sicht Betroffener ein.",
+     "nehmen Zugänglichkeit als gemeinsame Aufgabe ernst.",
+     "beurteilen begründet, ob eine Verbesserung wirklich mehr Teilhabe schafft."
+    ],
+    "examples": [
+     {
+      "id": "6.2.5-ohneki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Webseite auf Barrieren testen",
+      "action": "Lernende testen eine Webseite per Tastatur und Kontrastprüfung, indem sie Hindernisse notieren; Ergebnis: Barrierenliste mit Verbesserungen."
+     },
+     {
+      "id": "6.2.5-ohneki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Untertitel und Sprachniveau",
+      "action": "Lernende prüfen englische Videos auf Untertitel und Sprachniveau, indem sie Hilfen vergleichen; Ergebnis: Empfehlung für mehr Verständlichkeit."
+     },
+     {
+      "id": "6.2.5-ohneki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Leichte Sprache",
+      "action": "Lernende übertragen einen Behördentext in Leichte Sprache, indem sie Sätze kürzen; Ergebnis: Text mit Begründung der Änderungen."
+     },
+     {
+      "id": "6.2.5-ohneki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Zugang in Zahlen",
+      "action": "Lernende werten Daten zu Geräte- und Netzzugang aus, indem sie Gruppen vergleichen; Ergebnis: Diagramm zur digitalen Kluft."
+     },
+     {
+      "id": "6.2.5-ohneki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Sensorik als Hilfe",
+      "action": "Lernende untersuchen, wie Sensoren Assistenzgeräte ermöglichen, indem sie Funktionsprinzipien erklären; Ergebnis: Steckbrief mit Teilhabegewinn."
+     },
+     {
+      "id": "6.2.5-ohneki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Gerechter Zugang",
+      "action": "Lernende erörtern, wer Anspruch auf digitalen Zugang hat, indem sie Gerechtigkeitskriterien anwenden; Ergebnis: begründete Stellungnahme."
+     },
+     {
+      "id": "6.2.5-ohneki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Teilhabe in Gesellschaft und Beruf",
+      "action": "PGW: digitale Teilhabe in der Gesellschaft untersuchen, Barrieren benennen; AuB: Barrierefreiheit in Ausbildung und Betrieb prüfen, Verbesserung vorschlagen."
+     },
+     {
+      "id": "6.2.5-ohneki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Teilhabe und Würde",
+      "action": "Lernende erörtern Teilhabe als Frage der Würde, indem sie Beispiele deuten; Ergebnis: Stellungnahme mit Handlungsvorschlag."
+     },
+     {
+      "id": "6.2.5-ohneki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "7/8",
+      "gradeBands": [
+       "7-8"
+      ],
+      "level": 1,
+      "levelTitle": "Grundlegend",
+      "topic": "Gestaltung ohne Barrieren",
+      "action": "Lernende überarbeiten ein Plakat auf Kontrast und Lesbarkeit, indem sie Farben und Schrift anpassen; Ergebnis: verbesserte Fassung mit Begründung."
+     },
+     {
+      "id": "6.2.5-ohneki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Musik zugänglich machen",
+      "action": "Lernende prüfen, wie Musik für Hörgeschädigte zugänglich wird, indem sie Hilfen sammeln; Ergebnis: Vorschlagsliste."
+     },
+     {
+      "id": "6.2.5-ohneki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Teilhabe im Wandel",
+      "action": "Lernende vergleichen Teilhabechancen früher und heute, indem sie Beispiele ordnen; Ergebnis: Tabelle mit Urteil zum Beitrag digitaler Mittel."
+     },
+     {
+      "id": "6.2.5-ohneki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Digitale Kluft weltweit",
+      "action": "Lernende vergleichen den Netzzugang in Regionen anhand von Karten, indem sie Daten auswerten; Ergebnis: Karte mit Erklärungen."
+     },
+     {
+      "id": "6.2.5-ohneki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Sehen, Hören, Barrieren",
+      "action": "Lernende erklären, wie Sehen und Hören Barrieren bei Medien beeinflussen, indem sie Beispiele prüfen; Ergebnis: Liste passender Hilfen."
+     },
+     {
+      "id": "6.2.5-ohneki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "Laborhinweise lesbar machen",
+      "action": "Lernende prüfen Laborhinweise auf Lesbarkeit, indem sie Symbole und Text vergleichen; Ergebnis: überarbeitete Fassung."
+     },
+     {
+      "id": "6.2.5-ohneki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Zugänglichkeit im Projekt",
+      "action": "Lernende prüfen die Zugänglichkeit ihrer Projektprodukte, indem sie eine Checkliste anwenden; Ergebnis: Verbesserungsplan."
+     }
+    ]
+   },
+   "withAI": {
+    "headline": "Mit KI: Chancen und Ausschluss durch KI-Angebote",
+    "ampel": "GELB",
+    "explanation": "KI kann Teilhabe fördern, etwa durch Übersetzung oder Untertitel. Sie schließt aus, wenn Sprachen oder Gruppen in Daten fehlen.",
+    "example": "Lernende testen die KI-Übersetzung eines erfundenen Schulhinweises und prüfen Verständlichkeit und Grenzen.",
+    "indicators": [
+     "nennen eine Chance und eine Grenze KI-gestützter Hilfen für Teilhabe.",
+     "begründen, wen KI bei fehlender Datenbasis benachteiligen kann.",
+     "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+    ],
+    "examples": [
+     {
+      "id": "6.2.5-mitki-informatik",
+      "subject": "Informatik",
+      "subjectId": "informatik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Spracherkennung und Akzente",
+      "action": "Lernende prüfen, wie Spracherkennung Akzente behandelt, indem sie Testfälle auswerten; Ergebnis: Protokoll mit Benachteiligungen."
+     },
+     {
+      "id": "6.2.5-mitki-englisch",
+      "subject": "Englisch",
+      "subjectId": "englisch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Untertitel prüfen",
+      "action": "Lernende prüfen KI-Untertitel eines englischen Clips, indem sie Fehler zählen; Ergebnis: Liste mit Folgen für das Verständnis."
+     },
+     {
+      "id": "6.2.5-mitki-deutsch",
+      "subject": "Deutsch",
+      "subjectId": "deutsch",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Übersetzung Schulhinweis",
+      "action": "Lernende lassen einen erfundenen Schulhinweis übersetzen, indem sie Verständlichkeit prüfen; Ergebnis: korrigierte Fassung."
+     },
+     {
+      "id": "6.2.5-mitki-mathematik",
+      "subject": "Mathematik",
+      "subjectId": "mathematik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Erkennungsraten je Gruppe",
+      "action": "Lernende vergleichen Erkennungsraten für Gruppen mit gegebenen Daten, indem sie Unterschiede berechnen; Ergebnis: Urteil zu Benachteiligung."
+     },
+     {
+      "id": "6.2.5-mitki-physik",
+      "subject": "Physik",
+      "subjectId": "physik",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Assistenz im Alltag",
+      "action": "Lernende prüfen ein fiktives KI-Assistenzsystem auf Nutzen und Grenzen, indem sie Szenarien durchspielen; Ergebnis: Bewertungstabelle."
+     },
+     {
+      "id": "6.2.5-mitki-philosophie",
+      "subject": "Philosophie",
+      "subjectId": "philosophie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Fairness bei KI",
+      "action": "Lernende prüfen, wen KI-Systeme benachteiligen können, indem sie Fairnesskriterien anwenden; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.5-mitki-pgw-aub",
+      "subject": "PGW / AuB",
+      "subjectId": "pgw-aub",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Hilfen und Arbeitsplatz",
+      "action": "PGW: KI-Hilfen für Teilhabe auf Chancen und Ausschluss prüfen; AuB: KI-Hilfen am Arbeitsplatz für Menschen mit Einschränkung bewerten, Grenzen nennen."
+     },
+     {
+      "id": "6.2.5-mitki-religion",
+      "subject": "Religion",
+      "subjectId": "religion",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI und Inklusion",
+      "action": "Lernende erörtern, ob KI-Hilfen Inklusion fördern, indem sie Beispiele abwägen; Ergebnis: Stellungnahme."
+     },
+     {
+      "id": "6.2.5-mitki-kunst",
+      "subject": "Kunst",
+      "subjectId": "kunst",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Bildbeschreibung prüfen",
+      "action": "Lernende lassen ein Bild beschreiben und prüfen die Beschreibung für Sehbehinderte, indem sie Lücken markieren; Ergebnis: verbesserter Alternativtext."
+     },
+     {
+      "id": "6.2.5-mitki-musik",
+      "subject": "Musik",
+      "subjectId": "musik",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Transkription prüfen",
+      "action": "Lernende prüfen die KI-Transkription eines Liedtexts, indem sie mit dem Original vergleichen; Ergebnis: Korrekturliste."
+     },
+     {
+      "id": "6.2.5-mitki-geschichte",
+      "subject": "Geschichte",
+      "subjectId": "geschichte",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "Datenlücken und Quellenlücken",
+      "action": "Lernende vergleichen KI-Datenlücken mit historischen Quellenlücken, indem sie fehlende Gruppen benennen; Ergebnis: begründetes Urteil."
+     },
+     {
+      "id": "6.2.5-mitki-geographie",
+      "subject": "Geographie",
+      "subjectId": "geographie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Übersetzer im Stadtteil",
+      "action": "Lernende prüfen KI-Übersetzungen von Stadtteilinfos in zwei Sprachen, indem sie Fehler markieren; Ergebnis: Eignungsurteil."
+     },
+     {
+      "id": "6.2.5-mitki-biologie",
+      "subject": "Biologie",
+      "subjectId": "biologie",
+      "gradeOriginal": "S1",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Hilfen für Sehen und Hören",
+      "action": "Lernende prüfen KI-Hilfen für Seh- und Hörbeeinträchtigung, indem sie Szenarien testen; Ergebnis: Nutzen-Grenzen-Tabelle."
+     },
+     {
+      "id": "6.2.5-mitki-chemie",
+      "subject": "Chemie",
+      "subjectId": "chemie",
+      "gradeOriginal": "9/10",
+      "gradeBands": [
+       "9-10"
+      ],
+      "level": 2,
+      "levelTitle": "Fortgeschritten",
+      "topic": "KI-Vorlesen von Fachtexten",
+      "action": "Lernende prüfen, wie KI Fachtexte mit Formeln vorliest, indem sie Fehler notieren; Ergebnis: Liste nötiger Korrekturen."
+     },
+     {
+      "id": "6.2.5-mitki-seminar",
+      "subject": "Seminar",
+      "subjectId": "seminar",
+      "gradeOriginal": "S2",
+      "gradeBands": [
+       "S1-S2"
+      ],
+      "level": 3,
+      "levelTitle": "Vertieft",
+      "topic": "KI-Hilfen in der Recherche",
+      "action": "Lernende prüfen KI-Hilfen für Recherche auf Zugänglichkeit und Ausschluss, indem sie Fälle bewerten; Ergebnis: Empfehlung."
+     }
+    ]
+   },
+   "assessment": {
+    "crossSubject": "Digitales Angebot auf Barrieren prüfen und begründete Verbesserungen entwickeln.",
+    "visible": {
+     "result": "Barrierenliste und zwei begründete Verbesserungen zu einem Angebot liegen vor.",
+     "features": [
+      "Mindestens vier Barrieren am Angebot belegt",
+      "Barrieren zugeordnet: Sprache, Technik, Kosten, Gestaltung",
+      "Verbesserungen begründet; Wirkung für Betroffene bedacht"
+     ]
+    },
+    "components": [
+     {
+      "id": "6.2.5-lenda-afb1",
+      "afb": "I",
+      "task": "Ordne vier Hindernisse an einem digitalen Angebot den Barrierearten zu.",
+      "evidence": "Vier Zuordnungen mit Merkmal"
+     },
+     {
+      "id": "6.2.5-lenda-afb2",
+      "afb": "II",
+      "task": "Prüfe ein digitales Angebot mit der Checkliste, aktiviere Zugänglichkeitseinstellungen, notiere die Wirkung.",
+      "evidence": "Ausgefüllte Checkliste mit Einstellungen und Wirkung"
+     },
+     {
+      "id": "6.2.5-lenda-afb3",
+      "afb": "III",
+      "task": "Entwickle zwei Verbesserungen und beurteile, ob sie die Teilhabe wirklich erhöhen.",
+      "evidence": "Zwei Verbesserungen mit begründetem Urteil"
+     }
+    ],
+    "preparation": [
+     {
+      "id": "6.2.5-lenda-preparation-01",
+      "number": 1,
+      "title": "Barrierencheck vormachen",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen mit der Lehrkraft ein digitales Angebot und füllen die Checkliste aus.",
+      "method": "Lehrkraft führt die Prüfung laut denkend vor; Checkliste und Beispielangebot werden bereitgestellt."
+     },
+     {
+      "id": "6.2.5-lenda-preparation-02",
+      "number": 2,
+      "title": "Eigenes Angebot prüfen",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen ein digitales Angebot allein und entwickeln Verbesserungen.",
+      "method": "Lehrkraft stellt Schulgeräte und Angebot bereit und rückmeldet Belege und Verbesserungen."
+     },
+     {
+      "id": "6.2.5-lenda-preparation-03",
+      "number": 3,
+      "title": "Transfer: neue Barriereart",
+      "duration": "45 Min",
+      "learners": "Lernende prüfen ein ungeübtes digitales Angebot und beziehen die Sicht Betroffener ein.",
+      "method": "Lehrkraft legt eine Fallbeschreibung mit Betroffenensicht vor; Ergebnis schriftlich sichern."
+     }
+    ],
+    "variants": [
+     {
+      "id": "6.2.5-lenda-ka-papier",
+      "title": "KA auf Papier",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Ausgedruckte Bildschirmfotos eines fiktiven Angebots, Checkliste"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material liegt als Heft vor; keine Geräte nötig"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Barrieren markieren, zuordnen, Verbesserungen entwickeln, begründen"
+       },
+       {
+        "label": "Medium",
+        "text": "Papier: Antwortbogen mit Checkliste und Verbesserungsfeld"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Bogen belegt Prüfung und Vorschläge; Bedienen von Einstellungen bleibt ungeprüft"
+       }
+      ]
+     },
+     {
+      "id": "6.2.5-lenda-ka-hybrid",
+      "title": "KA hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Beispielangebot als Datei oder Link, Checkliste, Dokumentationsvorlage"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Bereitstellung über Lernplattform; Schulgeräte mit Zugänglichkeitseinstellungen"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Angebot öffnen, Einstellungen testen, Barrieren notieren, Verbesserungen entwickeln"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage zeigt Prüfung und Vorschläge; Bedienen ist beobachtbar"
+       }
+      ]
+     },
+     {
+      "id": "6.2.5-lenda-kel-hybrid",
+      "title": "KEL hybrid",
+      "fields": [
+       {
+        "label": "Material",
+        "text": "Zwei Angebote, Checkliste, Vorlage für Barrieren und Verbesserungen"
+       },
+       {
+        "label": "Zugriff",
+        "text": "Material in der Lernplattform; Prüfung an Schulgeräten"
+       },
+       {
+        "label": "Abfolge",
+        "text": "Prüfen in Phase 1, Zwischenstand sichern, überarbeiten, abgeben"
+       },
+       {
+        "label": "Medium",
+        "text": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände"
+       },
+       {
+        "label": "Nachweis",
+        "text": "Vorlage mit Barrieren und Verbesserungen; Eigenleistung im Kurzgespräch"
+       }
+      ]
+     }
+    ],
+    "formatChoice": "Papier belegt Prüfung und Verbesserungsvorschläge. Soll das Testen am Gerät geprüft werden, wähle eine hybride Variante.",
+    "kel": {
+     "id": "6.2.5-lenda-kel",
+     "title": "Barrierenprüfung mit Verbesserungsvorschlag",
+     "ampel": "GELB",
+     "products": [
+      {
+       "label": "Lernprodukt (bewertet)",
+       "text": "Ausgefüllte Checkliste zu einem Angebot mit begründeten Verbesserungen für mehr Teilhabe"
+      },
+      {
+       "label": "Formative Rückmeldung",
+       "text": "Rückmeldung zum Zwischenstand: Belege und Wirkung der Vorschläge; nicht benotet"
+      },
+      {
+       "label": "Individueller Eigenleistungsnachweis",
+       "text": "Kurzgespräch: Lernende prüfen ein digitales Angebot live auf Barrieren, begründen eine Verbesserung"
+      }
+     ],
+     "processDocuments": null,
+     "aiRules": [
+      {
+       "label": "Übung",
+       "text": "KI-Hilfen wie Übersetzung dürfen getestet werden; Ergebnisse werden geprüft"
+      },
+      {
+       "label": "Vorgelegtes KI-Material",
+       "text": "Eine vorgelegte KI-Übersetzung ist Material und wird auf Verständlichkeit geprüft"
+      },
+      {
+       "label": "Live-KI",
+       "text": "Live-KI erlaubt, um eine KI-Hilfe auf Grenzen zu testen"
+      },
+      {
+       "label": "Ohne Live-KI",
+       "text": "Kurzgespräch zur Verbesserung ohne KI"
+      },
+      {
+       "label": "Nutzungsnachweis",
+       "text": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+      }
+     ]
+    },
+    "trainingQuestion": "Wen erreicht Ihr digitales Angebot im Unterricht nicht – und woher wissen Sie das?"
+   },
+   "metadata": {
+    "reviewStatus": "draft",
+    "sourceFile": "LendA_KompetenzTemplate_F6_Analysieren-und-Reflektieren_v_0.4.html",
+    "sourceVersion": "v0.4"
+   }
+  }
+ ]
+}

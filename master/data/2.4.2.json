@@ -1,0 +1,148 @@
+{
+ "nr": "2.4.2",
+ "titel": "Kommunikation der jeweiligen Umgebung anpassen",
+ "satz": "Ich kann Ton, Umfang und Form einer Nachricht an Kanal und Empfänger anpassen.",
+ "erklaerung": "Dieselbe Anfrage klingt im Klassenchat anders als in einer E-Mail an die Schulleitung. Lernende prüfen Empfänger, Anlass und Kanal. Danach passen sie Anrede, Ton, Länge und Aufbau an.",
+ "beispiel": "Im Chat: „Hast du morgen Zeit?“ In der E-Mail: Anrede, Anlass, Terminvorschlag, Gruß.",
+ "begriffe": [
+  ["Register", "Sprachebene, die zu Empfänger und Situation passt, etwa informell oder formell."],
+  ["Adressatenbezug", "Ausrichtung von Inhalt und Ton auf Wissen und Erwartung der Empfänger."],
+  ["Kanal", "Weg einer Nachricht, etwa Chat, Forum, E-Mail oder Brief."]
+ ],
+ "indikatoren": [
+  "formulieren dieselbe Anfrage für Chat und formelle E-Mail.",
+  "passen Anrede, Ton und Umfang an Empfänger und Anlass an.",
+  "benennen zwei Merkmale, die beide Fassungen unterscheiden."
+ ],
+ "stolpersteine": [
+  ["Chat-Ton überall", "Kürzel und Emojis wirken in formellen Nachrichten respektlos."],
+  ["Zu viel Förmlichkeit", "Steife Sprache im Teamchat bremst Zusammenarbeit und wirkt distanziert."]
+ ],
+ "koennen": [
+  "wissen, dass Register, Anrede und Länge zu Empfänger und Anlass passen müssen.",
+  "bedienen Betreff, Anrede, Absatz und Gruß einer formellen Nachricht.",
+  "erkennen unpassenden Ton, etwa Kürzel in einer E-Mail an eine Behörde.",
+  "unterscheiden Chat-, Forum- und Mailstil.",
+  "versetzen sich in die Lesenden und richten die Form nach deren Erwartung.",
+  "beurteilen, ob Empfänger eine Fassung ohne Rückfrage verstehen.",
+  "begründen, welche Form zu Empfänger und Anlass passt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Register anpassen lassen und selbst beurteilen",
+  "erklaerung": "KI schreibt Texte formeller oder lockerer um. Sie kennt Empfänger und Anlass nicht; Lernende geben beides vor und prüfen.",
+  "beispiel": "Eine Schülerin schreibt die E-Mail selbst, lässt eine formellere Variante erzeugen und streicht zwei unpassende Stellen.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "geben Empfänger, Anlass und Ton im Prompt an.",
+   "begründen, welche KI-Formulierungen nicht zum Empfänger passen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Support-Ticket und Chat", "aktion": "Lernende formulieren eine Fehlermeldung als Support-Ticket und als Chat, indem sie Angaben anpassen; Ergebnis: zwei Fassungen mit Begründung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Informal note, formal letter", "aktion": "Lernende schreiben dieselbe Anfrage als informelle Nachricht und als formal letter, indem sie das Register wechseln; Ergebnis: zwei Texte."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Bitte an die Schulleitung", "aktion": "Lernende schreiben eine Bitte als Chat und als E-Mail an die Schulleitung, indem sie Anrede und Ton anpassen; Ergebnis: zwei Fassungen."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Lösungsweg für zwei Adressaten", "aktion": "Lernende erklären einen Lösungsweg kurz für Mitschüler und vollständig für die Lehrkraft; Ergebnis: zwei Fassungen mit Begründung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Kurznachricht und Protokollabsatz", "aktion": "Lernende fassen ein Experiment als Kurznachricht und als Protokollabsatz mit Fachsprache zusammen; Ergebnis: zwei Fassungen."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "These für Forum und Essay", "aktion": "Lernende formulieren dieselbe These für ein Forum und für einen Essay, indem sie Ton und Aufbau anpassen; Ergebnis: zwei Fassungen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Anliegen: SV-Nachricht und Amtsbrief", "aktion": "PGW: Anliegen als SV-Nachricht und als Brief an eine Behörde fassen; AuB: Bewerbungs-E-Mail und Chat an Kollegen unterscheiden."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Sensible Frage im Forum", "aktion": "Lernende formulieren eine Frage zu einem sensiblen Thema für Forum und Gespräch, indem sie Ton wählen; Ergebnis: zwei begründete Fassungen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Werkbeschreibung für zwei Orte", "aktion": "Lernende formulieren dieselbe Werkinformation für Portfolio und Galerie-Kommentar, indem sie Länge und Ton anpassen; Ergebnis: zwei Fassungen."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Ankündigung und Programmtext", "aktion": "Lernende beschreiben eine Aufnahme als Ankündigung für Mitschüler und als Programmtext für Eltern; Ergebnis: zwei Texte."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Archivanfrage und Chat", "aktion": "Lernende formulieren eine Anfrage an ein Archiv und eine Nachricht an Mitschüler, indem sie Register wählen; Ergebnis: zwei Fassungen."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenerklärung für Zielgruppen", "aktion": "Lernende erklären eine Karte für Mitschüler und für Eltern, indem sie Fachbegriffe anpassen; Ergebnis: zwei Kurztexte mit Begründung."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Befund für zwei Gruppen", "aktion": "Lernende berichten ein Beobachtungsergebnis für Mitschüler und im Fachstil, indem sie Wortwahl anpassen; Ergebnis: zwei Fassungen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuch kurz und fachlich", "aktion": "Lernende beschreiben einen Versuch als Kurznachricht und als Versuchsbericht, indem sie Fachsprache wählen; Ergebnis: zwei Texte."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektanfrage an Expertin", "aktion": "Lernende schreiben eine Anfrage an eine Expertin, indem sie Anlass, Anrede und Umfang abstimmen; Ergebnis: E-Mail und knappe Chatfassung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung für Zielgruppen", "aktion": "Lernende testen eine KI-Fassung einer technischen Erklärung an zwei Zielgruppen, indem sie Verständlichkeit prüfen; Ergebnis: Prüfprotokoll."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Register per KI umschreiben", "aktion": "Lernende lassen eine Nachricht per KI formell umschreiben, indem sie Floskeln streichen; Ergebnis: eigene Endfassung mit Begründung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Bot-Antworten und Empfänger", "aktion": "Lernende vergleichen gedruckte Bot-Antworten, indem sie auf Karten markieren, welche zum Empfänger passen; Ergebnis: Auswahl mit Begründung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung für Niveau prüfen", "aktion": "Lernende prüfen KI-Erklärungen eines Verfahrens, indem sie Niveau und Fachsprache an der Zielgruppe messen; Ergebnis: Urteil mit Beispiel."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Vereinfachung ohne Fachverlust", "aktion": "Lernende prüfen KI-Vereinfachungen eines Modells, indem sie Aussagen am Lehrbuch kontrollieren; Ergebnis: Liste verlorener Fachaussagen."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Glättet KI Aussagen?", "aktion": "Lernende beurteilen, wann KI-Anpassung eine Aussage verfälscht, indem sie Originalthese und KI-Fassung vergleichen; Ergebnis: Urteil."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "KI-Entwurf: Bürgerbrief, Bewerbung", "aktion": "PGW: KI-Entwurf eines Bürgerbriefs auf Ton und Sachgenauigkeit prüfen; AuB: KI-Entwurf eines Anschreibens auf Betrieb und Anlass abstimmen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Zielgruppe in Bot-Antworten", "aktion": "Lernende bewerten ausgedruckte KI-Antworten zu Glaubensfragen, indem sie prüfen, welche Zielgruppe angesprochen wird; Ergebnis: Raster."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Werkbeschreibung anpassen", "aktion": "Lernende prüfen KI-Werkbeschreibungen, indem sie diese für Ausstellung und Portfolio anpassen; Ergebnis: zwei Fassungen mit Änderungsvermerk."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Konzerttext prüfen", "aktion": "Lernende prüfen einen KI-Konzerttext, indem sie Ton und Fachbegriffe für Eltern und Fachpublikum vergleichen; Ergebnis: Tabelle."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Zusammenfassung und Adressat", "aktion": "Lernende prüfen eine KI-Zusammenfassung einer Quelle für Fachpublikum, indem sie Verkürzungen markieren; Ergebnis: ergänzte Fassung."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Text für zwei Zielgruppen", "aktion": "Lernende lassen einen Regionstext per KI für Kinder umschreiben, indem sie Fachfehler suchen; Ergebnis: korrigierte Fassung mit Liste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Vereinfachung prüfen", "aktion": "Lernende lassen einen Fachtext per KI vereinfachen, indem sie Fachaussagen vergleichen; Ergebnis: Vermerk, was verloren ging."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Versuchsbericht anpassen", "aktion": "Lernende prüfen einen KI-Entwurf eines Versuchsberichts, indem sie Fachsprache und Genauigkeit abgleichen; Ergebnis: überarbeiteter Bericht."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Mailentwurf an Expertin", "aktion": "Lernende prüfen einen KI-Entwurf der Anfrage, indem sie Ton, Anlass und Umfang bewerten; Ergebnis: eigene Fassung mit Änderungsliste."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Anpassen einer Mitteilung an zwei Kanäle und Empfänger; Unterschiede begründen.",
+  "sichtbar": {
+   "ergebnis": "Zwei Fassungen derselben Mitteilung mit begründeten Unterschieden liegen vor.",
+   "merkmale": [
+    "Anrede, Ton und Umfang passen zu Kanal und Empfänger",
+    "Kerninhalt bleibt in beiden Fassungen gleich",
+    "Unterschiede an zwei Merkmalen begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne zwei Merkmale formeller und zwei Merkmale informeller Nachrichten und ordne sie dem Kanal zu.", "nachweis": "Vier Merkmale mit Kanalzuordnung"},
+   {"afb": "II", "auftrag": "Führe die Anpassung der Anfrage für Chat und formelle E-Mail durch und schreibe beide Fassungen.", "nachweis": "Anpassung in zwei Fassungen mit gleichem Kerninhalt"},
+   {"afb": "III", "auftrag": "Beurteile eine neue Nachricht für einen anderen Empfänger und begründe, was du am Ton änderst.", "nachweis": "Urteil mit zwei begründeten Änderungen"}
+  ],
+  "vorbereitung": [
+   {"titel": "Anpassen vormachen", "lernende": "Lernende vergleichen Chat und E-Mail zur selben Bitte und notieren, was die Anpassung ändert: Anrede, Ton, Länge.", "methodik": "Lehrkraft zeigt das Anpassen einer Bitte laut denkend für zwei Empfänger und gibt ein Raster vor: Empfänger, Anlass, Kanal, Form.", "zeit": "45 Min"},
+   {"titel": "Selbstständig anpassen", "lernende": "Lernende führen die Anpassung einer Anfrage allein für zwei Empfänger durch und vermerken Änderungen.", "methodik": "Lehrkraft stellt Anfragen in der Lernplattform bereit und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten ihre Fassungen.", "zeit": "45 Min"},
+   {"titel": "Transfer: neuer Empfänger", "lernende": "Lernende passen eine Mitteilung aus einem neuen Fachkontext an einen neuen Empfänger an und begründen ihre Änderungen.", "methodik": "Lehrkraft legt Anlass und Empfänger aus einem anderen Fach vor; Lernende sichern beide Fassungen und Begründung schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Anfrage mit Angaben zu Empfänger, Anlass und Kanal",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Empfänger und Kanal klären, zwei Fassungen schreiben, Unterschiede begründen",
+    "medium": "Papier: Antwortbogen mit zwei Textfeldern und Begründungsfeld",
+    "nachweis": "Antwortbogen belegt Anpassung und Begründung; digitale Formatierung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Digitale Vorlage mit Anfrage, Empfängerprofilen und zwei Textfeldern",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform, für alle gleich",
+    "abfolge": "Vorlage öffnen, Chat und E-Mail schreiben, Unterschiede notieren, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Zwei Fassungen im richtigen Format; Begründung in der Vorlage"
+   },
+   "kel_hybrid": {
+    "material": "Drei Anlässe mit Empfängerprofilen und Vorlage für Fassungen",
+    "zugang": "Material in der Lernplattform; Zwischenstand im Dateiordner",
+    "abfolge": "Anpassen in Phase 1, Zwischenstand sichern, Rückmeldung einarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Portfolio mit Fassungen und Begründung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Anpassung und Begründung. Soll auch Anrede, Betreff und Format im digitalen Kanal geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Anfragenportfolio für drei Empfänger",
+  "ampel": "GELB",
+  "lernprodukt": "Portfolio: eine Anfrage in drei Fassungen für verschiedene Empfänger, begründet",
+  "formativ": "Rückmeldung zum Zwischenstand nach Raster und im Peer-Review; nicht benotet",
+  "eigenleistung": "Demonstration: Anpassung einer Anfrage an neuen Anlass live vorführen und erläutern",
+  "prozessdokumente": "Die Vorher-Nachher-Fassungen gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf formellere oder lockerere Varianten liefern; Prüfung erfolgt selbst",
+   "material": "Eine vorgelegte KI-Fassung ist Material; unpassende Stellen werden benannt",
+   "live": "Live-KI erlaubt, nur für Registervarianten; Empfänger und Anlass geben die Lernenden vor",
+   "ohne_live": "Live-Anpassung zu neuem Anlass und Kurzgespräch ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Eine Bitte, drei Kanäle",
+  "ablauf": "Gruppen (3–4) erhalten eine Bitte. In 6 Min. formulieren sie sie für Klassenchat, Mail an Lehrkraft und Mail an Amt. Pitch: 60 Sek. zu den Unterschieden.",
+  "moderation": "Unterschiede an Anrede, Satzlänge, Gruß sichtbar machen. Erst dann KI-Fassung zeigen.",
+  "leitfrage": "Wie bewerten Sie Registerwechsel in Prüfungen, wenn eine KI ihn mühelos liefert?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

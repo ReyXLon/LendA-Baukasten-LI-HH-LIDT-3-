@@ -1,0 +1,147 @@
+{
+ "nr": "5.3.1",
+ "titel": "Eigene Entwicklungspotenziale bei der Nutzung digitaler Werkzeuge erkennen und Strategien erarbeiten, um Kompetenzen mit digitalen Technologien aufzubauen",
+ "satz": "Ich kann eine Lernhürde benennen und eine Übung dafür planen.",
+ "erklaerung": "Lernende schätzen ihr Können an einer Handlung ein und benennen eine konkrete Hürde. Sie planen eine kleine Übung mit Ziel, Schritten und Zeitraum. Eine Kontrollaufgabe zeigt, was sie nun allein können.",
+ "beispiel": "Ein Schüler findet Dateien nicht wieder. Er plant zwei Wochen Ablageübung und prüft danach mit einer Suchaufgabe.",
+ "begriffe": [
+  ["Entwicklungsbereich", "Konkreter Punkt, an dem Übung oder Hilfe im Umgang mit digitalen Werkzeugen fehlt."],
+  ["Übungsplan", "Kurzplan mit Ziel, Schritten, Zeit und Kontrollaufgabe."],
+  ["Selbsteinschätzung", "Begründete Einschätzung des eigenen Könnens an beobachtbaren Handlungen."]
+ ],
+ "indikatoren": [
+  "benennen eine konkrete Anwendungshürde statt „Ich bin schlecht in Technik“.",
+  "planen eine Übung mit Ziel, Schritten, Zeitraum und Kontrollaufgabe.",
+  "lösen die Kontrollaufgabe allein und schätzen ihr Können begründet ein."
+ ],
+ "stolpersteine": [
+  ["Zu allgemeine Ziele", "„Besser werden“ ist nicht prüfbar. Ein Ziel braucht eine Handlung."],
+  ["Tutorial gleich Können", "Ein Video nachzumachen beweist nicht, dass man es allein kann."]
+ ],
+ "koennen": [
+  "wissen, dass Können sich an Handlungen zeigt, nicht am Gefühl.",
+  "benennen eine konkrete Anwendungshürde bei einem digitalen Werkzeug.",
+  "planen eine Übung mit Ziel, Zeitraum und Kontrollaufgabe.",
+  "nutzen ein Tutorial und lösen danach eine Aufgabe ohne Anleitung.",
+  "nehmen Rückmeldungen als Hinweis auf Entwicklungsbereiche an.",
+  "beurteilen begründet, ob eine Übung ihre Hürde verkleinert hat."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Übungsplan gegenlesen",
+  "erklaerung": "KI kann Übungsschritte und Aufgaben vorschlagen. Lernende prüfen, ob der Plan zu ihrer Hürde passt, und bewerten ihr Können selbst.",
+  "beispiel": "Eine Schülerin lässt sich drei Übungsaufgaben zur Dateiablage stellen, löst sie allein und notiert, was schwerfällt.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "wählen aus KI-Übungsvorschlägen begründet einen Plan aus.",
+   "schätzen ihr Können vor und nach der Übung selbst ein.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Hürde beim Programmieren", "aktion": "Lernende planen eine Übung, indem sie eine Hürde beim Programmieren benennen; Ergebnis: Übungsplan mit Kontrollaufgabe."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Digitales Wörterbuch üben", "aktion": "Lernende planen Übungen zum digitalen Wörterbuch, indem sie ihre Hürde benennen; Ergebnis: Wochenziel mit Kontrollaufgabe."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Digitales Schreiben üben", "aktion": "Lernende planen eine Schreibübung, indem sie eine Hürde beim digitalen Schreiben benennen; Ergebnis: Übungsplan mit Kontrolltext."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Tabellenkalkulation üben", "aktion": "Lernende planen eine Übung zur Tabellenkalkulation, indem sie Hürde und Beispiele festlegen; Ergebnis: Plan mit Kontrollaufgabe."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Datenauswertung üben", "aktion": "Lernende planen Übungen zur Datenauswertung, indem sie den unsicheren Schritt benennen; Ergebnis: Plan mit Kontrollmessreihe."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Stärken und Hürden begründen", "aktion": "Lernende prüfen ihre Selbsteinschätzung, indem sie Stärken und Hürden mit Belegen trennen; Ergebnis: begründete Einschätzung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Online-Formulare üben", "aktion": "PGW: Hürden bei Online-Anträgen benennen, Übung planen; AuB: ein Online-Bewerbungsformular als Übungsfall nutzen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Digitale Stärken und Hürde", "aktion": "Lernende beschreiben digitale Stärken und eine Hürde, indem sie Beispiele belegen; Ergebnis: Stärken-Hürden-Liste."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Digitales Gestalten üben", "aktion": "Lernende planen eine Übung zum digitalen Gestalten, indem sie eine Technik wählen; Ergebnis: Plan mit Kontrollentwurf."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmetechnik üben", "aktion": "Lernende planen Übungen zur Aufnahmetechnik, indem sie Hürde und Übungszeit festlegen; Ergebnis: Plan mit Kontrollaufnahme."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Quellenrecherche üben", "aktion": "Lernende planen eine Übung zur Quellenrecherche, indem sie eine Hürde benennen; Ergebnis: Plan mit Kontrollrecherche."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Digitale Karten nutzen", "aktion": "Lernende planen eine Übung zu digitalen Karten, indem sie ihre Hürde benennen; Ergebnis: Plan mit Kontrollaufgabe an einer Karte."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Beobachtungen dokumentieren", "aktion": "Lernende planen eine Übung zum digitalen Dokumentieren, indem sie ihre Hürde benennen; Ergebnis: Plan mit Kontrollprotokoll."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsdaten auswerten", "aktion": "Lernende planen eine Übung zur Auswertung von Versuchsdaten, indem sie ihre Hürde benennen; Ergebnis: Plan mit Kontrollaufgabe."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Literaturverwaltung üben", "aktion": "Lernende planen eine Übung zur Literaturverwaltung, indem sie ihre Hürde benennen; Ergebnis: Übungsplan mit Kontrollaufgabe."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI als Übungspartner", "aktion": "Lernende lassen sich Programmieraufgaben stellen und lösen sie allein; Ergebnis: Notiz, was noch schwerfällt."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Übungsaufgaben Englisch", "aktion": "Lernende üben mit KI-Aufgaben auf Englisch, indem sie ihr Können vorher und nachher einschätzen; Ergebnis: Vergleichsnotiz."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "KI-Übungsvorschläge auswählen", "aktion": "Lernende prüfen KI-Übungsvorschläge, indem sie wählen, was zur Schreibhürde passt; Ergebnis: begründeter Übungsplan."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Aufgabenkarten eines Lerncoaches", "aktion": "Lernende klären Übungsbedarf, indem sie Aufgabenkarten eines „Lerncoaches“ wählen und lösen (unplugged); Ergebnis: Liste offener Aufgaben."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Auswertung mit KI-Aufgaben", "aktion": "Lernende üben Auswertungsmethoden mit KI-Aufgaben, indem sie Lücken am Ergebnis erkennen; Ergebnis: Übungsplan mit Lückenliste."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Übungshilfe: stützen oder ersetzen?", "aktion": "Lernende erörtern, wann KI-Übungshilfe Lernen stützt oder ersetzt, indem sie Erfahrungen begründen; Ergebnis: Erörterung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zu Formularen", "aktion": "PGW: KI-Hinweise zu Online-Formularen am Beispiel nachprüfen; AuB: KI-Tipps zu Bewerbungsunterlagen prüfen, Übung ableiten."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung und Selbstbild", "aktion": "Lernende vergleichen KI-Rückmeldungen mit ihrer Selbsteinschätzung, indem sie Abweichungen deuten; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "KI-Rückmeldung zum Entwurf", "aktion": "Lernende üben eine Technik, indem sie KI-Rückmeldung zum Entwurf prüfen; Ergebnis: Liste übernommener und abgelehnter Hinweise."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Übungsvorschläge vergleichen", "aktion": "Lernende vergleichen eine Aufnahme mit KI-Übungsvorschlägen, indem sie selbst bewerten; Ergebnis: Übungsplan mit Begründung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Lernplan Quellenarbeit", "aktion": "Lernende prüfen einen KI-Übungsplan zur Quellenarbeit, indem sie ihn an ihrer Hürde messen; Ergebnis: angepasster Plan."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Aufgaben zu Karten", "aktion": "Lernende lösen KI-gestellte Kartenaufgaben allein, indem sie Lösungen mit dem Atlas prüfen; Ergebnis: Fehlerliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Fragen zum Lernstand", "aktion": "Lernende lassen sich Fragen zu einem Thema stellen, indem sie Antworten am Lehrbuch prüfen; Ergebnis: Lückenliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung zum Protokoll", "aktion": "Lernende prüfen KI-Rückmeldung zu ihrem Versuchsprotokoll, indem sie Hinweise einzeln beurteilen; Ergebnis: überarbeiteter Übungsplan."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Hinweise zum Zeitplan", "aktion": "Lernende prüfen KI-Hinweise zu ihrem Projektzeitplan, indem sie Hinweise begründet übernehmen; Ergebnis: Plan mit Änderungsprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine Lernhürde benennen, eine Übung dafür planen und den Erfolg prüfen.",
+  "sichtbar": {
+   "ergebnis": "Hürde, Übungsplan und gelöste Kontrollaufgabe liegen nachvollziehbar vor.",
+   "merkmale": [
+    "Hürde konkret: als Handlung statt als Gefühl beschrieben",
+    "Plan vollständig: Ziel, Schritte, Zeitraum, Kontrollaufgabe",
+    "Erfolg belegt: Kontrollaufgabe gelöst, Urteil begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Benenne eine Hürde bei einem digitalen Werkzeug deines Fachs als konkrete Handlung.", "nachweis": "Hürde als Handlung mit einem Beispiel"},
+   {"afb": "II", "auftrag": "Plane eine Übung mit Ziel, Schritten, Zeitraum und Kontrollaufgabe; löse die Kontrollaufgabe in der digitalen Phase.", "nachweis": "Übungsplan und gelöste Kontrollaufgabe; Durchführung beobachtbar"},
+   {"afb": "III", "auftrag": "Beurteile an einem neuen Fall, ob ein vorgelegter Übungsplan die Hürde trifft, und begründe.", "nachweis": "Urteil mit Begründung am Plan"}
+  ],
+  "vorbereitung": [
+   {"titel": "Hürde und Plan vormachen", "lernende": "Lernende schreiben eine Hürde als Handlung auf und ergänzen Ziel, Schritte und Zeitraum eines Beispielplans.", "methodik": "Lehrkraft plant laut denkend eine Übung und stellt ein Planraster bereit: Hürde, Ziel, Schritte, Zeitraum, Kontrollaufgabe.", "zeit": "45 Min"},
+   {"titel": "Eigene Übung planen, erproben", "lernende": "Lernende planen eine eigene Übung, führen sie aus und lösen die Kontrollaufgabe allein.", "methodik": "Lehrkraft stellt Planraster und Kontrollaufgaben bereit und gibt Rückmeldung nach dem Raster; Lernende überarbeiten den Plan.", "zeit": "45 Min"},
+   {"titel": "Fremden Plan beurteilen", "lernende": "Lernende beurteilen einen vorgelegten Übungsplan zu einer neuen Hürde und halten fest, was fehlt.", "methodik": "Lehrkraft legt zwei fiktive Pläne vor, einer mit unklarem Ziel; Lernende prüfen nach dem Raster und sichern schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktive Fallkarte mit Hürde einer Schülerin; Planraster mit leeren Feldern",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Hürde fassen, Plan ausfüllen, Kontrollaufgabe schriftlich lösen, Urteil schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Hürde, Plan, Kontrolle, Urteil",
+    "nachweis": "Antwortbogen belegt Plan und Urteil; die Übung am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Planraster als Dokumentationsvorlage; digitale Kontrollaufgabe, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Hürde benennen, Plan ausfüllen, Kontrollaufgabe am Gerät lösen, Urteil dokumentieren",
+    "medium": "Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Plan und Urteil; das Lösen der Kontrollaufgabe ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Planraster, Kontrollaufgabe und Lernprotokoll in einer Dokumentationsvorlage",
+    "zugang": "Vorlage in der Lernplattform; Zwischenstände im Dateiordner",
+    "abfolge": "Hürde und Plan in Phase 1, Übung und Kontrollaufgabe in Phase 2, abgeben",
+    "medium": "Digitale Dokumentationsvorlage im Abgabeordner",
+    "nachweis": "Plan, Protokoll, gelöste Kontrollaufgabe; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Antworten auf Papier belegen Hürde, Plan und Urteil. Soll die Übung am Gerät beobachtet werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Übungsplan mit Kontrollaufgabe",
+  "ampel": "GELB",
+  "lernprodukt": "Mappe: Hürde, Übungsplan, gelöste Kontrollaufgabe, Schlussurteil zum Fortschritt",
+  "formativ": "Rückmeldung zu Planentwurf und Zwischenstand nach dem Raster; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende erläutern, wie sie die Übung geplant haben, und lösen eine neue Kontrollaufgabe",
+  "ki_regel": {
+   "uebung": "KI darf Übungsvorschläge liefern; Lernende wählen und begründen",
+   "material": "keine",
+   "live": "Live-KI erlaubt, nur um Übungsvorschläge einzuholen; den Plan schreiben sie selbst",
+   "ohne_live": "Kurzgespräch und neue Kontrollaufgabe ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung am Vorschlag"
+  }
+ },
+ "fobi": {
+  "titel": "Meine Lernhürde",
+  "ablauf": "Teilnehmende benennen in 3 Min. eine eigene digitale Hürde und planen im Paar eine Übung mit Ziel, Zeit und Kontrollaufgabe.",
+  "moderation": "Konkrete Handlung statt Gefühl verlangen. Kontrollaufgabe vorab festlegen.",
+  "leitfrage": "Wie geben Sie Lernenden Raum, Hürden offen zu benennen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Mathematik 7/8 „Lerncoach“-Aufgabenkarten ist Vorschlag, kein belegtes Format.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "nr": "1.3.2",
+ "titel": "Informationen und Daten zusammenfassen, organisieren und strukturiert aufbewahren",
+ "satz": "Ich kann Material zusammenfassen und übersichtlich ablegen.",
+ "erklaerung": "Wer viel recherchiert, braucht Ordnung. Lernende fassen Quellen kurz zusammen und legen sie in beschrifteten Ordnern ab. Eine Übersicht verlinkt alles. So finden sie Material auch nach Wochen wieder.",
+ "beispiel": "Ein Projektordner hat die Unterordner „Quellen“, „Entwürfe“, „Final“. Eine Übersicht verlinkt jede Quelle mit Kurzfassung.",
+ "begriffe": [
+  ["Ordnerstruktur", "Sinnvolle Gliederung in Ordnern und Unterordnern nach Thema, Zweck oder Status."],
+  ["Dateiname", "Aussagekräftiger Name mit Datum oder Version, z. B. 2026-12-08_Quelle_Studie_v2."],
+  ["Kurzfassung", "Zusammenfassung in zwei bis drei Sätzen mit Fundstelle."]
+ ],
+ "indikatoren": [
+  "ordnen Recherchematerial in beschriftete Ordner nach einer erkennbaren Logik.",
+  "benennen Dateien einheitlich mit Thema, Datum und Version.",
+  "erstellen eine verlinkte Übersicht mit Kurzfassungen."
+ ],
+ "stolpersteine": [
+  ["Alles im Download-Ordner", "Ohne Struktur sucht man später länger, als man vorher recherchiert hat."],
+  ["Kurzfassung ohne Fundstelle", "Eine Zusammenfassung ohne Quelle lässt sich nicht mehr prüfen."]
+ ],
+ "koennen": [
+  "wissen, dass Ordner, Dateinamen und Kurzfassungen das Wiederfinden ermöglichen.",
+  "legen eine Ordnerstruktur nach Thema, Zweck oder Status an.",
+  "benennen Dateien einheitlich mit Thema, Datum und Version.",
+  "erstellen eine verlinkte Übersicht mit Kurzfassungen und Fundstellen.",
+  "pflegen ihre Ablage regelmäßig und sehen Ordnung als Grundlage verlässlichen Arbeitens.",
+  "unterscheiden Wesentliches von Nebensächlichem beim Zusammenfassen.",
+  "beurteilen begründet, ob eine Struktur nach Wochen noch auffindbar bleibt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Zusammenfassen üben mit Coach",
+  "erklaerung": "Nach selbst erarbeiteten Kurzfassungen gibt KI als Coach Rückmeldung: Fehlt etwas? Ist etwas verfälscht? Lernende prüfen am Originaltext.",
+  "beispiel": "Eine Gruppe schreibt eine Kurzfassung. Der KI-Chat der Schule kommentiert sie. Die Gruppe vermerkt übernommene Hinweise.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "vermerken KI-Hinweise als übernommen, angepasst oder verworfen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Ordnerstruktur anlegen", "aktion": "Lernende legen eine Ordnerstruktur an, indem sie Dateien benennen und in Unterordner sortieren; Ergebnis: Ordnerbaum mit Namensregel."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Artikel zusammenfassen", "aktion": "Lernende fassen englische Artikel in je drei Sätzen zusammen, indem sie Kernaussagen markieren; Ergebnis: Übersicht mit Kurzfassungen."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Recherchematerial ordnen", "aktion": "Lernende ordnen Recherchematerial in Ordnern, indem sie Dateien benennen; Ergebnis: Übersicht mit verlinkten Kurzfassungen."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Daten strukturieren", "aktion": "Lernende strukturieren Daten in einer Tabelle, indem sie Spalten beschriften und die Datenquelle nennen; Ergebnis: dokumentierte Datentabelle."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messreihen ordnen", "aktion": "Lernende ordnen Messreihen nach Versuch und Datum, indem sie Dateien benennen; Ergebnis: Protokoll mit Kurzfassung je Versuch."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Positionen ordnen", "aktion": "Lernende fassen Positionen zu einer Streitfrage zusammen, indem sie Argumente zuordnen; Ergebnis: Übersicht nach Positionen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Themendossier, Berufssteckbriefe", "aktion": "PGW: Themendossier anlegen, Quellen nach Akteuren ordnen und zusammenfassen; AuB: Informationen zu Ausbildungsberufen in Steckbriefen ordnen und ablegen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Materialien zu Festen ordnen", "aktion": "Lernende ordnen Materialien zu Festen und Schriften in Ordnern, indem sie jedes in zwei Sätzen zusammenfassen; Ergebnis: Übersicht."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Bildsammlung anlegen", "aktion": "Lernende legen eine Bildsammlung an, indem sie Herkunft und Stichworte pro Bild notieren; Ergebnis: Sammlung mit Übersicht."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Hörmaterial ordnen", "aktion": "Lernende ordnen Aufnahmen, Noten und Hörnotizen in Ordnern, indem sie sie verlinken; Ergebnis: Übersicht zum Werk."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Quellenmappe ordnen", "aktion": "Lernende ordnen Quellen einer Epoche nach Art und Zeit, indem sie jede kurz zusammenfassen; Ergebnis: verlinkte Quellenübersicht."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Raumdaten ablegen", "aktion": "Lernende ordnen Karten, Tabellen und Berichte zu einem Raum, indem sie benennen und verlinken; Ergebnis: Raumübersicht mit Kurzfassungen."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Beobachtungen ordnen", "aktion": "Lernende ordnen Beobachtungsnotizen und Fotos eines Projekts nach Datum, indem sie benennen; Ergebnis: Übersicht mit Kurzfassungen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsdokumente ordnen", "aktion": "Lernende ordnen Versuchsprotokolle und Sicherheitsdaten nach Versuch, indem sie benennen; Ergebnis: Ordner mit verlinkter Übersicht."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Wissensordner zum Projekt", "aktion": "Lernende bauen einen Wissensordner zur Projektfrage auf, indem sie Struktur und Namensregel festlegen; Ergebnis: Ordner mit Übersicht."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Ordnungs-Assistent spielen", "aktion": "Lernende spielen unplugged einen Ordnungs-Assistenten und schlagen Ordnernamen vor; Ergebnis: Namenliste, von der Gruppe geprüft und gewählt."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Kurzfassungen vergleichen", "aktion": "Lernende vergleichen ihre englische Kurzfassung mit einer KI-Fassung, indem sie Auslassungen markieren; Ergebnis: Fehlerliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI kommentiert Kurzfassung", "aktion": "Lernende lassen eigene Kurzfassungen von KI kommentieren; Ergebnis: Entscheidungsliste mit Begründung je Änderung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-bereinigte Datentabelle", "aktion": "Lernende prüfen eine KI-bereinigte Datentabelle auf Veränderungen, indem sie Originalwerte abgleichen; Ergebnis: Abweichungsprotokoll."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Zusammenfassung Protokoll", "aktion": "Lernende vergleichen KI-Zusammenfassungen ihres Versuchsprotokolls mit den Rohdaten, indem sie Werte prüfen; Ergebnis: Fehlerliste."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "KI-Kurzfassung Gedankenexperiment", "aktion": "Lernende prüfen eine KI-Zusammenfassung eines Gedankenexperiments auf Verkürzung und ergänzen Fehlendes; Ergebnis: korrigierte Fassung."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Gewichtung der Akteure", "aktion": "PGW: KI-Kurzfassungen des Dossiers auf verschobene Gewichtung der Akteure prüfen; AuB: KI-Steckbrief eines Berufs mit Ausbildungsinformationen abgleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Kurzfassung religiöser Texte", "aktion": "Lernende vergleichen KI-Kurzfassungen religiöser Texte mit dem Original, indem sie Wertungen markieren; Ergebnis: Korrekturliste."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Stichworte zu Bildern", "aktion": "Lernende prüfen KI-Stichworte zu ihrer Bildsammlung, indem sie sie am Bild abgleichen; Ergebnis: korrigierte Stichwortliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Werkbeschreibung prüfen", "aktion": "Lernende vergleichen KI-Werkbeschreibungen mit ihren Hörnotizen, indem sie Aussagen belegen; Ergebnis: Liste gestrichener Aussagen."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Kurzfassung einer Quelle", "aktion": "Lernende vergleichen eine KI-Kurzfassung einer Quelle mit dem Quellentext, indem sie Aussagen zuordnen; Ergebnis: Liste von Auslassungen."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "KI-Zusammenfassung Raumbericht", "aktion": "Lernende prüfen die KI-Zusammenfassung eines Raumberichts, indem sie Zahlen an der Tabelle abgleichen; Ergebnis: Korrekturvermerke."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Studienkurzfassung", "aktion": "Lernende prüfen eine KI-Kurzfassung einer Studie am Original, indem sie Methode und Ergebnis abgleichen; Ergebnis: Fehlerliste mit Fundstelle."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Versuchszusammenfassung", "aktion": "Lernende vergleichen eine KI-Zusammenfassung ihres Versuchs mit dem Protokoll, indem sie Werte abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Hinweise zum Wissensordner", "aktion": "Lernende lassen sich Verbesserungen für ihren Wissensordner nennen und prüfen sie; Ergebnis: Umbauprotokoll mit Entscheidung je Hinweis."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Material zusammenfassen, in einer Ordnerstruktur ablegen und mit Übersicht verlinken.",
+  "sichtbar": {
+   "ergebnis": "Geordnete Ablage mit einheitlichen Namen und verlinkter Übersicht mit Kurzfassungen liegt vor.",
+   "merkmale": [
+    "Ordnerstruktur nach erkennbarer Logik aufgebaut",
+    "Dateinamen einheitlich mit Thema, Datum, Version",
+    "Kurzfassungen mit Fundstelle in der Übersicht verlinkt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Regeln für Ordner und Dateinamen, die das Wiederfinden erleichtern.", "nachweis": "Drei Regeln mit Nutzen"},
+   {"afb": "II", "auftrag": "Lege zehn vorgegebene Dateien in einer Ordnerstruktur ab, benenne sie einheitlich und fasse eine Quelle zusammen.", "nachweis": "Ordnerstruktur, Namen, Kurzfassung mit Fundstelle"},
+   {"afb": "III", "auftrag": "Beurteile eine vorgelegte Ablage: Findet man Material nach Wochen wieder? Begründe und verbessere.", "nachweis": "Urteil mit Begründung und Verbesserung"}
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Ordnen vormachen",
+    "lernende": "Lernende ordnen Beispieldateien, benennen sie einheitlich und schreiben zu einer Quelle eine Kurzfassung.",
+    "methodik": "Lehrkraft baut eine Struktur laut denkend auf und stellt zehn ungeordnete Dateinamen und eine Checkliste bereit.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigene Ablage aufbauen",
+    "lernende": "Lernende bauen zu einem Thema eine Ablage mit Übersicht auf, verlinken Kurzfassungen und testen das Wiederfinden.",
+    "methodik": "Lehrkraft stellt Material und Checkliste bereit und gibt Rückmeldung; ein Partner sucht drei genannte Inhalte.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Transfer: neues Material",
+    "lernende": "Lernende ordnen Material aus einem anderen Fach, fassen zusammen und begründen die Struktur.",
+    "methodik": "Lehrkraft legt neues Material vor; Lernende arbeiten allein, Paare vergleichen Strukturen und Wiederfinde-Test.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausdruck: zehn Dateinamen mit Kurzbeschreibung, ein Quellentext, Ablageschema",
+    "zugang": "Blätter werden ausgeteilt; keine Geräte nötig",
+    "abfolge": "Ordnerstruktur skizzieren, Namen vergeben, Kurzfassung schreiben, Übersicht anlegen",
+    "medium": "Papier: Antwortbogen mit Strukturskizze und Übersichtstabelle",
+    "nachweis": "Antwortbogen belegt Struktur und Zusammenfassung; digitales Ablegen und Verlinken ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Ordner mit zehn Beispieldateien und einer Quelle; Vorlage für die Übersicht",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Struktur anlegen, Dateien umbenennen und ablegen, Kurzfassung schreiben, Übersicht verlinken",
+    "medium": "Dateiordner und Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Ordnerzustand und Übersicht zeigen Struktur, Namen, Verlinkung; Ablegen beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Unterrichtsthema mit Material und Vorlage für Struktur, Namensregel, Übersicht",
+    "zugang": "Wissensordner in schulischer Cloud; Vorlage in der Lernplattform",
+    "abfolge": "Aufbauen in Phase 1, Zwischenstand sichern, umbauen in Phase 2, Wiederfinde-Test, abgeben",
+    "medium": "Dateiordner und Übersicht; Abgabe im Abgabeordner",
+    "nachweis": "Wissensordner mit Übersicht; Eigenleistung: drei genannte Inhalte live wiederfinden"
+   }
+  },
+  "formatwahl": "Papier belegt Struktur, Benennung und Zusammenfassung. Das Ablegen und Verlinken selbst erfordert eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Wissensordner mit Übersicht",
+  "ampel": "GELB",
+  "lernprodukt": "Wissensordner: Ordnerstruktur, Namensregel und verlinkte Übersicht mit Kurzfassungen zu einem Thema",
+  "formativ": "Rückmeldung zu Struktur und Wiederfinden anhand der Checkliste; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende finden drei genannte Inhalte live wieder und erklären ihre Struktur.",
+  "prozessdokumente": "Das Lerntagebuch zu den Umbauten geht als summativer Leistungsnachweis ein.",
+  "ki_regel": {
+   "uebung": "KI darf Kurzfassungen kommentieren, die Lernende zuvor selbst geschrieben haben",
+   "material": "keine",
+   "live": "Live-KI erlaubt, nur für Rückmeldung zu eigenen Kurzfassungen; Prüfung am Originaltext",
+   "ohne_live": "Wiederfinde-Test und Erklärung der Struktur ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Ordnung in 15 Minuten",
+  "ablauf": "Gruppen erhalten zehn ungeordnete Dateinamen. Sie bauen eine Ordnerstruktur, benennen um und schreiben zu drei Dateien eine Kurzfassung.",
+  "moderation": "Strukturen vergleichen, nicht bewerten. Auf einheitliche Dateinamen achten.",
+  "leitfrage": "Welche Ordnungsregel geben Sie Ihren Lernenden vor, welche lassen Sie entwickeln?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

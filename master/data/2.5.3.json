@@ -1,0 +1,149 @@
+{
+ "nr": "2.5.3",
+ "titel": "Als selbstbestimmte Bürgerinnen und Bürger aktiv an der Gesellschaft teilhaben",
+ "satz": "Ich kann Anliegen begründet formulieren und über einen passenden digitalen Weg einbringen.",
+ "erklaerung": "Teilhabe heißt: Anliegen erkennen, begründen und an die richtige Stelle bringen. Lernende nutzen Online-Beteiligung, Umfragen oder Vorschläge an die Schülervertretung. Sie belegen Argumente und achten auf Datenschutz.",
+ "beispiel": "Eine Klasse schlägt der SV per digitalem Formular eine Handyregel vor: Problem, Lösung und zwei Belege.",
+ "begriffe": [
+  ["Online-Beteiligung", "Digitale Möglichkeit, Meinung oder Vorschlag in Entscheidungen einzubringen."],
+  ["Begründeter Beitrag", "Beitrag mit Position, Argument und Beleg."],
+  ["Selbstbestimmung", "Entscheiden und handeln auf Grundlage eigener Information und Urteilsbildung."]
+ ],
+ "indikatoren": [
+  "formulieren einen Beitrag mit Position, Argument und Beleg.",
+  "wählen den passenden Weg und Adressaten, etwa SV-Formular oder Beteiligungsportal.",
+  "reichen den Beitrag ein und geben nur nötige persönliche Daten an."
+ ],
+ "stolpersteine": [
+  ["Meinung ohne Beleg", "Beiträge ohne Begründung werden nicht ernst genommen und bleiben folgenlos."],
+  ["Falscher Adressat", "Das Anliegen erreicht nicht die Stelle, die entscheiden kann."]
+ ],
+ "koennen": [
+  "wissen, welche digitalen Wege es gibt, Anliegen in Schule und Gemeinde einzubringen.",
+  "bedienen Formular oder Beteiligungsportal und geben nur nötige Daten an.",
+  "erkennen den passenden Adressaten für ein Anliegen.",
+  "unterscheiden Meinung, Argument und Beleg.",
+  "bringen ihre Position ein und achten andere Positionen, auch bei anderer Entscheidung.",
+  "beurteilen die Wirkung eines Beitrags auf die Entscheidenden.",
+  "begründen, warum sie ein Anliegen auf diesem Weg einbringen."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Teilhabe zwischen Unterstützung und Manipulation",
+  "erklaerung": "KI strukturiert Beiträge und schlägt Argumente vor. Sie kann auch Meinungen verzerren. Lernende bleiben Urheber ihrer Position.",
+  "beispiel": "Ein Kurs lässt Gegenargumente zu seinem SV-Vorschlag sammeln, wählt aus und bearbeitet sie in eigenen Worten.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "nutzen KI für Gegenargumente und entscheiden selbst über die Auswahl.",
+   "erklären, warum massenhaft KI-erzeugte Beiträge Beteiligung verfälschen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Online-Umfrage zum Schulanliegen", "aktion": "Lernende erstellen eine Umfrage zu einem Schulanliegen, indem sie Fragen neutral formulieren; Ergebnis: Umfrage mit Auswertungsplan."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Petition in English", "aktion": "Lernende formulieren eine englische Petition zu einem Schulanliegen, indem sie Position und Belege ordnen; Ergebnis: Petitionstext."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Begründeter Leserbrief", "aktion": "Lernende schreiben einen Beteiligungsbeitrag, indem sie Position, Argument und Beleg trennen; Ergebnis: Beitrag für ein digitales Forum."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Umfragedaten als Beleg", "aktion": "Lernende werten Umfragedaten zu einem Schulanliegen aus, indem sie Anteile berechnen; Ergebnis: Diagramm als Beleg im Vorschlag."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Energiesparen: Vorschlag", "aktion": "Lernende messen den Stromverbrauch eines Geräts, indem sie Messwerte erheben; Ergebnis: Vorschlag an die SV mit Messbeleg."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "Teilhabe und Selbstbestimmung", "aktion": "Lernende erörtern, wann Beteiligung selbstbestimmt ist, indem sie Fallbeispiele prüfen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Beteiligungsweg und Betriebsrat", "aktion": "PGW: Anliegen über SV-Formular oder Beteiligungsportal einreichen; AuB: Anliegen am Arbeitsplatz dem passenden Adressaten zuordnen und formulieren."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Anliegen der Gemeinschaft", "aktion": "Lernende formulieren ein Anliegen zu Rücksicht im Schulalltag, indem sie Argumente belegen; Ergebnis: Vorschlag an die SV."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Schulhof gestalten: Vorschlag", "aktion": "Lernende entwerfen Skizzen zur Schulhofgestaltung, indem sie Wünsche belegen; Ergebnis: Vorschlag mit Skizze und Begründung."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Wünsche zur Schulmusik", "aktion": "Lernende sammeln Wünsche für eine Schulveranstaltung, indem sie Umfrageergebnisse nutzen; Ergebnis: Vorschlag mit Begründung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Beteiligung früher und heute", "aktion": "Lernende vergleichen historische Petitionen mit digitaler Beteiligung, indem sie Formen belegen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Verkehr im Stadtteil", "aktion": "Lernende erheben Daten zum Schulweg, indem sie Gefahrenstellen kartieren; Ergebnis: Vorschlag an den Stadtteilbeirat mit Kartenbeleg."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Schulgarten: Vorschlag", "aktion": "Lernende begründen einen Vorschlag für den Schulgarten, indem sie Beobachtungen belegen; Ergebnis: Eingabe mit Daten."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Müll und Recycling: Vorschlag", "aktion": "Lernende dokumentieren Abfall in der Schule, indem sie Mengen messen; Ergebnis: Vorschlag zur Mülltrennung mit Belegen."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projekt zur Schulentwicklung", "aktion": "Lernende entwickeln einen begründeten Vorschlag zur Schulentwicklung, indem sie Quellen und Umfrage nutzen; Ergebnis: digital eingereichter Antrag."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Bots in Beteiligungsverfahren", "aktion": "Lernende untersuchen, wie automatisch erzeugte Beiträge ein Verfahren verzerren, indem sie Muster markieren; Ergebnis: Befundliste."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Gegenargumente sammeln", "aktion": "Lernende lassen per KI englische Gegenargumente zu einer Petition sammeln, indem sie Auswahl begründen; Ergebnis: überarbeiteter Text."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Bot-Argumente prüfen", "aktion": "Lernende prüfen gedruckte Bot-Argumente zu einem Schulanliegen, indem sie Belege suchen; Ergebnis: Liste tragfähiger und schwacher Argumente."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Auswertung einer Umfrage", "aktion": "Lernende prüfen eine KI-Auswertung ihrer Umfrage, indem sie nachrechnen; Ergebnis: Rechnung und Urteil zur Verlässlichkeit."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Argumente zu Energie", "aktion": "Lernende prüfen KI-Argumente zu einem Energievorschlag an Messdaten, indem sie Aussagen belegen; Ergebnis: Protokoll mit Urteil."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "Meinungsbildung und KI", "aktion": "Lernende erörtern, wie KI-Vorschläge Meinungsbildung beeinflussen, indem sie Fälle analysieren; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "S2", "stufe": 3, "thema": "KI-Massenbeiträge und Betrieb", "aktion": "PGW: Auswirkung massenhaft KI-erzeugter Beiträge auf Beteiligung beurteilen; AuB: KI-Antwortvorschlag zu einem Betriebsanliegen prüfen und anpassen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Argumente zu Rücksicht", "aktion": "Lernende prüfen KI-Argumente zu einem ethischen Anliegen, indem sie Annahmen offenlegen; Ergebnis: überarbeitete Position."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Schulhofbilder prüfen", "aktion": "Lernende prüfen KI-Visualisierungen zum Schulhof auf Realitätsnähe, indem sie mit Skizzen vergleichen; Ergebnis: Bewertungsraster."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Ideen zur Schulveranstaltung", "aktion": "Lernende lassen per KI Ideen für ein Schulkonzert sammeln, indem sie Auswahl begründen; Ergebnis: Vorschlag in eigenen Worten."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI und Öffentlichkeit", "aktion": "Lernende vergleichen historische Propaganda mit KI-erzeugten Massenbeiträgen, indem sie Wirkungsmuster markieren; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Argumente zum Stadtteil", "aktion": "Lernende prüfen KI-Argumente zu einem Stadtteilanliegen an eigenen Daten, indem sie belegen; Ergebnis: korrigierter Vorschlag."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Argumente zu Naturschutz", "aktion": "Lernende prüfen KI-Argumente zu einem Naturschutzantrag an Fachquellen, indem sie Aussagen belegen; Ergebnis: Antrag mit Belegen."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Argumente zu Umweltfragen", "aktion": "Lernende prüfen KI-Argumente zu einem Umweltvorschlag an Messdaten, indem sie Aussagen abgleichen; Ergebnis: Protokoll mit Urteil."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "KI im Antrag kennzeichnen", "aktion": "Lernende kennzeichnen KI-Hilfe in einem Projektantrag, indem sie Prompts und Änderungen offenlegen; Ergebnis: Antrag mit Nutzungsvermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Ein Anliegen begründet formulieren und über einen passenden digitalen Weg einbringen.",
+  "sichtbar": {
+   "ergebnis": "Begründeter Vorschlag liegt an den passenden Adressaten eingereicht vor.",
+   "merkmale": [
+    "Position, Argument und Beleg getrennt erkennbar",
+    "Passender Weg und Adressat begründet gewählt",
+    "Nur nötige persönliche Daten angegeben"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne zwei digitale Wege der Beteiligung und ordne jedem einen passenden Adressaten zu.", "nachweis": "Zwei Wege mit Adressat"},
+   {"afb": "II", "auftrag": "Formuliere zum vorgelegten Anliegen Position, Argument und Beleg und reiche den Vorschlag im Übungsformular ein.", "nachweis": "Eingereichter Vorschlag mit Beleg im Übungsformular"},
+   {"afb": "III", "auftrag": "Beurteile zwei Vorschläge zu einem Anliegen auf Begründung und Adressat und begründe, welcher wirkt.", "nachweis": "Urteil mit Belegen aus beiden Vorschlägen"}
+  ],
+  "vorbereitung": [
+   {"titel": "Vorschlag vormachen", "lernende": "Lernende zerlegen einen Beispielvorschlag in Position, Argument und Beleg und ordnen ihm Adressat und Weg zu.", "methodik": "Lehrkraft entwickelt einen Vorschlag laut denkend und gibt ein Raster vor: Problem, Lösung, Beleg, Adressat, Weg.", "zeit": "45 Min"},
+   {"titel": "Selbstständig einreichen", "lernende": "Lernende formulieren allein einen Vorschlag zu einem fiktiven Anliegen und reichen ihn im Übungsformular ein.", "methodik": "Lehrkraft stellt Anliegen und Übungsformular bereit und gibt Rückmeldung anhand des Rasters; Lernende überarbeiten.", "zeit": "45 Min"},
+   {"titel": "Transfer: neues Anliegen", "lernende": "Lernende formulieren einen Vorschlag zu einem neuen Anliegen aus einem anderen Fach und begründen die Wahl von Weg und Adressat.", "methodik": "Lehrkraft legt ein fiktives Anliegen vor; Lernende sichern Vorschlag und Begründung schriftlich und reichen ihn im Übungsformular ein.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedrucktes fiktives Anliegen mit Daten und Beteiligungswegen, Antwortbogen",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Anliegen lesen, Weg und Adressat wählen, Vorschlag mit Beleg schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Weg, Adressat, Vorschlag",
+    "nachweis": "Antwortbogen belegt Begründung und Wahl; digitales Einreichen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsformular einer fiktiven SV, Anliegen mit Daten, Prüfvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform, für alle gleich",
+    "abfolge": "Anliegen lesen, Vorschlag formulieren, im Übungsformular einreichen, Weg begründen",
+    "medium": "Übungsformular und Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Einreichung im Übungsformular beobachtbar; Begründung in der Vorlage"
+   },
+   "kel_hybrid": {
+    "material": "Eigenes Schulanliegen, Raster für Vorschläge, Vorlage für Entwurf und Begründung",
+    "zugang": "Material in der Lernplattform; Zwischenstand im Dateiordner",
+    "abfolge": "Entwurf schreiben, Zwischenstand sichern, überarbeiten, im Übungsformular einreichen",
+    "medium": "Digitale Vorlage und Übungsformular; Abgabe im Abgabeordner",
+    "nachweis": "Eingereichter Vorschlag mit Belegen; Position im Kurzgespräch vertreten"
+   }
+  },
+  "formatwahl": "Papier belegt Begründung und Wahl von Weg und Adressat. Soll auch das digitale Einreichen geprüft werden, wähle eine hybride Variante mit Übungsformular."
+ },
+ "kel": {
+  "titel": "Beteiligungsprojekt: Vorschlag an die SV",
+  "ampel": "GELB",
+  "lernprodukt": "Begründeter Vorschlag mit Problem, Lösung, zwei Belegen und Adressat, digital eingereicht",
+  "formativ": "Rückmeldung zum Entwurf nach Raster und im Peer-Review; nicht benotet",
+  "eigenleistung": "Demonstration: Vorschlag im Übungsformular einreichen und Position im Kurzgespräch vertreten",
+  "prozessdokumente": "Entwurf und überarbeitete Fassung gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf Gegenargumente sammeln; Auswahl und Formulierung erfolgen selbst",
+   "material": "Eine vorgelegte KI-Argumentliste ist Material; sie wird an Belegen geprüft",
+   "live": "Live-KI erlaubt, nur für Gegenargumente und Gliederung; Position ist eigen",
+   "ohne_live": "Kurzgespräch: Position ohne Unterlagen und ohne KI vertreten",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Vorschlag an die SV",
+  "ablauf": "Gruppen (3–4) wählen ein Schulanliegen. In 6 Min. formulieren sie einen begründeten Vorschlag mit Beleg. Pitch: 60 Sek. an eine fiktive SV.",
+  "moderation": "Echte Anliegen nutzen, keine Namen. Auf Belege und passenden Adressaten bestehen.",
+  "leitfrage": "Wie machen Sie in Prüfungen sichtbar, dass die Position der Lernenden eigenes Urteil ist?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Konkrete Hamburger Beteiligungsportale nicht benannt; nicht sicher belegbar.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

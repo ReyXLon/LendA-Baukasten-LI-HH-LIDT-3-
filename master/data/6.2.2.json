@@ -1,0 +1,148 @@
+{
+ "nr": "6.2.2",
+ "titel": "Den durch digitale Technologien hervorgerufenen wirtschaftlichen Wandel erfassen, die Folgen reflektieren und Zielkonflikte erkennen",
+ "satz": "Ich kann Wandel durch digitale Technik analysieren und Zielkonflikte begründet abwägen.",
+ "erklaerung": "Digitale Technik verändert Berufe, Abläufe und Märkte. Automatisierung spart Zeit, ersetzt oder verändert aber Tätigkeiten. Lernende ordnen Tätigkeiten, benennen Folgen und wägen Zielkonflikte ab.",
+ "beispiel": "Lernende ordnen Tätigkeiten eines fiktiven Verwaltungsberufs vor und nach Automatisierung: bleibt, verändert sich, entfällt.",
+ "begriffe": [
+  ["Automatisierung", "Maschinen oder Software übernehmen Tätigkeiten, die Menschen erledigten."],
+  ["Strukturwandel", "Dauerhafte Verschiebung von Branchen, Berufen und Arbeitsorten."],
+  ["Zielkonflikt", "Zwei erwünschte Ziele, die sich nicht zugleich ganz erreichen lassen."]
+ ],
+ "indikatoren": [
+  "ordnen Tätigkeiten eines Berufs: bleibt, verändert sich, entfällt.",
+  "benennen Folgen für mindestens zwei Gruppen, etwa Beschäftigte und Betriebe.",
+  "formulieren einen Zielkonflikt und begründen ein abgewogenes Urteil."
+ ],
+ "stolpersteine": [
+  ["Technik ersetzt alles", "Meist verändern sich Tätigkeiten, Berufe verschwinden selten ganz."],
+  ["Eine Perspektive", "Betrieb, Beschäftigte und Kundschaft sehen Folgen verschieden. Perspektiven wechseln."]
+ ],
+ "koennen": [
+  "wissen, dass digitale Technik Berufe eher verändert als ganz ersetzt.",
+  "zerlegen einen Beruf in Tätigkeiten und ordnen sie: bleibt, verändert, entfällt.",
+  "unterscheiden Folgen für Beschäftigte, Betriebe und Kundschaft.",
+  "recherchieren Zahlen zum Berufswandel und prüfen Quelle und Aktualität.",
+  "betrachten eigene Berufsperspektiven offen und ohne Panik.",
+  "beurteilen begründet einen Zielkonflikt zwischen Effizienz und Beschäftigung.",
+  "beurteilen, ob Prognosen zur Arbeitswelt belegt sind."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Automatisierung kognitiver Tätigkeiten",
+  "erklaerung": "KI übernimmt auch Schreib-, Analyse- und Planungsaufgaben. Lernende prüfen, was KI unterstützt und wo menschliche Verantwortung bleibt.",
+  "beispiel": "Lernende zerlegen einen fiktiven Beruf in Tätigkeiten und markieren, wo KI hilft und wo Menschen verantworten.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "trennen Tätigkeiten mit KI-Unterstützung von solchen mit menschlicher Verantwortung.",
+   "benennen einen Zielkonflikt beim KI-Einsatz im Beruf und gewichten Argumente.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Automatisierung im Betrieb", "aktion": "Lernende zerlegen einen Betriebsablauf in Schritte, indem sie Automatisierbares markieren; Ergebnis: Ablaufdiagramm mit Folgenabschätzung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Jobs of the future", "aktion": "Lernende lesen einen englischen Bericht über Berufswandel, indem sie Tätigkeiten sammeln; Ergebnis: Tabelle bleibt, verändert sich, entfällt."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Streitgespräch Automatisierung", "aktion": "Lernende führen ein Streitgespräch zu Automatisierung, indem sie Rollen vertreten; Ergebnis: Argumentliste mit benanntem Zielkonflikt."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Zahlen zum Berufswandel", "aktion": "Lernende werten eine Berufsstatistik aus, indem sie Entwicklungen berechnen; Ergebnis: Diagramm mit Urteil zur Aussagekraft."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Sensorik verändert Prüfarbeit", "aktion": "Lernende untersuchen, wie Sensorik Prüftätigkeiten verändert, indem sie Abläufe vergleichen; Ergebnis: Skizze, was bleibt und entfällt."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Arbeit und Sinn", "aktion": "Lernende erörtern, was Arbeit über Einkommen hinaus bedeutet, indem sie Positionen vergleichen; Ergebnis: Stellungnahme zum Zielkonflikt."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Digitalisierung und Berufe", "aktion": "PGW: Folgen der Automatisierung für Beschäftigte und Betriebe abwägen; AuB: Tätigkeiten eines Ausbildungsberufs vor und nach Digitalisierung ordnen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Würde der Arbeit", "aktion": "Lernende erörtern Arbeit und Würde bei Automatisierung, indem sie Positionen gegenüberstellen; Ergebnis: begründetes Urteil."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Kreativberufe im Wandel", "aktion": "Lernende untersuchen einen Kreativberuf vor und nach Digitalisierung, indem sie Tätigkeiten ordnen; Ergebnis: Poster mit Folgen."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Musikproduktion im Wandel", "aktion": "Lernende vergleichen Musikproduktion früher und heute, indem sie Tätigkeiten ordnen; Ergebnis: Tabelle mit Folgen für Berufe."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Industrialisierung und Digitales", "aktion": "Lernende vergleichen Industrialisierung und Digitalisierung, indem sie Berufswandel ordnen; Ergebnis: Tabelle mit Gemeinsamkeiten und Unterschieden."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Onlinehandel und Innenstadt", "aktion": "Lernende untersuchen, wie Onlinehandel Innenstädte verändert, indem sie Standortdaten auswerten; Ergebnis: Karte mit Zielkonflikt."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Automatisierung im Labor", "aktion": "Lernende ordnen Tätigkeiten im Labor vor und nach Automatisierung, indem sie Abläufe vergleichen; Ergebnis: Tabelle mit Folgen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Automatisierte Analytik", "aktion": "Lernende vergleichen manuelle und automatisierte Analyse, indem sie Arbeitsschritte ordnen; Ergebnis: Tabelle mit Nutzen und Folgen."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Wandel eines Berufsfelds", "aktion": "Lernende untersuchen den Wandel eines Berufsfelds für ihr Projekt, indem sie Quellen auswerten; Ergebnis: Kurzbericht mit Zielkonflikt."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "KI-Assistenz beim Programmieren", "aktion": "Lernende prüfen, welche Entwicklertätigkeiten KI-Assistenz übernimmt, indem sie Aufgaben sortieren; Ergebnis: Tabelle mit Verantwortung."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "AI at work", "aktion": "Lernende vergleichen zwei englische Texte zu KI am Arbeitsplatz, indem sie Argumente markieren; Ergebnis: Zielkonflikt-Tabelle."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Bewerbungsschreiben", "aktion": "Lernende prüfen einen KI-erzeugten Bewerbungstext, indem sie Stärken und Schwächen markieren; Ergebnis: Überarbeitung mit Begründung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Prognose prüfen", "aktion": "Lernende prüfen eine KI-Prognose zu Berufszahlen, indem sie Datenbasis und Annahmen nachrechnen; Ergebnis: Urteil zur Belastbarkeit."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI in der Qualitätsprüfung", "aktion": "Lernende bewerten KI-gestützte Qualitätsprüfung, indem sie Fehlerquoten und Verantwortung abwägen; Ergebnis: Stellungnahme."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Verantwortung bei KI-Urteilen", "aktion": "Lernende wägen Verantwortung bei KI-gestützten Berufsentscheidungen ab, indem sie Fälle bewerten; Ergebnis: begründetes Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI am Arbeitsmarkt", "aktion": "PGW: Folgen von KI am Arbeitsmarkt abwägen, Zielkonflikt benennen; AuB: KI-Hilfe bei Bewerbungen im Betrieb prüfen, Chancen und Grenzen notieren."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Mensch und Maschine", "aktion": "Lernende erörtern, was Menschen im Beruf unersetzlich macht, indem sie KI-Ausgaben und Positionen vergleichen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "KI und Kreativberufe", "aktion": "Lernende vergleichen KI-Bild und selbst gestaltetes Bild, indem sie Arbeitsanteile ordnen; Ergebnis: Urteil zu Folgen für Kreativberufe."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Komposition und Berufe", "aktion": "Lernende vergleichen KI-Komposition und eigene Komposition, indem sie Arbeitsschritte ordnen; Ergebnis: Abwägung für Musikberufe."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Technikwandel früher und heute", "aktion": "Lernende prüfen KI-Prognosen zur Arbeitswelt an historischen Beispielen, indem sie Parallelen suchen; Ergebnis: begründetes Urteil."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "KI und Standortentscheidungen", "aktion": "Lernende prüfen, wie KI-gestützte Logistik Standorte verändert, indem sie Fallbeispiele auswerten; Ergebnis: Karte mit Zielkonflikt."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI in der Diagnostik", "aktion": "Lernende prüfen KI-gestützte Auswertung von Messdaten, indem sie Tätigkeiten und Verantwortung ordnen; Ergebnis: Abwägung für Berufe."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI und Laborarbeit", "aktion": "Lernende prüfen, welche Laborschritte KI-Auswertung übernehmen kann, indem sie Tätigkeiten ordnen; Ergebnis: Tabelle mit Verantwortung."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Prognose im Projekt", "aktion": "Lernende prüfen eine KI-Prognose zu ihrem Berufsfeld an Quellen, indem sie Aussagen belegen; Ergebnis: bewertete Prognose."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Wandel eines Berufs analysieren: Tätigkeiten ordnen, Folgen benennen, Zielkonflikt abwägen.",
+  "sichtbar": {
+   "ergebnis": "Tätigkeitsordnung, Folgen und abgewogenes Urteil zu einem Beruf liegen vor.",
+   "merkmale": [
+    "Tätigkeiten nachvollziehbar zugeordnet: bleibt, verändert sich, entfällt",
+    "Folgen für mindestens zwei Gruppen benannt",
+    "Zielkonflikt klar benannt, Urteil abgewogen und begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Analysiere den Wandel eines fiktiven Berufs: Ordne zehn Tätigkeiten zu (bleibt, verändert sich, entfällt).", "nachweis": "Zehn Zuordnungen, zwei davon begründet"},
+   {"afb": "II", "auftrag": "Analysiere Folgen der Automatisierung für Beschäftigte und Betriebe und benenne einen Zielkonflikt.", "nachweis": "Folgenliste zu zwei Gruppen mit Zielkonflikt"},
+   {"afb": "III", "auftrag": "Wäge den Zielkonflikt beim Wandel eines neuen Berufs ab und begründe dein Urteil.", "nachweis": "Urteil mit Argumenten beider Seiten"}
+  ],
+  "vorbereitung": [
+   {"titel": "Wandel eines Berufs vormachen", "lernende": "Lernende ordnen Tätigkeitskarten, analysieren den Wandel eines Berufs, halten Folgen fest.", "methodik": "Lehrkraft ordnet laut denkend; Karten und Raster: bleibt, verändert sich, entfällt, Folgen.", "zeit": "45 Min"},
+   {"titel": "Neuen Beruf selbst analysieren", "lernende": "Lernende analysieren den Wandel eines neuen Berufs allein: Tätigkeiten, Folgen, Zielkonflikt.", "methodik": "Lehrkraft stellt einen Berufssteckbrief bereit und rückmeldet die Abwägung.", "zeit": "45 Min"},
+   {"titel": "Transfer: anderes Berufsfeld", "lernende": "Lernende analysieren den Wandel in einem ungeübten Berufsfeld und wägen den Zielkonflikt ab.", "methodik": "Lehrkraft legt eine Fallbeschreibung vor; Lernende sichern ihr Urteil schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktiver Berufssteckbrief, Tätigkeitskarten, Raster für Folgen",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Tätigkeiten ordnen, Folgen benennen, Zielkonflikt abwägen",
+    "medium": "Papier: Antwortbogen mit Ordnungstabelle und Urteilsfeld",
+    "nachweis": "Bogen belegt Analyse und Urteil; digitale Recherche bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Steckbrief, Statistik und Zeitungstext als Dateien, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Material öffnen, Tätigkeiten ordnen, Quelle prüfen, Zielkonflikt abwägen",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Ordnung und Urteil; Umgang mit Quellen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Berufssteckbrief, Quellenauswahl, Vorlage für Tätigkeiten, Folgen, Urteil",
+    "zugang": "Material in der Lernplattform; Quellen aus dem Linkdokument",
+    "abfolge": "Analysieren in Phase 1, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Vorlage mit Ordnung, Folgen, Urteil; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Analyse und Abwägung. Soll auch die Quellenarbeit zu Berufswandel geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Berufswandel: Tätigkeiten, Folgen, Zielkonflikt",
+  "ampel": "GELB",
+  "lernprodukt": "Analyse eines Berufs: geordnete Tätigkeiten, Folgen und abgewogenes Urteil zum Zielkonflikt",
+  "formativ": "Rückmeldung zum Zwischenstand: Zuordnung und Abwägung; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende analysieren den Wandel einer Tätigkeit und wägen den Zielkonflikt ab",
+  "ki_regel": {
+   "uebung": "KI darf Tätigkeiten eines Berufs auflisten; Lernende prüfen die Liste",
+   "material": "Eine vorgelegte KI-Prognose zum Beruf ist Material und wird an Quellen geprüft",
+   "live": "Live-KI erlaubt, um Tätigkeiten eines Berufs zu sammeln",
+   "ohne_live": "Kurzgespräch zur Abwägung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Beruf im Wandel",
+  "ablauf": "Gruppen (3–4) erhalten einen fiktiven Beruf mit zehn Tätigkeitskarten. In 8 Min. sortieren sie nach bleibt, verändert sich, entfällt und benennen einen Zielkonflikt. Anschließend Perspektivwechsel: Beschäftigte, Betrieb, Kundschaft.",
+  "moderation": "Differenzieren statt Panik. Zielkonflikte offen lassen und Abwägung begründen lassen.",
+  "leitfrage": "Welche Tätigkeiten in Ihrem Beruf werden sich verändern – und was bleibt Ihr menschlicher Kern?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte.",
+  "Aktuelle Zahlen zu Berufswandel müssen Lehrkräfte selbst belegen; keine Zahlen im Master."
+ ]
+}

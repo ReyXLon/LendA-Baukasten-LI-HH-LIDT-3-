@@ -1,0 +1,168 @@
+{
+ "nr": "1.3.1",
+ "titel": "Informationen und Daten sicher und ethisch verantwortet speichern, wiederfinden und von verschiedenen Orten abrufen",
+ "satz": "Ich kann Dateien sicher speichern und überall wiederfinden.",
+ "erklaerung": "Lernende speichern Dateien mit passenden Zugriffsrechten und sichern wichtige Arbeiten doppelt. Sie rufen sie von einem zweiten Gerät ab und behandeln fremde Daten verantwortlich.",
+ "beispiel": "Ein Referat liegt in der Schulablage, nur für Gruppe und Lehrkraft lesbar. Eine Kopie liegt auf einem Speicherstick.",
+ "begriffe": [
+  ["Zugriffsrecht", "Festlegung, wer eine Datei lesen, ändern oder teilen darf."],
+  ["Backup", "Zweite Kopie an einem anderen Ort, die bei Verlust oder Defekt hilft."],
+  ["Cloud-Speicher", "Speicher im Netz, von mehreren Geräten abrufbar, mit eigenem Datenschutzrisiko."]
+ ],
+ "indikatoren": [
+  "speichern eine Datei mit passender Freigabe und begründen die Rechte.",
+  "rufen ihre geordnete Ablage von einem zweiten Gerät ab.",
+  "legen von einer wichtigen Datei ein Backup an einem zweiten Ort an."
+ ],
+ "stolpersteine": [
+  ["Alles für alle sichtbar", "Standardfreigaben zeigen Dateien oft mehr Personen als gedacht."],
+  ["Nur ein Speicherort", "Ein einziges Gerät ohne Kopie macht jeden Defekt zum Totalverlust."]
+ ],
+ "koennen": [
+  "wissen, dass Cloud-Speicher bequem sind, aber Datenschutz- und Ausfallrisiken haben.",
+  "öffnen die Freigabe-Einstellungen einer Datei und begrenzen Zugriffsrechte.",
+  "legen ein Backup an einem zweiten Ort an und prüfen, ob es sich öffnen lässt.",
+  "rufen ihre Ablage von einem zweiten Gerät ab.",
+  "speichern nur, was nötig ist, und behandeln fremde Daten wie die eigenen.",
+  "beurteilen begründet, ob ein Speicherort für eine Datei sicher genug ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "iServ (Dateien und Freigaben der Schule)",
+   "warum": "Schulische Ablage zum Üben von Freigaben und Abruf mit Beispieldaten.",
+   "wie": "Ordner anlegen, gezielt freigeben, Sicht aus zweitem Konto prüfen; Menüs je Ausstattung klären."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Was gehört nicht in einen KI-Dienst?",
+  "erklaerung": "Eingaben in KI-Dienste können gespeichert oder weiterverwendet werden. Lernende entscheiden, welche Daten sie eingeben.",
+  "beispiel": "Ein Kurs sortiert Beispieldaten in „darf eingegeben werden“ und „bleibt draußen“. Prompts und Ergebnisse liegen im Projektordner.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "ordnen Beispieldaten zu: für KI-Eingabe geeignet oder personenbezogen und tabu.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Schulprojekt sichern", "aktion": "Lernende sichern ein Schulprojekt, indem sie eine zweite Kopie an einem anderen Ort anlegen; Ergebnis: Sicherungsnachweis mit Speicherorten."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englische Texte ablegen", "aktion": "Lernende legen englische Texte geordnet ab, indem sie Ordner und Dateinamen festlegen; Ergebnis: Ablage, die ein Partner wiederfindet."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Aufsatz freigeben", "aktion": "Lernende speichern einen Aufsatz mit Freigabe nur für die Lehrkraft, indem sie Rechte setzen; Ergebnis: Abruf von einem zweiten Gerät."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Datentabelle sichern", "aktion": "Lernende sichern eine Datentabelle in zwei Formaten, indem sie speichern und neu öffnen; Ergebnis: Prüfvermerk zur Lesbarkeit."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messdaten sichern", "aktion": "Lernende sichern Messreihen, indem sie Rohdaten schreibgeschützt und Auswertungen getrennt ablegen; Ergebnis: Ablageplan mit Rechten."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Welche Daten speichern?", "aktion": "Lernende erörtern, welche eigenen Daten sie speichern sollten, indem sie Gründe sammeln; Ergebnis: begründete Haltung in fünf Sätzen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Speicherbedingungen, Bewerbungsmappe", "aktion": "PGW: Speicherbedingungen eines Cloud-Dienstes anhand der Datenschutzhinweise auswerten; AuB: Ablage von Bewerbungsunterlagen planen, Zugriffsrechte festlegen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Würde im Netz", "aktion": "Lernende erörtern die Würde Betroffener, indem sie klären, welche Fotos und Namen sie speichern dürfen; Ergebnis: Regelliste."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Bildwerke ablegen", "aktion": "Lernende legen eigene Bildwerke in beschrifteten Ordnern ab, indem sie Originale und Bearbeitungen trennen; Ergebnis: Ablage mit Namensregel."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Aufnahmen sichern", "aktion": "Lernende sichern eigene Aufnahmen in verlustfreiem Format, indem sie sie von einem zweiten Gerät abrufen; Ergebnis: Abrufnachweis."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Quellenkopien verwalten", "aktion": "Lernende verwalten Kopien digitalisierter Quellen, indem sie Herkunft und Rechte im Dateinamen festhalten; Ergebnis: Ablage mit Herkunftsvermerk."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Exkursionsmaterial ablegen", "aktion": "Lernende legen Exkursionsfotos und Karten geordnet ab, indem sie Ort und Datum benennen; Ergebnis: Ablage mit Sicherungskopie."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Beobachtungsdaten sichern", "aktion": "Lernende sichern Beobachtungsdaten aus dem Feld an zwei Orten, indem sie Rohdaten und Auswertung trennen; Ergebnis: Ablageübersicht."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsprotokolle sichern", "aktion": "Lernende sichern Versuchsprotokolle, indem sie Originaldaten schreibgeschützt ablegen; Ergebnis: Ablage mit Backup und Rechten."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektordner mit Rechten", "aktion": "Lernende legen einen Projektordner für Gruppe und Lehrkraft an, indem sie Rechte festlegen; Ergebnis: Rechteübersicht mit Backupplan."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "5/6", "stufe": 0, "thema": "Daten teilen oder behalten", "aktion": "Lernende sortieren unplugged Datenkarten in „teilen“ und „behalten“; Ergebnis: begründete Sortierung, was ein fremdes System nicht erhält."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Prompts geordnet speichern", "aktion": "Lernende speichern englische KI-Prompts und Ergebnisse geordnet, indem sie personenbezogene Angaben entfernen; Ergebnis: Promptordner."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Entwurf, KI-Hilfe, Endfassung", "aktion": "Lernende bewahren Textentwurf, KI-Hilfe und Endfassung getrennt auf; Ergebnis: Ablage, die ihre Eigenleistung nachweisbar macht."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Datensätze vor Eingabe prüfen", "aktion": "Lernende prüfen, welche Datensätze sie in ein KI-System eingeben dürfen, indem sie Personenbezug suchen; Ergebnis: anonymisierte Datensätze."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Messdaten übergeben", "aktion": "Lernende dokumentieren, welche Messdaten sie einem KI-System übergeben; Ergebnis: Übergabeprotokoll, Originale unverändert gesichert."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Wem gehören Eingaben?", "aktion": "Lernende erörtern, wem Eingaben in KI-Dienste gehören, indem sie Positionen abwägen; Ergebnis: begründete Regel für ihre Gruppe."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Nutzungsbedingungen, Betriebsdaten", "aktion": "PGW: Nutzungsbedingungen eines KI-Dienstes auf Datenverwendung prüfen, Verbraucherrechte ableiten; AuB: festlegen, welche Betriebsdaten nie in KI-Dienste gehören."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Glaubensfragen und KI-Dienste", "aktion": "Lernende erörtern, ob persönliche Glaubensfragen in KI-Dienste gehören, indem sie Risiken abwägen; Ergebnis: begründete Haltung."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Eigene Werke hochladen?", "aktion": "Lernende klären, ob sie eigene Werke in KI-Dienste hochladen, indem sie Rechte prüfen; Ergebnis: Entscheidung mit gesichertem Archiv der Originale."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmen überlassen?", "aktion": "Lernende prüfen, welche Aufnahmen sie einem KI-Dienst überlassen dürfen, indem sie Rechte klären; Ergebnis: Liste mit gesicherten Originalen."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Zeitzeugnisse und KI-Dienste", "aktion": "Lernende prüfen, ob personenbezogene Quellen in KI-Dienste eingegeben werden dürfen, indem sie Persönlichkeitsrechte abwägen; Ergebnis: Entscheidungsliste."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Standortdaten schützen", "aktion": "Lernende prüfen, welche Standortdaten aus Exkursionen sie KI-Diensten übergeben, indem sie Orte unkenntlich machen; Ergebnis: bereinigte Datei."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "Gesundheitsdaten sortieren", "aktion": "Lernende sortieren Beispieldaten aus Gesundheitsstudien, indem sie Personenbezug markieren; Ergebnis: Liste eingebbarer und gesperrter Daten."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "Versuchsdaten und KI-Dienste", "aktion": "Lernende entscheiden, welche Versuchsdaten sie einem KI-Dienst übergeben, indem sie Personenbezug prüfen; Ergebnis: Freigabeliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Datenregel fürs Projekt", "aktion": "Lernende legen fest, was ihr Projekt in KI-Dienste geben darf, indem sie Daten klassifizieren; Ergebnis: Datenregel im Projektordner."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine Datei sicher speichern, Rechte setzen und von einem zweiten Gerät abrufen.",
+  "sichtbar": {
+   "ergebnis": "Gespeicherte Datei mit begründeten Rechten, Backup und Abrufweg liegt nachweisbar vor.",
+   "merkmale": [
+    "Freigabe passend und begründet: nur nötige Personen",
+    "Backup an zweitem Ort angelegt und geöffnet",
+    "Abruf von zweitem Gerät oder Konto gelungen"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Maßnahmen, die eine Datei sichern, und ordne jeder ein Risiko zu.", "nachweis": "Drei Maßnahmen mit Risiko"},
+   {"afb": "II", "auftrag": "Speichere eine Datei mit passender Freigabe, lege ein Backup an und rufe sie von einem zweiten Zugang ab.", "nachweis": "Freigabe, Backup und Abruf nachgewiesen"},
+   {"afb": "III", "auftrag": "Beurteile die vorgelegte Freigabe-Einstellung, begründe das Risiko und verbessere sie.", "nachweis": "Urteil mit Risiko und begründeter Korrektur"}
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Sichern vormachen",
+    "lernende": "Lernende speichern eine Datei, setzen Rechte, legen ein Backup an und rufen sie von einem zweiten Gerät ab.",
+    "methodik": "Lehrkraft zeigt die Schritte live mit Beispieldateien und stellt eine Checkliste bereit: Rechte, Backup, Abruf; keine echten Schülerdaten.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigene Ablage sichern",
+    "lernende": "Lernende sichern eine eigene Beispieldatei, begründen die Rechte und prüfen den Abruf; ein Partner prüft die Sicht.",
+    "methodik": "Lehrkraft stellt Zugänge und Testkonten bereit und gibt Rückmeldung anhand der Checkliste; Lernende beheben gefundene Schwachstellen.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Einstellung beurteilen",
+    "lernende": "Lernende beurteilen eine fremde Freigabe-Einstellung, benennen das Risiko und schlagen eine Korrektur vor.",
+    "methodik": "Lehrkraft legt Ablage-Szenarien mit Schwächen vor; Lernende arbeiten allein und sichern Urteil und Korrektur schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausdruck: Skizze einer Freigabe-Einstellung und ein Ablage-Szenario",
+    "zugang": "Blätter werden ausgeteilt; keine Geräte nötig",
+    "abfolge": "Einstellung lesen, Risiko benennen, Korrektur vorschlagen, Abrufweg beschreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Risiko, Korrektur, Abrufweg",
+    "nachweis": "Antwortbogen belegt Beurteilung; Speichern, Sichern und Abrufen bleiben ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Testordner mit Beispieldatei, Aufgabenkarte, Checkliste; zweiter Zugang zum Abruf",
+    "zugang": "Zugang über schulische Cloud oder Lernplattform; Testkonten vorab eingerichtet",
+    "abfolge": "Datei speichern, Freigabe setzen, Backup anlegen, vom zweiten Zugang abrufen, dokumentieren",
+    "medium": "Dateiordner und Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage und Ordnerzustand zeigen Freigabe, Backup und Abruf; Durchführung beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Projektordner-Vorlage und Planvorlage: Struktur, Rechte, Backup-Rhythmus, Abrufwege",
+    "zugang": "Projektordner in schulischer Cloud; Rechte für Gruppe und Lehrkraft vorab geklärt",
+    "abfolge": "Ablage aufbauen in Phase 1, Zwischenstand prüfen, Panne beheben in Phase 2, abgeben",
+    "medium": "Dateiordner und digitale Planvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Handlungsplan und Ordnerzustand; Eigenleistung: Struktur und Rechte live gezeigt"
+   }
+  },
+  "formatwahl": "Papier belegt die Beurteilung von Einstellungen. Das Speichern, Sichern und Abrufen selbst erfordert eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Ablage- und Sicherungskonzept",
+  "ampel": "GELB",
+  "lernprodukt": "Handlungsplan: Ablagestruktur, Rechte, Backup-Rhythmus und Abrufwege für ein Projekt, begründet",
+  "formativ": "Rückmeldung zu Struktur und Rechten anhand der Checkliste; Peer-Check; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende speichern, sichern und rufen live eine Datei ab und erklären die Rechte.",
+  "prozessdokumente": "Das Lerntagebuch zu Panne und Korrektur geht summativ in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI darf Hinweise zur Ablage geben; Eingaben enthalten keine personenbezogenen Daten",
+   "material": "keine",
+   "live": "Live-KI erlaubt, nur für Ordner- und Sicherungshinweise; ohne personenbezogene Daten",
+   "ohne_live": "Live-Demonstration von Rechten und Abruf ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Wo liegt was – und wer sieht es?",
+  "ablauf": "Teilnehmende skizzieren ihre eigene Ablage mit Speicherorten, Rechten und Backups. Im Paar entdecken sie je eine Schwachstelle.",
+  "moderation": "Keine echten Passwörter oder Schülerdaten zeigen. Skizzen mit Beispielnamen anlegen.",
+  "leitfrage": "Welche Dateien Ihrer Lernenden liegen heute an nur einem Ort?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "tool_mehrwert: Menübezeichnungen und Freigabe-Funktionen der Schulplattform je Ausstattung prüfen.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "nr": "2.3.1",
+ "titel": "Digitale Anwendungen für die menschliche Zusammenarbeit sowie KI-gestützte Koaktivität bei der Zusammenführung von Informationen, Daten und Ressourcen nutzen",
+ "satz": "Ich kann gemeinsam Ergebnisse zusammenführen und meinen Beitrag belegen.",
+ "erklaerung": "Gruppen sammeln Beiträge in einer gemeinsamen Tabelle oder einem Board. Lernende legen Zuständigkeiten fest. Sie belegen ihren Beitrag per Protokoll, Versionsverlauf oder Kommentar.",
+ "beispiel": "Gruppen tragen Messwerte in eine gemeinsame Tabelle ein. Eine Spalte nennt, wer den Wert lieferte; eine Person prüft das Ganze.",
+ "begriffe": [
+  ["Gemeinsame Tabelle", "Datei, die mehrere Personen gleichzeitig bearbeiten, mit vereinbarter Struktur."],
+  ["Zuständigkeit", "Festlegung, wer welchen Teil einträgt, prüft und zusammenführt."],
+  ["Beitragsprotokoll", "Liste, wer wann welchen Teil beigetragen hat."]
+ ],
+ "indikatoren": [
+  "tragen Ergebnisse in vereinbarter Struktur in eine gemeinsame Tabelle ein.",
+  "legen vorab Zuständigkeiten fest und belegen ihren Beitrag im Protokoll.",
+  "prüfen die zusammengeführten Daten auf Lücken und Doppelungen."
+ ],
+ "stolpersteine": [
+  ["Jeder baut eigene Struktur", "Uneinheitliche Spalten und Einheiten machen Daten unbrauchbar."],
+  ["Niemand prüft das Ganze", "Fehler und Lücken fallen erst bei der Abgabe auf."]
+ ],
+ "koennen": [
+  "wissen, dass eine gemeinsame Tabelle vorab Spalten, Einheiten und Zuständigkeiten braucht.",
+  "bedienen gemeinsame Tabelle oder Board und tragen Daten in vereinbarter Struktur ein.",
+  "erkennen Lücken, Doppelungen und uneinheitliche Einheiten in einer Gesamtliste.",
+  "unterscheiden den eigenen Beitrag vom Gruppenergebnis und machen ihn sichtbar.",
+  "übernehmen Verantwortung für ihren Teil und melden Fehler, bevor die Gruppe sie übernimmt.",
+  "beurteilen die Zusammenführung nach Vollständigkeit und Nachvollziehbarkeit.",
+  "belegen ihren Beitrag mit Protokoll, Versionsverlauf oder Kommentar."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Beitrag ordnen lassen, Entscheidung belegen",
+  "erklaerung": "KI ordnet Beiträge, verwechselt aber Inhalte oder lässt welche weg. Das Team belegt Rollen, Eigenleistung und KI-Anteil je Beitrag.",
+  "beispiel": "Ein Kurs lässt anonymisierte Ideen von KI ordnen. Die Gruppe korrigiert zwei Zuordnungen; ein Kommentar nennt Urheber und KI-Anteil.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "belegen im Protokoll, wer was lieferte, was die KI ordnete und was korrigiert wurde.",
+   "legen Rollen fest: wer die KI-Eingabe formuliert, wer prüft, wer verantwortet.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Gemeinsame Tabelle", "aktion": "Lernende führen Teilergebnisse in einer gemeinsamen Tabelle zusammen, indem sie Spalten vorab festlegen; Ergebnis: Tabelle mit Beitragsspalte."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Joint Class Glossary", "aktion": "Lernende sammeln englische Vokabeln im gemeinsamen Glossar, indem sie Einträge nach Vorgabe ergänzen; Ergebnis: Glossar mit Namenskürzel je Eintrag."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Ideen sammeln und ordnen", "aktion": "Lernende sammeln Ideen für einen Text auf einem gemeinsamen Board und ordnen sie nach Themen; Ergebnis: Board mit Zuständigkeiten."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Messreihen zusammenführen", "aktion": "Lernende führen Messreihen mehrerer Gruppen zusammen, indem sie Einheiten angleichen; Ergebnis: Gesamttabelle mit Prüfvermerk."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Gemeinsame Messtabelle", "aktion": "Lernende tragen Versuchsdaten in eine gemeinsame Tabelle ein, indem sie Struktur und Einheiten einhalten; Ergebnis: Tabelle mit Beitrag je Gruppe."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Argumente sammeln", "aktion": "Lernende sammeln Argumente zu einer Streitfrage im gemeinsamen Dokument, indem sie Rollen verteilen; Ergebnis: Sammlung mit Beitragsnachweis."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Gruppenergebnisse bündeln", "aktion": "PGW: Teilergebnisse einer Umfrage gemeinsam auswerten; AuB: Berufsinformationen im Team in einer Tabelle zusammenführen, Beitrag je Person belegen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Gemeinsame Ausstellung", "aktion": "Lernende führen Beiträge zu einer Ausstellung auf einem Board zusammen, indem sie Rollen festlegen; Ergebnis: Board mit Namen je Beitrag."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Gemeinsames Moodboard", "aktion": "Lernende sammeln Bildideen für ein Gruppenwerk auf einem Board, indem sie Zuständigkeiten festlegen; Ergebnis: Board mit Beitrag je Person."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Gemeinsame Songliste", "aktion": "Lernende führen Vorschläge für ein Konzertprogramm in einer Tabelle zusammen, indem sie Kriterien ergänzen; Ergebnis: Liste mit Begründung je Vorschlag."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Zeitleiste gemeinsam", "aktion": "Lernende erstellen eine gemeinsame Zeitleiste, indem sie Ereignisse nach Zuständigkeit eintragen und belegen; Ergebnis: Zeitleiste mit Beitragsspalte."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Wetterdaten sammeln", "aktion": "Lernende führen Wetterdaten der Klasse in einer Tabelle zusammen, indem sie Einheiten angleichen; Ergebnis: Tabelle mit Prüfung auf Lücken."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Beobachtungen sammeln", "aktion": "Lernende sammeln Beobachtungen unplugged auf einem Plakat, indem sie Beiträge mit Namenskürzel eintragen; Ergebnis: Plakat mit Beitrag je Person."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Messdaten bündeln", "aktion": "Lernende bündeln Messdaten mehrerer Versuchsgruppen in einer Tabelle, indem sie Ausreißer markieren; Ergebnis: Gesamttabelle mit Quellenspalte."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Literaturübersicht im Team", "aktion": "Lernende führen Literaturfunde im Team in einer Übersicht zusammen, indem sie Zuständigkeiten festlegen; Ergebnis: Übersicht mit Beitragsnachweis."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Zuordnung prüfen", "aktion": "Lernende prüfen eine KI-Sortierung von Beiträgen, indem sie Zuordnungen am Original abgleichen; Ergebnis: Korrekturliste mit KI-Anteil je Eintrag."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Gruppierung von Ideen", "aktion": "Lernende lassen eine KI englische Ideen gruppieren, indem sie Zuordnungen prüfen; Ergebnis: korrigierte Gruppen mit Kommentar zum KI-Anteil."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Ordnung der Ideen", "aktion": "Lernende lassen eine KI Ideen für einen Text ordnen, indem sie fehlende Beiträge suchen; Ergebnis: Protokoll mit Entscheidung über den KI-Vorschlag."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Auswertung der Gesamttabelle", "aktion": "Lernende lassen eine KI eine Gesamttabelle auswerten, indem sie Ergebnisse nachrechnen; Ergebnis: Protokoll mit Entscheidung über die Übernahme."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Zusammenfassung der Daten", "aktion": "Lernende lassen eine KI Messdaten zusammenfassen, indem sie Ausreißer prüfen; Ergebnis: Versionsverlauf zeigt übernommene und verworfene Teile."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "KI-Beitrag im Gruppentext", "aktion": "Lernende entscheiden, ob ein KI-Beitrag in den Gruppentext gehört, indem sie Beitragsprotokoll und Kommentar auswerten; Ergebnis: begründete Entscheidung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Bündelung von Ergebnissen", "aktion": "PGW: KI-Zusammenfassung einer Gruppenumfrage prüfen, Eigenanteile belegen; AuB: KI-Ordnung von Berufsinformationen im Team prüfen, Rollen dokumentieren."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Ordnung und Verantwortung", "aktion": "Lernende lassen eine KI Beiträge zu einer Ausstellung ordnen, indem sie Auslassungen suchen; Ergebnis: Board mit Kommentar zur Entscheidung."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Sortierung von Bildideen", "aktion": "Lernende lassen eine KI Bildideen nach Motiven gruppieren, indem sie Zuordnungen prüfen; Ergebnis: Board mit KI-Anteil im Kommentar."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Vorschlag fürs Programm", "aktion": "Lernende lassen eine KI ein Konzertprogramm vorschlagen, indem sie die Auswahl am Kriterienraster prüfen; Ergebnis: Entscheidung mit Kommentar je Stück."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Zeitleiste prüfen", "aktion": "Lernende prüfen eine KI-Zeitleiste, indem sie Einträge an Quellen belegen; Ergebnis: Zeitleiste mit Spalte für KI-Anteil und Prüfvermerk."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Auswertung von Wetterdaten", "aktion": "Lernende lassen eine KI Wetterdaten zusammenfassen, indem sie Werte nachprüfen; Ergebnis: Protokoll mit Entscheidung über den KI-Beitrag."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "KI-Sortierung von Beobachtungen", "aktion": "Lernende lassen eine KI Beobachtungen nach Merkmalen sortieren, indem sie Zuordnungen prüfen; Ergebnis: Tabelle mit Korrekturen und KI-Anteil."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Prüfung von Messreihen", "aktion": "Lernende lassen eine KI Messreihen auf Ausreißer prüfen, indem sie Befunde nachrechnen; Ergebnis: Protokoll mit Entscheidung über die Übernahme."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Literaturübersicht", "aktion": "Lernende lassen eine KI Literaturfunde ordnen, indem sie jeden Eintrag im Katalog prüfen; Ergebnis: Übersicht mit Beitragsnachweis und KI-Anteil."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Beiträge gemeinsam zusammenführen und den eigenen Beitrag und KI-Anteile belegen",
+  "sichtbar": {
+   "ergebnis": "Gemeinsame Gesamtliste liegt vor; Beitrag je Person und KI-Anteil sind belegt.",
+   "merkmale": [
+    "Struktur vereinbart: Spalten, Einheiten, Zuständigkeiten",
+    "Eigener Beitrag belegt: Protokoll, Versionsverlauf oder Kommentar",
+    "Entscheidung über KI-Beitrag begründet und dokumentiert"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne vier Einträge der Beitragsspur zu: Person, Teil und Zeitpunkt aus Protokoll oder Versionsverlauf.", "nachweis": "Vier Zuordnungen mit Beleg"},
+   {"afb": "II", "auftrag": "Führe zwei Teilergebnisse in der Tabelle zusammen, prüfe auf Lücken und Doppelungen, belege deinen Beitrag.", "nachweis": "Tabelle ohne Lücken und Doppelungen, Beitragsbeleg"},
+   {"afb": "III", "auftrag": "Beurteile an Beitragsprotokoll und Kommentar, ob ein KI-Beitrag übernommen wird, und begründe die Entscheidung.", "nachweis": "Entscheidung mit Beleg und Begründung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Beitragsspur vormachen", "lernende": "Lernende lesen an einem Beispiel Beitragsprotokoll und Versionsverlauf und ordnen Beiträge Personen zu.", "methodik": "Lehrkraft zeigt die Spur laut denkend an einer Beispieltabelle; Raster: Person, Teil, Zeit, KI-Anteil.", "zeit": "45 Min"},
+   {"titel": "Gemeinsam zusammenführen", "lernende": "Lernende führen Teilergebnisse in der gemeinsamen Tabelle zusammen, belegen ihren Beitrag und prüfen die Gesamtliste.", "methodik": "Lehrkraft richtet Tabelle und Protokollvorlage in der Lernplattform ein; Rückmeldung anhand des Rasters.", "zeit": "45 Min"},
+   {"titel": "KI-Beitrag entscheiden", "lernende": "Lernende entscheiden an einem neuen Beispiel, ob ein KI-Beitrag übernommen wird, und begründen mit Belegen.", "methodik": "Lehrkraft legt fiktive Tabelle mit Protokoll und KI-Zuordnung vor; Lernende sichern die Entscheidung schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Gesamttabelle mit Beitragsprotokoll und Kommentarauszug",
+    "zugang": "Unterlagen liegen als Heft vor; keine Geräte nötig",
+    "abfolge": "Spur lesen, Beiträge zuordnen, KI-Beitrag beurteilen, Entscheidung begründen",
+    "medium": "Papier: Antwortbogen mit Feldern für Zuordnung, Beleg, Entscheidung",
+    "nachweis": "Antwortbogen belegt Zuordnung und Entscheidung; das Zusammenführen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Gemeinsame Tabelle mit Teilergebnissen und Protokollvorlage, für alle gleich",
+    "zugang": "Bereitstellung als Dateiordner in schulischer Cloud oder Lernplattform",
+    "abfolge": "Teile zusammenführen, Beitrag kommentieren, Protokoll füllen, KI-Beitrag entscheiden",
+    "medium": "Gemeinsame Tabelle; Protokoll im Abgabeordner",
+    "nachweis": "Tabelle und Versionsverlauf zeigen Beitrag je Person; Zusammenführen beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Datenauftrag, Rollenkarten, Protokollvorlage und Kriterienraster",
+    "zugang": "Gruppendokument und Vorlage in der Lernplattform",
+    "abfolge": "Rollen klären, in Phasen zusammenführen, Protokoll führen, abgeben",
+    "medium": "Gemeinsame Tabelle; Protokoll und Einzelbeitrag im Abgabeordner",
+    "nachweis": "Tabelle, Versionsverlauf, Protokoll; Eigenleistung im Kurzgespräch zum Einzelbeitrag"
+   }
+  },
+  "formatwahl": "Papier belegt Zuordnung und Entscheidung an vorgelegten Belegen. Soll auch das Zusammenführen geprüft werden, wähle eine hybride Variante mit Tabelle."
+ },
+ "kel": {
+  "titel": "Gemeinsames Datenprojekt mit Beitragsnachweis",
+  "ampel": "GELB",
+  "lernprodukt": "Zusammengeführte Datentabelle der Gruppe mit Auswertung und Einzelbeitrag je Person",
+  "formativ": "Rückmeldung zu Rollenprotokoll und Zwischenstand anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende belegen ihren Beitrag am Versionsverlauf und begründen die Entscheidung zum KI-Beitrag",
+  "prozessdokumente": "Rollenprotokoll und Versionsverlauf sind summative Leistungsnachweise der Bewertung.",
+  "ki_regel": {
+   "uebung": "Live-KI darf das Ordnen von Beiträgen üben; Zuordnungen werden geprüft",
+   "material": "Eine vorgelegte KI-Sortierung ist Material und wird am Original geprüft",
+   "live": "Live-KI erlaubt, nur zum Ordnen anonymisierter Beiträge; Entscheidung treffen Lernende",
+   "ohne_live": "Kurzgespräch zu Einzelbeitrag und Entscheidung ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, Änderung; KI-Anteil je Zeile"
+  }
+ },
+ "fobi": {
+  "titel": "Zusammenführen und Gegenprüfen",
+  "ablauf": "Gruppen (3–4) führen Teilergebnisse in einer Tabelle zusammen. In 6 Min. prüfen sie eine vorgegebene KI-Zuordnung. Pitch: 60 Sek. mit drei gefundenen Fehlern.",
+  "moderation": "Struktur zuerst vereinbaren lassen. KI-Zuordnung bewusst fehlerhaft vorbereiten.",
+  "leitfrage": "Wie trennen Sie in der Bewertung Gruppenergebnis und individuelle Eigenleistung?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Funktionen von Protokoll, Versionsverlauf und Kommentar im schulischen System sind nicht belegt; vor Einsatz klären.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

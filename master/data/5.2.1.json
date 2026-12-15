@@ -1,0 +1,147 @@
+{
+ "nr": "5.2.1",
+ "titel": "Eine Vielzahl digitaler Technologien kennen und kreativ nutzen",
+ "satz": "Ich kann verschiedene digitale Werkzeuge nennen und für eine Aufgabe kreativ kombinieren.",
+ "erklaerung": "Werkzeuge lassen sich nach Funktion ordnen: schreiben, rechnen, gestalten, aufnehmen. Lernende lösen eine Aufgabe auf zwei Wegen und kombinieren Werkzeuge zu einem besseren Ergebnis.",
+ "beispiel": "Messwerte werden in einer Tabellenkalkulation erfasst, im Diagramm gezeigt und in einem Plakat genutzt.",
+ "begriffe": [
+  ["Werkzeugkategorie", "Gruppe von Werkzeugen mit gleicher Funktion, etwa Tabellenkalkulation oder Audioschnitt."],
+  ["Kombinieren", "Das Ergebnis eines Werkzeugs in einem anderen weiterverwenden."],
+  ["Alternativweg", "Zweiter Weg zur selben Aufgabe mit anderem Werkzeug."]
+ ],
+ "indikatoren": [
+  "lösen dieselbe Aufgabe mit zwei Werkzeugen und vergleichen die Ergebnisse.",
+  "ordnen fünf Werkzeuge nach Funktion in Kategorien.",
+  "kombinieren zwei Werkzeuge zu einem Ergebnis und benennen die Übergabe."
+ ],
+ "stolpersteine": [
+  ["Ein Werkzeug für alles", "Gewohnheit ersetzt die Frage, ob ein anderes Werkzeug besser passt."],
+  ["Technik statt Idee", "Effekte und Funktionen überlagern die inhaltliche Aufgabe."]
+ ],
+ "koennen": [
+  "wissen, welche Werkzeugkategorien es gibt und wofür sie taugen.",
+  "bedienen für dieselbe Aufgabe zwei Werkzeuge und vergleichen die Ergebnisse.",
+  "exportieren Daten in ein Dateiformat, das ein anderes Werkzeug öffnet.",
+  "kombinieren Werkzeuge so, dass sich Übergaben nicht von Hand wiederholen.",
+  "probieren neue Werkzeuge neugierig aus und bleiben bei der Aufgabe.",
+  "unterscheiden Spielerei von Nutzen für die Aufgabe.",
+  "beurteilen begründet, ob eine Werkzeugkombination zur Aufgabe passt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Werkzeugideen als Anregung",
+  "erklaerung": "KI schlägt Werkzeuge und Kombinationen vor. Lernende erproben die Ideen und entscheiden selbst. 5/6: unplugged mit Werkzeugkarten.",
+  "beispiel": "Ein Kurs lässt im KI-Chat der Schule drei Wege für ein Erklärprodukt nennen, testet zwei und wählt einen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "erproben mindestens zwei KI-Vorschläge selbst, statt sie nur zu lesen.",
+   "begründen, warum sie einen Werkzeugvorschlag verwerfen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Blockprogramm und Tabelle", "aktion": "Lernende erkunden Werkzeuge, indem sie dieselbe Aufgabe mit Blockprogrammierung und Tabellenkalkulation lösen; Ergebnis: Vergleich beider Wege."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englische Präsentation kombinieren", "aktion": "Lernende erstellen eine englische Präsentation, indem sie Audioaufnahme, Bild und Text kombinieren; Ergebnis: Präsentation."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Geschichte aus Text und Bild", "aktion": "Lernende gestalten eine Geschichte, indem sie Text und Bild mit zwei Werkzeugen verbinden; Ergebnis: bebilderte Geschichte."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Tabelle und dynamische Geometrie", "aktion": "Lernende lösen ein Problem, indem sie Tabellenkalkulation und dynamische Geometrie kombinieren; Ergebnis: Lösung in zwei Darstellungen."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messreihe bis Diagramm", "aktion": "Lernende werten Messreihen aus, indem sie Datenerfassung, Tabelle und Diagramm verbinden; Ergebnis: Diagramm mit Messreihe."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Gedankenexperiment darstellen", "aktion": "Lernende erproben Ausdrucksformen, indem sie ein Gedankenexperiment als Text, Skizze oder Audio darstellen; Ergebnis: zwei Fassungen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Umfrage und Berufssteckbrief", "aktion": "PGW: Umfragedaten mit Formular, Tabelle und Diagramm aufbereiten; AuB: Berufsinformationen mit Text, Bild und Tabelle zu einem Berufssteckbrief kombinieren."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Erzählung in Bild und Ton", "aktion": "Lernende gestalten eine Erzählung, indem sie Bild, Ton und Text auf zwei Wegen umsetzen; Ergebnis: zwei Fassungen."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bild aus mehreren Werkzeugen", "aktion": "Lernende gestalten ein Bild, indem sie Zeichen-, Foto- und Bearbeitungswerkzeug kombinieren; Ergebnis: Bild mit Arbeitsnotiz."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Song produzieren", "aktion": "Lernende produzieren einen Song, indem sie Aufnahme, Notation und Schnitt verknüpfen; Ergebnis: Song mit Werkzeugnotiz."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Zeitleiste und Bildquellen", "aktion": "Lernende gestalten eine Zeitleiste, indem sie Tabelle, Bildbearbeitung und Textwerkzeug kombinieren; Ergebnis: Zeitleiste mit Quellenangaben."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Klimadaten aufbereiten", "aktion": "Lernende bereiten Klimadaten auf, indem sie Tabelle, Diagramm und Kartenwerkzeug kombinieren; Ergebnis: Karte mit Diagramm."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Beobachtung dokumentieren", "aktion": "Lernende dokumentieren ein Beobachtungsprojekt, indem sie Foto, Tabelle und Text auf zwei Wegen zusammenführen; Ergebnis: Dokumentation."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Messdaten und Modellbild", "aktion": "Lernende dokumentieren einen Versuch, indem sie Messdaten, Diagramm und Modellzeichnung verbinden; Ergebnis: Versuchsprotokoll."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektergebnis aufbereiten", "aktion": "Lernende bereiten ein Projektergebnis auf, indem sie Auswertung, Grafik und Text auf zwei Werkzeugwegen kombinieren; Ergebnis: Ergebnisbericht."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Werkzeugvorschläge vergleichen", "aktion": "Lernende vergleichen KI-Werkzeugvorschläge, indem sie zwei davon an derselben Aufgabe erproben; Ergebnis: Vergleichstabelle."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Werkzeugideen prüfen", "aktion": "Lernende planen ein englisches Medienprodukt, indem sie KI-Werkzeugideen prüfen und ihre Wahl begründen; Ergebnis: Plan mit Begründung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "KI-Ideen für Medienprodukt", "aktion": "Lernende erproben KI-Ideen für ein Medienprodukt, indem sie zwei Wege testen; Ergebnis: Bewertung beider Wege."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "KI-Werkzeugvorschlag umsetzen", "aktion": "Lernende prüfen KI-Vorschläge zu Werkzeugen für ein Problem, indem sie einen Vorschlag umsetzen; Ergebnis: Lösung mit Vermerk."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Vorschläge zur Datendarstellung", "aktion": "Lernende prüfen KI-Vorschläge zur Darstellung von Messdaten, indem sie Alternativen testen; Ergebnis: Diagramme mit Auswahlbegründung."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "KI-Anregungen formen Ideen", "aktion": "Lernende erörtern, wie KI-Anregungen die eigene Idee formen, indem sie Entwurf vor und nach dem Vorschlag vergleichen; Ergebnis: Reflexionstext."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Darstellung und Verzerrung", "aktion": "PGW: KI-Darstellungsvorschläge für Daten auf Verzerrung prüfen; AuB: KI-Vorschläge zur Gestaltung einer Bewerbungsmappe nach Werkzeug und Wirkung prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Eigene und KI-Ideen", "aktion": "Lernende reflektieren Kreativität, indem sie eigene und KI-Ideen für eine Gestaltung vergleichen; Ergebnis: Vergleich mit Urteil."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Skizze und KI-Vorschlag", "aktion": "Lernende erproben KI-Gestaltungsideen, indem sie eigene Skizze und KI-Vorschlag vergleichen; Ergebnis: Vergleichsblatt."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Arrangementvorschläge", "aktion": "Lernende vergleichen KI-Arrangementvorschläge, indem sie diese anhören und Änderungen begründen; Ergebnis: begründete Fassung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Ideen für die Zeitleiste", "aktion": "Lernende prüfen KI-Vorschläge zur Gestaltung einer Zeitleiste, indem sie Quellenangaben kontrollieren; Ergebnis: korrigierte Zeitleiste."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Vorschläge für Karten", "aktion": "Lernende prüfen KI-Vorschläge zur Kartendarstellung, indem sie zwei Varianten erproben; Ergebnis: Variantenvergleich."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Ideen zur Dokumentation", "aktion": "Lernende erproben KI-Vorschläge für die Dokumentation eines Beobachtungsprojekts, indem sie einen umsetzen; Ergebnis: Vergleich mit eigener Fassung."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Vorschläge Versuchsprotokoll", "aktion": "Lernende prüfen KI-Werkzeugvorschläge für ein Versuchsprotokoll, indem sie diese erproben; Ergebnis: Bewertungstabelle."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Werkzeuge im Projekt", "aktion": "Lernende prüfen KI-Vorschläge für Auswertung und Grafik, indem sie zwei erproben; Ergebnis: Entscheidungsprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Kombinieren: Werkzeuge zu einem Ergebnis verbinden, nachdem dieselbe Aufgabe auf zwei Wegen gelöst wurde.",
+  "sichtbar": {
+   "ergebnis": "Ein Ergebnis aus kombinierten Werkzeugen und der Vergleich zweier Wege liegen vor.",
+   "merkmale": [
+    "Werkzeuge nach Funktion eingeordnet",
+    "Kombination nachvollziehbar: Übergabe zwischen Werkzeugen benannt",
+    "Wege verglichen: Aufwand und Ergebnis beurteilt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne fünf genannte Werkzeuge ihrer Funktion zu: schreiben, rechnen, gestalten, aufnehmen.", "nachweis": "Fünf Zuordnungen mit Funktion"},
+   {"afb": "II", "auftrag": "Löse die Aufgabe mit zwei Werkzeugen und kombiniere beide zu einem Ergebnis.", "nachweis": "Ergebnisdatei und Notiz zur Übergabe"},
+   {"afb": "III", "auftrag": "Beurteile an einer neuen Aufgabe, welche Werkzeugkombination passt, und begründe.", "nachweis": "Begründete Empfehlung mit Vergleich"}
+  ],
+  "vorbereitung": [
+   {"titel": "Zwei Wege vormachen", "lernende": "Lernende lösen eine kleine Aufgabe auf zwei Wegen und vergleichen Aufwand und Ergebnis.", "methodik": "Lehrkraft zeigt Werkzeugkategorien an Beispielen und führt beide Wege vor; Raster: Aufwand, Ergebnis, Kontrolle.", "zeit": "45 Min"},
+   {"titel": "Werkzeuge selbst kombinieren", "lernende": "Lernende kombinieren zwei Werkzeuge zu einem Ergebnis und notieren, was sie übergeben.", "methodik": "Lehrkraft stellt Aufgabe und Werkzeugauswahl bereit und gibt Rückmeldung am Raster; Lernende überarbeiten.", "zeit": "45 Min"},
+   {"titel": "Kombination am Transfer beurteilen", "lernende": "Lernende beurteilen zu einer neuen Aufgabe zwei Kombinationen und entscheiden begründet.", "methodik": "Lehrkraft legt zwei fiktive Lösungswege vor; Lernende prüfen sie am Raster und sichern ihr Urteil schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Aufgabe mit Beschreibung zweier Lösungswege; Antwortraster",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Werkzeuge zuordnen, Kombination planen, Wege vergleichen, Empfehlung schreiben",
+    "medium": "Papier: Antwortbogen",
+    "nachweis": "Antwortbogen belegt Planung und Urteil; das Bedienen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Aufgabe mit Dateien, die zwei Werkzeuge erfordern; Dokumentationsvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Aufgabe mit zwei Werkzeugen lösen, Ergebnisse kombinieren, Vergleich notieren, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Ergebnisdatei und Vorlage; das Kombinieren ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Unterrichtsaufgabe, Liste der Werkzeugkategorien, Vorlage für den Werkzeug-Atlas",
+    "zugang": "Aufgabe und Vorlage in der Lernplattform",
+    "abfolge": "Kategorien sammeln in Phase 1, Kombination lösen und Zwischenstand sichern, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Zwischenstände gesichert",
+    "nachweis": "Atlas mit kombinierter Lösung; Eigenleistung im Kurzgespräch zu einer Kombination"
+   }
+  },
+  "formatwahl": "Papier belegt Zuordnung, Planung und Urteil. Soll das Kombinieren von Werkzeugen geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Werkzeug-Atlas mit kombinierter Lösung",
+  "ampel": "GELB",
+  "lernprodukt": "Atlas mit sechs Werkzeugkategorien und kombinierter Lösung zu einer Unterrichtsaufgabe",
+  "formativ": "Peer-Rückmeldung am Zwischenstand zur Kombination; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende zeigen, wie sie zwei Werkzeuge kombiniert haben, und begründen die Übergabe",
+  "ki_regel": {
+   "uebung": "KI-Werkzeugideen sammeln; jede Idee wird selbst erprobt",
+   "material": "Vorgelegte KI-Werkzeugliste; die Eignung wird erprobt",
+   "live": "Live-KI erlaubt, nur zum Sammeln von Werkzeugideen; Erproben selbst",
+   "ohne_live": "Kurzgespräch zur Kombination ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Ein Auftrag, zwei Werkzeuge",
+  "ablauf": "Paare lösen einen kurzen Auftrag zweimal mit unterschiedlichen Werkzeugen. Nach 10 Min. vergleichen sie Aufwand und Ergebnis.",
+  "moderation": "Werkzeugkategorien an der Tafel sammeln. Vergleich nach Aufwand, Ergebnis und Kontrolle.",
+  "leitfrage": "Wann lohnt es sich für Ihre Lernenden, ein zweites Werkzeug auszuprobieren?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

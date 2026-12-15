@@ -1,0 +1,177 @@
+{
+ "nr": "3.3.3",
+ "titel": "Persönlichkeitsrechte beachten",
+ "satz": "Ich kann Bild, Stimme und Daten anderer schützen und vor dem Teilen fragen.",
+ "erklaerung": "Persönlichkeitsrechte schützen Menschen vor ungewollter Veröffentlichung von Bild, Stimme und Daten. Vor dem Teilen klären Lernende: Wer ist erkennbar? Wer stimmt zu? Grundlagen, keine Rechtsberatung.",
+ "beispiel": "Vor einem Klassenvideo klärt die Gruppe, wer zu sehen und zu hören ist. Wer nicht zustimmt, bleibt unerkennbar oder fehlt.",
+ "begriffe": [
+  ["Recht am eigenen Bild", "Jeder Mensch entscheidet grundsätzlich selbst, ob Bilder von ihm veröffentlicht werden."],
+  ["Einwilligung", "Freiwillige, informierte Zustimmung, die man widerrufen kann."],
+  ["Personenbezogene Daten", "Angaben, die eine Person erkennbar machen: Name, Foto, Stimme, Adresse."]
+ ],
+ "indikatoren": [
+  "prüfen vor dem Teilen, welche Personen erkennbar sind.",
+  "holen Einwilligungen ein oder verändern das Produkt, damit niemand erkennbar bleibt.",
+  "begründen, warum eine Veröffentlichung trotz Klassenwitz verletzend sein kann."
+ ],
+ "stolpersteine": [
+  ["Gruppenchat = privat", "Weitergeleitete Bilder und Aufnahmen sind kaum zurückzuholen."],
+  ["Einmal erlaubt = immer erlaubt", "Eine Einwilligung gilt für einen Zweck und kann widerrufen werden."]
+ ],
+ "koennen": [
+  "nennen personenbezogene Daten: Bild, Stimme, Name, Adresse.",
+  "erkennen, wer in Bild, Video oder Ton erkennbar ist.",
+  "gestalten Aufnahmen so, dass niemand erkennbar bleibt, z. B. per Ausschnitt.",
+  "wissen, dass Einwilligungen zweckgebunden und widerrufbar sind.",
+  "holen vor dem Teilen Einwilligungen ein und lassen ein Nein gelten.",
+  "nehmen die Perspektive Betroffener ein, auch bei scherzhaft gemeinten Beiträgen.",
+  "beurteilen begründet, ob eine Veröffentlichung verletzen kann."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Persönlichkeitsrechte bei KI-Bildern und -Stimmen",
+  "erklaerung": "KI kann Bilder und Stimmen echter Menschen nachbilden. Lernende geben keine Fotos oder Daten echter Personen ein und ordnen Fälle ein.",
+  "beispiel": "Erfundener Fall: Ein täuschend echtes KI-Bild zeigt eine fiktive Mitschülerin. Die Klasse sammelt Folgen und mögliche Schritte.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "nennen, warum Fotos und Stimmen echter Personen nicht in KI-Werkzeuge gehören.",
+   "ordnen einen Deepfake-Fall nach Betroffenen, Folgen und möglichen Schritten.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Personendaten im Schulprojekt", "aktion": "Lernende prüfen ein fiktives Schulprojekt, indem sie personenbezogene Daten auflisten; Ergebnis: Liste mit Vorschlag, welche Daten entfallen."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Foto-Fall auf Englisch", "aktion": "Lernende diskutieren auf Englisch einen fiktiven Foto-Fall, indem sie Einwilligung und Folgen abwägen; Ergebnis: begründete Entscheidung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Interview mit Einwilligung", "aktion": "Lernende gestalten ein Interview, indem sie vorab Einwilligung und Verwendungszweck klären; Ergebnis: Einwilligungsnotiz zum Interview."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Umfrage anonymisieren", "aktion": "Lernende werten eine fiktive Umfrage aus, indem sie Angaben anonymisieren; Ergebnis: Auswertung, in der keine Person erkennbar ist."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Versuchsfoto ohne Gesichter", "aktion": "Lernende dokumentieren einen Versuch mit Fotos, indem sie Ausschnitt und Perspektive wählen; Ergebnis: Fotoserie ohne erkennbare Personen."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Privatsphäre und Würde", "aktion": "Lernende erörtern Privatsphäre und Würde, indem sie Fälle ungewollter Veröffentlichung bewerten; Ergebnis: begründetes ethisches Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Persönlichkeitsrecht abwägen", "aktion": "PGW: Persönlichkeitsrecht und Meinungsfreiheit im Rollenspiel abwägen; AuB: fiktiven Fall zu Fotos am Arbeitsplatz und Einwilligung von Kollegen beurteilen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Würde und Bloßstellung", "aktion": "Lernende erörtern die Würde des Menschen, indem sie fiktive Fälle bloßstellender Veröffentlichung bewerten; Ergebnis: begründetes Urteil."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Porträtserie mit Einwilligung", "aktion": "Lernende gestalten eine Porträtserie nach fiktiven Vorlagen, indem sie Einwilligung und Zweck festlegen; Ergebnis: Serie mit Einwilligungsvermerk."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Klassenlied aufnehmen", "aktion": "Lernende nehmen ein Klassenlied auf, indem sie vorab klären, wer zu hören ist und wo die Aufnahme geteilt wird; Ergebnis: Absprache."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Zeitzeugengespräch", "aktion": "Lernende planen ein Zeitzeugengespräch, indem sie Einwilligung, Zweck und Umgang mit der Aufnahme klären; Ergebnis: Einwilligungsentwurf."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Erkundung mit Fotos", "aktion": "Lernende dokumentieren eine Stadterkundung mit Fotos, indem sie Personen unkenntlich halten; Ergebnis: Fotoserie ohne erkennbare Gesichter."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Schulgarten fotografieren", "aktion": "Lernende dokumentieren den Schulgarten, indem sie Fotos so aufnehmen, dass keine Personen erkennbar sind; Ergebnis: Fotoserie mit Regel zur Erkennbarkeit."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Versuchsvideo ohne Personen", "aktion": "Lernende drehen ein Versuchsvideo, indem sie nur Hände und Aufbau zeigen und Einwilligungen klären; Ergebnis: Video mit Absprache."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Einwilligung für Befragung", "aktion": "Lernende entwerfen für eine Projektbefragung eine Einwilligungsinformation, indem sie Zweck und Widerruf nennen; Ergebnis: Entwurf zur Prüfung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Gesichtserkennung bewerten", "aktion": "Lernende prüfen, wie Bilderkennung Gesichter verarbeitet, indem sie ein fiktives System beschreiben; Ergebnis: Risikoliste für Persönlichkeitsrechte."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Deepfake in englischem Beitrag", "aktion": "Lernende analysieren einen Deepfake-Fall in einem englischen Beitrag, indem sie Betroffene und Folgen ordnen; Ergebnis: Übersicht der Folgen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Echt oder KI-erzeugt?", "aktion": "Lernende vergleichen echte und KI-erzeugte Aufnahmen, indem sie Täuschungshinweise sammeln; Ergebnis: Hinweisliste mit Folgen für Betroffene."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Wiedererkennen in Daten", "aktion": "Lernende bewerten an einem fiktiven Datensatz, wie sich Personen wieder erkennen lassen; Ergebnis: Protokoll mit Schutzvorschlag."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Sensordaten und Personen", "aktion": "Lernende erörtern Sensor- und Kameradaten im Alltag, indem sie Beispiele prüfen; Ergebnis: Liste, welche Daten Personen verraten."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "Wann ist ein Bild noch meins?", "aktion": "Lernende wenden Autonomie und Würde auf fiktive Fälle mit KI-Bildern an; Ergebnis: begründete Antwort auf „Wann ist ein Bild noch meins?“."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Deepfake-Fall und Bewerbung", "aktion": "PGW: Deepfake-Fall im Rollenspiel analysieren, Betroffene und Plattform einordnen; AuB: Folgen manipulierter Bilder für Bewerbungen und Betriebe erörtern."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Fälschungen und Würde", "aktion": "Lernende besprechen Fallkarten zu Fälschungen von Bild und Stimme (unplugged), indem sie sie nach Würde bewerten; Ergebnis: begründete Rangfolge."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Manipulierte Porträts", "aktion": "Lernende analysieren manipulierte fiktive Porträts, indem sie Eingriffe markieren; Ergebnis: Urteil, wann Gestaltung die Person verletzt."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "Stimmnachahmung durch KI", "aktion": "Lernende erörtern an einem fiktiven Fall Stimmnachahmung durch KI, indem sie Folgen sammeln; Ergebnis: Bewertung für Künstler und Persönlichkeitsrechte."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Aufnahmen von Zeitzeugen", "aktion": "Lernende erörtern an einem fiktiven Fall KI-erzeugte Aufnahmen von Verstorbenen, indem sie Würde und Quellenwert abwägen; Ergebnis: begründetes Urteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Satellitenbilder und Privatheit", "aktion": "Lernende bewerten Auswertung von Bildern aus Satelliten- oder Kameradaten, indem sie Folgen für Personen abwägen; Ergebnis: Pro-und-Contra-Liste."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Fallkarten zu Gesundheitsdaten", "aktion": "Lernende ordnen Fallkarten zu Gesundheitsdaten und KI (unplugged), indem sie Betroffene und Folgen benennen; Ergebnis: Übersicht schutzwürdiger Daten."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "Datenschutz im Labor", "aktion": "Lernende erörtern an einem fiktiven Fall KI-Auswertung von Laborkamera-Aufnahmen, indem sie Betroffene bestimmen; Ergebnis: Regelentwurf."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI und Befragungsdaten", "aktion": "Lernende prüfen, welche Befragungsdaten ihres Projekts nicht in KI-Werkzeuge gehören, indem sie Daten sortieren; Ergebnis: Datenliste mit Regel."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Prüfen, wer erkennbar ist, und vor dem Teilen Einwilligung einholen oder Erkennbarkeit vermeiden.",
+  "sichtbar": {
+   "ergebnis": "Angepasstes Produkt und Prüfprotokoll mit Entscheidung zum Teilen liegen vor.",
+   "merkmale": [
+    "Erkennbare Personen und personenbezogene Daten vollständig benannt",
+    "Je Person Einwilligung dokumentiert oder Erkennbarkeit vermieden",
+    "Entscheidung begründet, Perspektive der Betroffenen beachtet"
+   ]
+  },
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Nenne in einem fiktiven Produkt alle personenbezogenen Daten und ordne sie Bild, Stimme oder Angabe zu.",
+    "nachweis": "Vollständige Liste mit Zuordnung"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Prüfe ein fiktives Produkt auf erkennbare Personen und passe es an: Einwilligung dokumentieren oder Erkennbarkeit vermeiden.",
+    "nachweis": "Angepasstes Produkt und Prüfprotokoll je Person"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile einen neuen Teilen-Fall; begründe aus Sicht Betroffener, warum auch ein Klassenwitz verletzen kann.",
+    "nachweis": "Entscheidung mit zwei Gründen und Sicht der Betroffenen"
+   }
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Prüfen vormachen",
+    "lernende": "Lernende notieren an einem fiktiven Produkt, wer erkennbar ist und was fehlt.",
+    "methodik": "Lehrkraft prüft laut denkend ein fiktives Produkt und gibt ein Raster vor: Person, Erkennbarkeit, Einwilligung, Entscheidung.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Produkt anpassen",
+    "lernende": "Lernende prüfen ein neues fiktives Produkt und passen es an, bevor sie es teilen.",
+    "methodik": "Lehrkraft stellt Produkte aus erfundenen Fällen bereit und gibt Rückmeldung zum Protokoll; Lernende überarbeiten.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Fall aus Sicht Betroffener beurteilen",
+    "lernende": "Lernende beurteilen einen neuen Fall und begründen die Entscheidung aus Sicht der Betroffenen.",
+    "methodik": "Lehrkraft legt einen erfundenen Fall vor; Lernende nutzen das Raster und sichern das Urteil schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Fallkarten mit fiktiven Fotos, Tonprotokoll und Angaben; Raster",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Erkennbare Personen markieren, Entscheidung je Fall festlegen, begründen",
+    "medium": "Papier: Raster und Antwortbogen",
+    "nachweis": "Raster belegt Prüfung und Begründung; das digitale Anpassen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Digitales fiktives Produkt mit Personen; Prüfraster",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Personen prüfen, Produkt anpassen, Protokoll führen, Entscheidung begründen",
+    "medium": "Angepasstes Produkt und Protokoll im Abgabeordner",
+    "nachweis": "Produkt und Protokoll belegen die Anpassung; die Bearbeitung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Auftrag mit Inhalten ohne echte Dritte; Vorlage für Einwilligung und Prüfprotokoll",
+    "zugang": "Auftrag und Vorlagen in der Lernplattform; Produkt im Dateiordner",
+    "abfolge": "Prüfen, anpassen, Zwischenstand sichern, Rückmeldung nutzen, Entscheidung begründen, abgeben",
+    "medium": "Mappe mit Produkt und Prüfprotokoll im Abgabeordner",
+    "nachweis": "Mappe belegt Prüfung und Entscheidung; Eigenleistung im Kolloquium"
+   }
+  },
+  "formatwahl": "Papier belegt Prüfung und Begründung. Soll auch das digitale Anpassen geprüft werden, wähle eine hybride Variante ohne echte Personen."
+ },
+ "kel": {
+  "titel": "Einwilligungs-Mappe zu einem Medienprojekt",
+  "ampel": "ROT",
+  "lernprodukt": "Mappe: angepasstes Produkt, Prüfprotokoll je Person und begründete Entscheidung zum Teilen",
+  "formativ": "Rückmeldung zum Protokoll im Entwurf anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kolloquium: Lernende prüfen live ein fiktives Produkt auf Erkennbarkeit und begründen die Entscheidung",
+  "prozessdokumente": "Prüfprotokoll und Entwurf gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Kein KI-Einsatz; Fotos und Stimmen echter Personen gehören nicht in KI-Werkzeuge",
+   "material": "Keine vorgelegten KI-Ausgaben",
+   "live": "Nicht vorgesehen: keine Live-KI",
+   "ohne_live": "Gesamte Prüfung und Kolloquium ohne KI",
+   "nachweis": "Entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Darf das ins Netz?",
+  "ablauf": "Kleingruppen (3–4) erhalten sechs Fallkarten zu Foto, Video und Ton. In 8 Min. entscheiden sie: teilen, fragen oder lassen. Plenum vergleicht Begründungen.",
+  "moderation": "Keine Rechtsberatung, keine echten Schülerbeispiele. Fälle erfinden, Perspektive der Betroffenen betonen.",
+  "leitfrage": "Wie verankern Sie die Einwilligungsfrage als feste Gewohnheit in jedem Medienprojekt?"
+ },
+ "_unsicher": [
+  "Einwilligung Minderjähriger (Altersgrenzen, Sorgeberechtigte, Schulregeln): offen, nicht als Fakt ausgeführt; Schulrecht und Datenschutzbeauftragte klären.",
+  "Rechtliche Grundlagen allgemein formuliert, nicht in fakten_belegt.md; keine Rechtsberatung.",
+  "KEL-Ampel ROT bei KI-Block GELB bewusst: Echtpersonen-Daten gehören nicht in KI-Werkzeuge (F6 Datenschutz).",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge; Seminar (S1, S2) Verortung nicht belegt.",
+  "Zeitangaben in der Vorbereitung sind Richtwerte."
+ ]
+}

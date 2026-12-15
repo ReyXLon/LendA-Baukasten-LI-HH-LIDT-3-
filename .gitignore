@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+*.log
+.env
+.env.*
+test-results/
+playwright-report/
+master/_render_test/
+
+# Gesammeltes Feedback (personenbezogene Eingaben möglich, nicht committen)
+feedback-data/
+feedback-auswertung/

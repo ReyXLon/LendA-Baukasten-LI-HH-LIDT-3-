@@ -1,0 +1,154 @@
+{
+ "nr": "5.3.3",
+ "titel": "Assistive KI-Funktionen gezielt zur Unterstützung individueller Lern- und Arbeitsprozesse sowie zur Erweiterung eigener Handlungsmöglichkeiten nutzen",
+ "satz": "Ich kann eine KI-Hilfsfunktion gezielt nutzen und meine Entscheidung begründen.",
+ "erklaerung": "Assistive Funktionen stützen individuelles Lernen: Vorlesen, Diktieren, Gliedern, Rückmeldung. Lernende nutzen eine Funktion gezielt, prüfen den Nutzen und entscheiden selbst.",
+ "beispiel": "Ein Schüler mit Leseschwäche testet Vorlesefunktion und Schriftanpassung an einem Fachtext und notiert, was hilft.",
+ "begriffe": [
+  ["Assistive Funktion", "Hilfsfunktion für Lernen oder Arbeiten, etwa Vorlesen, Diktat oder Gliederungshilfe."],
+  ["Individueller Nutzen", "Wirkung einer Funktion auf das eigene Lernen, geprüft an einer Aufgabe."],
+  ["Eigene Entscheidung", "Lernende bestimmen, was sie annehmen, ändern oder ablehnen, und begründen es."]
+ ],
+ "indikatoren": [
+  "nutzen eine Hilfsfunktion gezielt für eine Aufgabe und halten Eingabe und Ergebnis fest.",
+  "entscheiden begründet, was sie übernehmen und was nicht.",
+  "trennen an einem Beispiel eigene Leistung und Beitrag der Funktion."
+ ],
+ "stolpersteine": [
+  ["Hilfe ersetzt Lernen", "Eine Funktion erledigt die Aufgabe. Der eigene Lernschritt fällt weg."],
+  ["Eine Lösung für alle", "Was einer Person nützt, hilft einer anderen nicht. Nutzen ist individuell."]
+ ],
+ "koennen": [
+  "wissen, dass Hilfsfunktionen individuell unterschiedlich nützen.",
+  "aktivieren Vorlesen, Diktat und Anzeigehilfen in den Einstellungen und testen sie.",
+  "prüfen an einer Aufgabe, ob eine Funktion ihren Lernprozess stützt.",
+  "nehmen die eigene Entscheidung über Hilfen ernst und begründen sie.",
+  "unterscheiden Unterstützung vom Abnehmen der eigenen Denkarbeit.",
+  "beurteilen, ob Rückmeldungen zu ihrem Text passen und was sie ändern."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "AiS.chat (Hamburg)",
+   "warum": "Von der Schule bereitgestelltes System: Rückmeldung im geschützten Rahmen erproben.",
+   "wie": "Entwurf mit klarem Auftrag eingeben; Hinweise mit „übernommen/abgelehnt“ und Grund tabellarisch festhalten."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Funktion gezielt nutzen, selbst entscheiden",
+  "erklaerung": "Lernende nutzen eine KI-Funktion wie Gliedern oder Rückmeldung gezielt, prüfen den Nutzen und begründen jede Übernahme selbst.",
+  "beispiel": "Eine Schülerin lässt ihren Entwurf auf Struktur prüfen, übernimmt zwei Hinweise, lehnt einen ab und schreibt jeweils den Grund auf.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "nutzen die Funktion mit klarem Auftrag und dokumentieren Eingabe und Ausgabe.",
+   "begründen jede Übernahme oder Ablehnung in einem Satz.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Hilfsfunktionen vergleichen", "aktion": "Lernende vergleichen Vorlesen, Diktat und Anzeigeeinstellungen, indem sie diese testen; Ergebnis: Tabelle mit Nutzen je Funktion."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Untertitel und Vorlesen", "aktion": "Lernende nutzen Untertitel und Vorlesen, indem sie Verstehen mit und ohne Hilfe vergleichen; Ergebnis: Notiz zum Nutzen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Diktat und Lesehilfen", "aktion": "Lernende bearbeiten Texte mit Diktat und Lesehilfen, indem sie die Wirkung beschreiben; Ergebnis: begründete Auswahl der hilfreichen Funktion."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Rechenhilfen prüfen", "aktion": "Lernende prüfen Rechen- und Visualisierungshilfen, indem sie Ergebnisse selbst nachvollziehen; Ergebnis: Vermerk zu Nutzen und Grenzen."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Simulation als Lernhilfe", "aktion": "Lernende nutzen eine Simulation als Hilfe, indem sie Aussagen am Experiment prüfen; Ergebnis: Vergleich beider Wege."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Hilfsmittel und Autonomie", "aktion": "Lernende erörtern, wie Hilfsmittel Handlungsmöglichkeiten erweitern, indem sie Autonomie und Abhängigkeit abwägen; Ergebnis: Erörterung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Hilfsfunktionen und Teilhabe", "aktion": "PGW: Nutzen von Hilfsfunktionen für verschiedene Nutzergruppen vergleichen (Teilhabe); AuB: Hilfsfunktionen am Arbeitsplatz erkunden."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Hilfe und Selbstständigkeit", "aktion": "Lernende bewerten Beispiele unterstützender Technik, indem sie Hilfe und Selbstständigkeit abwägen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Zugänglichkeit prüfen", "aktion": "Lernende prüfen Kontrast, Vorlesen und Alternativtexte an einem Entwurf; Ergebnis: Liste der Zugänglichkeitsverbesserungen."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Hilfen beim Notensatz", "aktion": "Lernende nutzen Hilfen beim Notensatz, indem sie Ergebnisse hören und korrigieren; Ergebnis: korrigierter Notensatz."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Lesehilfen bei Quellen", "aktion": "Lernende erproben Vorlesen und Schriftanpassung an einem Quellentext, indem sie Verstehen vergleichen; Ergebnis: Notiz zur hilfreichen Funktion."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Anzeigehilfen bei Karten", "aktion": "Lernende prüfen Anzeigehilfen digitaler Karten, indem sie Kontrast und Vergrößerung einstellen; Ergebnis: Liste hilfreicher Einstellungen."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Vorlesen bei Fachtexten", "aktion": "Lernende nutzen Vorlesen bei einem Fachtext zu einem Lebewesen, indem sie ihr Verstehen prüfen; Ergebnis: Notiz zum Nutzen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Hilfen bei Sicherheitstexten", "aktion": "Lernende nutzen Vergrößerung und Vorlesen bei einem Sicherheitstext, indem sie Verstehen prüfen; Ergebnis: Nutzenvermerk."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Hilfsfunktionen beim Exzerpieren", "aktion": "Lernende erproben Diktat und Gliederungshilfen beim Exzerpieren, indem sie Nutzen und Grenzen notieren; Ergebnis: Funktionsprofil."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Funktion erproben", "aktion": "Lernende erproben eine KI-Hilfsfunktion an einer eigenen Aufgabe, indem sie Auftrag und Ausgabe protokollieren; Ergebnis: Nutzen-Grenzen-Protokoll."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung zum Text", "aktion": "Lernende nutzen KI-Rückmeldung auf einen englischen Text, indem sie Hinweise annehmen oder ablehnen; Ergebnis: Entscheidungstabelle mit Gründen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Überarbeiten mit KI-Hinweisen", "aktion": "Lernende überarbeiten einen Text mit KI-Hinweisen, indem sie jede Änderung selbst entscheiden und kennzeichnen; Ergebnis: Vorher-Nachher-Text."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Assistent gibt nur Hinweise", "aktion": "Lernende erproben Hilfe im Rollenspiel (unplugged): Ein „Assistent“ gibt nur Hinweise, nicht die Lösung; Ergebnis: Protokoll der Hinweise."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI gliedert Auswertung", "aktion": "Lernende nutzen KI zur Gliederung einer Auswertung, indem sie Ergebnisse selbst nachrechnen; Ergebnis: Protokoll mit Rechenprüfung."},
+  {"fach": "Philosophie", "jg": "S3", "stufe": 3, "thema": "Autonomie und KI-Hilfe", "aktion": "Lernende erörtern, wann KI-Hilfe Handlungsmöglichkeiten erweitert oder Entscheidungen verdrängt; Ergebnis: Erörterung mit eigenem Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Assistive KI bewerten", "aktion": "PGW: assistive KI-Funktionen nach Nutzen, Datennutzung, Teilhabe bewerten; AuB: KI-Funktion für eine Arbeitsaufgabe einsetzen, Ergebnis prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Selbstbestimmung und KI-Hilfe", "aktion": "Lernende beurteilen, wann KI-Hilfe Selbstbestimmung stärkt oder Abhängigkeit schafft; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Rückmeldung zum Entwurf", "aktion": "Lernende prüfen KI-Rückmeldung zu ihrem Entwurf, indem sie Hinweise einzeln bewerten; Ergebnis: Entwurf mit begründeter Änderungsliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Hilfe bei Übung", "aktion": "Lernende nutzen KI-Hilfe bei Übung oder Notation, indem sie Vorschläge hören; Ergebnis: begründete Entscheidung je Vorschlag."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI gliedert Quellenbericht", "aktion": "Lernende lassen einen Quellenbericht gliedern, indem sie Vorschläge am Text prüfen; Ergebnis: übernommene und abgelehnte Vorschläge mit Gründen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Zusammenfassung prüfen", "aktion": "Lernende nutzen KI zum Zusammenfassen eines Fachtexts, indem sie die Zusammenfassung am Text prüfen; Ergebnis: Korrekturvermerke."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Fachtext vereinfachen lassen", "aktion": "Lernende lassen einen Fachtext vereinfachen, indem sie Fachbegriffe am Lehrbuch prüfen; Ergebnis: Liste verlorener oder falscher Begriffe."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Hilfe beim Protokoll", "aktion": "Lernende lassen ein Versuchsprotokoll auf Struktur prüfen, indem sie Hinweise bewerten; Ergebnis: Protokoll mit Entscheidungsliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Gliederungshilfe Projektarbeit", "aktion": "Lernende nutzen KI zur Gliederung ihrer Projektarbeit, indem sie Vorschläge begründet übernehmen; Ergebnis: Gliederung mit Nutzungsvermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eine assistive KI-Funktion gezielt für eine Lernaufgabe nutzen und die Entscheidung begründen.",
+  "sichtbar": {
+   "ergebnis": "Nutzung, Entscheidungsliste und Begründung liegen nachvollziehbar vor.",
+   "merkmale": [
+    "Gezielt genutzt: klarer Auftrag, Eingabe und Ausgabe festgehalten",
+    "Entscheidung begründet: übernommen oder abgelehnt, je mit Grund",
+    "Eigene Leistung erkennbar: Beitrag der Funktion abgegrenzt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne zwei assistive Funktionen und ordne jeder einen Nutzen für eine Lernaufgabe zu.", "nachweis": "Zwei Funktionen mit je einem Nutzen"},
+   {"afb": "II", "auftrag": "Nutze in der digitalen Phase eine bereitgestellte assistive KI-Funktion gezielt für deine Aufgabe; sichere Eingabe und Ausgabe.", "nachweis": "Protokoll mit Eingabe und Ausgabe; Durchführung beobachtbar"},
+   {"afb": "III", "auftrag": "Beurteile, welche Hinweise du übernimmst oder ablehnst, und trenne eigene Leistung und Beitrag der Funktion.", "nachweis": "Entscheidungsliste mit Begründung je Hinweis"}
+  ],
+  "vorbereitung": [
+   {"titel": "Funktion gezielt nutzen vormachen", "lernende": "Lernende formulieren einen klaren Auftrag und markieren, welche Hinweise sie übernehmen würden.", "methodik": "Lehrkraft nutzt eine bereitgestellte Funktion laut denkend an einem Beispieltext; Raster: Auftrag, Ausgabe, übernommen/abgelehnt, Grund.", "zeit": "45 Min"},
+   {"titel": "Eigene Aufgabe mit Funktion", "lernende": "Lernende nutzen die Funktion an ihrer Aufgabe und halten Entscheidungen mit Grund fest.", "methodik": "Lehrkraft stellt Aufgabe und System bereit, sichtet Protokolle und gibt Rückmeldung nach dem Raster; Lernende überarbeiten.", "zeit": "45 Min"},
+   {"titel": "Transfer: neue Aufgabe", "lernende": "Lernende nutzen eine Funktion an neuem Material und trennen eigene Leistung und Beitrag der Funktion.", "methodik": "Lehrkraft legt neue Aufgabe aus anderem Fach vor; Sicherung im Raster; Vergleich der Entscheidungen im Plenum.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktives Protokoll einer Funktionsnutzung: Eingabe, Ausgabe, drei Hinweise zur Entscheidung",
+    "zugang": "Heft liegt aus; keine Geräte nötig",
+    "abfolge": "Protokoll lesen, Hinweise übernehmen oder ablehnen, Entscheidung schriftlich begründen",
+    "medium": "Papier: Antwortbogen mit Entscheidungstabelle und Begründung",
+    "nachweis": "Belegt nur Reflexion und Entscheidung; die gezielte Nutzung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Kurze Fachaufgabe, bereitgestellte KI-Funktion und Dokumentationsvorlage, für alle gleich",
+    "zugang": "Zugriff über schulisch bereitgestelltes System; Aufgabe im Dateiordner der Lernplattform",
+    "abfolge": "Funktion nutzen, Eingabe und Ausgabe sichern, Hinweise entscheiden, Entscheidung begründen",
+    "medium": "Dokumentationsvorlage mit Protokoll; Abgabe im Abgabeordner",
+    "nachweis": "Protokoll zeigt Nutzung und Entscheidung; die Durchführung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fachaufgabe, Funktionsliste und Vorlage für Protokoll und Entscheidungsbegründung",
+    "zugang": "Aufgabe und Vorlage in der Lernplattform; Zugriff auf das bereitgestellte System",
+    "abfolge": "Nutzung in Phase 1, Zwischenstand sichern, Entscheiden und Begründen in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Protokoll, Entscheidungsliste, Begründung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt nur Reflexion und Entscheidung. Soll die gezielte Nutzung geprüft werden, wähle eine hybride Variante mit Live-KI-Phase."
+ },
+ "kel": {
+  "titel": "Mein Unterstützungsprofil",
+  "ampel": "GELB",
+  "lernprodukt": "Profil: drei Funktionen erprobt, Nutzen bewertet, Entscheidung an einer Fachaufgabe begründet",
+  "formativ": "Rückmeldung zu Zwischenstand und Entscheidungsbegründung; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende nutzen eine Funktion live und begründen im Kurzgespräch ihre Entscheidung",
+  "ki_regel": {
+   "uebung": "Alle Funktionen dürfen erprobt werden; Entscheidungen begründen Lernende selbst",
+   "material": "Vorgelegte KI-Ausgabe zur Fachaufgabe; Lernende beurteilen sie",
+   "live": "Live-KI erforderlich: gezielte Nutzung einer bereitgestellten Funktion an der Aufgabe",
+   "ohne_live": "Kurzgespräch zur Entscheidung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, Änderung durch die Lernenden"
+  }
+ },
+ "fobi": {
+  "titel": "Hilfe mit eigener Entscheidung",
+  "ablauf": "Teilnehmende erhalten einen kurzen Text und testen 8 Min. zwei assistive Funktionen. Sie notieren Nutzen und was sie übernehmen.",
+  "moderation": "Entscheidung und Begründung sichtbar machen. Nicht „Was kann die Funktion?“, sondern „Was brauche ich?“ fragen.",
+  "leitfrage": "Woran erkennen Sie, dass Ihre Lernenden entscheiden und nicht nur übernehmen?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Funktionsumfang und Datenschutzstatus des genannten Hamburger Systems nicht geprüft; Eintrag aus Altfassung.",
+  "Prüfung der Nutzung nur in hybrider Variante; Papier erfasst nur Reflexion.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

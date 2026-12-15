@@ -1,0 +1,147 @@
+{
+ "nr": "5.2.2",
+ "titel": "Anforderungen an digitale Technologien formulieren und begründen",
+ "satz": "Ich kann Kriterien für ein passendes Werkzeug aufstellen und aus der Aufgabe begründen.",
+ "erklaerung": "Kriterien machen die Werkzeugwahl nachprüfbar. Lernende leiten sie aus der Aufgabe ab: Funktion, Datenschutz, Kosten, Barrierefreiheit, Zusammenarbeit. Jedes Kriterium braucht eine Begründung.",
+ "beispiel": "Für ein Interview-Projekt fordert das Team: Aufnahme offline, Daten bleiben im Team, Transkript möglich, keine Kosten.",
+ "begriffe": [
+  ["Kriterium", "Prüfbare Anforderung, an der ein Werkzeug gemessen wird."],
+  ["Gewichtung", "Festlegung, welche Kriterien wichtiger sind, etwa Datenschutz vor Komfort."],
+  ["Barrierefreiheit", "Nutzbarkeit für Menschen mit verschiedenen Voraussetzungen, etwa Vorlesen oder Kontrast."]
+ ],
+ "indikatoren": [
+  "formulieren mindestens vier prüfbare Kriterien zu einer konkreten Aufgabe.",
+  "begründen jedes Kriterium aus der Aufgabenstellung.",
+  "gewichten die Kriterien und erläutern die Reihenfolge."
+ ],
+ "stolpersteine": [
+  ["Vorlieben als Kriterien", "„Gefällt mir“ lässt sich nicht prüfen."],
+  ["Datenschutz vergessen", "Funktionen werden gesammelt, Daten- und Rechtefragen bleiben offen."]
+ ],
+ "koennen": [
+  "wissen, dass Kriterien aus der Aufgabe folgen und prüfbar sein müssen.",
+  "formulieren Kriterien zu Funktion, Datenschutz, Kosten, Barrierefreiheit, Zusammenarbeit.",
+  "öffnen die Zugänglichkeits-Einstellungen eines Geräts und beschreiben deren Wirkung.",
+  "nehmen Datenschutz als eigenes Auswahlkriterium ernst.",
+  "unterscheiden notwendige Kriterien von persönlichen Vorlieben.",
+  "gewichten Kriterien und legen die Reihenfolge offen.",
+  "beurteilen begründet, ob ihre Gewichtung zur Aufgabe passt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Kriterien ergänzen und prüfen",
+  "erklaerung": "KI schlägt Kriterien vor, die Lernende übersehen. Sie prüfen jeden Vorschlag an der Aufgabe und gewichten selbst. 5/6: unplugged mit Karten.",
+  "beispiel": "Ein Kurs ergänzt seine Liste um zwei KI-Vorschläge, streicht einen und begründet die Wahl.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "kennzeichnen KI-Vorschläge in ihrer Kriterienliste.",
+   "begründen, welche Kriterien sie übernommen oder gestrichen haben.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Kriterien Programmierumgebung", "aktion": "Lernende formulieren Kriterien, indem sie für eine Programmierumgebung Aufgabe, Alter und Datenschutz bedenken; Ergebnis: Kriterienliste."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Werkzeugempfehlung auf Englisch", "aktion": "Lernende begründen Kriterien auf Englisch, indem sie eine kurze Werkzeugempfehlung schreiben; Ergebnis: Empfehlung mit Begründung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Kriterien begründen", "aktion": "Lernende begründen ihre Kriterien, indem sie Aussagen mit Beleg aus der Aufgabe formulieren; Ergebnis: begründete Kriterienliste."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Gewichtung in Entscheidungsmatrix", "aktion": "Lernende gewichten Kriterien, indem sie eine Entscheidungsmatrix mit Gewichtsfaktoren aufstellen; Ergebnis: Matrix mit Rangfolge."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messwerkzeug: Anforderungen", "aktion": "Lernende fordern Eigenschaften für Messwerkzeuge, indem sie Genauigkeit, Datenexport und Kosten festlegen; Ergebnis: Kriterienliste."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Sach- und Wertkriterien", "aktion": "Lernende unterscheiden Sach- und Wertkriterien, indem sie Anforderungen an Technik ethisch begründen; Ergebnis: Tabelle mit Begründung."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Kaufkriterien und Berufsalltag", "aktion": "PGW: Kaufkriterien für einen Dienst nach Preis, Datenschutz, Nutzen ordnen; AuB: Kriterien für ein Werkzeug am Ausbildungsplatz aus den Arbeitsaufgaben ableiten."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Teilhabe: Wer wird ausgeschlossen?", "aktion": "Lernende ergänzen Kriterien zu Teilhabe, indem sie fragen, wer ausgeschlossen werden könnte; Ergebnis: ergänzte Kriterienliste."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Lesbarkeit und Kontrast", "aktion": "Lernende formulieren Anforderungen an ein Gestaltungswerkzeug, indem sie Kontrast und Lesbarkeit festlegen; Ergebnis: Kriterienliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmewerkzeug: Kriterien", "aktion": "Lernende fordern Eigenschaften für Aufnahmewerkzeuge, indem sie Qualität, Exportformat und Rechte festlegen; Ergebnis: Kriterienliste."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Werkzeug für Archivrecherche", "aktion": "Lernende formulieren Kriterien für ein Recherchewerkzeug, indem sie Quellenangabe, Export und Datenschutz festlegen; Ergebnis: Kriterienliste."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenwerkzeug: Anforderungen", "aktion": "Lernende formulieren Kriterien für ein Kartenwerkzeug, indem sie Aktualität, Bedienbarkeit und Datenschutz ordnen; Ergebnis: Kriterienliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Bestimmungshilfe: Kriterien", "aktion": "Lernende fordern Eigenschaften einer Bestimmungshilfe, indem sie Genauigkeit, Quellen und Offline-Nutzung festlegen; Ergebnis: Kriterienliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Datenerfassung im Versuch", "aktion": "Lernende formulieren Kriterien für Datenerfassung im Versuch, indem sie Genauigkeit, Sicherheit und Export festlegen; Ergebnis: Kriterienliste."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Recherchewerkzeug für Projekt", "aktion": "Lernende formulieren Kriterien für ein Literaturwerkzeug, indem sie Belegbarkeit, Export und Datenschutz begründen; Ergebnis: gewichtete Liste."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Kriterien gegen Datenschutz", "aktion": "Lernende prüfen KI-Kriterienvorschläge, indem sie diese gegen Aufgabe und Datenschutz abgleichen; Ergebnis: Liste mit Vermerk."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Eigene und KI-Kriterien", "aktion": "Lernende vergleichen eigene und KI-Kriterien, indem sie ihre Auswahl auf Englisch begründen; Ergebnis: Vergleich mit Begründung."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Argumente zu Kriterien", "aktion": "Lernende prüfen KI-Argumente zu ihren Kriterien, indem sie Belege ergänzen; Ergebnis: überarbeitete Begründung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Matrix: Gewichte variieren", "aktion": "Lernende prüfen die Gewichtung einer KI-Entscheidungsmatrix, indem sie Gewichte variieren; Ergebnis: Vergleich der Rangfolgen."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zur Messgenauigkeit", "aktion": "Lernende ergänzen Anforderungen an Messwerkzeuge, indem sie KI-Hinweise zur Genauigkeit prüfen; Ergebnis: ergänzte Kriterien."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "KI-Gründe abwägen", "aktion": "Lernende wägen KI-Kriterien ab, indem sie Gründe und Interessen dahinter benennen; Ergebnis: Abwägungstext."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Kriterien Datenschutz", "aktion": "PGW: KI-Kriterien zu Datenschutz mit Verbraucherinformationen abgleichen; AuB: KI-Kriterien für ein Betriebswerkzeug mit den Arbeitsaufgaben abgleichen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Fairness von KI-Kriterien", "aktion": "Lernende prüfen KI-Kriterien auf Fairness, indem sie ausgeschlossene Gruppen benennen; Ergebnis: Vermerk je Kriterium."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise Barrierefreiheit", "aktion": "Lernende ergänzen Anforderungen, indem sie KI-Hinweise zur Barrierefreiheit an einem Entwurf prüfen; Ergebnis: ergänzte Liste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zur Aufnahme", "aktion": "Lernende prüfen KI-Hinweise zu Werkzeugkriterien, indem sie Klangqualität und Rechte selbst testen; Ergebnis: Befundliste."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Kriterien für Recherche", "aktion": "Lernende prüfen KI-Kriterien für Recherchewerkzeuge, indem sie diese an einer Quellensuche testen; Ergebnis: Testprotokoll."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Kriterien Kartenwerkzeug", "aktion": "Lernende prüfen KI-Kriterien für Kartenwerkzeuge, indem sie diese an einer Beispielkarte testen; Ergebnis: bewertete Kriterien."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Kriterien für Bestimmung", "aktion": "Lernende prüfen KI-Kriterien für Bestimmungshilfen, indem sie Beispiele bestimmen; Ergebnis: bewertete Kriterien."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Hinweise Datenerfassung", "aktion": "Lernende ergänzen Kriterien zur Datenerfassung, indem sie KI-Hinweise zu Sicherheit und Genauigkeit prüfen; Ergebnis: ergänzte Liste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Kriterien Literaturwerkzeug", "aktion": "Lernende prüfen KI-Kriterien für Literaturwerkzeuge, indem sie diese gewichten; Ergebnis: Entscheidungsprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Prüfbare Kriterien für ein Werkzeug aus der Aufgabe ableiten, gewichten und begründen.",
+  "sichtbar": {
+   "ergebnis": "Kriterienliste mit Begründung und Gewichtung zu einer Aufgabe liegt vor.",
+   "merkmale": [
+    "Kriterien prüfbar formuliert, nicht als Vorliebe",
+    "Jedes Kriterium aus der Aufgabe begründet",
+    "Gewichtung offengelegt und begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne genannte Anforderungen den Bereichen Funktion, Datenschutz, Kosten, Barrierefreiheit zu.", "nachweis": "Zuordnung aller Anforderungen mit Bereich"},
+   {"afb": "II", "auftrag": "Formuliere zu einer Aufgabe vier prüfbare Kriterien und begründe jedes aus der Aufgabe.", "nachweis": "Vier Kriterien mit je einer Begründung"},
+   {"afb": "III", "auftrag": "Gewichte die Kriterien für einen neuen Fall und begründe die Reihenfolge.", "nachweis": "Gewichtete Liste mit Begründung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Kriterien ableiten vormachen", "lernende": "Lernende leiten aus einer Aufgabe Kriterien ab und prüfen, ob jedes prüfbar ist.", "methodik": "Lehrkraft zeigt gute und schwache Kriterien und denkt die Ableitung laut vor; Raster: prüfbar, begründet.", "zeit": "45 Min"},
+   {"titel": "Eigene Kriterien mit Rückmeldung", "lernende": "Lernende formulieren zu einer neuen Aufgabe Kriterien und begründen jedes aus der Aufgabe.", "methodik": "Lehrkraft gibt Rückmeldung am Raster; Lernende streichen Vorlieben, überarbeiten und sichern im Dateiordner.", "zeit": "45 Min"},
+   {"titel": "Gewichtung am Transfer", "lernende": "Lernende gewichten Kriterien für einen neuen Fall und vergleichen ihre Reihenfolge mit einer Partnerlösung.", "methodik": "Lehrkraft legt eine fiktive Gewichtung vor; Lernende prüfen sie und sichern ihr Urteil schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Beschreibung eines Projekts; Antwortraster mit Kriterium, Begründung, Gewicht",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Aufgabe lesen, Kriterien formulieren, begründen, gewichten",
+    "medium": "Papier: Antwortbogen",
+    "nachweis": "Antwortbogen belegt Kriterien, Begründung und Gewichtung"
+   },
+   "ka_hybrid": {
+    "material": "Aufgabe und Beschreibung eines Dienstes mit Datenschutzangaben; Vorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Linkdokument",
+    "abfolge": "Angaben sichten, Kriterien in Vorlage formulieren und gewichten, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Kriterien und Gewichtung; das Sichten der Angaben ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fachprojekt-Aufgabe und Vorlage für Katalog, Begründung und Gewichtung",
+    "zugang": "Aufgabe und Vorlage in der Lernplattform",
+    "abfolge": "Katalog in Phase 1, Zwischenstand sichern, Überarbeiten nach Rückmeldung in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Zwischenstände gesichert",
+    "nachweis": "Katalog mit Begründung und Gewichtung; Eigenleistung im Kurzgespräch zur Gewichtung"
+   }
+  },
+  "formatwahl": "Papier belegt Formulieren, Begründen und Gewichten. Soll auch das Sichten digitaler Angaben geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Kriterienkatalog für ein Fachprojekt",
+  "ampel": "ROT",
+  "lernprodukt": "Kriterienkatalog mit Begründungen und Gewichtung für ein Werkzeug im Fachprojekt",
+  "formativ": "Peer-Rückmeldung am Zwischenstand: prüfbar und begründet?; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende leiten ein Kriterium aus der Aufgabe ab und begründen die Gewichtung",
+  "ki_regel": {
+   "uebung": "KI-Kriterienvorschläge nur in der Übung; jeder Vorschlag begründet bewertet",
+   "material": "keine",
+   "live": "nicht vorgesehen: Der Katalog entsteht ohne KI",
+   "ohne_live": "Kurzgespräch zu Kriterium und Gewichtung ohne KI",
+   "nachweis": "entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Kriterien-Duell",
+  "ablauf": "Gruppen erhalten eine Aufgabe und stellen 6 Min. Kriterien auf. Dann tauschen sie Listen und streichen unbegründete Punkte.",
+  "moderation": "Jedes Kriterium braucht „weil“. Gewichtung durch Punktvergabe sichtbar machen.",
+  "leitfrage": "Welche Kriterien nennen Ihre Lernenden zuerst, und welche fehlen meist?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "nr": "3.2.1",
+ "titel": "Inhalte in verschiedenen Formaten bearbeiten, zusammenführen, präsentieren und veröffentlichen oder teilen",
+ "satz": "Ich kann Texte, Bilder, Daten und Ton zu einem stimmigen Produkt zusammenführen.",
+ "erklaerung": "Zusammenführen heißt auswählen, anpassen und ordnen. Einheitliche Schrift, Formate und Lautstärke machen aus Teilen ein Ganzes. Quellen werden mitgeführt.",
+ "beispiel": "Aus Interviewton, Fotos und Tabelle entsteht eine kurze Präsentation mit rotem Faden und Quellenfolie.",
+ "begriffe": [
+  ["Dateiformat", "Bestimmt Qualität, Größe und Bearbeitbarkeit, z. B. Bild, Ton oder PDF."],
+  ["Layoutvorlage", "Feste Gestaltungsregeln für Schrift, Farbe und Raster im ganzen Produkt."],
+  ["Export", "Fertige, weitergebbare Fassung, getrennt von der bearbeitbaren Arbeitsdatei."]
+ ],
+ "indikatoren": [
+  "führen mindestens drei Inhaltsarten (Text, Bild, Ton, Daten) in einem Produkt zusammen.",
+  "vereinheitlichen Schrift, Bildformat oder Lautstärke nachvollziehbar.",
+  "legen Arbeitsdatei und Export getrennt ab und nennen die Quellen."
+ ],
+ "stolpersteine": [
+  ["Collage statt Produkt", "Teile stehen nur untereinander. Struktur, roter Faden und Einheitlichkeit fehlen."],
+  ["Verlust durch Export", "Nur die Exportdatei existiert. Spätere Änderungen sind kaum möglich."]
+ ],
+ "koennen": [
+  "unterscheiden Dateiformate nach Qualität, Größe und Bearbeitbarkeit.",
+  "bedienen Import, Anordnung, Anpassung und Export in einem Werkzeug.",
+  "führen Text, Bild, Ton und Daten zu einem Produkt mit rotem Faden zusammen.",
+  "legen Quellen und Beteiligte offen und halten Arbeitsdatei und Export getrennt.",
+  "verbessern Zusammenhang und Lesbarkeit, auch wenn Teile schon fertig sind.",
+  "beurteilen begründet, ob aus Teilen ein stimmiges Produkt geworden ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Schul-Lernplattform (je Schule iServ, Moodle oder Teams)",
+   "warum": "Gemeinsame Dateien mit Rechten zeigen, wer was beitrug. Das erleichtert Zusammenführen und Rückfragen.",
+   "wie": "Gemeinsames Dokument mit Teilaufgaben anlegen, Rechte auf die Gruppe begrenzen, vor dem Export prüfen."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Feedback zum Zusammenführen einholen",
+  "erklaerung": "Nach dem eigenen Zusammenführen gibt KI als Coach Rückmeldung zu Aufbau und Lesbarkeit. Lernende entscheiden, was sie umsetzen.",
+  "beispiel": "Ein Team fragt die KI, wo der rote Faden seiner Präsentation bricht. Es ändert zwei Folien und vermerkt die Anregung.",
+  "tools": [],
+  "ampel": "GRÜN",
+  "indikatoren_ki": [
+   "holen KI-Feedback erst nach der eigenen Fassung ein.",
+   "benennen, welche KI-Hinweise sie umgesetzt haben und warum.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Seite mit einheitlichem Layout", "aktion": "Lernende führen Texte, Bilder und Tabelle auf einer Seite zusammen, indem sie ein Layout vereinheitlichen; Ergebnis: Seite mit Quellenangabe."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Interview und Bilder verbinden", "aktion": "Lernende verbinden Interviewton, Bilder und englischen Text, indem sie eine Präsentation aufbauen; Ergebnis: Präsentation mit Quellenfolie."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Reportage zusammenstellen", "aktion": "Lernende erstellen eine Reportage, indem sie Text, Fotos und Tonausschnitte ordnen; Ergebnis: Reportage mit rotem Faden."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Datenpräsentation erstellen", "aktion": "Lernende verbinden Tabelle, Diagramm und Erklärtext, indem sie Darstellung und Reihenfolge abstimmen; Ergebnis: Datenpräsentation."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Versuchsprotokoll zusammenführen", "aktion": "Lernende führen Messdaten, Diagramm, Foto und Auswertung zusammen, indem sie Beschriftungen angleichen; Ergebnis: einheitliches Protokoll."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Argumentationsplakat", "aktion": "Lernende erstellen ein Argumentationsplakat, indem sie Zitate, Bilder und eigene Thesen ordnen; Ergebnis: Plakat mit Quellen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Wahlanalyse und Betriebsbericht", "aktion": "PGW: Daten, Diagramme und Text zu einer Wahlanalyse verbinden; AuB: Fotos, Interviewton und Text einer Betriebserkundung zu einem Bericht zusammenführen."},
+  {"fach": "Religion", "jg": "5/6", "stufe": 0, "thema": "Porträt eines Glaubensortes", "aktion": "Lernende erstellen ein Porträt eines Glaubensortes, indem sie Fotos, Text und Interviewton zusammenführen; Ergebnis: Porträt mit Quellen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Digitale Ausstellung", "aktion": "Lernende erstellen eine digitale Ausstellung, indem sie Bilder, Titel und Texte zu einem Rundgang ordnen; Ergebnis: Rundgang mit Quellen."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Hörstück aus Aufnahmen", "aktion": "Lernende fügen eigene Aufnahmen zu einem Hörstück zusammen, indem sie Spuren schneiden und Lautstärken angleichen; Ergebnis: Hörstück."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Ausstellung zu einer Epoche", "aktion": "Lernende erstellen eine Ausstellung zu einer Epoche, indem sie Quellenbilder, Zeitzeugenton und Text ordnen; Ergebnis: Ausstellung mit Quellenliste."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Länderporträt zusammenführen", "aktion": "Lernende führen Karte, Diagramm, Foto und Text zu einem Länderporträt zusammen, indem sie Darstellung angleichen; Ergebnis: Porträt mit Quellen."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Beobachtungsbericht", "aktion": "Lernende führen Fotos, Messreihe und Beschreibung zu einem Beobachtungsbericht zusammen, indem sie Beschriftungen angleichen; Ergebnis: Bericht."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Stoffporträt aus vier Quellen", "aktion": "Lernende führen Text, Foto, Gefahrenzeichen und Datentabelle zu einem Stoffporträt zusammen, indem sie Quellen belegen; Ergebnis: Porträt mit Quellenliste."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektbericht zusammenführen", "aktion": "Lernende führen Text, Daten und Abbildungen zu einem Projektbericht zusammen, indem sie Gestaltung und Quellen vereinheitlichen; Ergebnis: Bericht."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Rückmeldung zu Aufbau", "aktion": "Lernende lassen sich Rückmeldung zu Aufbau und Lesbarkeit ihrer Seite geben, indem sie zwei Hinweise umsetzen; Ergebnis: Seite mit Änderungsvermerk."},
+  {"fach": "Englisch", "jg": "S1", "stufe": 3, "thema": "Roter Faden prüfen", "aktion": "Lernende lassen ihre englische Präsentation auf roten Faden prüfen, indem sie Hinweise bewerten; Ergebnis: Liste umgesetzter und verworfener Hinweise."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Übergänge in der Reportage", "aktion": "Lernende lassen sich Übergänge für ihre Reportage vorschlagen, indem sie Wirkung und Stimmigkeit prüfen; Ergebnis: überarbeitete Reportage."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Irreführende Darstellung prüfen", "aktion": "Lernende lassen eine Datenpräsentation auf irreführende Darstellung prüfen, indem sie Achsen und Titel korrigieren; Ergebnis: korrigierte Fassung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Protokoll auf Vollständigkeit", "aktion": "Lernende lassen ein Protokoll auf Vollständigkeit prüfen, indem sie jeden Hinweis an den Messdaten kontrollieren; Ergebnis: Prüfliste mit Entscheidung."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Logische Lücken im Plakat", "aktion": "Lernende lassen ihr Argumentationsplakat auf logische Lücken prüfen, indem sie Hinweise abwägen; Ergebnis: überarbeitetes Plakat mit Begründung."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Einseitigkeit und Bewerbungsmappe", "aktion": "PGW: Präsentation auf Einseitigkeit prüfen lassen, Gegenposition mit Quelle ergänzen; AuB: Bewerbungsmappe auf Stimmigkeit prüfen lassen, Hinweise abwägen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Porträt mit KI-Rückmeldung", "aktion": "Lernende vergleichen ihr Porträt mit einer ausgedruckten KI-Rückmeldung (unplugged), indem sie Hinweise markieren; Ergebnis: Übernommenes begründet."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Reihenfolge der Ausstellung", "aktion": "Lernende lassen die Reihenfolge ihrer Ausstellung kommentieren, indem sie Hinweise abwägen; Ergebnis: Reihenfolge mit Begründung der Änderung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Hörstück am Gehör prüfen", "aktion": "Lernende lassen sich Hinweise zu Lautstärke und Übergängen geben, indem sie diese am Gehör prüfen; Ergebnis: überarbeitetes Hörstück mit Notiz."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Ausstellung auf Quellen prüfen", "aktion": "Lernende lassen ihre Ausstellung auf Aufbau prüfen und kontrollieren Quellenangaben selbst; Ergebnis: Änderungsliste mit Belegen."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "Länderporträt prüfen lassen", "aktion": "Lernende lassen ein Länderporträt auf Stimmigkeit prüfen, indem sie Zahlenhinweise an amtlichen Quellen kontrollieren; Ergebnis: Prüfprotokoll."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Bericht auf Lesbarkeit prüfen", "aktion": "Lernende lassen einen Beobachtungsbericht auf Lesbarkeit prüfen, indem sie Fachaussagen selbst kontrollieren; Ergebnis: Bericht mit Änderungsvermerk."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "Stoffporträt prüfen lassen", "aktion": "Lernende lassen ein Stoffporträt auf Aufbau prüfen, indem sie Gefahrenangaben am Datenblatt kontrollieren; Ergebnis: Prüfliste mit Änderungen."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Projektbericht auf Aufbau prüfen", "aktion": "Lernende lassen ihren Projektbericht auf Aufbau und Lesbarkeit prüfen, indem sie Hinweise abwägen; Ergebnis: überarbeitete Fassung mit Vermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Zusammenführen von Text, Bild, Ton und Daten zu einem stimmigen Produkt.",
+  "sichtbar": {
+   "ergebnis": "Zusammengeführtes Produkt mit einheitlicher Gestaltung, Quellenangabe und Export liegt vor.",
+   "merkmale": [
+    "Mindestens drei Inhaltsarten sinnvoll geordnet, roter Faden erkennbar",
+    "Gestaltung vereinheitlicht: Schrift, Bildformat, Lautstärke",
+    "Quellen genannt, Arbeitsdatei und Export getrennt"
+   ]
+  },
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Ordne vier Dateien dem passenden Format zu und nenne je ein Merkmal: Qualität, Größe oder Bearbeitbarkeit.",
+    "nachweis": "Vier Zuordnungen mit je einem Merkmal"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Führe vorgelegten Text, Bild, Ton und Daten zu einem Produkt zusammen und vereinheitliche Schrift, Format und Lautstärke.",
+    "nachweis": "Produkt mit Quellenangabe; Arbeitsdatei und Export getrennt"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile zwei Fassungen eines neuen Produkts und begründe, welche stimmiger ist und was fehlt.",
+    "nachweis": "Begründetes Urteil mit zwei Kriterien"
+   }
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Zusammenführen vormachen",
+    "lernende": "Lernende ordnen Bausteine zu einem Produkt und notieren, was sie angleichen.",
+    "methodik": "Lehrkraft führt Bausteine laut denkend zusammen und stellt Material sowie Checkliste bereit: Reihenfolge, Gestaltung, Quellen.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigenes Produkt zusammenführen",
+    "lernende": "Lernende führen Bausteine zu einem Produkt zusammen, sichern Arbeitsdatei und Export und nennen Quellen.",
+    "methodik": "Lehrkraft stellt Bausteine und Werkzeuge bereit und gibt Rückmeldung zur Checkliste; Lernende überarbeiten.",
+    "zeit": "90 Min"
+   },
+   {
+    "titel": "Stimmigkeit am neuen Fall beurteilen",
+    "lernende": "Lernende beurteilen zwei Fassungen eines neuen Produkts und begründen, welche stimmiger ist.",
+    "methodik": "Lehrkraft legt zwei fiktive Fassungen vor; Lernende prüfen sie anhand der Checkliste und sichern das Urteil.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte Bausteine (Text, Bild, Tabelle, Tonprotokoll) und Layoutraster",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Bausteine auswählen, auf dem Raster anordnen, Quellen vermerken, Auswahl begründen",
+    "medium": "Papier: Layoutraster mit Klebe- und Schreibfeldern",
+    "nachweis": "Raster belegt Auswahl, Ordnung, Quellen; digitales Zusammenführen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Ordner mit Text-, Bild-, Ton- und Datendateien; Layoutvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Dateien öffnen, anpassen, zusammenführen, exportieren, Quellen vermerken",
+    "medium": "Digitales Produkt und Arbeitsdatei im Abgabeordner",
+    "nachweis": "Produkt und Arbeitsdatei belegen das Zusammenführen; die Bedienung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Bausteine nach Thema, Layoutvorlage, Checkliste mit Quellenfeld",
+    "zugang": "Material und Vorlagen in der Lernplattform; Gruppendokument mit Rechten",
+    "abfolge": "Zusammenführen, Zwischenstand sichern, Rückmeldung einholen, überarbeiten, exportieren",
+    "medium": "Arbeitsdatei, Export und Quellenliste im Abgabeordner",
+    "nachweis": "Portfolio belegt Produkt und Versionen; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Auswahl, Ordnung und Begründung. Soll auch das Zusammenführen selbst geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Zusammenführungs-Portfolio: Bausteine, Produkt, Versionen",
+  "ampel": "GELB",
+  "lernprodukt": "Produkt aus mindestens drei Inhaltsarten mit Quellenliste, Arbeitsdatei und Export",
+  "formativ": "Rückmeldung zur Zwischenfassung anhand der Checkliste; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende führen eine Stelle live zusammen und erläutern die Entscheidung",
+  "prozessdokumente": "Arbeitsdatei mit Zwischenständen geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI-Rückmeldung zu Aufbau und Lesbarkeit erst nach der eigenen Fassung erlaubt",
+   "material": "Keine vorgelegten KI-Ausgaben",
+   "live": "Live-KI erlaubt, nur für Rückmeldung zur eigenen Fassung; Lernende entscheiden",
+   "ohne_live": "Live-Zusammenführung und Kurzgespräch ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Bausteine zum Ganzen",
+  "ablauf": "Gruppen (3–4) erhalten je Mitglied einen Baustein (Text, Bild, Ton, Daten). In 10 Min. führen sie ihn zu einem Produkt zusammen. Rundgang: Wo bricht der rote Faden?",
+  "moderation": "Auf Vereinheitlichung achten: Schrift, Bildformat, Lautstärke. Quellenfolie einfordern.",
+  "leitfrage": "Woran erkennen Ihre Lernenden, ob aus Teilen ein Produkt geworden ist?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Bildungsplan nicht belegt.",
+  "Lernplattform in tool_mehrwert: Funktionen für gemeinsame Dateien und Rechte unterscheiden sich je System; vor Einsatz prüfen.",
+  "Rechteklärung beim Teilen nur als Grundlage benannt, keine Rechtsberatung.",
+  "Zeitangaben in der Vorbereitung sind Richtwerte."
+ ]
+}

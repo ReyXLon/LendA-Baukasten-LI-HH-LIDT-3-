@@ -1,0 +1,182 @@
+{
+ "nr": "3.1.2",
+ "titel": "Eine Produktion in verschiedenen Formaten planen, kontextbezogen anpassen, gestalten, präsentieren, veröffentlichen oder teilen, auch unter reflektierter Nutzung KI-gestützter Funktionen",
+ "satz": "Ich kann ein Produkt planen, im passenden Format gestalten und begründet teilen.",
+ "erklaerung": "Das Format folgt Ziel und Zielgruppe. Lernende planen mit Skript, Storyboard oder Skizze und gestalten danach das Produkt. Vor dem Teilen klären sie Rechte und Adressaten.",
+ "beispiel": "Mülltrennung wird als Infografik für den Flur und als Audiobeitrag erklärt. Beide haben einen Plan.",
+ "begriffe": [
+  ["Storyboard", "Skizzenfolge, die Bild, Ton und Text je Szene festlegt."],
+  ["Skript", "Geschriebener Sprechtext mit Zeitangaben und Regieanweisungen."],
+  ["Zielgruppe", "Menschen, für die das Produkt Form, Sprache und Länge bestimmt."]
+ ],
+ "indikatoren": [
+  "legen Ziel, Zielgruppe und Format vor der Produktion schriftlich fest.",
+  "erstellen Skript, Storyboard oder Skizze und setzen es im Produkt um.",
+  "begründen Format und Veröffentlichungsweg für ihr Produkt."
+ ],
+ "stolpersteine": [
+  ["Format nach Gewohnheit", "Immer die Präsentation, obwohl ein Audiobeitrag die Aussage besser trägt."],
+  ["Teilen ohne Klärung", "Fremde Bilder oder erkennbare Personen werden ohne Rechteklärung veröffentlicht."]
+ ],
+ "koennen": [
+  "unterscheiden Formate wie Infografik, Audio, Video und Webseite nach Stärken.",
+  "planen mit Skript, Storyboard oder Skizze, bevor sie produzieren.",
+  "gestalten ein Produkt im gewählten Format und passen es an die Zielgruppe an.",
+  "klären vor dem Teilen Rechte, erkennbare Personen und Adressaten.",
+  "halten einen Plan für verbindlich, ändern ihn aber, wenn die Wirkung es verlangt.",
+  "beurteilen begründet, ob Format und Veröffentlichungsweg zur Aussage passen."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Audacity",
+   "warum": "Kostenlos, lokal, ohne Anmeldung. Die Mehrspuransicht macht Sprache, Pausen und Schnitte sichtbar.",
+   "wie": "Sprache und Musik auf getrennte Spuren legen, Schnitte setzen, Projekt und Export getrennt speichern."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Planung unterstützen, Entscheidungen behalten",
+  "erklaerung": "KI kann Gliederungen, Skriptentwürfe und Bildideen vorschlagen. Lernende entscheiden, prüfen jeden Vorschlag und kennzeichnen KI-Anteile.",
+  "beispiel": "Eine Gruppe lässt sich eine Skriptgliederung vorschlagen. Sie streicht zwei Szenen, ergänzt eine eigene und vermerkt den KI-Anteil.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "kennzeichnen im Produkt oder Begleittext, welche Teile KI-gestützt entstanden.",
+   "begründen, wofür sie KI genutzt haben und wofür bewusst nicht.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Webseite planen", "aktion": "Lernende planen eine Webseite, indem sie Struktur und Navigation skizzieren; Ergebnis: Seitenplan mit Zielgruppe und umgesetzter Startseite."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englischer Audiobeitrag", "aktion": "Lernende produzieren einen englischen Audiobeitrag, indem sie Skript, Aufnahme und Schnitt planen; Ergebnis: Plan und fertiger Beitrag."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Hörspiel gestalten", "aktion": "Lernende gestalten ein Hörspiel, indem sie Szenen skripten, aufnehmen und mit Geräuschen ergänzen; Ergebnis: Skript und Hörspiel."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Erklärvideo zum Rechenweg", "aktion": "Lernende erstellen ein Erklärvideo, indem sie Storyboard, Rechenweg und Sprechtext planen; Ergebnis: Storyboard und Video."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Versuch dokumentieren", "aktion": "Lernende dokumentieren einen Versuch, indem sie eine beschriftete Fotoserie mit Messwerten gestalten; Ergebnis: Dokumentation für eine Zielgruppe."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Audiobeitrag zu einer Frage", "aktion": "Lernende planen einen Audiobeitrag zu einer philosophischen Frage, indem sie Skript und Leitfaden schreiben; Ergebnis: Skript und Aufnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Infografik und Berufsvideo", "aktion": "PGW: Infografik zu Haushaltsdaten mit Aussage und Quelle gestalten; AuB: Kurzvideo über einen Ausbildungsberuf für die Berufsorientierung planen und drehen."},
+  {"fach": "Religion", "jg": "5/6", "stufe": 0, "thema": "Feiertag präsentieren", "aktion": "Lernende präsentieren einen religiösen Feiertag, indem sie Zielgruppe, Format und Ablauf planen; Ergebnis: Plan und Präsentation."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Trickfilm produzieren", "aktion": "Lernende produzieren einen Trickfilm, indem sie Storyboard, Einzelbilder und Schnitt planen; Ergebnis: Storyboard und fertiger Film."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Audiobeitrag über ein Stück", "aktion": "Lernende planen einen Audiobeitrag über ein Musikstück, indem sie Skript, Hörbeispiele und Schnitt abstimmen; Ergebnis: Skript und Beitrag."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Erklärvideo zu einem Ereignis", "aktion": "Lernende planen ein Erklärvideo zu einem Ereignis, indem sie Storyboard und Quellenauswahl festlegen; Ergebnis: Storyboard und Video."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Infografik zu einer Region", "aktion": "Lernende gestalten eine Infografik zu einer Region, indem sie Aussage, Diagrammtyp und Quellenhinweis festlegen; Ergebnis: Plan und Infografik."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Beobachtung als Fotoplakat", "aktion": "Lernende dokumentieren das Wachstum einer Pflanze, indem sie Fotos aufnehmen und ein Plakat planen; Ergebnis: Plan und Plakat."},
+  {"fach": "Chemie", "jg": "7/8", "stufe": 1, "thema": "Sicherheitsplakat für den Fachraum", "aktion": "Lernende planen ein Sicherheitsplakat für den Fachraum, indem sie Zielgruppe, Zeichen und Text abstimmen; Ergebnis: Skizze und Plakat."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projekt dokumentieren", "aktion": "Lernende wählen für ihr Projekt ein Format, indem sie Ziel und Zielgruppe prüfen; Ergebnis: Plan und Produkt (Webseite oder Video) mit Begründung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Seitenstruktur prüfen", "aktion": "Lernende lassen sich Seitenstruktur und Texte vorschlagen, indem sie jeden Vorschlag prüfen; Ergebnis: Änderungsliste mit Begründung."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Skript auf Stil prüfen", "aktion": "Lernende lassen ein englisches Skript prüfen, indem sie Hinweise bewerten; Ergebnis: Liste übernommener und verworfener Hinweise."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Podcast-Gliederung vergleichen", "aktion": "Lernende vergleichen eine KI-Gliederung für einen Podcast mit ihrer eigenen, indem sie Lücken markieren; Ergebnis: begründete Endgliederung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Erklärskript auf Fehler prüfen", "aktion": "Lernende prüfen ein KI-Skript für ein Erklärvideo, indem sie jeden Rechenschritt nachrechnen; Ergebnis: korrigiertes Skript."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Versuchsbeschreibung vereinfachen", "aktion": "Lernende lassen eine Versuchsbeschreibung vereinfachen, indem sie Werte und Einheiten prüfen; Ergebnis: Vermerk der Fehler und korrigierter Text."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Gliederung zu einer Ethikfrage", "aktion": "Lernende lassen sich Gliederungen für ein Erklärvideo zu einer Ethikfrage vorschlagen, indem sie sie prüfen; Ergebnis: begründet geänderte Gliederung."},
+  {"fach": "PGW / AuB", "jg": "S2", "stufe": 3, "thema": "Texte für Infografik und Bewerbung", "aktion": "PGW: KI-Texte für eine Infografik auf Quellen und Einseitigkeit prüfen; AuB: KI-Entwurf eines Bewerbungsanschreibens in eigene Worte überarbeiten."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Präsentationsplan vergleichen", "aktion": "Lernende vergleichen ihren Präsentationsplan mit einem ausgedruckten KI-Vorschlag, indem sie Unterschiede begründen (unplugged); Ergebnis: Vergleichsnotiz."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Storyboard vergleichen", "aktion": "Lernende vergleichen KI-Storyboardideen mit eigenen Skizzen, indem sie Bildfolge und Schnitt prüfen; Ergebnis: begründet gewählte Bildfolge."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "Skriptideen für Musikpodcast", "aktion": "Lernende lassen sich Skriptideen für einen Musikpodcast vorschlagen, indem sie eigene Hörbeispiele ergänzen; Ergebnis: Skript mit KI-Vermerk."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Skript auf Fakten prüfen", "aktion": "Lernende prüfen ein KI-Skript für ein Erklärvideo, indem sie Daten und Aussagen an Quellen belegen; Ergebnis: korrigiertes Skript mit Belegen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Texte für eine Infografik", "aktion": "Lernende prüfen KI-Texte für eine Infografik, indem sie Zahlen mit amtlichen Quellen abgleichen; Ergebnis: Prüfprotokoll mit Korrekturen."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Erklärtext zu einem Vorgang", "aktion": "Lernende lassen sich einen Erklärtext zu einem Vorgang schreiben, indem sie fachliche Fehler markieren; Ergebnis: korrigierter Text mit Vermerk."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Erklärvideo-Skript prüfen", "aktion": "Lernende prüfen ein KI-Skript für ein Erklärvideo zu einer Reaktion, indem sie Formeln und Aussagen kontrollieren; Ergebnis: Fehlerliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Formatwahl für Projektergebnis", "aktion": "Lernende lassen sich Formate für ihr Projektergebnis vorschlagen, indem sie diese nach Zielgruppe prüfen; Ergebnis: begründete Formatentscheidung im Protokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Ein Produkt planen, im passenden Format gestalten und begründet teilen.",
+  "sichtbar": {
+   "ergebnis": "Plan, Produkt im gewählten Format und Veröffentlichungsweg mit Begründung liegen vor.",
+   "merkmale": [
+    "Plan vor der Produktion: Ziel, Zielgruppe und Format schriftlich",
+    "Produkt setzt den Plan um und passt zur Zielgruppe",
+    "Rechte und Weg zum Teilen geklärt und begründet"
+   ]
+  },
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Ordne drei Aussageziele je einem Format zu und nenne je ein Merkmal, das das Format trägt.",
+    "nachweis": "Drei Zuordnungen mit je einem Merkmal"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Erstelle zu einem Ziel einen Plan (Skript, Storyboard oder Skizze) und gestalte danach das Produkt im gewählten Format.",
+    "nachweis": "Plan und Produkt; Umsetzung des Plans erkennbar"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile zwei Veröffentlichungswege für ein vorgelegtes Produkt und begründe, welcher zu Zielgruppe und Rechten passt.",
+    "nachweis": "Begründete Wahl mit Bezug auf Zielgruppe und Rechte"
+   }
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Planen vormachen",
+    "lernende": "Lernende notieren zu einem Thema Ziel, Zielgruppe und Format und skizzieren einen Plan.",
+    "methodik": "Lehrkraft plant ein Beispiel laut denkend und stellt eine Planvorlage bereit: Ziel, Zielgruppe, Format, Szenen.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigenes Produkt gestalten",
+    "lernende": "Lernende planen ein Produkt, gestalten es nach ihrem Plan und halten Abweichungen fest.",
+    "methodik": "Lehrkraft stellt Thema und freigegebene Werkzeuge bereit und gibt Rückmeldung zum Plan; Lernende überarbeiten.",
+    "zeit": "90 Min"
+   },
+   {
+    "titel": "Weg zum Teilen begründen",
+    "lernende": "Lernende beurteilen Format und Weg zum Teilen für ein neues Produkt und begründen schriftlich.",
+    "methodik": "Lehrkraft legt ein fiktives Produkt mit Zielgruppe und Rechteangaben vor; Lernende sichern das Ergebnis schriftlich.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Thema mit Zielgruppe, Planvorlage, ausgedrucktes fiktives Produkt mit Rechteangaben",
+    "zugang": "Alles liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Plan erstellen, Produkt als Skizze ausführen, Veröffentlichungsweg begründen",
+    "medium": "Papier: Planvorlage und Antwortbogen",
+    "nachweis": "Plan, Skizze und Begründung sichtbar; digitale Gestaltung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Thema mit Zielgruppe, Planvorlage, vorab geprüfte Medienauswahl für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Plan anlegen, Produkt gestalten, Rechte vermerken, Weg zum Teilen begründen",
+    "medium": "Digitales Produkt und Planvorlage im Abgabeordner",
+    "nachweis": "Plan und Produkt belegen Planen und Gestalten; die Bedienung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Themenauftrag, Planvorlage und Kriterienraster für Peer-Rückmeldung",
+    "zugang": "Auftrag und Vorlagen in der Lernplattform; Medien aus Dateiordner",
+    "abfolge": "Planen, gestalten, Peer-Rückmeldung einholen, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Plan, Produkt und Überarbeitungsnotiz im Abgabeordner",
+    "nachweis": "Mappe belegt Plan, Produkt und Weg zum Teilen; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Planung und Begründung. Soll auch das Gestalten im Format geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Produktionsmappe: Plan, Produkt, Veröffentlichungsweg",
+  "ampel": "GELB",
+  "lernprodukt": "Produkt im gewählten Format mit Plan, Rechtevermerk und Begründung des Veröffentlichungswegs",
+  "formativ": "Rückmeldung zu Plan und Zwischenfassung anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende erläutern, wie sie ihren Plan umgesetzt und das Produkt gestaltet haben",
+  "prozessdokumente": "Plan und Überarbeitungsnotiz gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI darf Gliederungen und Ideen für den Plan liefern; Lernende prüfen jeden Vorschlag",
+   "material": "Keine vorgelegten KI-Ausgaben",
+   "live": "Live-KI erlaubt, nur für Planungsideen; Format und Aussage legen die Lernenden fest",
+   "ohne_live": "Kurzgespräch zum Produktionsweg ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Ein Thema, drei Formate",
+  "ablauf": "Gruppen (3–4) erhalten ein Thema und eine Zielgruppe. In 10 Min. skizzieren sie Plan für Infografik, Audio und Video, wählen ein Format und begründen es in 60 Sek.",
+  "moderation": "Planung vor Produktion. Auf Begründung bestehen: Welches Format trägt die Aussage?",
+  "leitfrage": "Wann ist in Ihrem Fach das Format selbst Teil der Fachaussage?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Bildungsplan nicht belegt.",
+  "Audiowerkzeug in tool_mehrwert: Version und Schulinstallation vor Einsatz prüfen.",
+  "Rechteklärung beim Teilen nur als Grundlage benannt, keine Rechtsberatung.",
+  "Zeitangaben in der Vorbereitung sind Richtwerte."
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "nr": "5.2.3",
+ "titel": "Geeignete digitale Technologien zur Problemlösung identifizieren und begründet auswählen",
+ "satz": "Ich kann Werkzeuge nach eigenen Kriterien vergleichen und meine Wahl begründen.",
+ "erklaerung": "Lernende vergleichen mindestens zwei Werkzeuge nach ihren Kriterien und erproben sie an einer Probeaufgabe. Sie begründen die Wahl mit Beobachtungen, nicht mit Gewohnheit.",
+ "beispiel": "Zwei Werkzeuge für ein Gruppenplakat werden mit einer Probeaufgabe getestet. Die Gruppe wählt eines wegen gemeinsamer Bearbeitung.",
+ "begriffe": [
+  ["Vergleichsmatrix", "Tabelle mit Werkzeugen in Spalten, Kriterien in Zeilen und Bewertung je Feld."],
+  ["Probeaufgabe", "Kleine echte Teilaufgabe, mit der ein Werkzeug vor der Wahl getestet wird."],
+  ["Begründete Wahl", "Entscheidung, die sich auf Kriterien und Testergebnisse stützt."]
+ ],
+ "indikatoren": [
+  "vergleichen zwei Werkzeuge in einer Matrix mit eigenen Kriterien.",
+  "erproben beide Werkzeuge an einer Probeaufgabe und notieren Ergebnisse.",
+  "begründen die Wahl in drei Sätzen mit Bezug auf Kriterien."
+ ],
+ "stolpersteine": [
+  ["Bekanntes gewinnt", "Das vertraute Werkzeug wird ohne Vergleich gewählt."],
+  ["Werbung als Quelle", "Funktionslisten der Anbieter ersetzen den eigenen Test nicht."]
+ ],
+ "koennen": [
+  "wissen, dass eine Wahl auf Kriterien und Test beruht, nicht auf Gewohnheit.",
+  "erstellen eine Vergleichsmatrix mit eigenen Kriterien.",
+  "testen Werkzeuge an einer Probeaufgabe und halten Ergebnisse fest.",
+  "prüfen Datenschutz-Angaben eines Dienstes in Einstellungen und Datenschutzerklärung.",
+  "unterscheiden Anbieterwerbung von eigener Beobachtung.",
+  "bleiben offen für ein Werkzeug, das nicht das vertraute ist.",
+  "beurteilen begründet, ob ihre Wahl für die Aufgabe geeignet war."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Empfehlungen kritisch bewerten",
+  "erklaerung": "KI empfiehlt Werkzeuge. Lernende prüfen, ob die Empfehlung zu ihren Kriterien passt, und testen selbst. 5/6: unplugged mit Karten.",
+  "beispiel": "Ein Kurs vergleicht die KI-Empfehlung mit seiner Matrix, benennt zwei Abweichungen und begründet die eigene Wahl.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "gleichen KI-Empfehlungen mit der eigenen Kriterienmatrix ab.",
+   "benennen, wo die KI-Empfehlung nicht zur Aufgabe passt.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Programmierumgebungen vergleichen", "aktion": "Lernende wählen eine Programmierumgebung, indem sie zwei mit Probeaufgabe und Matrix vergleichen; Ergebnis: Matrix und Wahl."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Aufnahmewerkzeug für Podcast", "aktion": "Lernende wählen ein Aufnahmewerkzeug, indem sie zwei für einen englischen Podcast testen; Ergebnis: Matrix mit Begründung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Schreibwerkzeug erproben", "aktion": "Lernende wählen ein Schreibwerkzeug, indem sie zwei an einem Textabschnitt erproben; Ergebnis: begründete Wahl."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Werkzeug für Funktionsgraphen", "aktion": "Lernende wählen ein Werkzeug für Funktionsgraphen, indem sie zwei an derselben Aufgabe testen; Ergebnis: Vergleich und Wahl."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Auswertungswerkzeug wählen", "aktion": "Lernende wählen ein Auswertungswerkzeug, indem sie Messdaten in zwei Werkzeugen darstellen; Ergebnis: Matrix mit Begründung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Pro und Contra ordnen", "aktion": "Lernende begründen eine Wahl, indem sie Pro- und Contra-Argumente für zwei Werkzeuge ordnen; Ergebnis: Argumentationsraster."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Dienste und Programme vergleichen", "aktion": "PGW: Dienste nach Kosten, Datennutzung und Nutzen für ein Schülerprojekt vergleichen; AuB: zwei Programme eines Berufsfeldes an einer Arbeitsaufgabe testen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Fairness und Teilhabe prüfen", "aktion": "Lernende wählen verantwortungsvoll, indem sie zwei Werkzeuge auf Fairness und Teilhabe prüfen; Ergebnis: Vergleich mit Entscheidung."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Plakat in zwei Werkzeugen", "aktion": "Lernende wählen ein Gestaltungswerkzeug, indem sie zwei an einem Plakat testen; Ergebnis: Plakatentwürfe und Wahl."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Notensatz oder Aufnahme", "aktion": "Lernende wählen ein Notensatz- oder Aufnahmewerkzeug, indem sie zwei mit einem Kurzstück erproben; Ergebnis: Matrix mit Wahl."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Werkzeug für Zeitleisten", "aktion": "Lernende wählen ein Werkzeug für eine Zeitleiste, indem sie zwei an denselben Quellen erproben; Ergebnis: Vergleich mit Wahl."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenwerkzeug wählen", "aktion": "Lernende wählen ein Kartenwerkzeug, indem sie zwei mit denselben Daten erproben; Ergebnis: Vergleichsmatrix."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Bestimmungshilfe wählen", "aktion": "Lernende wählen zwischen Bestimmungsbuch und digitaler Hilfe, indem sie beide an einer Pflanze testen; Ergebnis: Pro-Contra-Liste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Auswertung von Messdaten", "aktion": "Lernende wählen ein Werkzeug zur Auswertung, indem sie dieselben Versuchsdaten in zwei Werkzeugen darstellen; Ergebnis: Matrix."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Literaturverwaltung wählen", "aktion": "Lernende wählen ein Werkzeug für Literaturangaben, indem sie zwei an denselben Quellen erproben; Ergebnis: Matrix mit Begründung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "KI-Empfehlung gegen Matrix", "aktion": "Lernende prüfen KI-Werkzeugempfehlungen, indem sie diese an Probeaufgabe und Matrix messen; Ergebnis: Abgleich mit Urteil."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Empfehlung auf Englisch", "aktion": "Lernende vergleichen eine KI-Empfehlung mit ihrer Wahl, indem sie beide auf Englisch begründen; Ergebnis: Vergleichstext."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Belege für KI-Empfehlungen", "aktion": "Lernende prüfen KI-Empfehlungen, indem sie Aussagen auf Belege und Passung zur Aufgabe kontrollieren; Ergebnis: Prüfliste."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Auswahl rechnerisch prüfen", "aktion": "Lernende prüfen KI-Auswahlvorschläge, indem sie Ergebnisse zweier Werkzeuge rechnerisch vergleichen; Ergebnis: Befund."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Hinweise zur Werkzeugwahl", "aktion": "Lernende bewerten KI-Hinweise zur Werkzeugwahl, indem sie Messdaten auf beiden Wegen auswerten; Ergebnis: Vergleichsprotokoll."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Interessen hinter Empfehlungen", "aktion": "Lernende prüfen Empfehlungen als Argumente, indem sie Gründe und Interessen benennen; Ergebnis: Analyse."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Empfehlungen und Werbung", "aktion": "PGW: KI-Empfehlungen auf Werbeabsicht, Datennutzung, Kosten prüfen; AuB: KI-Empfehlung für ein Berufsprogramm an einer Arbeitsaufgabe testen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Wessen Interessen?", "aktion": "Lernende diskutieren Empfehlungen, indem sie fragen, wessen Interessen eine KI-Auswahl bedient; Ergebnis: Positionsblatt."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "KI-Werkzeugvorschläge testen", "aktion": "Lernende prüfen KI-Werkzeugvorschläge, indem sie diese an einer eigenen Gestaltungsaufgabe testen; Ergebnis: Testprotokoll."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Empfehlungen erproben", "aktion": "Lernende bewerten KI-Empfehlungen, indem sie zwei Werkzeuge mit einem Kurzstück erproben; Ergebnis: Bewertung."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Empfehlung Zeitleisten-Werkzeug", "aktion": "Lernende prüfen eine KI-Empfehlung für ein Zeitleisten-Werkzeug, indem sie diese an Quellen testen; Ergebnis: Testprotokoll."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Empfehlung Kartenwerkzeug", "aktion": "Lernende vergleichen eine KI-Empfehlung mit ihrer Matrix, indem sie das empfohlene Kartenwerkzeug testen; Ergebnis: Abweichungsliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Empfehlung zur Bestimmung", "aktion": "Lernende prüfen eine KI-Empfehlung zur Bestimmungshilfe, indem sie diese mit bekannten Arten testen; Ergebnis: Protokoll der Fehlbestimmungen."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Hinweise zur Auswertung", "aktion": "Lernende prüfen KI-Empfehlungen zur Datenauswertung, indem sie Versuchsdaten auf beiden Wegen darstellen; Ergebnis: Vergleich."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Empfehlung Literaturverwaltung", "aktion": "Lernende prüfen eine KI-Empfehlung für Literaturwerkzeuge, indem sie diese an Projektquellen testen; Ergebnis: Entscheidungsprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Zwei Werkzeuge nach Kriterien an einer Probeaufgabe testen und die Wahl begründen.",
+  "sichtbar": {
+   "ergebnis": "Vergleichsmatrix, Testergebnisse und begründete Wahl liegen vor.",
+   "merkmale": [
+    "Matrix mit eigenen Kriterien ausgefüllt",
+    "Wahl durch Test belegt, nicht durch Gewohnheit",
+    "Begründung bezieht Kriterien und Beobachtungen ein"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ergänze in einer vorgegebenen Matrix die Kriterien und nenne, wie jedes geprüft wird.", "nachweis": "Matrix mit Kriterien und Prüfweg"},
+   {"afb": "II", "auftrag": "Teste zwei Werkzeuge an der Probeaufgabe und trage die Ergebnisse in die Matrix ein.", "nachweis": "Ausgefüllte Matrix mit Testergebnissen"},
+   {"afb": "III", "auftrag": "Beurteile an einem neuen Fall, welches Werkzeug passt, und begründe die Wahl.", "nachweis": "Begründete Wahl mit Bezug auf Kriterien"}
+  ],
+  "vorbereitung": [
+   {"titel": "Vergleich vormachen", "lernende": "Lernende testen zwei Werkzeuge an einer Mini-Aufgabe und tragen Ergebnisse in eine Matrix ein.", "methodik": "Lehrkraft stellt zwei Werkzeuge und Matrix bereit und führt einen Test laut denkend vor.", "zeit": "45 Min"},
+   {"titel": "Eigener Vergleich mit Rückmeldung", "lernende": "Lernende vergleichen zwei Werkzeuge für eine neue Aufgabe und begründen ihre Wahl in drei Sätzen.", "methodik": "Lehrkraft gibt Rückmeldung an Matrix und Begründung; Lernende überarbeiten und sichern im Dateiordner.", "zeit": "45 Min"},
+   {"titel": "Wahl am Transfer begründen", "lernende": "Lernende entscheiden an einer neuen Aufgabe mit vorgelegten Testergebnissen und begründen die Wahl.", "methodik": "Lehrkraft legt Testergebnisse zweier Werkzeuge vor; Lernende werten sie nach Kriterien aus und sichern ihr Urteil.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Aufgabe, Beschreibung zweier Werkzeuge mit Testergebnissen; Matrixvorlage",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Kriterien festlegen, Ergebnisse eintragen, Wahl entscheiden und begründen",
+    "medium": "Papier: Matrix und Antwortbogen",
+    "nachweis": "Antwortbogen belegt Auswertung und Begründung; eigenes Testen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Zwei zugängliche Werkzeuge, Probeaufgabe und Matrixvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform; Links im Linkdokument",
+    "abfolge": "Beide Werkzeuge an der Probeaufgabe testen, Matrix füllen, Wahl begründen, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Matrix und Ergebnisdateien; das Testen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fachaufgabe, zwei Werkzeuge zur Wahl und Vorlage für den Vergleichsbericht",
+    "zugang": "Aufgabe und Vorlage in der Lernplattform",
+    "abfolge": "Kriterien und Test in Phase 1, Zwischenstand sichern, Entscheidung in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Zwischenstände gesichert",
+    "nachweis": "Bericht mit Matrix, Probeaufgabe und Entscheidung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Auswertung und Begründung der Wahl. Soll das Testen der Werkzeuge geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Werkzeugvergleich mit begründeter Entscheidung",
+  "ampel": "GELB",
+  "lernprodukt": "Vergleichsbericht: Kriterien, Matrix, Probeaufgabe und begründete Wahl zu einer Fachaufgabe",
+  "formativ": "Peer-Rückmeldung am Zwischenstand zur Matrix; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende erläutern ihren Test und begründen die Wahl mit Kriterien",
+  "ki_regel": {
+   "uebung": "KI-Empfehlungen üben: Abgleich mit der eigenen Matrix",
+   "material": "Vorgelegte KI-Empfehlung; die Passung wird an der Matrix geprüft",
+   "live": "Live-KI erlaubt, nur für Werkzeugideen; Test und Wahl selbst",
+   "ohne_live": "Kurzgespräch zu Test und Wahl ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Werkzeug-Probe",
+  "ablauf": "Paare erhalten zwei Werkzeuge und eine Mini-Aufgabe. In 10 Min. testen sie beide, füllen die Matrix aus und entscheiden.",
+  "moderation": "Erst testen, dann entscheiden. Begründung mit Matrix und Beobachtung einfordern.",
+  "leitfrage": "Woran erkennen Ihre Lernenden, dass sie ein Werkzeug gewählt und nicht nur gewohnt sind?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

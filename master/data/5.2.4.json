@@ -1,0 +1,147 @@
+{
+ "nr": "5.2.4",
+ "titel": "Digitale Umgebungen und Anwendungen für den persönlichen Gebrauch anpassen",
+ "satz": "Ich kann Ansicht und Bedienung so einstellen, dass ich damit gut arbeiten kann.",
+ "erklaerung": "Einstellungen, Vorlagen und Kurzbefehle sparen Zeit und senken Hürden. Lernende passen Anzeige und Bedienung an ihren Bedarf an, prüfen die Wirkung und achten auf Datenschutz-Einstellungen.",
+ "beispiel": "Eine Schülerin vergrößert die Schrift, richtet eine Vorlage für Arbeitsblätter ein und legt einen Kurzbefehl für Quellen an.",
+ "begriffe": [
+  ["Vorlage", "Vorbereitete Datei mit festem Aufbau für wiederkehrende Aufgaben."],
+  ["Kurzbefehl", "Tastenkombination oder Aktion, die mehrere Schritte zusammenfasst."],
+  ["Personalisierung", "Anpassung von Ansicht, Bedienung und Abläufen an eigene Bedürfnisse."]
+ ],
+ "indikatoren": [
+  "passen Ansicht oder Bedienung an und erklären den Nutzen.",
+  "richten eine Vorlage oder einen Kurzbefehl für einen wiederkehrenden Ablauf ein.",
+  "setzen eine Anpassung zurück und stellen den Ausgangszustand wieder her."
+ ],
+ "stolpersteine": [
+  ["Zu viele Änderungen", "Wer vieles auf einmal ändert, findet Standardfunktionen nicht mehr."],
+  ["Fremde Geräte", "Persönliche Anpassungen fehlen auf Schulgeräten, und die Arbeit stockt."]
+ ],
+ "koennen": [
+  "wissen, dass Einstellungen und Vorlagen Hürden senken und Zeit sparen.",
+  "öffnen Anzeige- und Zugänglichkeits-Einstellungen und passen Schrift und Kontrast an.",
+  "richten eine Vorlage für einen wiederkehrenden Ablauf ein.",
+  "legen einen Kurzbefehl an und testen ihn.",
+  "begrenzen Benachrichtigungen, um konzentriert zu arbeiten.",
+  "achten bei Anpassungen auf Datenschutz-Einstellungen.",
+  "beurteilen begründet, welche Anpassung nützt und welche nicht."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Anpassungsvorschläge einordnen",
+  "erklaerung": "KI schlägt Einstellungen oder Automatisierungen vor. Lernende prüfen jeden Schritt vorher, besonders Berechtigungen. 5/6: unplugged mit Karten.",
+  "beispiel": "Ein Kurs lässt Kurzbefehle vorschlagen, setzt einen um, verwirft zwei und notiert den Grund.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen vor der Umsetzung, welche Berechtigungen eine Anpassung verlangt.",
+   "erklären, warum sie einen KI-Vorschlag nicht umsetzen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Arbeitsumgebung einrichten", "aktion": "Lernende passen ihre Arbeitsumgebung an, indem sie Ansicht und Kurzbefehle einrichten und die Wirkung testen; Ergebnis: Vorher-nachher-Notiz."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Sprachhilfen einrichten", "aktion": "Lernende richten Sprachhilfen ein, indem sie Wörterbuch und Rechtschreibhilfe auf ihren Bedarf einstellen; Ergebnis: Einstellungsliste."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Schreibvorlage einrichten", "aktion": "Lernende richten eine Schreibvorlage ein, indem sie Schrift, Absätze und Ränder festlegen; Ergebnis: gespeicherte Vorlage."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Tabellenvorlage vorbereiten", "aktion": "Lernende richten eine Tabellenvorlage ein, indem sie Formeln, Formate und Diagramm vorbereiten; Ergebnis: wiederverwendbare Vorlage."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messprotokoll-Vorlage", "aktion": "Lernende richten eine Messprotokoll-Vorlage ein, indem sie Spalten, Einheiten und Diagramm festlegen; Ergebnis: Vorlage mit Testdaten."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Gewohnheiten prüfen", "aktion": "Lernende reflektieren Gewohnheiten, indem sie begründen, warum sie eine Einstellung ändern oder lassen; Ergebnis: begründete Entscheidungsliste."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Privatsphäre und Arbeitsplatz", "aktion": "PGW: Privatsphäre-Einstellungen eines Dienstes prüfen und begrenzen; AuB: Anzeige und Benachrichtigungen für einen digitalen Arbeitsplatz ergonomisch einstellen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Achtsamer Arbeitsplatz", "aktion": "Lernende gestalten ihren Arbeitsplatz achtsam, indem sie Benachrichtigungen begrenzen und die Wirkung beschreiben; Ergebnis: Kurzbericht."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Gestaltungsumgebung einrichten", "aktion": "Lernende richten ihre Gestaltungsumgebung ein, indem sie Arbeitsfläche, Werkzeuge und Kontrast anpassen; Ergebnis: Bildschirmfotos vorher und nachher."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Aufnahmeumgebung einrichten", "aktion": "Lernende richten ihre Aufnahmeumgebung ein, indem sie Lautstärkegrenzen und Vorlagen festlegen; Ergebnis: Vorlage mit Pegelgrenzen."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Recherche-Arbeitsplatz", "aktion": "Lernende richten einen Recherche-Arbeitsplatz ein, indem sie Lesezeichen, Ordner und Notizvorlage anlegen; Ergebnis: geordneter Arbeitsplatz."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenansicht anpassen", "aktion": "Lernende passen eine Kartenansicht an, indem sie Ebenen, Maßstab und Beschriftung einstellen; Ergebnis: gespeicherte Ansicht."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Beobachtungsvorlage", "aktion": "Lernende richten eine Beobachtungsvorlage ein, indem sie Spalten für Datum, Ort und Foto anlegen; Ergebnis: gespeicherte Vorlage."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Protokollvorlage Versuch", "aktion": "Lernende richten eine Protokollvorlage ein, indem sie Felder für Aufbau, Messwerte und Auswertung anlegen; Ergebnis: Vorlage."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Umgebung für die Seminararbeit", "aktion": "Lernende richten ihre Schreib- und Literaturumgebung für die Seminararbeit ein, indem sie Vorlagen und Kurzbefehle anlegen; Ergebnis: Vorlage."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Automatisierungen prüfen", "aktion": "Lernende prüfen KI-Vorschläge zu Automatisierungen, indem sie Berechtigungen und Nebenwirkungen kontrollieren; Ergebnis: Prüfliste."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Einstellungsvorschläge testen", "aktion": "Lernende passen Sprachhilfen an, indem sie KI-Einstellungsvorschläge testen und auswählen; Ergebnis: begründete Einstellungsliste."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "KI-Vorschläge zur Textvorlage", "aktion": "Lernende richten Textvorlagen ein, indem sie KI-Vorschläge zu Aufbau und Format prüfen; Ergebnis: Vorlage mit Prüfvermerk."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Vorschläge Tabellenvorlage", "aktion": "Lernende prüfen KI-Vorschläge zu Tabellenvorlagen, indem sie Formeln einzeln nachvollziehen; Ergebnis: korrigierte Vorlage."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "Auswertung automatisieren", "aktion": "Lernende automatisieren eine Auswertung, indem sie KI-Skriptvorschläge prüfen und gegen Handrechnung testen; Ergebnis: Testprotokoll."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "Selbstbestimmung und Voreinstellung", "aktion": "Lernende erörtern Selbstbestimmung, indem sie prüfen, wann KI-Voreinstellungen Entscheidungen lenken; Ergebnis: Erörterung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Funktionen und Datenfreigaben", "aktion": "PGW: KI-Funktionen eines Dienstes prüfen, Datenfreigaben kontrollieren; AuB: KI-Vorschläge für Abläufe am Arbeitsplatz auf Berechtigungen prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Selbst entscheiden", "aktion": "Lernende klären, was sie selbst entscheiden, indem sie KI-Vorschläge zu Einstellungen annehmen oder ablehnen; Ergebnis: begründete Liste."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "KI-Hinweise zu Arbeitsabläufen", "aktion": "Lernende prüfen KI-Vorschläge für Arbeitsabläufe, indem sie Eingriffe in ihren Gestaltungsprozess bewerten; Ergebnis: Bewertungsliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Tipps Aufnahmeeinstellung", "aktion": "Lernende testen KI-Vorschläge für Aufnahmeeinstellungen, indem sie Ergebnisse anhören; Ergebnis: Hörvergleich mit Entscheidung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Vorschläge Recherche-Setup", "aktion": "Lernende prüfen KI-Vorschläge zur Ordnung ihres Recherche-Arbeitsplatzes, indem sie diese erproben; Ergebnis: Auswahl mit Begründung."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Vorschläge Kartenansicht", "aktion": "Lernende prüfen KI-Vorschläge zur Kartenansicht, indem sie Einstellungen einzeln anwenden; Ergebnis: Vorher-nachher-Vergleich."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise Beobachtungsvorlage", "aktion": "Lernende prüfen KI-Vorschläge zur Beobachtungsvorlage, indem sie diese mit Testdaten befüllen; Ergebnis: überarbeitete Vorlage."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Vorlage für Protokolle", "aktion": "Lernende prüfen eine KI-Protokollvorlage, indem sie diese an einem Versuch testen; Ergebnis: korrigierte Vorlage."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "KI-Hinweise Arbeitsumgebung", "aktion": "Lernende prüfen KI-Hinweise zur Arbeitsumgebung, indem sie Berechtigungen und Datenfreigaben kontrollieren; Ergebnis: Entscheidungsprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Ansicht, Bedienung oder Vorlage für den eigenen Bedarf einstellen und die Wirkung prüfen.",
+  "sichtbar": {
+   "ergebnis": "Eine eingerichtete Anpassung mit dokumentierter Wirkung liegt vor.",
+   "merkmale": [
+    "Anpassung am Bedarf ausgerichtet und umgesetzt",
+    "Wirkung geprüft: Vorher und Nachher verglichen",
+    "Rücksetzen und Datenschutz bedacht"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Einstellungen für Anzeige oder Bedienung und beschreibe ihre Wirkung.", "nachweis": "Drei Einstellungen mit Wirkung"},
+   {"afb": "II", "auftrag": "Richte eine Anpassung (Ansicht, Vorlage, Kurzbefehl) ein, teste sie und setze sie zurück.", "nachweis": "Anpassung, Testergebnis, wiederhergestellter Ausgangszustand"},
+   {"afb": "III", "auftrag": "Beurteile, ob die Anpassung nützt, und begründe; nenne Risiko und Rücksetzweg.", "nachweis": "Urteil mit Begründung und Rücksetzweg"}
+  ],
+  "vorbereitung": [
+   {"titel": "Anpassung vormachen", "lernende": "Lernende richten nach der Vorführung eine Einstellung ein und notieren Wirkung und Rücksetzweg.", "methodik": "Lehrkraft führt Ansicht, Vorlage und Kurzbefehl vor; Raster: Bedarf, Einstellung, Wirkung, Rücksetzen.", "zeit": "45 Min"},
+   {"titel": "Eigene Anpassung einrichten", "lernende": "Lernende richten für einen eigenen Bedarf eine Anpassung ein und testen sie an einer Aufgabe.", "methodik": "Lehrkraft stellt Aufgabe und Geräte bereit und gibt Rückmeldung am Raster; Lernende verbessern ihre Anpassung.", "zeit": "45 Min"},
+   {"titel": "Anpassung am Transfer beurteilen", "lernende": "Lernende beurteilen Anpassungen für eine neue Aufgabe und nennen Risiken.", "methodik": "Lehrkraft legt ein Fallbeispiel mit mehreren Anpassungen vor; Lernende prüfen Nutzen und Datenschutz und sichern das Urteil.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fallbeschreibung mit Bildschirmfotos eines Geräts; Antwortraster",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Bedarf erkennen, Einstellungen wählen, Wirkung beschreiben, beurteilen",
+    "medium": "Papier: Antwortbogen",
+    "nachweis": "Antwortbogen belegt Planung und Urteil; das Einrichten bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Schulgerät oder Übungsumgebung mit Testaufgabe; Dokumentationsvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform",
+    "abfolge": "Bedarf notieren, Anpassung einrichten, an der Aufgabe testen, Wirkung dokumentieren, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage und Bildschirmfotos; das Einrichten ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Auftrag zu drei Anpassungen und Vorlage für den Vorher-nachher-Vergleich",
+    "zugang": "Auftrag und Vorlage in der Lernplattform",
+    "abfolge": "Anpassen und dokumentieren in Phase 1, Zwischenstand sichern, Vorlage einrichten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Zwischenstände gesichert",
+    "nachweis": "Dokumentation mit Vergleich; Eigenleistung im Kurzgespräch mit Vorführung"
+   }
+  },
+  "formatwahl": "Papier belegt Planung und Beurteilung von Anpassungen. Soll das Einrichten selbst geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Persönliche Arbeitsumgebung dokumentieren",
+  "ampel": "ROT",
+  "lernprodukt": "Dokumentation mit drei Anpassungen, Vorher-nachher-Vergleich und eingerichteter Vorlage",
+  "formativ": "Rückmeldung zur Nutzenbewertung am Zwischenstand; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende richten eine Anpassung vor, erklären Nutzen und Rücksetzweg",
+  "ki_regel": {
+   "uebung": "KI-Anpassungsvorschläge nur in der Übung; Berechtigungen vorher prüfen",
+   "material": "keine",
+   "live": "nicht vorgesehen: Die Anpassungen entstehen ohne KI",
+   "ohne_live": "Demonstration und Kurzgespräch ohne KI",
+   "nachweis": "entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Mein Arbeitsplatz in fünf Minuten",
+  "ablauf": "Teilnehmende passen in 5 Min. drei Einstellungen ihres Geräts an. Danach berichten sie im Paar, was Zeit spart und was sie zurücksetzen.",
+  "moderation": "Zurücksetzen mitdenken. Auf Datenschutz-Einstellungen gezielt hinweisen.",
+  "leitfrage": "Welche Anpassung würde Ihre Lernenden am meisten entlasten?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "nr": "6.1.3",
+ "titel": "Wirkungen digitaler Medien, medialer Darstellungsmuster und algorithmisch geprägter Informationsumgebungen analysieren, reflektieren und konstruktiv damit umgehen",
+ "satz": "Ich kann Darstellungsmuster analysieren und daraus eigene Umgangsregeln begründet ableiten.",
+ "erklaerung": "Medien zeigen Menschen in wiederkehrenden Mustern, etwa Rollenbildern. Empfehlungen können sie verstärken. Lernende analysieren Wirkungen, reflektieren die eigene Nutzung und planen Gegenmaßnahmen.",
+ "beispiel": "Eine Klasse zählt, wie Berufe und Geschlechter in Beiträgen vorkommen, und leitet drei Regeln für die eigene Nutzung ab.",
+ "begriffe": [
+  ["Rollenbild", "Wiederkehrende Darstellung, wie bestimmte Gruppen angeblich sind oder sein sollen."],
+  ["Filterblase", "Informationsumgebung, in der Empfehlungen vor allem Bekanntes und Passendes zeigen."],
+  ["Darstellungsmuster", "Typische Art, ein Thema oder Menschen immer ähnlich zu zeigen."]
+ ],
+ "indikatoren": [
+  "belegen ein Rollenbild durch Auszählen von mindestens drei Beispielen.",
+  "benennen eine mögliche Wirkung auf Selbstbild oder Meinung.",
+  "formulieren drei konkrete Umgangsregeln und begründen sie."
+ ],
+ "stolpersteine": [
+  ["Medien als Schuldige", "Wirkung ist nicht automatisch. Nutzung, Alter und Umfeld spielen mit."],
+  ["Regeln ohne Plan", "„Ich schaue weniger“ ist unkonkret. Besser: Quelle, Zeit und Gegenprobe festlegen."]
+ ],
+ "koennen": [
+  "wissen, dass Medien Menschen in wiederkehrenden Mustern zeigen.",
+  "erkennen Rollenbilder und belegen sie durch Auszählen von Beispielen.",
+  "unterscheiden mögliche von gesicherter Wirkung.",
+  "stellen Empfehlungen um, indem sie Interessen löschen oder Einstellungen ändern.",
+  "nehmen die Wirkung von Medien auf das eigene Selbstbild ernst.",
+  "beurteilen begründet, ob ein Informationsumfeld vielfältig oder einseitig ist.",
+  "legen Quelle, Zeit und Gegenprobe als eigene Umgangsregel fest."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Rollenbilder in KI-Ausgaben prüfen",
+  "erklaerung": "KI lernt aus vorhandenen Daten und kann Rollenbilder wiederholen. Lernende prüfen Ausgaben auf Muster. Unplugged: Fallkarten genügen.",
+  "beispiel": "Lernende lassen Bildbeschreibungen zu „Pflegekraft“ und „Ingenieur“ erzeugen, zählen Rollenmuster und vermuten Ursachen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "benennen Rollenmuster in KI-Ausgaben und vermuten begründet die Ursache.",
+   "formulieren eine Regel, wie sie KI-Ausgaben gegenprüfen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Empfehlungen und Interessen", "aktion": "Lernende stellen in einem Testprofil Interessen um, indem sie Empfehlungen protokollieren; Ergebnis: Regelkarte gegen einseitige Vorschläge."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Rollenbilder in Werbung", "aktion": "Lernende zählen Rollen in englischer Werbung, indem sie Strichlisten führen; Ergebnis: Bericht zu Rollenbild und eigener Umgangsregel."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Figuren in Kurzvideos", "aktion": "Lernende analysieren Figurendarstellung in Kurzvideo-Skripten, indem sie Merkmale auszählen; Ergebnis: Text zu Muster und Wirkung."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Häufigkeiten von Rollen", "aktion": "Lernende zählen Rollen in einer Beitragssammlung, indem sie Häufigkeiten tabellieren; Ergebnis: Säulendiagramm mit Deutung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Wer erklärt Physik?", "aktion": "Lernende zählen, wer in Physikbeiträgen auftritt, indem sie Sprecherrollen erfassen; Ergebnis: Auswertung mit Schluss zur Wirkung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Schönheitsideale und Selbstbild", "aktion": "Lernende prüfen ein Schönheitsideal in Beiträgen, indem sie Begründungen sammeln; Ergebnis: Pro-Kontra-Urteil zur Wirkung auf das Selbstbild."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Gruppen und Berufe im Bild", "aktion": "PGW: Darstellung von Gruppen in Beitragskarten auszählen, Wirkung erörtern; AuB: Berufe in Beitragskarten zählen, Rollenbilder mit Berufswahl verknüpfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Rollenbilder und Glaube", "aktion": "Lernende vergleichen mediale Darstellungen religiöser Gruppen, indem sie Muster auszählen; Ergebnis: Notiz zu Wirkung und Umgangsregel."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Körperbilder und Bearbeitung", "aktion": "Lernende vergleichen ein Beispielfoto vor und nach Bearbeitung, indem sie Eingriffe markieren; Ergebnis: Notiz zur Wirkung auf das Selbstbild."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Rollenbilder in Videoclips", "aktion": "Lernende analysieren Rollen in Videoausschnitten, indem sie Darstellungsmuster zählen; Ergebnis: Bericht zu Wirkung und Gegenprobe."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Frauenbilder auf Plakaten", "aktion": "Lernende vergleichen Rollenbilder auf Plakaten zweier Epochen, indem sie Darstellungen zählen; Ergebnis: Vergleich mit Deutung."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Bilder von Regionen", "aktion": "Lernende prüfen, wie eine Region in Beiträgen gezeigt wird, indem sie Motive zählen; Ergebnis: Muster und mögliche Folgen für Vorurteile."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Körperideale und Gesundheit", "aktion": "Lernende vergleichen Körperideale in Beiträgen mit biologischen Daten, indem sie Aussagen prüfen; Ergebnis: Urteil zur Wirkung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Bild der Chemie im Film", "aktion": "Lernende analysieren, wie Chemie in Filmszenen gezeigt wird, indem sie Muster sammeln; Ergebnis: Liste mit Sachprüfung und Wirkung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Informationsumgebung im Projekt", "aktion": "Lernende reflektieren ihre Informationsumgebung bei der Projektrecherche, indem sie Quellen zählen; Ergebnis: drei Regeln gegen Einseitigkeit."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Trainingsdaten und Muster", "aktion": "Lernende erklären an Beispieldaten, wie Verzerrung entsteht, indem sie Trainingsdaten auszählen; Ergebnis: Skizze zur Musterwiederholung."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Beschreibungen von Berufen", "aktion": "Lernende lassen KI englische Berufsbeschreibungen erzeugen, indem sie Pronomen zählen; Ergebnis: Auszählung mit Deutung der Muster."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Geschichten und Figuren", "aktion": "Lernende lassen KI Kurzgeschichten schreiben, indem sie Figurenrollen zählen; Ergebnis: Protokoll der Rollenmuster, Ursachen als Vermutung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Rollen in KI-Ausgaben zählen", "aktion": "Lernende erfassen Rollen in 20 KI-Ausgaben, indem sie Häufigkeiten tabellieren; Ergebnis: Diagramm mit Deutung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Beschreibungen von Forschenden", "aktion": "Lernende lassen KI Forschende beschreiben, indem sie Merkmale zählen; Ergebnis: Protokoll mit Vermutung zu den Datenquellen."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Vorurteile in KI-Antworten", "aktion": "Lernende prüfen KI-Antworten auf Vorurteile, indem sie Aussagen sammeln; Ergebnis: begründetes Urteil, ob Gleichbehandlung vorliegt."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Rollenmuster in KI-Ausgaben", "aktion": "PGW: KI-Beschreibungen von Gruppen auf Rollenmuster prüfen; AuB: KI-Berufsbeschreibungen auf Rollenbilder prüfen, Gegenprobe mit Berufsinfos."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Bilder religiöser Gruppen", "aktion": "Lernende prüfen KI-Beschreibungen religiöser Gruppen, indem sie Zuschreibungen markieren; Ergebnis: Protokoll mit Ursachenvermutung."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Porträts und Ideale", "aktion": "Lernende vergleichen KI-Porträts zu „schön“, indem sie Merkmale sammeln; Ergebnis: Notiz zu Idealbildern und Gegenentwurf."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Songtexte und Rollen", "aktion": "Lernende prüfen KI-Songtexte auf Rollenbilder, indem sie Zuschreibungen markieren; Ergebnis: Vergleich mit selbst geschriebenem Text."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Erzählungen über Gruppen", "aktion": "Lernende prüfen KI-Beschreibungen historischer Gruppen, indem sie Zuschreibungen markieren; Ergebnis: Urteil mit Quellenabgleich."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Bilder von Ländern", "aktion": "Lernende lassen KI Länder beschreiben, indem sie Klischees markieren; Ergebnis: Protokoll mit Gegenprobe an Daten."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI und Körperbilder", "aktion": "Lernende prüfen KI-Ausgaben zu Körper und Gesundheit, indem sie Annahmen markieren; Ergebnis: Korrektur mit Fachbezug."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Bild des Labors", "aktion": "Lernende lassen KI Laborszenen beschreiben, indem sie Klischees markieren; Ergebnis: Vergleich mit realer Laborarbeit."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Vorschläge und Einseitigkeit", "aktion": "Lernende prüfen KI-Vorschläge zur Projektfrage auf Einseitigkeit, indem sie Perspektiven zählen; Ergebnis: Entscheidung zur Nutzung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Mediale Darstellungsmuster analysieren und eigene Umgangsregeln begründet ableiten.",
+  "sichtbar": {
+   "ergebnis": "Auszählung, gedeutete Wirkung und begründete Umgangsregeln liegen vor.",
+   "merkmale": [
+    "Muster belegt: Beispiele ausgezählt",
+    "Wirkung als Möglichkeit formuliert, nicht als Gewissheit",
+    "Regeln konkret: Quelle, Zeit und Gegenprobe benannt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Benenne ein Darstellungsmuster in vorgelegten medialen Beiträgen; nenne zwei Beispiele.", "nachweis": "Muster mit zwei Belegen"},
+   {"afb": "II", "auftrag": "Analysiere mediale Beitragskarten: Zähle Rollen aus, werte die Häufigkeiten in einer Tabelle aus.", "nachweis": "Auszählung mit Tabelle und benanntem Muster"},
+   {"afb": "III", "auftrag": "Leite drei Umgangsregeln gegen einseitige Empfehlungen ab und begründe sie.", "nachweis": "Drei Regeln mit Begründung; Wirkung als Möglichkeit"}
+  ],
+  "vorbereitung": [
+   {"titel": "Muster auszählen vormachen", "lernende": "Lernende zählen Rollen in medialen Beitragskarten aus und halten das Muster fest.", "methodik": "Lehrkraft zählt eine Kartenreihe laut denkend aus und stellt Karten und Zählraster bereit.", "zeit": "45 Min"},
+   {"titel": "Eigene Analyse und Regeln", "lernende": "Lernende analysieren neue mediale Karten allein und leiten Umgangsregeln ab.", "methodik": "Lehrkraft stellt Karten bereit und gibt Rückmeldung zu Beleg und Schärfe der Regeln.", "zeit": "45 Min"},
+   {"titel": "Transfer auf ein neues Medium", "lernende": "Lernende analysieren ein ungeübtes mediales Angebot auf Darstellungsmuster; Regeln begründen.", "methodik": "Lehrkraft legt eine andere Beitragsform vor; das Ergebnis wird schriftlich gesichert.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckte fiktive Beitragskarten und Zählraster",
+    "zugang": "Karten liegen als Heft vor; keine Geräte nötig",
+    "abfolge": "Rollen auszählen, Muster benennen, Regeln ableiten",
+    "medium": "Papier: Antwortbogen mit Zähltabelle und Regelfeld",
+    "nachweis": "Bogen belegt Analyse und Regeln; digitale Einstellungen bleiben ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fiktive Beitragssammlung als Datei, Tabellenvorlage zum Auszählen",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Sammlung öffnen, Rollen auszählen, Muster benennen, Regeln ableiten",
+    "medium": "Digitale Tabellenvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Auszählung und Regeln; Arbeit am Material ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Beitragssammlung zu einem Thema, Auszählvorlage, Regelraster",
+    "zugang": "Sammlung und Vorlage in der Lernplattform",
+    "abfolge": "Auszählen in Phase 1, Zwischenstand sichern, Regeln überarbeiten, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Vorlage mit Auszählung und Regeln; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Auszählung, Deutung und Regeln. Soll die Arbeit an digitalen Sammlungen geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Muster auszählen und Umgangsregeln ableiten",
+  "ampel": "ROT",
+  "lernprodukt": "Auszählung zu einem Darstellungsmuster mit Deutung und drei begründeten Umgangsregeln",
+  "formativ": "Rückmeldung zum Zwischenstand: Belege und Schärfe der Regeln; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende analysieren ein mediales Muster ihrer Auszählung, begründen eine Regel",
+  "ki_regel": {
+   "uebung": "Keine eigene KI-Nutzung; Übung an Beitragskarten",
+   "material": "Keine",
+   "live": "Nicht vorgesehen: keine Live-KI",
+   "ohne_live": "Analyse und Regelbegründung vollständig ohne KI",
+   "nachweis": "Entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Rollenbild-Zählung",
+  "ablauf": "Gruppen (3–4) zählen in vorbereiteten Beitragskarten, wer welche Rolle bekommt. In 7 Min. werten sie aus und leiten eine Umgangsregel ab. Kurzes Plenum: Welche Regel trägt im Alltag?",
+  "moderation": "Zählen vor Deuten. Wirkungen als Möglichkeiten formulieren, nicht als Gewissheit.",
+  "leitfrage": "Woran erkennen Ihre Lernenden einen konstruktiven Umgang – und nicht nur Medienverzicht?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

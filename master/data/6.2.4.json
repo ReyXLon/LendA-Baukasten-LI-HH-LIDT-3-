@@ -1,0 +1,154 @@
+{
+ "nr": "6.2.4",
+ "titel": "Sensibilität gegenüber Deepfakes und KI-verstärkter Desinformation entwickeln",
+ "satz": "Ich kann bei unklarer Evidenz Herkunft prüfen und eine Handlung begründet entscheiden.",
+ "erklaerung": "Fälschungen werden besser; Bildfehler suchen reicht nicht. Lernende prüfen Herkunft, Kontext, Plausibilität. Bei offener Evidenz entscheiden sie: zurückstellen, weiter prüfen, melden.",
+ "beispiel": "Gedruckter Beitrag mit erfundener Sprecherin: Lernende prüfen Herkunft und Kontext und entscheiden über Weitergabe.",
+ "begriffe": [
+  ["Desinformation", "Absichtlich falsche oder irreführende Information, die täuschen oder beeinflussen soll."],
+  ["Deepfake", "Mit KI erzeugtes oder verändertes Bild, Video oder Audio, das echt wirken soll."],
+  ["Herkunftscheck", "Prüfung: wer zuerst veröffentlichte, in welchem Kontext, mit welcher Absicht."]
+ ],
+ "indikatoren": [
+  "führen einen Herkunftscheck an einem fiktiven Beitrag durch und protokollieren ihn.",
+  "begründen, warum „Fehler im Bild suchen“ allein nicht reicht.",
+  "entscheiden begründet: Weitergabe zurückstellen, weiter prüfen oder melden."
+ ],
+ "stolpersteine": [
+  ["Auge als Prüfinstanz", "Wer nur Bildfehler sucht, wird unsicher oder falsch sicher. Herkunft zählt."],
+  ["Alles ist Fake", "Pauschales Misstrauen entwertet echte Belege. Prüfen statt abwinken."]
+ ],
+ "koennen": [
+  "wissen, dass Bilder, Töne und Videos täuschend echt erzeugt oder verändert sein können.",
+  "führen einen Herkunftscheck durch: Erstveröffentlichung, Urheber, Kontext, Weg.",
+  "gleichen Beiträge mit unabhängigen Quellen und Faktenprüfungen ab.",
+  "halten Zweifel aus und geben Unbestätigtes nicht weiter.",
+  "entscheiden bei offener Evidenz: zurückstellen, weiter prüfen oder melden.",
+  "beurteilen begründet, ob ein Beitrag glaubwürdig, unbestätigt oder widerlegt ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "AiS.chat (Hamburg)",
+   "warum": "Lernende erleben: KI-Antworten klingen sicher, müssen aber belegt werden.",
+   "wie": "Sachfrage stellen, Aussagen mit Quellen abgleichen, Unbelegtes markieren; keine echten Personen."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: KI-verstärkte Desinformation einschätzen",
+  "erklaerung": "KI macht Täuschung billiger und schneller. Auch KI-Erkennungswerkzeuge irren. Herkunft und Quellen entscheiden, das Urteil bleibt offen.",
+  "beispiel": "Fiktive Fallkarten: Text, Bild, Tonspur. Lernende prüfen Herkunft, Kontext, Plausibilität und entscheiden über Weitergabe.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "erläutern, warum visuelle Erkennung unzuverlässig ist und Herkunftschecks zentral bleiben.",
+   "bewerten die Ausgabe eines Erkennungswerkzeugs als Hinweis, nicht als Beweis.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Metadaten und Herkunft", "aktion": "Lernende lesen Metadaten einer fiktiven Datei, indem sie Urheber und Datum prüfen; Ergebnis: Herkunftsprotokoll mit Entscheidung zur Weitergabe."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Englische Meldung prüfen", "aktion": "Lernende prüfen eine fiktive englische Meldung mit erfundener Sprecherin, indem sie die Erstquelle suchen; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Meldung: Herkunft prüfen", "aktion": "Lernende prüfen einen fiktiven Beitrag, indem sie Urheber, Datum und Kontext notieren; Ergebnis: Zwischenergebnis „unbestätigt“ mit nächstem Schritt."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Zahlenmeldung prüfen", "aktion": "Lernende prüfen eine fiktive Zahlenmeldung, indem sie Quelle und Berechnung klären; Ergebnis: Entscheidung zur Weitergabe mit Begründung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Experimentvideo prüfen", "aktion": "Lernende prüfen ein fiktives Experimentvideo, indem sie Herkunft und Plausibilität klären; Ergebnis: Protokoll mit Entscheidung."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Wann genügt Evidenz?", "aktion": "Lernende erörtern, wann Evidenz zum Urteil genügt, indem sie Fälle abwägen; Ergebnis: begründete Regel für Weitergabe und Zweifel."},
+  {"fach": "PGW / AuB", "jg": "7/8", "stufe": 1, "thema": "Gerücht und Anzeige prüfen", "aktion": "PGW: fiktive Gerüchtmeldung zu einem Schulthema prüfen, Handlung wählen; AuB: fiktive Stellenanzeige auf Herkunft prüfen, Meldeweg nennen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Gerüchte über Gruppen", "aktion": "Lernende prüfen ein fiktives Gerücht über eine Gruppe, indem sie Herkunft klären; Ergebnis: Entscheidung mit Blick auf Folgen für Betroffene."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bildherkunft recherchieren", "aktion": "Lernende recherchieren die Herkunft eines vorgelegten Fotos, indem sie die Erstveröffentlichung suchen; Ergebnis: Herkunftsprotokoll."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Audio-Statement prüfen", "aktion": "Lernende prüfen ein fiktives Audio-Statement einer erfundenen Sängerin, indem sie die Quelle klären; Ergebnis: Zwischenergebnis und nächster Schritt."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Historisches Foto prüfen", "aktion": "Lernende prüfen ein historisches Foto auf Herkunft und Kontext, indem sie die Entstehung klären; Ergebnis: Urteil belegt, unbestätigt oder widerlegt."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Katastrophenfoto prüfen", "aktion": "Lernende prüfen ein fiktives Katastrophenfoto, indem sie Ort, Datum und Erstquelle klären; Ergebnis: Entscheidung zur Weitergabe."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Tier-Sensationsmeldung", "aktion": "Lernende prüfen eine fiktive Sensationsmeldung zu einem Tier, indem sie Erstquelle und Plausibilität klären; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Experimentvideo zu Stoffen", "aktion": "Lernende prüfen ein fiktives Video zu einem Stoff auf Herkunft und Plausibilität; Ergebnis: Entscheidung mit Sicherheitshinweis, ohne Nachahmung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Quellenlage bei Zweifel", "aktion": "Lernende entscheiden bei unvollständiger Evidenz über die Verwendung einer Quelle, indem sie Herkunft prüfen; Ergebnis: Vermerk im Projekt."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "Grenzen von Erkennungswerkzeugen", "aktion": "Lernende prüfen mit Testfällen die Verlässlichkeit eines Erkennungswerkzeugs, indem sie Fehlalarme notieren; Ergebnis: Urteil: Hinweis, kein Beweis."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Englischer KI-Text prüfen", "aktion": "Lernende prüfen einen fiktiven englischen KI-Text mit erfundener Autorin, indem sie Belege suchen; Ergebnis: Protokoll und Entscheidung."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Meldung prüfen", "aktion": "Lernende prüfen eine fiktive KI-erzeugte Meldung, indem sie Quellenangaben nachsuchen; Ergebnis: Entscheidung: zurückstellen, prüfen, melden."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Erkennungsquote und Irrtum", "aktion": "Lernende berechnen mit gegebenen Werten, wie oft ein Erkennungswerkzeug irrt, indem sie Fehlalarme auswerten; Ergebnis: Urteil zur Aussagekraft."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Erklärvideo prüfen", "aktion": "Lernende prüfen ein fiktives KI-Erklärvideo zu Physik, indem sie Quellen und Plausibilität klären; Ergebnis: Entscheidung zur Weitergabe."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Vertrauen in Belege", "aktion": "Lernende erörtern, wie KI-Bilder das Vertrauen in Belege verändern, indem sie Positionen abwägen; Ergebnis: begründete Handlungsregel."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "KI-Meldung und Firmenmitteilung", "aktion": "PGW: fiktive KI-Meldung zu einem Schulthema prüfen, Meldeweg wählen; AuB: fiktive KI-Firmenmeldung auf Herkunft prüfen, Entscheidung begründen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Zitat einer Autorität", "aktion": "Lernende prüfen ein fiktives KI-Zitat einer erfundenen Autorität, indem sie Herkunft klären; Ergebnis: Urteil mit Blick auf Folgen."},
+  {"fach": "Kunst", "jg": "S1", "stufe": 3, "thema": "Herkunft eines KI-Fotos", "aktion": "Lernende prüfen ein fiktives KI-erzeugtes Foto auf Herkunft und Kontext, indem sie die Erstveröffentlichung suchen; Ergebnis: Herkunftsprotokoll."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Stimme und Herkunft", "aktion": "Lernende prüfen ein fiktives KI-Audio einer erfundenen Sängerin, indem sie Herkunft und Kontext klären; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Fälschungen früher und heute", "aktion": "Lernende vergleichen historische Fälschungen mit KI-Fälschungen, indem sie Prüfwege ordnen; Ergebnis: Urteil zur Herkunftsprüfung."},
+  {"fach": "Geographie", "jg": "S1", "stufe": 3, "thema": "KI-Satellitenmeldung prüfen", "aktion": "Lernende prüfen eine fiktive KI-Satellitenmeldung, indem sie Quelle und Plausibilität klären; Ergebnis: Entscheidung zur Weitergabe."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-Gesundheitsmeldung prüfen", "aktion": "Lernende prüfen eine fiktive KI-Gesundheitsmeldung, indem sie Studien suchen; Ergebnis: Entscheidung zur Weitergabe mit Begründung."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Warnmeldung zu Stoffen", "aktion": "Lernende prüfen eine fiktive KI-Warnmeldung zu einem Stoff, indem sie Herkunft und Datenblatt klären; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Quelle im Projekt prüfen", "aktion": "Lernende prüfen eine KI-erzeugte Quelle für ihr Projekt, indem sie Herkunft klären; Ergebnis: Entscheidung: verwenden, weiter prüfen, verwerfen."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Bei offener Evidenz Herkunft prüfen und eine begründete Handlungsentscheidung treffen.",
+  "sichtbar": {
+   "ergebnis": "Herkunftsprotokoll und begründete Handlungsentscheidung zu einem Beitrag liegen vor.",
+   "merkmale": [
+    "Herkunft, Kontext und Plausibilität geprüft und belegt",
+    "Zwischenergebnis ehrlich: belegt, unbestätigt oder widerlegt",
+    "Handlung begründet: zurückstellen, weiter prüfen oder melden"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Prüfschritte der Herkunftsprüfung und ordne sie einem fiktiven Beitrag zu.", "nachweis": "Drei Schritte mit Bezug zum Beitrag"},
+   {"afb": "II", "auftrag": "Prüfe einen fiktiven Beitrag auf Herkunft, Kontext und Plausibilität und protokolliere Fundstellen.", "nachweis": "Herkunftsprotokoll mit Fundstellen"},
+   {"afb": "III", "auftrag": "Entscheide bei offener Evidenz: zurückstellen, prüfen, melden; begründe, warum Fehler im Bild suchen nicht reicht.", "nachweis": "Entscheidung mit Begründung und nächstem Schritt"}
+  ],
+  "vorbereitung": [
+   {"titel": "Herkunftsprüfung vormachen", "lernende": "Lernende prüfen einen fiktiven Beitrag Schritt für Schritt und halten Zwischenergebnisse fest.", "methodik": "Lehrkraft prüft laut denkend; Fallkarte und Raster: Herkunft, Kontext, Plausibilität, Entscheidung.", "zeit": "45 Min"},
+   {"titel": "Eigenen Fall prüfen", "lernende": "Lernende prüfen einen neuen fiktiven Beitrag allein und entscheiden begründet.", "methodik": "Lehrkraft stellt eine Fallkarte bereit und rückmeldet Belege; „unbestätigt“ gilt als gültiges Ergebnis.", "zeit": "45 Min"},
+   {"titel": "Fall mit offener Evidenz", "lernende": "Lernende entscheiden an einem Fall mit offener Evidenz über die nächste Handlung.", "methodik": "Lehrkraft legt einen Fall ohne Auflösung vor; Lernende sichern Entscheidung und Begründung schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktive Fallkarte mit Beitragsauszug, Quellenhinweisen, Prüfraster",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Herkunft, Kontext, Plausibilität prüfen, entscheiden, begründen",
+    "medium": "Papier: Antwortbogen mit Prüfraster und Entscheidungsfeld",
+    "nachweis": "Bogen belegt Prüfung und Entscheidung; eigene Recherche bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fiktiver Beitrag mit Linkdokument zu Quellen, Dokumentationsvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Beitrag öffnen, Herkunft recherchieren, Fundstellen notieren, entscheiden",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Prüfung und Entscheidung; Recherche ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei fiktive Fälle, einer mit offener Evidenz; Prüfvorlage",
+    "zugang": "Fälle und Vorlage in der Lernplattform; Quellen aus dem Linkdokument",
+    "abfolge": "Prüfen in Phase 1, Zwischenstand sichern, überarbeiten, entscheiden, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Vorlage mit Prüfung und Entscheidung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Prüfung und Entscheidung am vorgelegten Fall. Soll die eigene Herkunftsrecherche geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Herkunftsprüfung und Handlungsentscheidung",
+  "ampel": "GELB",
+  "lernprodukt": "Prüfprotokoll zu zwei fiktiven Fällen mit Zwischenergebnis und begründeter Handlungsentscheidung",
+  "formativ": "Rückmeldung zum Zwischenstand: Belege und Zwischenergebnis; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende prüfen einen Schritt ihres Protokolls und begründen ihre Entscheidung",
+  "ki_regel": {
+   "uebung": "KI darf Prüfschritte erklären; Lernende belegen jede Aussage an Quellen",
+   "material": "Eine vorgelegte KI-Auskunft zum Fall ist Material und wird geprüft",
+   "live": "Live-KI erlaubt, nur um Prüfschritte zu üben; keine Echtheitsurteile",
+   "ohne_live": "Kurzgespräch zur Entscheidung ohne KI",
+   "nachweis": "Verlangt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Prüfkette statt Bauchgefühl",
+  "ablauf": "Gruppen (3–4) erhalten ausgedruckte, erfundene Beiträge ohne Auflösung. In 8 Min. arbeiten sie die Prüfkette Herkunft, Kontext, Plausibilität ab und notieren ein Zwischenergebnis. Danach Plenum: Was blieb unklar?",
+  "moderation": "Nie „Fehler suchen“ als Methode vorgeben. Zweifel aushalten; „unbestätigt“ ist ein gültiges Ergebnis. Keine realen Personen.",
+  "leitfrage": "Welche Prüfschritte beherrschen Ihre Lernenden, wenn kein Bildfehler zu sehen ist?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte.",
+  "Meldewege (Schule, Plattform) sind je Schule zu klären; nicht in fakten_belegt.md.",
+  "Eigenschaften des Werkzeugs im Feld tool_mehrwert sind nicht belegt; Eintrag aus Altfassung übernommen."
+ ]
+}

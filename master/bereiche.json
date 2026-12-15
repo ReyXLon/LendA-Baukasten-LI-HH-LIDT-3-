@@ -1,0 +1,243 @@
+{
+ "1": {
+  "name": "Suchen, Verarbeiten und Aufbewahren",
+  "orientierung": "Mit KI bewusst umgehen",
+  "datei": "F1_Suchen-Verarbeiten-Aufbewahren",
+  "teile": {
+   "1.1": {
+    "titel": "Suchen und Filtern",
+    "icon": "search"
+   },
+   "1.2": {
+    "titel": "Auswerten und Bewerten",
+    "icon": "check"
+   },
+   "1.3": {
+    "titel": "Speichern und Abrufen",
+    "icon": "box"
+   }
+  },
+  "icons": {
+   "search": "<svg viewBox=\"0 0 24 24\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5L21 21\"/></svg>",
+   "check": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 5-5\"/></svg>",
+   "box": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 8l9-5 9 5v9l-9 5-9-5z\"/><path d=\"M3 8l9 5 9-5M12 13v9\"/></svg>"
+  },
+  "kurztitel": {
+   "1.1.1": "Arbeits- und Suchinteressen klären",
+   "1.1.2": "Suchstrategien nutzen und weiterentwickeln",
+   "1.1.3": "In verschiedenen Umgebungen suchen",
+   "1.1.4": "Relevante Quellen identifizieren und zusammenführen",
+   "1.2.1": "Informationen und Daten kritisch bewerten",
+   "1.2.2": "Quellen im Abgleich mit Primärquellen bewerten",
+   "1.3.1": "Sicher und verantwortet speichern und abrufen",
+   "1.3.2": "Zusammenfassen, organisieren, aufbewahren",
+   "1.3.3": "Versionsverwaltung und Dokumentation"
+  }
+ },
+ "2": {
+  "name": "Kommunizieren und Kooperieren",
+  "orientierung": "KI kreativ anwenden und KI gezielt einsetzen",
+  "datei": "F2_Kommunizieren-und-Kooperieren",
+  "teile": {
+   "2.1": {
+    "titel": "Interagieren",
+    "icon": "chat"
+   },
+   "2.2": {
+    "titel": "Teilen",
+    "icon": "share"
+   },
+   "2.3": {
+    "titel": "Zusammenarbeiten",
+    "icon": "team"
+   },
+   "2.4": {
+    "titel": "Umgangsregeln kennen und einhalten",
+    "icon": "rules"
+   },
+   "2.5": {
+    "titel": "An der Gesellschaft aktiv teilhaben",
+    "icon": "civic"
+   }
+  },
+  "icons": {
+   "chat": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 5h16v11H9l-5 4z\"/></svg>",
+   "share": "<svg viewBox=\"0 0 24 24\"><circle cx=\"6\" cy=\"12\" r=\"2.2\" class=\"f\"/><circle cx=\"18\" cy=\"6\" r=\"2.2\" class=\"f\"/><circle cx=\"18\" cy=\"18\" r=\"2.2\" class=\"f\"/><path d=\"M8 11l8-4M8 13l8 4\"/></svg>",
+   "team": "<svg viewBox=\"0 0 24 24\"><circle cx=\"8\" cy=\"9\" r=\"3\"/><circle cx=\"16\" cy=\"9\" r=\"3\"/><path d=\"M2 20c0-3.5 3-5.5 6-5.5s6 2 6 5.5M12 14.8c1-.5 2-.8 4-.8 3 0 6 2 6 5.5\"/></svg>",
+   "rules": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 5-5\"/></svg>",
+   "civic": "<svg viewBox=\"0 0 24 24\"><path d=\"M3 20h18M5 20V10m4 10V10m6 10V10m4 10V10M2 10l10-6 10 6z\"/></svg>"
+  },
+  "kurztitel": {
+   "2.1.1": "Digital kommunizieren – mit und ohne KI-Unterstützung",
+   "2.1.2": "Kommunikationswege situationsgerecht wählen",
+   "2.2.1": "Dateien, Informationen und Links teilen",
+   "2.2.2": "Quellen angeben und KI-Beiträge kennzeichnen",
+   "2.3.1": "Digital zusammenarbeiten – mit und ohne KI-Koaktivität",
+   "2.3.2": "Gemeinsam an Dokumenten arbeiten",
+   "2.4.1": "Verhaltensregeln bei digitaler Interaktion anwenden",
+   "2.4.2": "Kommunikation der Umgebung anpassen",
+   "2.4.3": "Ethische Prinzipien: Transparenz, Fairness, Verantwortung",
+   "2.4.4": "Kulturelle Vielfalt in digitalen Umgebungen berücksichtigen",
+   "2.5.1": "Öffentliche und private Dienste nutzen",
+   "2.5.2": "Medienerfahrungen weitergeben",
+   "2.5.3": "Als selbstbestimmte Bürger:in aktiv teilhaben"
+  }
+ },
+ "3": {
+  "name": "Produzieren und Präsentieren",
+  "orientierung": "KI kreativ anwenden und KI aktiv mitgestalten",
+  "datei": "F3_Produzieren-und-Praesentieren",
+  "teile": {
+   "3.1": {
+    "titel": "Entwickeln und Produzieren",
+    "icon": "make"
+   },
+   "3.2": {
+    "titel": "Weiterverarbeiten und Integrieren",
+    "icon": "merge"
+   },
+   "3.3": {
+    "titel": "Rechtliche Vorgaben beachten",
+    "icon": "law"
+   }
+  },
+  "icons": {
+   "make": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 20l4-1L19 8l-3-3L5 16z\"/><path d=\"M14 7l3 3\"/></svg>",
+   "merge": "<svg viewBox=\"0 0 24 24\"><path d=\"M5 4v4a4 4 0 0 0 4 4h6a4 4 0 0 1 4 4v4\"/><circle cx=\"5\" cy=\"4\" r=\"1.6\" class=\"f\"/><circle cx=\"19\" cy=\"20\" r=\"1.6\" class=\"f\"/><path d=\"M19 4v4a4 4 0 0 1-4 4\"/></svg>",
+   "law": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3v18M5 7h14\"/><path d=\"M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z\"/><path d=\"M8 21h8\"/></svg>"
+  },
+  "kurztitel": {
+   "3.1.1": "Digitale Werkzeuge kennen und für Ideen nutzen",
+   "3.1.2": "Produktionen planen, gestalten und präsentieren",
+   "3.1.3": "Eigene Assistenten entwickeln",
+   "3.2.1": "Inhalte bearbeiten und zusammenführen",
+   "3.2.2": "Vorhandenes prüfen, anpassen und integrieren",
+   "3.3.1": "Urheberrecht und geistiges Eigentum verstehen",
+   "3.3.2": "Nutzungsrechte und Lizenzen beachten",
+   "3.3.3": "Persönlichkeitsrechte beachten",
+   "3.3.4": "KI-Regulierung kennen und berücksichtigen"
+  }
+ },
+ "4": {
+  "name": "Schützen und sicher Agieren",
+  "orientierung": "Mit KI bewusst umgehen und KI gezielt einsetzen",
+  "datei": "F4_Schuetzen-und-sicher-Agieren",
+  "teile": {
+   "4.1": {
+    "titel": "Sicher in digitalen Umgebungen agieren",
+    "icon": "shield"
+   },
+   "4.2": {
+    "titel": "Persönliche Daten und Privatsphäre schützen",
+    "icon": "lock"
+   },
+   "4.3": {
+    "titel": "Selbstregulation und soziale Kompetenzen",
+    "icon": "heart"
+   },
+   "4.4": {
+    "titel": "Natur und Umwelt schützen",
+    "icon": "leaf"
+   }
+  },
+  "icons": {
+   "shield": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z\"/><path d=\"M8.5 12l2.5 2.5 5-5\"/></svg>",
+   "lock": "<svg viewBox=\"0 0 24 24\"><rect x=\"5\" y=\"11\" width=\"14\" height=\"9\" rx=\"2\"/><path d=\"M8 11V8a4 4 0 0 1 8 0v3\"/><circle cx=\"12\" cy=\"15.5\" r=\"1.3\" class=\"f\"/></svg>",
+   "heart": "<svg viewBox=\"0 0 24 24\"><path d=\"M12 20s-7-4.4-9-9a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c-2 4.6-7 9-7 9z\"/></svg>",
+   "leaf": "<svg viewBox=\"0 0 24 24\"><path d=\"M5 19C5 10 11 5 20 5c0 9-5 15-14 15\"/><path d=\"M5 19c3-5 6-8 11-10\"/></svg>"
+  },
+  "kurztitel": {
+   "4.1.1": "Risiken und Gefahren erkennen",
+   "4.1.2": "Schutzstrategien entwickeln und anwenden",
+   "4.2.1": "Datensicherheit und reflektierte Dateneingabe",
+   "4.2.2": "Privatsphäre schützen, Daten sparen",
+   "4.2.3": "Sicherheitseinstellungen aktuell halten",
+   "4.2.4": "Jugend- und Verbraucherschutz berücksichtigen",
+   "4.3.1": "Problematische Nutzungsmuster vermeiden",
+   "4.3.2": "Digitale Technologien gesundheitsbewusst nutzen",
+   "4.3.3": "Technologien für Wohlergehen und Eingliederung",
+   "4.3.4": "Mensch und Maschine unterscheiden",
+   "4.4.1": "Umweltauswirkungen berücksichtigen"
+  }
+ },
+ "5": {
+  "name": "Problemlösen und Handeln",
+  "orientierung": "KI gezielt einsetzen und KI aktiv mitgestalten",
+  "datei": "F5_Problemloesen-und-Handeln",
+  "teile": {
+   "5.1": {
+    "titel": "Technische Probleme lösen",
+    "icon": "wrench"
+   },
+   "5.2": {
+    "titel": "Digitale Technologien bedarfsgerecht einsetzen",
+    "icon": "tools"
+   },
+   "5.3": {
+    "titel": "Eigene Stärken und Entwicklungsbereiche",
+    "icon": "growth"
+   },
+   "5.4": {
+    "titel": "Digitale Werkzeuge zum Lernen und Arbeiten",
+    "icon": "system"
+   },
+   "5.5": {
+    "titel": "Algorithmen erkennen und formulieren",
+    "icon": "algo"
+   }
+  },
+  "icons": {
+   "wrench": "<svg viewBox=\"0 0 24 24\"><path d=\"M14 6a4 4 0 0 0-5 5L3 17l4 4 6-6a4 4 0 0 0 5-5l-3 3-3-3z\"/></svg>",
+   "tools": "<svg viewBox=\"0 0 24 24\"><rect x=\"3\" y=\"4\" width=\"8\" height=\"7\" rx=\"1\"/><rect x=\"13\" y=\"4\" width=\"8\" height=\"7\" rx=\"1\"/><rect x=\"3\" y=\"13\" width=\"8\" height=\"7\" rx=\"1\"/><circle cx=\"17\" cy=\"16.5\" r=\"3.5\"/></svg>",
+   "growth": "<svg viewBox=\"0 0 24 24\"><path d=\"M4 20h16M6 20v-5M11 20v-9M16 20v-13\"/><path d=\"M5 11l6-5 4 3 5-5\"/></svg>",
+   "system": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"2.4\" class=\"f\"/><circle cx=\"5\" cy=\"6\" r=\"1.8\"/><circle cx=\"19\" cy=\"6\" r=\"1.8\"/><circle cx=\"5\" cy=\"18\" r=\"1.8\"/><circle cx=\"19\" cy=\"18\" r=\"1.8\"/><path d=\"M6.5 7l4 3.6M17.5 7l-4 3.6M6.5 17l4-3.6M17.5 17l-4-3.6\"/></svg>",
+   "algo": "<svg viewBox=\"0 0 24 24\"><rect x=\"9\" y=\"3\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M12 7v4M12 11H6v3M12 11h6v3\"/><rect x=\"3\" y=\"14\" width=\"6\" height=\"4\" rx=\"1\"/><rect x=\"15\" y=\"14\" width=\"6\" height=\"4\" rx=\"1\"/><path d=\"M6 18v2h12v-2\"/></svg>"
+  },
+  "kurztitel": {
+   "5.1.1": "Anforderungen an digitale Umgebungen formulieren",
+   "5.1.2": "Technische Probleme identifizieren",
+   "5.1.3": "Lösungen finden und Strategien entwickeln",
+   "5.2.1": "Digitale Technologien kennen und kreativ nutzen",
+   "5.2.2": "Anforderungen an Technologien formulieren und begründen",
+   "5.2.3": "Technologien begründet auswählen",
+   "5.2.4": "Digitale Umgebungen persönlich anpassen",
+   "5.3.1": "Eigene Entwicklungspotenziale erkennen",
+   "5.3.2": "Problemlösestrategien mit anderen teilen",
+   "5.3.3": "Assistive KI-Funktionen gezielt nutzen",
+   "5.4.1": "Digitale Lern- und Arbeitsmöglichkeiten bewerten",
+   "5.4.2": "Persönliches Lernsystem organisieren",
+   "5.5.1": "Prinzipien der digitalen Welt und maschinelles Lernen",
+   "5.5.2": "Algorithmische Strukturen erkennen",
+   "5.5.3": "Algorithmische Sequenzen planen und verwenden"
+  }
+ },
+ "6": {
+  "name": "Analysieren und Reflektieren",
+  "orientierung": "Mit KI bewusst umgehen",
+  "datei": "F6_Analysieren-und-Reflektieren",
+  "teile": {
+   "6.1": {
+    "titel": "Digitale Medien und Medienlogiken analysieren und bewerten",
+    "icon": "lens"
+   },
+   "6.2": {
+    "titel": "Gesellschaftliche Wirkungen digitaler Medien verstehen und reflektieren",
+    "icon": "society"
+   }
+  },
+  "icons": {
+   "lens": "<svg viewBox=\"0 0 24 24\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"M15.5 15.5L21 21\"/><path d=\"M7.5 10.5h6M10.5 7.5v6\"/></svg>",
+   "society": "<svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18\"/></svg>"
+  },
+  "kurztitel": {
+   "6.1.1": "Gestaltungsmittel und Darstellungsformen analysieren",
+   "6.1.2": "Algorithmisch beeinflusste Sichtbarkeit beurteilen",
+   "6.1.3": "Wirkungen medialer Darstellungsmuster reflektieren",
+   "6.2.1": "Vorteile und Risiken digitaler Services beurteilen",
+   "6.2.2": "Wirtschaftlichen Wandel und Zielkonflikte erfassen",
+   "6.2.3": "Politische Meinungsbildung und digitale Medien",
+   "6.2.4": "Sensibel gegenüber Deepfakes und Desinformation",
+   "6.2.5": "Soziale Integration und Teilhabe reflektieren"
+  }
+ }
+}

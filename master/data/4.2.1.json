@@ -1,0 +1,153 @@
+{
+ "nr": "4.2.1",
+ "titel": "Maßnahmen für Datensicherheit und gegen Datenmissbrauch, auch im Sinne einer reflektierten Dateneingabe, berücksichtigen",
+ "satz": "Ich kann Daten sichern und vor jeder Eingabe prüfen, was ich preisgebe.",
+ "erklaerung": "Datensicherheit heißt: Daten sichern, Zugriff begrenzen. Reflektierte Eingabe heißt: vor dem Tippen prüfen, wer es sieht und ob es nötig ist.",
+ "beispiel": "Eine Gruppe sichert ihr Portfolio an zwei Orten und streicht im Anmeldeformular freiwillige Angaben.",
+ "begriffe": [
+  ["Datensicherung", "Kopie wichtiger Dateien an getrenntem Ort, damit Verlust nicht alles zerstört."],
+  ["Datenmissbrauch", "Nutzung von Daten für Zwecke, denen Betroffene nicht zugestimmt haben."],
+  ["Reflektierte Dateneingabe", "Vor der Eingabe prüfen: Wer sieht das? Ist es nötig? Ist es sensibel?"]
+ ],
+ "indikatoren": [
+  "richten für eigene Arbeitsdateien eine Sicherung an zwei Orten ein und testen sie.",
+  "kennzeichnen in einem Formular Pflicht- und freiwillige Angaben.",
+  "begründen, welche Angaben sie bewusst nicht eingeben."
+ ],
+ "stolpersteine": [
+  ["Cloud gleich Sicherung", "Synchronisierte Dateien löschen sich mit. Eine Kopie liegt getrennt."],
+  ["Alles ausfüllen", "Formularfelder wirken wie Pflicht. Freiwillige Felder bleiben oft besser leer."]
+ ],
+ "koennen": [
+  "wissen, dass eine Sicherung getrennt vom Original liegen muss.",
+  "richten eine Sicherung an einem zweiten Ort ein und testen die Wiederherstellung.",
+  "schützen vertrauliche Dateien durch Zugriffsbegrenzung oder Passwortschutz.",
+  "unterscheiden Pflichtangaben von freiwilligen Angaben in Formularen.",
+  "halten Zurückhaltung bei der Eingabe für eine eigene Schutzmaßnahme.",
+  "beurteilen begründet, ob eine Angabe für den Zweck nötig ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "AiS.chat (Hamburg)",
+   "warum": "Schulisch bereitgestellter KI-Chat: Lernende üben bereinigte Eingaben im schulischen Rahmen.",
+   "wie": "Aufgabe mit Platzhaltern („[Name]“, „[Ort]“) senden, im Verlauf prüfen, ob Personenbezug blieb."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Eingaben bereinigen, bevor sie den Chat erreichen",
+  "erklaerung": "Eingaben in KI-Chats können gespeichert werden. Lernende ersetzen sensible Angaben durch Platzhalter; die Aufgabe bleibt lösbar.",
+  "beispiel": "Ein fiktiver Prompt enthält Name, Adresse und Krankheit. Lernende ersetzen alles Personenbezogene und prüfen, ob die Frage trägt.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "ersetzen in einem Beispielprompt alle personenbezogenen Angaben durch Platzhalter.",
+   "begründen, warum eine Eingabe in einen KI-Chat Folgen über den Chat hinaus haben kann.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Sicherungsplan erstellen", "aktion": "Lernende planen die Sicherung ihrer Arbeitsdateien, indem sie zwei Speicherorte festlegen und die Wiederherstellung testen; Ergebnis: Plan mit Testprotokoll."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Online form in English", "aktion": "Lernende füllen ein fiktives englisches Anmeldeformular aus, indem sie Pflicht- und freiwillige Felder trennen; Ergebnis: Formular mit begründeten Auslassungen."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Datenschutzhinweis lesen", "aktion": "Lernende fassen einen fiktiven Datenschutzhinweis zusammen, indem sie Zweck und Empfänger markieren; Ergebnis: Kurzfassung in einfacher Sprache."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Erkennbarkeit in Datentabellen", "aktion": "Lernende prüfen, wie viele Personen zu einer Merkmalskombination passen, indem sie fiktive Tabellen filtern; Ergebnis: Auswertung zur Erkennbarkeit."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Messreihen doppelt sichern", "aktion": "Lernende sichern Messreihen eines Versuchs an zwei Orten, indem sie Kopien vergleichen; Ergebnis: Protokoll zur Gleichheit beider Kopien."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Privates und Öffentliches", "aktion": "Lernende begründen, welche Angaben privat bleiben sollen, indem sie Fallbeispiele nach Zweck und Empfänger sortieren; Ergebnis: begründete Rangfolge."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Datenmissbrauch und Formulare", "aktion": "PGW: fiktiven Fall von Datenmissbrauch nach Folgen für Betroffene bewerten; AuB: Bewerbungsformular auf nötige und freiwillige Angaben prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Vertraulichkeit und Vertrauen", "aktion": "Lernende erörtern, was vertraulich bleiben soll, indem sie Fälle von Vertrauensbruch vergleichen; Ergebnis: begründete Regel."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Fotos veröffentlichen", "aktion": "Lernende entscheiden, welche Fotos eines Projekts sie zeigen, indem sie Erkennbarkeit prüfen; Ergebnis: Auswahl mit Begründung."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Aufnahmen sichern", "aktion": "Lernende sichern Aufnahmen ihres Projekts an zwei Orten, indem sie Dateien benennen und kopieren; Ergebnis: Sicherungsliste mit Testwiedergabe."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Akten früher, Daten heute", "aktion": "Lernende vergleichen historische Aufbewahrung von Akten mit digitaler Sicherung, indem sie Schutzziele zuordnen; Ergebnis: Tabelle zu Gefahr und Schutz."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Standortdaten auswerten", "aktion": "Lernende werten fiktive Bewegungsdaten aus, indem sie Orte und Zeiten verknüpfen; Ergebnis: Notiz, welche Standortangabe verzichtbar wäre."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Sensible Gesundheitsdaten", "aktion": "Lernende ordnen fiktive Daten einer Fitness-App nach Sensibilität, indem sie Zweck und Empfänger prüfen; Ergebnis: Ampelliste mit Eingabeentscheidung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Datenblätter mit Zugriffsrechten", "aktion": "Lernende legen eine Sammlung von Sicherheitsdatenblättern an, indem sie Ordner und Freigaben planen; Ergebnis: Ordnerplan mit Rechten."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektunterlagen sichern", "aktion": "Lernende sichern Projektunterlagen an zwei Orten, indem sie Zugriffsrechte für das Team festlegen; Ergebnis: Sicherungs- und Rechteplan."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Speicherung von KI-Eingaben", "aktion": "Lernende prüfen, was ein KI-Chat speichern könnte, indem sie den Datenschutzhinweis eines fiktiven Dienstes lesen; Ergebnis: Protokoll mit Fundstellen."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Prompt bereinigen (English)", "aktion": "Lernende bereinigen einen fiktiven englischen Prompt, indem sie persönliche Angaben durch Platzhalter ersetzen; Ergebnis: Prompt mit Änderungsliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Bewerbungsprompt bereinigen", "aktion": "Lernende bereinigen einen fiktiven Bewerbungsprompt, indem sie Personenangaben ersetzen und die Aufgabe prüfen; Ergebnis: Vorher-nachher-Vergleich."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "Anonymisierte Trainingsdaten", "aktion": "Lernende prüfen, ob anonymisierte Daten Personen erkennbar lassen, indem sie Merkmale kombinieren; Ergebnis: Auswertung mit Urteil zu KI-Trainingsdaten."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Versuchsbeschreibung bereinigen", "aktion": "Lernende bereinigen eine Versuchsbeschreibung vor der KI-Auswertung, indem sie Namen und Schulangaben entfernen; Ergebnis: bereinigter Prompt mit Begründung."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Eingabe und Verantwortung", "aktion": "Lernende erörtern, wer für Folgen einer KI-Eingabe mit Personendaten Verantwortung trägt, indem sie Fälle abwägen; Ergebnis: begründete Position."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Personendaten im KI-Chat", "aktion": "PGW: Eingaben mit Personenbezug in KI-Diensten nach Folgen bewerten; AuB: Kundendaten in einer Betriebsanfrage entfernen, bereinigten Prompt formulieren."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Vertrauliches und KI-Chat", "aktion": "Lernende erörtern Vertraulichkeit bei fiktiven Beratungsfällen, indem sie Fallkarten prüfen; Ergebnis: begründete Regel für Eingaben in KI-Chats."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Eigene Bilder und Bild-KI", "aktion": "Lernende prüfen, welche eigenen Bilder sie einer Bild-KI geben, indem sie Erkennbarkeit und Rechte klären; Ergebnis: Auswahlliste mit Begründung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Songtext-Anfrage bereinigen", "aktion": "Lernende bereinigen eine Songtext-Anfrage an einen KI-Chat, indem sie Namen und Orte ersetzen; Ergebnis: bereinigte Anfrage mit Begründung."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Zeitzeugenbericht anonymisieren", "aktion": "Lernende bereinigen eine Anfrage zu einem fiktiven Zeitzeugenbericht, indem sie Personenangaben ersetzen; Ergebnis: bereinigter Prompt und Abwägung."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Routenanfrage bereinigen", "aktion": "Lernende bereinigen eine Routenanfrage an einen KI-Chat, indem sie Wohnort und Schulweg verallgemeinern; Ergebnis: Vorher-nachher-Vergleich."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Gesundheitsfrage bereinigen", "aktion": "Lernende bereinigen eine Gesundheitsfrage an einen KI-Chat, indem sie Name und Krankheitsangaben ersetzen; Ergebnis: Prompt mit Platzhalterliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Laborunfall ohne Personen", "aktion": "Lernende bereinigen die Beschreibung eines Laborunfalls vor einer KI-Frage, indem sie Personen entfernen; Ergebnis: Eingabe mit Platzhaltern."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Eingaberegel fürs Projekt", "aktion": "Lernende legen für KI-Nutzung im Projekt eine Eingaberegel fest, indem sie Personendaten ausschließen; Ergebnis: Checkliste für das Projektteam."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Sichern: Dateien an zwei Orten sichern, Eingaben vor dem Absenden auf Notwendigkeit prüfen.",
+  "sichtbar": {
+   "ergebnis": "Gesicherte Dateien mit Testprotokoll und eine begründete Auswahl der Eingabe liegen vor.",
+   "merkmale": [
+    "Sicherung belegt: zwei Orte, Wiederherstellung getestet",
+    "Formular geprüft: Pflicht- und freiwillige Angaben getrennt",
+    "Eingabe begründet: Zweck, Empfänger und Sensibilität genannt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Kennzeichne in einem fiktiven Formular Pflichtangaben und freiwillige Angaben.", "nachweis": "Formular mit Kennzeichnung je Feld"},
+   {"afb": "II", "auftrag": "Sichere drei Übungsdateien an einem zweiten Ort und teste die Wiederherstellung.", "nachweis": "Sicherungsprotokoll mit Datum und Testergebnis"},
+   {"afb": "III", "auftrag": "Prüfe eine Eingabe auf Zweck und Empfänger und begründe, welche Angabe du nicht eingibst.", "nachweis": "Entscheidung je Angabe mit Begründung"}
+  ],
+  "vorbereitung": [
+   {"titel": "Sichern und prüfen vormachen", "lernende": "Lernende sichern Übungsdateien an zwei Orten und halten fest, welche Angaben ein Formular braucht.", "methodik": "Lehrkraft zeigt Sicherung und Wiederherstellung am Übungsgerät; Prüffrage: Wer sieht das? Ist es nötig?"},
+   {"titel": "Sicherungsplan anwenden", "lernende": "Lernende erstellen für eigene Arbeitsdateien einen Sicherungsplan, sichern und testen die Wiederherstellung.", "methodik": "Lehrkraft gibt Rückmeldung am Raster; Fehler bei der Wiederherstellung werden besprochen, der Plan wird überarbeitet."},
+   {"titel": "Transfer: neues Formular", "lernende": "Lernende prüfen ein neues Formular und einen Beispielprompt und begründen, was sie nicht eingeben.", "methodik": "Lehrkraft legt ein fiktives Formular und einen Beispielprompt vor; Sicherung als begründete Auswahlliste."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktives Formular und Fall zur Sicherung auf Papier",
+    "zugang": "Aufgabenheft; keine Geräte nötig",
+    "abfolge": "Pflichtangaben kennzeichnen, Sicherungsplan schreiben, Auswahl der Eingaben begründen",
+    "medium": "Papier: Formular und Antwortbogen",
+    "nachweis": "Plan und Begründung belegt; Sichern und Testen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsdateien, Formularvorlage und Beispielprompt, für alle gleich",
+    "zugang": "Dateiordner in schulischer Cloud oder Lernplattform",
+    "abfolge": "Dateien sichern, Wiederherstellung testen, Formular prüfen, Eingabe begründen",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Protokoll belegt Sicherung und Test; das Sichern ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Übungsdateien, Formularfälle und Vorlage für Sicherungsplan und Testprotokoll",
+    "zugang": "Material in der Lernplattform",
+    "abfolge": "Plan entwickeln, sichern, testen, Zwischenstand sichern, überarbeiten, abgeben",
+    "medium": "Digitale Mappe im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Mappe mit Plan, Testprotokoll, Eingabe-Checkliste; Eigenleistung in Demonstration"
+   }
+  },
+  "formatwahl": "Papier belegt Planung und Auswahl der Eingaben. Soll auch das Sichern und Wiederherstellen geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Datensicherheits-Mappe",
+  "ampel": "GELB",
+  "lernprodukt": "Mappe mit Sicherungsplan, Testprotokoll der Wiederherstellung und Checkliste zur Eingabe",
+  "formativ": "Rückmeldung zu Plan und Testprotokoll im Prozess; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende sichern eine Datei, stellen sie her und begründen eine Eingabeentscheidung",
+  "ki_regel": {
+   "uebung": "Schulischer KI-Chat übt bereinigte Eingaben; keine echten Personendaten",
+   "material": "Vorgelegter Beispielprompt mit Personenangaben ist Material und wird bereinigt",
+   "live": "Live-KI erlaubt, nur zum Testen bereinigter Eingaben im schulischen KI-Chat",
+   "ohne_live": "Demonstration und Kurzgespräch ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Prompt-Bereinigung",
+  "ablauf": "Gruppen (3–4) erhalten einen fiktiven Prompt mit versteckten Personenangaben. In 6 Min. streichen sie alles Sensible, setzen Platzhalter und prüfen, ob die Aufgabe lösbar bleibt.",
+  "moderation": "Erst Angaben markieren, dann streichen. Auch indirekte Hinweise (Ort, Klasse, Hobby) besprechen.",
+  "leitfrage": "Welche Angaben geben Ihre Lernenden heute schon routiniert preis, ohne sie zu hinterfragen?"
+ },
+ "_unsicher": [
+  "Speicherung von Eingaben variiert je Dienst; Datenschutzhinweis des genutzten Dienstes im Unterricht lesen.",
+  "Einsehbarkeit des Chat-Verlaufs für die Lehrkraft nicht belegt; aus tool_mehrwert entfernt.",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt."
+ ]
+}

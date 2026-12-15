@@ -1,0 +1,161 @@
+{
+ "nr": "1.1.4",
+ "titel": "Relevante Quellen identifizieren und zusammenführen",
+ "satz": "Ich kann passende Quellen auswählen und ihre Aussagen zusammenführen.",
+ "erklaerung": "Nicht jeder Treffer hilft. Lernende wählen Quellen nach Relevanz zur Leitfrage aus und halten Aussagen mit Fundstellen fest. Eine Tabelle führt sie zusammen und zeigt Widersprüche und Lücken.",
+ "beispiel": "Zu „Wohnungsnot in Hamburg“ wählen sie fünf Quellen. Die Tabelle nennt Aussage, Fundstelle und Bezug zur Leitfrage.",
+ "begriffe": [
+  ["Relevanz", "Eine Quelle ist relevant, wenn sie die Leitfrage direkt beantwortet oder belegt."],
+  ["Fundstelle", "Genauer Ort einer Aussage: Quelle, Datum, Seite oder Abschnitt, Link."],
+  ["Synthese", "Aussagen mehrerer Quellen zu einem Ergebnis verbinden, Widersprüche benennen."]
+ ],
+ "indikatoren": [
+  "wählen mindestens drei Quellen aus und begründen ihre Relevanz.",
+  "führen Aussagen mit Fundstellen in einer Tabelle zusammen.",
+  "benennen Widersprüche oder Lücken zwischen den Quellen."
+ ],
+ "stolpersteine": [
+  ["Sammeln statt Auswählen", "Zehn Links ohne Begründung ersetzen keine Auswahl."],
+  ["Fundstelle fehlt", "Ohne Ort der Aussage lässt sich später nichts prüfen oder zitieren."]
+ ],
+ "koennen": [
+  "wissen, dass Relevanz sich an der Leitfrage entscheidet, nicht an der Trefferposition.",
+  "erstellen eine Quellentabelle mit Aussage, Fundstelle und Relevanz.",
+  "führen Aussagen mehrerer Quellen zusammen und benennen Widersprüche.",
+  "unterscheiden Quellen, die die Frage beantworten, von bloß verwandten Quellen.",
+  "halten auch unbequeme Quellen fest, weil ein vollständiges Bild mehr zählt.",
+  "beurteilen begründet, ob ihre Quellenauswahl die Leitfrage ausgewogen abdeckt."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Quellenvorschläge nur mit Prüfung",
+  "erklaerung": "KI schlägt Quellen oder Zusammenfassungen vor. Lernende prüfen jede Quelle am Original und entscheiden: übernehmen, anpassen, verwerfen.",
+  "beispiel": "Ein Kurs lässt den KI-Chat der Schule fünf Quellen nennen, prüft sie einzeln und markiert „übernommen / angepasst / nicht verwendet“.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "markieren je KI-Vorschlag: übernommen, angepasst oder nicht verwendet.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Quellentabelle anlegen", "aktion": "Lernende führen Aussagen aus drei Quellen in einer Tabelle zusammen, indem sie Fundstellen eintragen; Ergebnis: Quellentabelle."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englische Quellen auswählen", "aktion": "Lernende wählen englische Quellen aus, indem sie Relevanz zur Leitfrage notieren; Ergebnis: Auswahl mit Begründung je Quelle."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Recherchemappe anlegen", "aktion": "Lernende legen eine Recherchemappe an, indem sie Quellen mit Aussage und Fundstelle ordnen; Ergebnis: Mappe mit Inhaltsübersicht."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Datensätze angleichen", "aktion": "Lernende führen Datensätze verschiedener Quellen zusammen, indem sie Einheiten und Zeiträume angleichen; Ergebnis: gemeinsame Tabelle."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messwerte bündeln", "aktion": "Lernende bündeln Messwerte aus drei Quellen, indem sie Messbedingungen und Fundstellen notieren; Ergebnis: Vergleichstabelle."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Pro und Contra sammeln", "aktion": "Lernende stellen Pro- und Contra-Argumente aus drei Quellen gegenüber, indem sie Fundstellen nennen; Ergebnis: Argumentetabelle."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Interessengruppen, Betriebe", "aktion": "PGW: Quellen verschiedener Interessengruppen auswählen, Relevanz in einer Tabelle begründen; AuB: Ausbildungsangaben dreier Betriebe zusammenführen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Positionen zusammenführen", "aktion": "Lernende führen Positionen aus drei Quellen zusammen, indem sie Aussage und Fundstelle gegenüberstellen; Ergebnis: Positionenübersicht."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Material-Board erstellen", "aktion": "Lernende stellen ein Material-Board aus Bildquellen zusammen, indem sie Herkunft und Eignung notieren; Ergebnis: Board mit Quellenliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Werkmaterial ordnen", "aktion": "Lernende ordnen Aufnahmen, Noten und Texte zu einem Werk, indem sie Fundstellen eintragen; Ergebnis: Tabelle zum Werk."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Perspektiven auf ein Ereignis", "aktion": "Lernende wählen aus fünf Quellen drei Perspektiven zu einem Ereignis aus, indem sie Relevanz begründen; Ergebnis: Tabelle mit Widersprüchen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Raumdossier zusammenführen", "aktion": "Lernende führen Karte, Statistik und Bericht zu einem Raum zusammen, indem sie Fundstellen eintragen; Ergebnis: Raumdossier."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Steckbrief aus Quellen", "aktion": "Lernende wählen drei Quellen zu einer Art aus, indem sie den Fachbezug prüfen; Ergebnis: Steckbrief mit Fundstellen."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Stoffangaben zusammenführen", "aktion": "Lernende führen Stoffangaben aus drei Quellen zusammen, indem sie Werte und Fundstellen notieren; Ergebnis: Stofftabelle mit Widersprüchen."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Quellenlage zur Projektfrage", "aktion": "Lernende wählen Quellen zur Projektfrage aus, indem sie Aussage, Fundstelle und Relevanz erfassen; Ergebnis: Quellenmappe mit Synthese."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Quellen prüfen", "aktion": "Lernende lassen KI Quellen vorschlagen und prüfen jede am Original; Ergebnis: Tabelle übernommen, angepasst oder nicht verwendet."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Englische KI-Zusammenfassung", "aktion": "Lernende markieren in einer englischen KI-Zusammenfassung belegte und unbelegte Aussagen; Ergebnis: markierter Text mit Quellenvermerk."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Mappe um KI-Vorschläge", "aktion": "Lernende ergänzen ihre Mappe um KI-Vorschläge, indem sie je Vorschlag übernommen oder verworfen vermerken; Ergebnis: Mappe mit Entscheidungsspalte."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Datenzusammenstellung", "aktion": "Lernende prüfen eine KI-Datenzusammenstellung, indem sie Zahlen mit den Originaltabellen abgleichen; Ergebnis: Abweichungsprotokoll."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Studienzusammenfassung", "aktion": "Lernende prüfen KI-Zusammenfassungen von Studien am Originalartikel, indem sie Verkürzungen markieren; Ergebnis: Korrekturliste."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "KI-Argumente prüfen", "aktion": "Lernende vergleichen KI-gelistete Argumente mit ihrer Tabelle, indem sie Belege suchen; Ergebnis: Tabelle ohne unbelegte Argumente."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "Fehlende Perspektiven", "aktion": "PGW: Interessengruppen einer KI-Quellenliste auf Lücken prüfen, Perspektiven ergänzen; AuB: KI-Betriebsübersicht mit Betriebsseiten abgleichen, Fehlendes ergänzen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Darstellungen prüfen", "aktion": "Lernende prüfen KI-Darstellungen mehrerer Religionen auf Einseitigkeit, indem sie Quellen abgleichen; Ergebnis: Liste mit Korrekturen."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bildquellen prüfen", "aktion": "Lernende prüfen KI-vorgeschlagene Bildquellen auf Herkunft und Rechte, indem sie Angaben suchen; Ergebnis: Liste verwendbarer Quellen."},
+  {"fach": "Musik", "jg": "S1", "stufe": 3, "thema": "KI-Werkübersicht prüfen", "aktion": "Lernende prüfen eine KI-Werkübersicht, indem sie Noten und Archivangaben abgleichen; Ergebnis: Fehlerliste mit Fundstellen."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Quellenliste prüfen", "aktion": "Lernende prüfen eine KI-Quellenliste zu einem Ereignis, indem sie Editionen suchen; Ergebnis: Liste existierender und erfundener Quellen."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Raumdaten prüfen", "aktion": "Lernende prüfen KI-Zahlen zu einem Raum, indem sie sie an Originaltabellen abgleichen; Ergebnis: Zusammenstellung mit Abweichungen."},
+  {"fach": "Biologie", "jg": "S1", "stufe": 3, "thema": "KI-genannte Studien prüfen", "aktion": "Lernende prüfen KI-genannte Studien zu einer Art, indem sie Titel und Aussage im Original suchen; Ergebnis: Vermerk je Studie."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Stoffangaben abgleichen", "aktion": "Lernende lassen KI Stoffangaben zusammenführen und gleichen sie mit Quellen ab; Ergebnis: Tabelle mit Quellenvermerk je Wert."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Quellenvorschläge prüfen", "aktion": "Lernende prüfen KI-Quellenvorschläge zur Projektfrage, indem sie Originale suchen; Ergebnis: Auswahlprotokoll mit Begründung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Relevante Quellen auswählen und ihre Aussagen mit Fundstellen zusammenführen.",
+  "sichtbar": {
+   "ergebnis": "Quellentabelle mit Auswahlbegründung, Fundstellen und Synthese liegt vor.",
+   "merkmale": [
+    "Auswahl an der Leitfrage begründet",
+    "Aussagen mit Fundstellen richtig zugeordnet",
+    "Widerspruch oder Lücke zwischen Quellen benannt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne zwei Quellen als relevant oder nur verwandt ein und nenne den Bezug zur Leitfrage.", "nachweis": "Zwei Einordnungen mit Bezug"},
+   {"afb": "II", "auftrag": "Wähle aus vier Quellen zwei aus und führe ihre Aussagen mit Fundstellen in einer Tabelle zusammen.", "nachweis": "Auswahlbegründung und Tabelle mit Fundstellen"},
+   {"afb": "III", "auftrag": "Beurteile, wie gut deine Auswahl die Leitfrage abdeckt, und benenne einen Widerspruch oder eine Lücke.", "nachweis": "Urteil mit benanntem Widerspruch oder Lücke"}
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Auswahl und Tabelle vormachen",
+    "lernende": "Lernende verfolgen eine Auswahl, tragen Aussage, Fundstelle und Relevanz ein und markieren einen Widerspruch.",
+    "methodik": "Lehrkraft wählt laut denkend aus fünf Quellen aus und stellt eine Tabellenvorlage bereit: Aussage, Fundstelle, Relevanz.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Eigene Quellenauswahl",
+    "lernende": "Lernende wählen zu einer neuen Leitfrage Quellen aus und führen ihre Aussagen mit Fundstellen zusammen.",
+    "methodik": "Lehrkraft stellt Quellenpool und Vorlage bereit und gibt Rückmeldung anhand der Kriterien; Lernende ergänzen verworfene Quellen mit Grund.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Transfer an neuem Thema",
+    "lernende": "Lernende führen zu einem Thema aus einem anderen Fach Quellen zusammen und begründen die Auswahl.",
+    "methodik": "Lehrkraft legt neues Thema und Quellenpool vor; Lernende arbeiten allein, Paare vergleichen Auswahl und Widersprüche.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausdruck: vier Quellenauszüge zu einer Leitfrage mit Herkunftsangabe",
+    "zugang": "Auszüge liegen als Heft vor; keine Geräte nötig",
+    "abfolge": "Auszüge lesen, zwei auswählen, Aussagen und Fundstellen eintragen, Widerspruch benennen",
+    "medium": "Papier: Antwortbogen mit Tabelle: Aussage, Fundstelle, Relevanz",
+    "nachweis": "Antwortbogen belegt Auswahl und Synthese; das digitale Zusammenführen bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Vorab geprüfter Quellenpool (Dateien oder Links) und Tabellenvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner oder Linkdokument",
+    "abfolge": "Quellen öffnen, auswählen, Aussagen mit Fundstellen eintragen, Widerspruch markieren, abgeben",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Tabelle zeigt Auswahl, Fundstellen und Synthese; das Zusammenführen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Eigene Fachfrage, Quellenpool, Mappenvorlage: Aussage, Fundstelle, Relevanz, Synthese",
+    "zugang": "Vorlage in der Lernplattform; Quellen frei oder aus Linkdokument",
+    "abfolge": "Auswählen in Phase 1, Zwischenstand sichern, Synthese überarbeiten in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Quellenmappe mit Synthese; Eigenleistung im Kurzgespräch zu einer Auswahlentscheidung"
+   }
+  },
+  "formatwahl": "Papier belegt Auswahl und Synthese an vorgelegten Quellen. Soll das eigene Zusammenführen digitaler Quellen geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Quellenmappe mit Synthese",
+  "ampel": "GELB",
+  "lernprodukt": "Quellenmappe (Aussage, Fundstelle, Relevanz) mit kurzer Synthese zu einer eigenen Fachfrage",
+  "formativ": "Rückmeldung zu Auswahl und Zwischenstand anhand der Kriterien; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende begründen eine Auswahlentscheidung und führen live zwei Aussagen zusammen.",
+  "prozessdokumente": "Das Auswahlprotokoll mit verworfenen Quellen geht als summativer Leistungsnachweis ein.",
+  "ki_regel": {
+   "uebung": "KI darf Quellen vorschlagen; jede Quelle wird am Original geprüft",
+   "material": "Eine vorgelegte KI-Quellenliste ist Material; ihre Angaben werden am Original geprüft",
+   "live": "Live-KI erlaubt, nur für Quellenvorschläge; Auswahl und Synthese erstellen Lernende selbst",
+   "ohne_live": "Kurzgespräch zur Auswahlentscheidung ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Quellen-Tabelle in 10 Minuten",
+  "ablauf": "Gruppen erhalten fünf Quellen zu einer Frage. Sie wählen drei aus, tragen Aussage und Fundstelle ein und markieren einen Widerspruch.",
+  "moderation": "Auf Begründung der Auswahl bestehen. Nicht-Verwendetes sichtbar lassen.",
+  "leitfrage": "Wie zeigen Ihre Lernenden, warum sie eine Quelle ausgewählt haben und eine andere nicht?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

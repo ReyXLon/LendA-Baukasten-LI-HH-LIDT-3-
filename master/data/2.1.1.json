@@ -1,0 +1,148 @@
+{
+ "nr": "2.1.1",
+ "titel": "Mit Hilfe verschiedener digitaler Kommunikationsmöglichkeiten kommunizieren, einschließlich der Unterstützung durch dialogorientierte KI-Systeme und Assistenzfunktionen",
+ "satz": "Ich kann über digitale Kanäle sachlich kommunizieren und mit Bezug auf andere antworten.",
+ "erklaerung": "Digitale Kommunikation läuft über Messenger, Forum, E-Mail und Videokonferenz. Lernende wählen den Kanal zum Anliegen, formulieren klar, antworten mit Bezug und halten Absprachen fest.",
+ "beispiel": "Eine Klasse diskutiert im Forum der Lernplattform eine Fachfrage. Jede Antwort greift einen Beitrag auf und nennt ein Argument.",
+ "begriffe": [
+  ["Asynchron", "Kommunikation mit Zeitversatz, etwa Forum oder E-Mail. Beiträge bleiben nachlesbar."],
+  ["Synchron", "Kommunikation in Echtzeit, etwa Videokonferenz oder Live-Chat."],
+  ["Bezugnahme", "Antwort, die ausdrücklich auf einen früheren Beitrag eingeht."]
+ ],
+ "indikatoren": [
+  "verfassen Forumsbeiträge mit These und Argument.",
+  "beziehen sich in Antworten sichtbar auf einen früheren Beitrag.",
+  "wählen für ihr Anliegen den passenden Kanal und halten Absprachen schriftlich fest."
+ ],
+ "stolpersteine": [
+  ["Beiträge nebeneinander", "Alle schreiben eigene Meinungen. Niemand antwortet. Es entsteht kein Gespräch."],
+  ["Kanal nach Gewohnheit", "Wichtige Absprachen landen im privaten Messenger und sind später nicht auffindbar."]
+ ],
+ "koennen": [
+  "wissen, dass Kanäle sich in Zeitversatz und Verbindlichkeit unterscheiden.",
+  "bedienen Forum, Nachrichten und Videokonferenz und halten Absprachen schriftlich fest.",
+  "unterscheiden asynchrone und synchrone Kommunikation und wählen die passende Form.",
+  "erkennen, wenn Antworten nur nebeneinanderstehen und keinen Bezug zum Beitrag nehmen.",
+  "nehmen die Sicht der Lesenden ein und bleiben auch bei Widerspruch sachlich.",
+  "beurteilen Beiträge nach Sachbezug, Argument und Ton.",
+  "achten auf eine verständliche Schreibweise, damit das Gespräch weitergeht."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Dialog führen, Antworten prüfen",
+  "erklaerung": "Dialogorientierte KI antwortet flüssig, aber nicht verlässlich. Lernende führen den Dialog mit Auftrag und prüfen jede Antwort.",
+  "beispiel": "Ein Schüler klärt im KI-Chat per Nachfrage einen Fachbegriff, markiert eine unbelegte Behauptung und prüft sie im Lehrbuch.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "formulieren Nachfragen, die eine KI-Antwort präzisieren oder hinterfragen.",
+   "belegen mit einer Quelle, welche KI-Aussage stimmt und welche nicht.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Kanäle vergleichen", "aktion": "Lernende vergleichen Messenger, Forum und E-Mail, indem sie Anliegen nach Zeitversatz und Verbindlichkeit zuordnen; Ergebnis: Kanaltabelle."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Forum Reply in English", "aktion": "Lernende antworten auf einen englischen Forumsbeitrag, indem sie ein Argument aufgreifen; Ergebnis: Antwort mit Bezugsformulierung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Sachliche Forenantwort", "aktion": "Lernende verfassen eine sachliche Antwort auf einen strittigen Beitrag, indem sie Ton und Argument prüfen; Ergebnis: überarbeitete Antwort."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Lösungsweg im Forum erklären", "aktion": "Lernende erklären einen Lösungsweg im Kursforum, indem sie Schritte nummerieren; Ergebnis: Beitrag, der eine Rückfrage beantwortet."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messabweichung diskutieren", "aktion": "Lernende diskutieren eine Messabweichung im Forum, indem sie auf zwei Beiträge Bezug nehmen; Ergebnis: Strang mit Zusammenfassung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Streitfrage im Forum", "aktion": "Lernende führen ein schriftliches Streitgespräch zu einer ethischen Frage, indem sie Thesen aufgreifen; Ergebnis: Forumsstrang mit Bezügen."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Positionen und Anfragen", "aktion": "PGW: Positionen zu einem Schulthema im Forum austauschen und Bezug nehmen; AuB: Anfrage nach einem Praktikumsplatz per E-Mail an einen Betrieb formulieren."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Dialog zu Wertfragen", "aktion": "Lernende tauschen sich respektvoll über eine Wertfrage aus, indem sie Beiträge aufgreifen; Ergebnis: Dialogprotokoll mit Bezugnahmen."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Bildkritik im Kursforum", "aktion": "Lernende kommentieren ein Werkfoto im Forum, indem sie eine Beobachtung und ein Argument nennen; Ergebnis: Kommentar mit Bezug zu einem Bildmerkmal."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Hörbeispiel besprechen", "aktion": "Lernende besprechen ein Hörbeispiel im Forum, indem sie Merkmale benennen und antworten; Ergebnis: begründeter Kommentar mit Bezug."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Quellendeutung im Forum", "aktion": "Lernende diskutieren die Deutung einer Quelle im Forum, indem sie Aussagen belegen und antworten; Ergebnis: Strang mit belegten Beiträgen."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Kartenfrage im Forum", "aktion": "Lernende klären eine Frage zu einer Karte im Forum, indem sie Angaben nennen und nachfragen; Ergebnis: Beitrag mit beantworteter Rückfrage."},
+  {"fach": "Biologie", "jg": "5/6", "stufe": 0, "thema": "Beobachtungen austauschen", "aktion": "Lernende tauschen Beobachtungen aus dem Schulgarten unplugged auf Zetteln aus, indem sie schriftlich antworten; Ergebnis: Antwortkette."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Rückfragen zum Versuch", "aktion": "Lernende klären Rückfragen zu einem Versuchsprotokoll im Forum, indem sie auf den Beitrag Bezug nehmen; Ergebnis: geklärte Rückfragen."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektabsprachen im Team", "aktion": "Lernende klären Projektabsprachen im Kursforum, indem sie Entscheidungen festhalten; Ergebnis: Absprachenliste mit Zuständigkeiten."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Dialog prüfen", "aktion": "Lernende führen einen KI-Dialog zu einem Fachbegriff, indem sie nachfragen; Ergebnis: Protokoll mit geprüften und belegten Aussagen."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Gespräch mit einer KI üben", "aktion": "Lernende üben ein englisches Gespräch mit einer KI, indem sie Nachfragen stellen; Ergebnis: Protokoll mit markierten Fehlern der KI."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort auf Ton prüfen", "aktion": "Lernende prüfen eine KI-Antwort auf Sachbezug und Ton, indem sie Aussagen markieren; Ergebnis: eigene überarbeitete Fassung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung nachrechnen", "aktion": "Lernende lassen sich einen Lösungsweg von einer KI erklären, indem sie jeden Schritt nachrechnen; Ergebnis: Protokoll mit gefundenen Fehlern."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Antwort zur Messabweichung", "aktion": "Lernende prüfen eine KI-Antwort zur Messabweichung, indem sie Aussagen am Versuchsprotokoll belegen; Ergebnis: markierte Antwort mit Urteil."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "KI als Gesprächspartner", "aktion": "Lernende führen mit einer KI ein Streitgespräch zu einer ethischen Frage, indem sie Behauptungen prüfen; Ergebnis: Protokoll mit Prüfurteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Dialog und Bewerbung", "aktion": "PGW: KI-Dialog zu einer politischen Frage führen, Aussagen prüfen; AuB: KI-Entwurf einer Bewerbungs-E-Mail prüfen und selbst überarbeiten."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Antwort zu Glaubensfragen", "aktion": "Lernende fragen eine KI zu einer Glaubensfrage, indem sie nachhaken; Ergebnis: Vergleich mit einem Fachtext und Urteil zur Verlässlichkeit."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bildbeschreibung prüfen", "aktion": "Lernende lassen ein Werk von einer KI beschreiben, indem sie Aussagen am Bild abgleichen; Ergebnis: markierte Beschreibung mit Korrekturen."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu einem Werk", "aktion": "Lernende befragen eine KI zu einem Werk, indem sie Angaben im Notentext oder Lexikon prüfen; Ergebnis: Protokoll belegter Aussagen."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Dialog zur Quellenlage", "aktion": "Lernende befragen eine KI zu einem Ereignis, indem sie Aussagen an einer Quelle belegen; Ergebnis: Protokoll mit Prüfurteil."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu einem Raum", "aktion": "Lernende befragen eine KI zu einem Raum, indem sie Angaben im Atlas prüfen; Ergebnis: Protokoll mit Korrekturen."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "KI-Antwort zu Lebewesen", "aktion": "Lernende prüfen eine KI-Antwort zu einem Lebewesen, indem sie Aussagen im Lehrbuch belegen; Ergebnis: Tabelle mit richtig, falsch, unbelegt."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Antwort zum Versuchsablauf", "aktion": "Lernende prüfen eine KI-Antwort zu einem Versuchsablauf, indem sie Sicherheitshinweise abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "Fragestellung im KI-Dialog", "aktion": "Lernende schärfen im KI-Dialog ihre Projektfrage, indem sie Vorschläge prüfen; Ergebnis: Fragestellung mit Prüfprotokoll."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Beitrag im digitalen Kanal verfassen und mit Bezug auf einen anderen Beitrag antworten",
+  "sichtbar": {
+   "ergebnis": "Beitrag und Antwort liegen im Kanal vor; die Antwort bezieht sich auf einen konkreten Beitrag.",
+   "merkmale": [
+    "Beitrag sachlich: These und Argument erkennbar",
+    "Bezugnahme belegt: Antwort greift einen Punkt auf",
+    "Kanal passend zum Anliegen begründet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Ordne drei Anliegen dem passenden Kanal zu und nenne je ein Merkmal: Zeitversatz oder Verbindlichkeit.", "nachweis": "Drei Zuordnungen mit je einem Merkmal"},
+   {"afb": "II", "auftrag": "Verfasse im Forum einen Beitrag mit These und Argument und antworte mit Bezug auf einen vorgegebenen Beitrag.", "nachweis": "Beitrag und Antwort im Forum, Bezug sichtbar"},
+   {"afb": "III", "auftrag": "Beurteile zwei Antworten auf einen neuen Beitrag nach Sachbezug und Ton und überarbeite die schwächere.", "nachweis": "Urteil mit Kriterien, überarbeitete Antwort"}
+  ],
+  "vorbereitung": [
+   {"titel": "Antwort vormachen", "lernende": "Lernende markieren in einem Beispielstrang die Bezugnahmen und schreiben selbst eine Antwort mit Bezug.", "methodik": "Lehrkraft zeigt den Strang laut denkend und stellt ein Raster bereit: These, Argument, Bezug, Ton.", "zeit": "45 Min"},
+   {"titel": "Forum selbstständig nutzen", "lernende": "Lernende diskutieren eine Fachfrage im Forum, verfassen Beitrag und Antwort und überarbeiten sie nach Rückmeldung.", "methodik": "Lehrkraft richtet das Forum in der Lernplattform ein und gibt Rückmeldung anhand des Rasters.", "zeit": "45 Min"},
+   {"titel": "Neuen Strang beurteilen", "lernende": "Lernende beurteilen einen neuen Strang nach dem Raster und verfassen eine Antwort mit Bezug.", "methodik": "Lehrkraft legt einen Strang zu neuem Fachthema vor; Lernende sichern ihr Urteil schriftlich.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckter Forumsstrang zu einer Fachfrage mit drei Beiträgen",
+    "zugang": "Strang liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Strang lesen, Beitrag und Antwort mit Bezug schreiben",
+    "medium": "Papier: Antwortbogen mit Feldern für Beitrag und Antwort",
+    "nachweis": "Antwortbogen belegt Beitrag und Bezug; Bedienung des Kanals bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsforum mit Fachfrage und zwei Startbeiträgen, für alle gleich",
+    "zugang": "Forum in Lernplattform oder schulischer Cloud",
+    "abfolge": "Strang lesen, Beitrag verfassen, auf Startbeitrag antworten, abgeben",
+    "medium": "Forum der Lernplattform; Abgabe im Abgabeordner",
+    "nachweis": "Forumsstrang zeigt Beitrag, Bezug und Zeitpunkt; Bedienung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Fachfrage, Kriterienraster und Dokumentationsvorlage für das Beitragsprotokoll",
+    "zugang": "Kursforum und Vorlage in der Lernplattform",
+    "abfolge": "Diskutieren in Phase 1, Rückmeldung, Überarbeiten in Phase 2, abgeben",
+    "medium": "Kursforum; Protokoll im Abgabeordner",
+    "nachweis": "Forumsstrang und Protokoll; Eigenleistung im Kurzgespräch zu einem Beitrag"
+   }
+  },
+  "formatwahl": "Papier belegt Beitrag und Bezugnahme. Soll auch die Bedienung des Kanals geprüft werden, wähle eine hybride Variante mit Forum."
+ },
+ "kel": {
+  "titel": "Fachdiskussion im Kursforum über drei Wochen",
+  "ampel": "GELB",
+  "lernprodukt": "Diskussionsstrang: eigener Beitrag, drei Antworten mit Bezug, Zusammenfassung",
+  "formativ": "Rückmeldung zu Zwischenbeiträgen anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kommentierte Revision: Lernende überarbeiten einen Beitrag und erläutern im Kurzgespräch den Bezug",
+  "prozessdokumente": "Das Beitragsprotokoll geht als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf den Dialog üben: nachfragen, Antworten prüfen",
+   "material": "Eine vorgelegte KI-Antwort ist Material und wird auf Sachbezug geprüft",
+   "live": "Live-KI erlaubt, nur für einen Prüfdialog zur Fachfrage; Beiträge schreiben sie selbst",
+   "ohne_live": "Überarbeitung und Kurzgespräch zum Bezug ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Kanal-Check mit KI-Dialog",
+  "ablauf": "Gruppen (3–4) erhalten eine Fachfrage. In 6 Min. diskutieren sie diese im Forum-Format auf Karten. Dann prüfen sie eine KI-Antwort und pitchen in 60 Sek. ihr Ergebnis.",
+  "moderation": "Erst menschlicher Austausch, dann KI-Antwort als Prüfobjekt. Auf Bezugnahme zwischen Beiträgen achten.",
+  "leitfrage": "Woran erkennen Sie in einer Prüfung, dass Lernende selbst kommuniziert haben und nicht eine KI?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

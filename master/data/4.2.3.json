@@ -1,0 +1,154 @@
+{
+ "nr": "4.2.3",
+ "titel": "Sicherheitseinstellungen von Systemen aktuell halten",
+ "satz": "Ich kann Sicherheitseinstellungen prüfen, aktualisieren und meine Änderungen belegen.",
+ "erklaerung": "Updates schließen bekannte Sicherheitslücken. Freigaben und Kontoschutz veralten ohne Prüfung. Lernende prüfen, aktualisieren und protokollieren.",
+ "beispiel": "Am Übungsgerät installieren Lernende ein Update, widerrufen eine alte Freigabe und protokollieren beides.",
+ "begriffe": [
+  ["Update", "Aktualisierung, die Fehler und bekannte Sicherheitslücken in Software schließt."],
+  ["Freigabe", "Erlaubnis, dass andere Personen oder Dienste auf Dateien oder Konten zugreifen."],
+  ["Änderungsprotokoll", "Notiz: Datum, geänderte Einstellung, Grund, Ergebnis."]
+ ],
+ "indikatoren": [
+  "prüfen am Übungsgerät den Update-Stand und installieren fehlende Updates.",
+  "widerrufen in einer Übungsumgebung nicht mehr benötigte Freigaben.",
+  "protokollieren Datum, Änderung, Grund und Ergebnis."
+ ],
+ "stolpersteine": [
+  ["Update später", "Verschobene Updates bleiben liegen. Feste Prüftermine helfen mehr als guter Wille."],
+  ["Einmal eingestellt", "Freigaben und Kontoschutz verändern sich mit der Nutzung. Regelmäßig prüfen."]
+ ],
+ "koennen": [
+  "wissen, dass Updates bekannte Sicherheitslücken schließen.",
+  "prüfen den Update-Stand ihres Übungsgeräts und installieren fehlende Updates.",
+  "widerrufen nicht mehr benötigte Freigaben.",
+  "dokumentieren Änderungen mit Datum, Grund und Ergebnis.",
+  "halten regelmäßiges Prüfen für eine eigene Aufgabe.",
+  "beurteilen begründet, wann eine Einstellung veraltet ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Sicherheits- und Update-Einstellungen des Betriebssystems",
+   "warum": "Zeigt Update-Stand und Kontoschutz an einem Ort. Lernende prüfen selbst, statt zu vermuten.",
+   "wie": "Am Übungsgerät Update-Verlauf öffnen, Update installieren, Ergebnis mit Datum protokollieren."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Tutor für Prüffragen zu Einstellungen",
+  "erklaerung": "Ein schulischer KI-Chat stellt Prüffragen und erklärt Begriffe. Menüwege ändern sich: Lernende prüfen jeden Hinweis am echten Menü.",
+  "beispiel": "Eine Schülerin lässt sich eine Prüfliste zum Kontoschutz erstellen und gleicht jeden Punkt mit dem Menü des Übungsgeräts ab.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen KI-Hinweise zu Menüwegen am Einstellungsmenü des Übungsgeräts.",
+   "kennzeichnen im Protokoll, welche Schritte aus KI-Hinweisen stammen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Übungsgerät prüfen und aktualisieren", "aktion": "Lernende prüfen ein Übungsgerät, indem sie Update-Stand, Freigaben und Kontoschutz kontrollieren; Ergebnis: Änderungsprotokoll mit Datum."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Update notices in English", "aktion": "Lernende vergleichen englische Update-Hinweise einer fiktiven Software, indem sie Dringlichkeit und Maßnahme notieren; Ergebnis: Tabelle mit Empfehlung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Anleitung zur Einstellungsprüfung", "aktion": "Lernende schreiben eine Anleitung zur Prüfung von Sicherheitseinstellungen, indem sie jeden Schritt testen; Ergebnis: Anleitung mit Rückmeldung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Zeit bis zum Update darstellen", "aktion": "Lernende werten eine fiktive Statistik zu Sicherheitslücken aus, indem sie die Dauer bis zum Update darstellen; Ergebnis: Diagramm mit Deutung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Firmware eines Messgeräts", "aktion": "Lernende prüfen die Firmware eines Messgeräts auf Aktualität, indem sie Version und Herstellerhinweis vergleichen; Ergebnis: Protokoll mit Entscheidung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Wer sorgt für Sicherheit", "aktion": "Lernende erörtern, wer für aktuelle Sicherheit verantwortlich ist, indem sie Nutzer und Anbieter vergleichen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Verantwortung für Updates", "aktion": "PGW: Verantwortung für Updates zwischen Nutzer und Anbieter abwägen; AuB: Prüfplan für Sicherheitseinstellungen an einem Arbeitsplatz erstellen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Sorgfalt und Verantwortung", "aktion": "Lernende erörtern Sorgfalt als Verantwortung gegenüber anderen, indem sie Folgen veralteter Einstellungen an Fällen prüfen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Prüfkarte gestalten", "aktion": "Lernende gestalten eine Prüfkarte für Einstellungen, indem sie Schritte in Symbole übersetzen; Ergebnis: Karte für den Klassenraum."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Musik-Software aktuell halten", "aktion": "Lernende prüfen Update-Stand und Freigaben der Musik-Software am Übungsgerät, indem sie Einstellungen kontrollieren; Ergebnis: Protokoll."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Veraltete Schutzanlagen", "aktion": "Lernende untersuchen, wie veraltete Schutzanlagen in der Geschichte versagten, indem sie Ursachen ordnen; Ergebnis: Vergleich mit veralteten Einstellungen."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Freigaben einer Karten-App", "aktion": "Lernende prüfen Freigaben einer Karten-Anwendung, indem sie Standort- und Freigabeoptionen kontrollieren; Ergebnis: Protokoll am Übungsgerät."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Impfung und Updates", "aktion": "Lernende vergleichen Impfung und Sicherheitsupdates als Schutz durch Aktualisierung, indem sie die Analogie prüfen; Ergebnis: Tabelle mit Grenzen der Analogie."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Prüfplan für Geräte", "aktion": "Lernende planen Prüftermine für digitale Messgeräte im Labor, indem sie Wartungsintervalle vergleichen; Ergebnis: Prüfplan mit Begründung."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Projektordner-Freigaben", "aktion": "Lernende prüfen und aktualisieren die Freigaben des Projektordners, indem sie Zugriffe einzeln kontrollieren; Ergebnis: Freigabeprotokoll."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise am Menü prüfen", "aktion": "Lernende prüfen KI-Hinweise zu Sicherheitseinstellungen am Übungsgerät, indem sie Menüwege abgleichen; Ergebnis: Protokoll: stimmt, abweichend, veraltet."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Englische KI-Anleitung prüfen", "aktion": "Lernende prüfen englische KI-Anleitungen zu Updates am Menü, indem sie Schritte ausführen; Ergebnis: Korrekturliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Anleitung überarbeiten", "aktion": "Lernende prüfen eine KI-erzeugte Anleitung zu Sicherheitseinstellungen, indem sie Schritte am Menü testen; Ergebnis: neue Anleitung, KI-Anteil markiert."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Prognose zu Updates", "aktion": "Lernende bewerten eine KI-Prognose zu Update-Terminen an fiktiven Daten, indem sie nachrechnen; Ergebnis: Protokoll mit Abweichungen."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Empfehlung zur Firmware", "aktion": "Lernende prüfen KI-Empfehlungen zur Geräte-Firmware am Herstellerhinweis, indem sie Angaben abgleichen; Ergebnis: Protokoll mit Urteil."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "KI-Tutor und Verantwortung", "aktion": "Lernende erörtern, ob ein KI-Tutor Verantwortung für Sicherheit abnehmen darf, indem sie Argumente abwägen; Ergebnis: begründete Position."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Prüfliste als Quelle", "aktion": "PGW: KI-Hinweise zu Sicherheitseinstellungen als Informationsquelle bewerten; AuB: KI-erzeugte Prüfliste für einen Arbeitsplatz am Menü prüfen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Vertrauen in KI-Ratschläge", "aktion": "Lernende erörtern Verantwortung beim Vertrauen auf KI-Ratschläge zur Sicherheit, indem sie Fälle abwägen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Prüfkarte nach KI-Vorlage", "aktion": "Lernende gestalten eine Prüfkarte nach einer KI-Textvorlage, indem sie falsche Schritte korrigieren; Ergebnis: geprüfte Karte, KI-Anteil markiert."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zu Freigaben", "aktion": "Lernende prüfen KI-Hinweise zu Freigaben der Musik-Software am Übungsgerät, indem sie Menü und Hinweis abgleichen; Ergebnis: Protokoll."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Behauptung zu Schutzmängeln", "aktion": "Lernende prüfen KI-Behauptungen über historische Sicherheitsmängel an Quellen, indem sie Aussagen belegen; Ergebnis: Tabelle gestützt oder nicht gestützt."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Hinweise zur Standortfreigabe", "aktion": "Lernende prüfen KI-Hinweise zu Standortfreigaben am Einstellungsmenü, indem sie Schritte ausführen; Ergebnis: Korrekturliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Analogie Impfung und Update", "aktion": "Lernende prüfen eine KI-Analogie zwischen Impfung und Updates auf Grenzen, indem sie Fachwissen anlegen; Ergebnis: Notiz mit Korrektur."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Prüffragen zur Gerätesicherheit", "aktion": "Lernende prüfen KI-Prüffragen zur Gerätesicherheit, indem sie Antworten am Herstellerhinweis kontrollieren; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Prüfschema für Freigaben", "aktion": "Lernende lassen sich von einem KI-Tutor ein Prüfschema für Projektfreigaben vorschlagen und prüfen es am Menü; Ergebnis: geprüftes Schema."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Sicherheitseinstellungen prüfen, aktualisieren und jede Änderung im Protokoll belegen.",
+  "sichtbar": {
+   "ergebnis": "Aktualisierte Einstellungen am Übungsgerät mit datiertem Änderungsprotokoll liegen vor.",
+   "merkmale": [
+    "Prüfung belegt: Update-Stand, Freigaben und Kontoschutz benannt",
+    "Aktualisierung nachvollziehbar: Datum, Änderung, Grund, Ergebnis",
+    "Rhythmus begründet: Veralten von Schutz und Zuständigkeit genannt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei Sicherheitseinstellungen, die aktuell bleiben müssen, und ihren Zweck.", "nachweis": "Drei Einstellungen mit Zweck"},
+   {"afb": "II", "auftrag": "Prüfe am Übungsgerät den Update-Stand, aktualisiere die Software und widerrufe eine Freigabe.", "nachweis": "Protokoll mit Datum, Änderung, Grund, Ergebnis"},
+   {"afb": "III", "auftrag": "Begründe einen festen Prüfrhythmus und beurteile, wann eine Einstellung veraltet ist.", "nachweis": "Rhythmus mit Begründung und Kriterium"}
+  ],
+  "vorbereitung": [
+   {"titel": "Prüfen und aktualisieren vormachen", "lernende": "Lernende prüfen Update-Stand und Freigaben am Übungsgerät, aktualisieren und tragen die Änderung ein.", "methodik": "Lehrkraft macht eine Prüfung laut denkend vor; Protokollvorlage: Datum, Änderung, Grund, Ergebnis."},
+   {"titel": "Gerätecheck im Stationenlauf", "lernende": "Lernende prüfen und aktualisieren an drei Stationen: Updates, Freigaben, Kontoschutz; sie protokollieren.", "methodik": "Lehrkraft stellt Übungsgeräte ohne echte Konten bereit und gibt Rückmeldung am Protokoll; Lernende überarbeiten."},
+   {"titel": "Transfer: neues Gerät", "lernende": "Lernende prüfen ein neues Gerät oder Konto selbstständig und begründen ihren Prüfrhythmus.", "methodik": "Lehrkraft legt ein neues Übungsszenario vor; Sicherung als Protokoll und schriftliche Begründung."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Abbildungen von Einstellungsseiten mit Update-Stand und Freigaben; Protokollvorlage",
+    "zugang": "Aufgabenheft; keine Geräte nötig",
+    "abfolge": "Befund lesen, Änderung festlegen, Protokoll ausfüllen, Rhythmus begründen",
+    "medium": "Papier: Protokollvorlage und Antwortbogen",
+    "nachweis": "Protokoll und Begründung belegt; das Aktualisieren am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsgerät ohne echte Konten und Protokollvorlage, für alle gleich",
+    "zugang": "Bereitstellung durch die Schule; Vorlage über Lernplattform",
+    "abfolge": "Update-Stand prüfen, aktualisieren, Freigabe widerrufen, Änderung protokollieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Protokoll belegt Änderungen; das Aktualisieren ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Übungsumgebung, Vorlage für Prüfplan und Wochenprotokoll",
+    "zugang": "Vorlage in der Lernplattform; Übungsumgebung der Schule",
+    "abfolge": "Prüfplan erstellen, wöchentlich prüfen und aktualisieren, protokollieren, Bericht abgeben",
+    "medium": "Digitale Mappe im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Datierte Protokolle und Bericht; Eigenleistung in Demonstration am Übungsgerät"
+   }
+  },
+  "formatwahl": "Papier belegt Befund, Protokoll und Begründung. Soll auch das Aktualisieren am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Wartungsprotokoll über vier Wochen",
+  "ampel": "GELB",
+  "lernprodukt": "Mappe: Prüfplan, datierte Protokolle der Aktualisierungen, Abschlussbericht",
+  "formativ": "Rückmeldung zu Zwischenprotokollen am Raster; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende prüfen und aktualisieren eine Einstellung am Übungsgerät und erläutern sie",
+  "prozessdokumente": "Die datierten Protokolle gehen als summative Leistungsnachweise in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI-Tutor stellt Prüffragen und erklärt Begriffe; Hinweise werden am Menü geprüft",
+   "material": "Vorgelegte KI-Prüfliste ist Material; Schritte werden am Übungsgerät geprüft",
+   "live": "Live-KI erlaubt als Tutor in der Übung; nicht Teil der bewerteten Durchführung",
+   "ohne_live": "Demonstration und Kurzgespräch am Übungsgerät ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Gerätecheck im Stationenlauf",
+  "ablauf": "Drei Stationen: Updates, Freigaben, Kontoschutz. Kleingruppen prüfen je ein Übungsgerät 5 Min. und tragen Befunde ins Änderungsprotokoll ein. Auswertung im Plenum.",
+  "moderation": "Nur Übungsgeräte ohne echte Konten nutzen. Protokoll als Ergebnis sichern, nicht die Einstellung allein.",
+  "leitfrage": "Wann prüfen Ihre Lernenden ihre Einstellungen zum letzten Mal, und wer erinnert sie daran?"
+ },
+ "_unsicher": [
+  "Ampel von GRÜN auf GELB gesetzt: KI ist nur Tutor in der Übung, nicht Teil der bewerteten Aufgabe (Abgleich mit ki_regel.live).",
+  "Menüwege der Betriebssysteme ändern sich; Schulgeräte-Richtlinie (Updates durch Administration) vorab klären.",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt."
+ ]
+}

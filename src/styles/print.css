@@ -1,0 +1,18 @@
+@media print {
+  @page { size: A4 portrait; margin: 12mm; }
+  body { background: #fff; font-size: 10pt; line-height: 1.4; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .app-header, .side, .nav-col, .filter-col, .backdrop, .tabs, .fb-btn, .head-tools, .crumbs, .skip, .toolbar, .card-foot, .note-box textarea, .no-print, .toast, .ov-fav { display: none !important; }
+  .layout { display: block; padding: 0; max-width: none; }
+  .main-inner { max-width: none; }
+  .section, .page-head, .card, .lenda-block, .pbox, .fb-item { break-inside: avoid; }
+  .section { border-radius: 6px; margin-bottom: 8mm; }
+  .cards { grid-template-columns: repeat(2, 1fr); gap: 4mm; padding: 4mm; }
+  .card { padding: 3mm; }
+  .two, .pb-grid { grid-template-columns: 1fr 1fr; }
+  .cols3, .kel-grid { grid-template-columns: repeat(3, 1fr); }
+  .kel-ai { grid-template-columns: repeat(5, 1fr); }
+  .tabpanel[hidden] { display: block !important; }
+  a { color: inherit; text-decoration: none; }
+  .print-only { display: block !important; }
+}
+.print-only { display: none; }

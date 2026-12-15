@@ -1,0 +1,153 @@
+{
+ "nr": "4.3.3",
+ "titel": "Digitale Technologien für soziales Wohlergehen und Eingliederung nutzen",
+ "satz": "Ich kann digitale Hilfen nutzen und Materialien so gestalten, dass alle teilhaben können.",
+ "erklaerung": "Digitale Technik kann Teilhabe verbessern: Untertitel, Vorlesefunktion, Kontrast, Alternativtexte. Lernende erproben sie und gestalten Material zugänglicher.",
+ "beispiel": "Lernende testen die Vorlesefunktion und ergänzen ihr Plakat um Kontrast, Schriftgröße und Bildbeschreibung.",
+ "begriffe": [
+  ["Barrierefreiheit", "Angebote, die Menschen mit unterschiedlichen Voraussetzungen selbstständig nutzen können."],
+  ["Alternativtext", "Kurze Bildbeschreibung, die Vorlesefunktionen vorlesen können."],
+  ["Inklusion", "Gemeinsame Teilhabe aller, unabhängig von ihren Voraussetzungen."]
+ ],
+ "indikatoren": [
+  "erproben Untertitel oder Vorlesefunktion und beschreiben den Nutzen.",
+  "ergänzen ein Material um Kontrast, Schriftgröße und Alternativtext.",
+  "begründen, wem eine Anpassung hilft."
+ ],
+ "stolpersteine": [
+  ["Nur für Betroffene", "Untertitel helfen auch im lauten Raum. Barrierefreiheit nützt vielen."],
+  ["Optik vor Zugang", "Schöne Gestaltung kann Kontrast und Lesbarkeit opfern. Zugang zuerst prüfen."]
+ ],
+ "koennen": [
+  "wissen, dass Barrierefreiheit vielen Menschen nützt, nicht nur wenigen.",
+  "schalten Untertitel, Vorlesefunktion und Kontrast ein und beschreiben die Wirkung.",
+  "ergänzen digitale Materialien um Alternativtexte und klare Struktur.",
+  "unterscheiden gute Zugänglichkeit von bloß schöner Gestaltung.",
+  "nehmen Zugänglichkeit als Teil guter Arbeit ernst.",
+  "beurteilen begründet, ob ein Material für alle nutzbar ist."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Barrierefreiheits-Einstellungen des Betriebssystems",
+   "warum": "Vorlesefunktion, Schriftgröße und Kontrast sind eingebaut. Lernende erleben Zugang selbst.",
+   "wie": "Material vorlesen lassen, unverständliche Stellen notieren, dann Alternativtexte ergänzen."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Automatische Untertitel und Bildbeschreibungen prüfen",
+  "erklaerung": "KI erzeugt Untertitel und Bildbeschreibungen. Das erweitert Teilhabe, enthält aber Fehler. Lernende prüfen und korrigieren vor der Nutzung.",
+  "beispiel": "Eine Klasse lässt Untertitel für ein Lernvideo erzeugen, korrigiert Fachbegriffe und Namen und kennzeichnet den Text als geprüft.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "finden Fehler in automatischen Untertiteln oder Bildbeschreibungen und korrigieren sie.",
+   "kennzeichnen, welche Teile KI-erzeugt und welche geprüft sind.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Oberfläche auf Zugang prüfen", "aktion": "Lernende prüfen eine Oberfläche, indem sie Kontrast, Schriftgröße und Tastaturbedienung testen; Ergebnis: Prüfliste mit Mängeln."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Untertitel beim Hörverstehen", "aktion": "Lernende vergleichen Hörverstehen mit und ohne englische Untertitel, indem sie Verständnisfragen beantworten; Ergebnis: Vergleichsnotiz."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Text in Leichter Sprache", "aktion": "Lernende schreiben einen Text in Leichter Sprache, indem sie Satzbau und Wortwahl vereinfachen; Ergebnis: Text mit Rückmeldung von Testlesern."},
+  {"fach": "Mathematik", "jg": "5/6", "stufe": 0, "thema": "Diagramm für alle", "aktion": "Lernende gestalten ein Diagramm für alle, indem sie Farben, Muster und Beschriftung kontrastreich wählen; Ergebnis: Diagramm auf Papier."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Versuchsbild beschreiben", "aktion": "Lernende beschreiben ein Versuchsbild mit Alternativtext, indem sie Aufbau und Beobachtung präzise fassen; Ergebnis: Alternativtext."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Gerechtigkeit beim Zugang", "aktion": "Lernende wägen Gründe für gleichen Zugang zu digitalen Angeboten ab; Ergebnis: begründete Position mit Gegenargument."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Rechte auf Barrierefreiheit", "aktion": "PGW: Rechte auf Barrierefreiheit an Beispielen anwenden; AuB: Hilfsmittel und barrierefreie Arbeitsplätze in Ausbildungsberufen beschreiben."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Gemeinschaft ohne Ausgrenzung", "aktion": "Lernende durchdenken an einem Fall, wie Gemeinschaft ohne Ausgrenzung gelingt; Ergebnis: Leitsätze für eine Klasse."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Zugängliches Plakat", "aktion": "Lernende gestalten ein Plakat zugänglich, indem sie Kontrast, Lesbarkeit und Bildbeschreibung planen; Ergebnis: Plakat mit Alternativtext."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Musik sichtbar machen", "aktion": "Lernende machen Musik sichtbar, indem sie Rhythmen als Farben oder Zeichen darstellen; Ergebnis: Notation für Hörbeeinträchtigte."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Teilhabe im Wandel", "aktion": "Lernende vergleichen Quellen zur Teilhabe von Menschen mit Behinderung früher und heute; Ergebnis: Zeitleiste mit Deutung."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Barrierefreiheit im Stadtteil", "aktion": "Lernende prüfen einen Stadtplan-Ausschnitt auf Barrierefreiheit, indem sie Wege und Haltestellen bewerten; Ergebnis: Mängelkarte."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Sinne und Hilfen", "aktion": "Lernende erklären, wie Auge und Ohr funktionieren, indem sie Modelle beschriften; Ergebnis: Übersicht, welche Hilfe welchen Sinn unterstützt."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Lesbare Laboretiketten", "aktion": "Lernende gestalten Laboretiketten lesbar, indem sie Gefahrenzeichen mit Kontrast und Text ergänzen; Ergebnis: zugängliches Etikett."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Zugängliche Projektpräsentation", "aktion": "Lernende gestalten eine Projektpräsentation zugänglich, indem sie Kontrast, Struktur und Alternativtexte prüfen; Ergebnis: Prüfprotokoll."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Untertitel-Fehler erfassen", "aktion": "Lernende testen automatische Untertitel, indem sie Fehler bei Fachwörtern erfassen; Ergebnis: Fehlerliste nach Art des Fehlers."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Englische Untertitel prüfen", "aktion": "Lernende prüfen automatische englische Untertitel, indem sie diese mit dem Gehörten vergleichen; Ergebnis: korrigierte Untertitel."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Vereinfachung prüfen", "aktion": "Lernende vergleichen eine KI-Vereinfachung mit ihrer Leichten Sprache, indem sie Verständlichkeit prüfen; Ergebnis: Urteil mit Belegen."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Diagrammbeschreibung prüfen", "aktion": "Lernende prüfen die KI-Beschreibung eines Diagramms, indem sie Zahlen und Aussagen abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Bildbeschreibung korrigieren", "aktion": "Lernende korrigieren die KI-Bildbeschreibung eines Versuchs, indem sie Aufbau und Messwerte ergänzen; Ergebnis: geprüfter Alternativtext."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "KI-Assistenz und Gerechtigkeit", "aktion": "Lernende erörtern, ob KI-Assistenz Teilhabe gerecht verteilt, indem sie Kriterien begründen; Ergebnis: Kriterienliste mit Urteil."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Assistenz und Teilhabe", "aktion": "PGW: KI-Assistenzfunktionen auf Chancen und Risiken für Teilhabe prüfen; AuB: KI-Hilfen am Arbeitsplatz wie Vorlesen oder Diktat nach Nutzen und Grenzen beurteilen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Würde und digitale Assistenz", "aktion": "Lernende beurteilen digitale Assistenz im Blick auf Würde, indem sie Autonomie und Abhängigkeit abwägen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Alternativtexte vergleichen", "aktion": "Lernende erstellen Alternativtexte zu eigenen Bildern, vergleichen sie mit KI-Vorschlägen und überarbeiten sie; Ergebnis: geprüfte Texte."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musikbeschreibung prüfen", "aktion": "Lernende prüfen KI-Beschreibungen eines Musikstücks, indem sie Aussagen am Hörbeispiel kontrollieren; Ergebnis: Korrekturliste."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Text zur Teilhabe", "aktion": "Lernende prüfen eine KI-Zusammenfassung zur Geschichte der Teilhabe an edierten Quellen; Ergebnis: gestützte und ungestützte Aussagen markiert."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu Barrieren", "aktion": "Lernende prüfen eine KI-Auskunft zu Barrieren auf einem Schulweg an Stadtplan und Ortskenntnis; Ergebnis: Korrekturliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Erklärung zu Sinnen", "aktion": "Lernende prüfen eine KI-Erklärung zu Hör- oder Sehhilfen am Lehrbuch, indem sie Aussagen zuordnen; Ergebnis: Korrekturliste."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Etikettentext prüfen", "aktion": "Lernende lassen einen Etikettentext in Leichter Sprache von KI entwerfen und prüfen ihn am Sicherheitsdatenblatt; Ergebnis: geprüfter Text."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Alternativtexte für Projekt", "aktion": "Lernende lassen Alternativtexte für Abbildungen ihres Projekts entwerfen, prüfen und kennzeichnen sie; Ergebnis: geprüfte Texte mit Vermerk."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Material mit digitalen Hilfen zugänglich gestalten und begründen, wem es hilft.",
+  "sichtbar": {
+   "ergebnis": "Überarbeitetes Material mit Kontrast, Struktur, Alternativtext und Begründung liegt vor.",
+   "merkmale": [
+    "Anpassung wirksam: Kontrast, Schriftgröße, Struktur, Alternativtext",
+    "Mit Vorlesefunktion oder Untertiteln getestet, Befund notiert",
+    "Begründung nennt mehrere Gruppen, auch ohne Beeinträchtigung"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Nenne drei digitale Funktionen, die Teilhabe erleichtern.", "nachweis": "Drei Funktionen mit je einem Nutzen"},
+   {"afb": "II", "auftrag": "Gestalte ein Material mit Kontrast, Schriftgröße und Alternativtext zugänglicher; teste es mit der Vorlesefunktion.", "nachweis": "Überarbeitetes Material und Testnotiz"},
+   {"afb": "III", "auftrag": "Beurteile ein neues Material auf Zugänglichkeit und begründe, wem welche Anpassung hilft.", "nachweis": "Urteil mit zwei Änderungen und benannten Gruppen"}
+  ],
+  "vorbereitung": [
+   {"titel": "Zugänglich gestalten vormachen", "lernende": "Lernende testen ein Material mit Vorlesefunktion, notieren Hürden und gestalten zwei Stellen zugänglicher.", "methodik": "Lehrkraft macht Test und Überarbeitung laut denkend vor; stellt Material und Checkliste zu Kontrast, Struktur, Alternativtext bereit."},
+   {"titel": "Eigenes Material gestalten", "lernende": "Lernende gestalten ein eigenes Material zugänglicher, testen es mit Vorlesefunktion und halten ihre Änderungen fest.", "methodik": "Lehrkraft gibt Rückmeldung an der Checkliste; Mitlernende testen als Nutzer und melden Hürden zurück."},
+   {"titel": "Transfer: neues Material", "lernende": "Lernende gestalten ein neues Material aus einem anderen Fach zugänglich und begründen, wem es hilft.", "methodik": "Lehrkraft stellt ein unbekanntes Material als Datei bereit; Lernende sichern Änderungen und Begründung schriftlich."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Schlecht gestaltetes Material als Ausdruck; Checkliste; Antwortbogen",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Mängel markieren, Verbesserungen schreiben oder skizzieren, Wirkung begründen",
+    "medium": "Papier: Antwortbogen mit Skizze",
+    "nachweis": "Antwortbogen belegt Beurteilung und Planung; Umsetzen und Vorlesetest bleiben ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Schlecht lesbares Material als Datei, für alle gleich; Dokumentationsvorlage",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Material öffnen, Vorlesefunktion testen, Kontrast und Struktur ändern, Alternativtexte ergänzen",
+    "medium": "Bearbeitbare Datei; Abgabe im Abgabeordner",
+    "nachweis": "Überarbeitete Datei und Testnotiz; die Bearbeitung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Ein Lernmaterial zum Überarbeiten und Vorlage für das Prüfprotokoll",
+    "zugang": "Material und Vorlage in der Lernplattform; Zwischenstände im Dateiordner",
+    "abfolge": "Phase 1 testen und gestalten, Zwischenstand sichern, Phase 2 verbessern, abgeben",
+    "medium": "Material als Datei, Prüfprotokoll im Abgabeordner",
+    "nachweis": "Material vorher/nachher mit Protokoll; Eigenleistung im Kurzgespräch zu einer Anpassung"
+   }
+  },
+  "formatwahl": "Papier belegt Beurteilung und Begründung. Soll auch das Gestalten und Testen geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Zugänglichkeits-Projekt",
+  "ampel": "GELB",
+  "lernprodukt": "Überarbeitetes Lernmaterial (vorher/nachher) mit Prüfprotokoll, Alternativtexten und Begründung",
+  "formativ": "Rückmeldung zu Zwischenstand und Testprotokoll anhand der Checkliste; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende gestalten live eine Stelle des Materials zugänglicher und begründen sie",
+  "prozessdokumente": "Das Testprotokoll mit Vorlesefunktion geht als summativer Leistungsnachweis ein.",
+  "ki_regel": {
+   "uebung": "Live-KI darf Untertitel oder Bildbeschreibungen entwerfen; Lernende prüfen und korrigieren",
+   "material": "Eine vorgelegte KI-Bildbeschreibung ist Material und wird auf Fehler geprüft",
+   "live": "Erlaubt, nur für Entwürfe von Untertiteln oder Alternativtexten; Prüfung durch Lernende",
+   "ohne_live": "Kurzgespräch und Überarbeitung vor Ort ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Material barrierefrei machen",
+  "ablauf": "Teilnehmende erhalten ein typisches Arbeitsblatt als Datei. In 10 Min. verbessern sie Kontrast, Schriftgröße, Struktur und Bildbeschreibung. Vorher-nachher-Vergleich im Plenum.",
+  "moderation": "Mit Vorlesefunktion testen, nicht nur schätzen. Verbesserungen als Gewinn für alle rahmen.",
+  "leitfrage": "Welche Barriere in Ihrem Material bemerkt kein Lernender, weil er sie nicht erlebt?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Rechte auf Barrierefreiheit nur allgemein genannt; PGW klärt die Rechtsgrundlagen."
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "nr": "4.4.1",
+ "titel": "Umweltauswirkungen digitaler Technologien berücksichtigen",
+ "satz": "Ich kann Umweltfolgen digitaler Technik einschätzen und mein Nutzungsverhalten darauf ausrichten.",
+ "erklaerung": "Digitale Technik braucht Rohstoffe, Energie und Platz für Daten. Herstellung, Nutzung und Entsorgung belasten die Umwelt. Lernende vergleichen Reparatur, längere Nutzung und weniger Speicher.",
+ "beispiel": "Ein fiktives Tablet hat einen defekten Akku. Lernende vergleichen Reparatur und Neukauf anhand von Angaben und empfehlen.",
+ "begriffe": [
+  ["Lebenszyklus", "Weg eines Geräts von Rohstoffabbau über Herstellung und Nutzung bis zur Entsorgung."],
+  ["Rechenzentrum", "Anlage mit Servern, die Daten speichern und verarbeiten und dafür Strom brauchen."],
+  ["Elektroschrott", "Ausgediente Geräte, die Schadstoffe und wertvolle Rohstoffe enthalten."]
+ ],
+ "indikatoren": [
+  "beschreiben drei Stationen im Lebenszyklus eines Geräts mit Umweltfolgen.",
+  "vergleichen Reparatur und Neukauf anhand vorgegebener Angaben.",
+  "setzen eine Maßnahme zur Verringerung von Ressourcennutzung um und begründen sie."
+ ],
+ "stolpersteine": [
+  ["Digital gleich sauber", "Daten brauchen Geräte, Netze und Strom. Die Folgen entstehen an anderen Orten."],
+  ["Einzelmaßnahme als Lösung", "Ein ausgeschalteter Bildschirm genügt nicht. Länger nutzen und reparieren zählt mit."]
+ ],
+ "koennen": [
+  "wissen, dass Herstellung, Nutzung und Entsorgung digitaler Geräte die Umwelt belasten.",
+  "ordnen Speicher- und Datennutzung als Energie- und Ressourcenfrage ein.",
+  "räumen Speicher auf, löschen doppelte Dateien und wählen sparsame Einstellungen.",
+  "unterscheiden belegte Umweltdaten von unbelegten Behauptungen.",
+  "nehmen längere Nutzung und Reparatur als eigene Umweltmaßnahme ernst.",
+  "beurteilen begründet, ob Reparatur oder Neukauf sinnvoller ist."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Nutzung als Ressourcenfrage prüfen",
+  "erklaerung": "KI-Anwendungen brauchen Rechenleistung, also Energie und Hardware. Lernende prüfen, ob KI nötig ist oder ein einfacheres Mittel genügt.",
+  "beispiel": "Eine Klasse sammelt Aufgaben, die sie mit KI löste, und entscheidet je Aufgabe: Suche, Nachschlagen, eigenes Denken oder KI.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "begründen, warum KI-Nutzung Ressourcen braucht, auch wenn sie unsichtbar bleiben.",
+   "stellen für drei Aufgaben je ein einfacheres Mittel gegenüber.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Speicher aufräumen", "aktion": "Lernende räumen einen Übungsordner auf, indem sie doppelte und unnötige Dateien finden und löschen; Ergebnis: Protokoll vorher/nachher."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Sachtext zu Elektroschrott", "aktion": "Lernende werten einen englischen Sachtext zu Elektroschrott aus, indem sie Ursachen und Maßnahmen herausarbeiten; Ergebnis: Stichwortliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Reparatur oder Neukauf erörtern", "aktion": "Lernende erörtern schriftlich, ob Reparatur oder Neukauf sinnvoller ist, indem sie Argumente ordnen und gewichten; Ergebnis: Erörterung."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Kosten pro Nutzungsjahr", "aktion": "Lernende vergleichen Nutzungsdauern von Geräten, indem sie Kosten pro Jahr berechnen; Ergebnis: Rechnung mit Empfehlung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Stromverbrauch messen", "aktion": "Lernende messen den Stromverbrauch von Geräten, indem sie Leistung und Betriebsdauer erfassen; Ergebnis: Messprotokoll mit Vergleich."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Verantwortung für die Zukunft", "aktion": "Lernende erörtern Verantwortung für künftige Generationen, indem sie Konsum und Nachhaltigkeit abwägen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Reparatur als Recht und Beruf", "aktion": "PGW: Rechte auf Reparatur, Garantie und Ersatzteile an Fällen prüfen; AuB: Berufe der Reparatur und Wiederaufbereitung von Geräten beschreiben."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Verantwortung für die Umwelt", "aktion": "Lernende erörtern Verantwortung für die Umwelt, indem sie Konsumgewohnheiten an Wertvorstellungen messen; Ergebnis: eigene Selbstverpflichtung."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Objekt aus Altteilen", "aktion": "Lernende gestalten aus von der Lehrkraft vorbereiteten Altteilen ein Objekt, indem sie Teile umnutzen; Ergebnis: Objekt mit Materialliste."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Kopfhörer pflegen", "aktion": "Lernende pflegen oder reparieren Kopfhörer und Kabel, indem sie Defekte benennen und beheben; Ergebnis: Pflegeprotokoll."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Rohstoffe im Industriezeitalter", "aktion": "Lernende vergleichen Rohstoffnutzung im Industriezeitalter mit der Gerätefertigung heute, indem sie Quellen auswerten; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Rohstoffe und Elektroschrott", "aktion": "Lernende verorten Rohstoffabbau und Wege von Elektroschrott auf Karten, indem sie Atlasmaterial auswerten; Ergebnis: Karte mit Stationen."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Abbau und Lebensräume", "aktion": "Lernende beschreiben Folgen von Rohstoffabbau für Lebensräume, indem sie Fallbeispiele auswerten; Ergebnis: Wirkungsschema."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Metalle und Recycling", "aktion": "Lernende ordnen Metalle in Geräten ihren Eigenschaften zu und beschreiben Recyclingwege; Ergebnis: Stoffkreislauf-Schema."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Ökobilanzstudien vergleichen", "aktion": "Lernende vergleichen zwei Studien zum Ressourcenbedarf von Geräten, indem sie Methode und Annahmen prüfen; Ergebnis: Vergleichsprotokoll."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Ressourcenbedarf von KI", "aktion": "Lernende erklären den Ressourcenbedarf von KI-Anwendungen, indem sie Rechenschritte und Rechenzentren darstellen; Ergebnis: Schema."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI und Umwelt: zwei Texte", "aktion": "Lernende vergleichen zwei englische Texte zu KI und Umwelt, indem sie Belege prüfen; Ergebnis: Tabelle belegter und unbelegter Aussagen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI für Hausaufgaben erörtern", "aktion": "Lernende erörtern, ob KI-Nutzung für Hausaufgaben vertretbar ist, indem sie Umweltargumente gewichten; Ergebnis: Erörterung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Aufwand von KI-Abfragen", "aktion": "Lernende rechnen mit selbst gesetzten Annahmen den Aufwand von KI-Abfragen durch und kennzeichnen Unsicherheiten; Ergebnis: Rechnung."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Energiebedarf von Diensten", "aktion": "Lernende vergleichen den Energiebedarf von Geräten und Diensten, indem sie Messdaten der Klasse auswerten; Ergebnis: Diagramm mit Fazit."},
+  {"fach": "Philosophie", "jg": "S4", "stufe": 3, "thema": "Bequemlichkeit und Umweltkosten", "aktion": "Lernende erörtern, ob Bequemlichkeit durch KI Umweltkosten rechtfertigt, indem sie Positionen begründen; Ergebnis: Stellungnahme mit Gegenargument."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Umweltversprechen von Anbietern", "aktion": "PGW: Umweltversprechen von KI-Anbietern prüfen, Behauptung und Beleg gegenüberstellen; AuB: Nutzen von KI-Werkzeugen im Betrieb gegen Aufwand abwägen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Bewahrung der Schöpfung", "aktion": "Lernende beurteilen Technikeinsatz im Licht der Bewahrung der Schöpfung, indem sie Nutzen und Kosten abwägen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bild per KI oder von Hand", "aktion": "Lernende entscheiden, ob ein Bild per KI oder von Hand entsteht, indem sie den Ressourceneinsatz begründen; Ergebnis: Entscheidungsnotiz."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musik oder eigenes Spiel", "aktion": "Lernende beurteilen KI-Musikerzeugung gegenüber eigenem Spiel, indem sie Aufwand und Ressourcen abwägen; Ergebnis: Entscheidungsnotiz."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Fortschrittsversprechen", "aktion": "Lernende vergleichen Fortschrittsversprechen neuer Technik früher und heute, indem sie Erwartungen und Folgen gegenüberstellen; Ergebnis: Tabelle."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "Standorte von Rechenzentren", "aktion": "Lernende prüfen KI-Angaben zu Standorten von Rechenzentren an einer belegten Karte, indem sie Orte abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Umweltaussage prüfen", "aktion": "Lernende prüfen eine KI-Aussage zu Umweltfolgen digitaler Technik am Fachtext, indem sie Belege suchen; Ergebnis: Prüfprotokoll."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Angaben zu Recycling", "aktion": "Lernende prüfen KI-Angaben zum Metallrecycling in Geräten am Lehrbuch, indem sie Aussagen zuordnen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S3", "stufe": 3, "thema": "Energiebedarf von KI: Datenlage", "aktion": "Lernende prüfen eine KI-Zusammenfassung zum Energiebedarf von KI an den Originalstudien; Ergebnis: Protokoll mit Fundstellen und Reichweite."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Umweltfolgen digitaler Geräte vergleichen und eine begründete Maßnahme umsetzen.",
+  "sichtbar": {
+   "ergebnis": "Reparatur-Neukauf-Vergleich, begründete Maßnahme und Umsetzungsprotokoll liegen vor.",
+   "merkmale": [
+    "Lebenszyklus korrekt zugeordnet: Rohstoffe, Herstellung, Nutzung, Entsorgung",
+    "Vergleich nutzt die Angaben und nennt Vor- und Nachteile",
+    "Maßnahme begründet, Umsetzung nachvollziehbar protokolliert"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Beschreibe drei Stationen im Lebenszyklus eines Geräts mit je einer Umweltfolge.", "nachweis": "Drei Stationen mit je einer Umweltfolge"},
+   {"afb": "II", "auftrag": "Vergleiche die Umweltfolgen von Reparatur und Neukauf eines fiktiven Geräts anhand der vorgelegten Angaben.", "nachweis": "Vergleich mit Vor- und Nachteilen aus den Angaben"},
+   {"afb": "III", "auftrag": "Beurteile zwei Maßnahmen an einem neuen Fall, setze eine am Übungsgerät um und begründe sie.", "nachweis": "Begründete Wahl und Umsetzungsprotokoll"}
+  ],
+  "vorbereitung": [
+   {"titel": "Vergleich und Maßnahme vormachen", "lernende": "Lernende ordnen Stationen eines Gerätelebens zu, vergleichen die Umweltfolgen von Reparatur und Neukauf und räumen einen Übungsordner auf.", "methodik": "Lehrkraft macht Vergleich und Aufräumen laut denkend vor; stellt Angaben, Übungsordner und Raster bereit."},
+   {"titel": "Maßnahme selbst umsetzen", "lernende": "Lernende vergleichen die Umweltfolgen in einem zweiten Fall allein, setzen eine sparsame Maßnahme um und protokollieren sie.", "methodik": "Lehrkraft gibt Rückmeldung am Raster. Fehlende Zahlen bleiben offene Fragen und werden nicht geschätzt."},
+   {"titel": "Transfer: neuer Gerätefall", "lernende": "Lernende vergleichen Maßnahmen an einem neuen Gerätefall, setzen eine um und begründen ihre Wahl.", "methodik": "Lehrkraft legt einen neuen Fall mit belegten Angaben vor; Lernende prüfen zwei Empfehlungen am Raster und sichern schriftlich."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktiver Gerätefall mit Angaben als Ausdruck; Antwortbogen",
+    "zugang": "Heft liegt vor; keine Geräte nötig",
+    "abfolge": "Angaben lesen, Lebenszyklus zuordnen, Maßnahmen vergleichen, Wahl begründen",
+    "medium": "Papier: Antwortbogen mit Vergleichstabelle",
+    "nachweis": "Antwortbogen belegt Vergleich und Begründung; das Umsetzen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsordner mit doppelten Dateien und fiktiver Gerätefall als Dateien",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Fall auswerten, Übungsordner aufräumen, Umsetzung in der Vorlage protokollieren",
+    "medium": "Übungsordner und Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Aufgeräumter Ordner und Protokoll; die Umsetzung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Angaben zu Geräten der Schule; Vorlage für Bericht und Umsetzungsprotokoll",
+    "zugang": "Daten und Vorlage in der Lernplattform; Quellen aus einem Linkdokument",
+    "abfolge": "Phase 1 Daten auswerten, Zwischenstand sichern, Phase 2 Maßnahme umsetzen, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Zwischenstände gesichert",
+    "nachweis": "Bericht mit Umsetzungsprotokoll; Eigenleistung im Kurzgespräch zu einer Empfehlung"
+   }
+  },
+  "formatwahl": "Papier belegt Vergleich und Begründung. Soll auch das Umsetzen am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Digitaler Fußabdruck der Klasse",
+  "ampel": "GELB",
+  "lernprodukt": "Projektbericht: Lebenszyklus eines Geräts, Vergleich, Empfehlung mit umgesetzter Maßnahme",
+  "formativ": "Rückmeldung zu Quellenprüfung und Zwischenstand anhand des Rasters; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende vergleichen Umweltfolgen, begründen eine Empfehlung und setzen live eine Maßnahme um",
+  "ki_regel": {
+   "uebung": "Live-KI darf Ideen für sparsame Maßnahmen sammeln; Zahlen nur aus belegten Quellen",
+   "material": "Eine vorgelegte KI-Angabe zum Energiebedarf ist Material; ihre Quelle wird geprüft",
+   "live": "Erlaubt, nur für Ideen und die Frage, ob KI nötig ist; Belege aus Quellen",
+   "ohne_live": "Kurzgespräch und Umsetzung am Übungsgerät ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Reparatur oder Neukauf?",
+  "ablauf": "Kleingruppen erhalten einen fiktiven Gerätedefekt mit Kosten- und Umweltangaben. In 8 Min. entscheiden sie und begründen im Plenum. Danach Frage: Wo spielt KI-Nutzung hinein?",
+  "moderation": "Nur belegte Angaben nutzen. Fehlende Zahlen als offene Frage markieren, nicht schätzen.",
+  "leitfrage": "Für welche Aufgaben in Ihrem Fach ist KI wirklich nötig, und für welche reicht ein einfacheres Mittel?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S3) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Keine Zahlen zu Energie- oder Rohstoffbedarf genannt; belegte Quellen vor Einsatz im Unterricht ergänzen.",
+  "Rechte auf Reparatur nur allgemein genannt; PGW klärt die Rechtslage."
+ ]
+}

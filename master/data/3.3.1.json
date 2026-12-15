@@ -1,0 +1,177 @@
+{
+ "nr": "3.3.1",
+ "titel": "Bedeutung von Urheberrecht und geistigem Eigentum kennen",
+ "satz": "Ich kann erklären, was das Urheberrecht schützt, und eigene von fremden Beiträgen unterscheiden.",
+ "erklaerung": "Das Urheberrecht schützt persönliche geistige Schöpfungen wie Texte, Bilder, Musik und Videos. Fremde Werke nutzt man mit Erlaubnis oder gesetzlicher Ausnahme. Grundlagen, keine Rechtsberatung.",
+ "beispiel": "Eine Präsentation enthält Foto, Grafik und Text aus drei Quellen. Die Gruppe markiert Eigenes und Fremdes und klärt die Nutzung.",
+ "begriffe": [
+  ["Urheberrecht", "Recht der Schöpferin oder des Schöpfers an ihrem Werk."],
+  ["Geistiges Eigentum", "Oberbegriff für Rechte an Ideen und Werken, z. B. Urheberrecht, Marken, Patente."],
+  ["Zitat", "Kleiner, gekennzeichneter Ausschnitt mit Quelle, der eigene Aussagen belegt."]
+ ],
+ "indikatoren": [
+  "unterscheiden in einem Produkt eigene und fremde Beiträge und kennzeichnen sie.",
+  "erklären an einem Fall, warum ein fremdes Werk nicht frei nutzbar ist.",
+  "nennen zwei Wege, ein fremdes Werk zulässig zu verwenden."
+ ],
+ "stolpersteine": [
+  ["Im Netz = frei", "Was ohne Bezahlschranke abrufbar ist, gilt nicht automatisch als frei nutzbar."],
+  ["Quelle genannt = erlaubt", "Eine Quellenangabe ersetzt keine Erlaubnis. Nutzungsbedingungen müssen passen."]
+ ],
+ "koennen": [
+  "unterscheiden eigene, fremde und gemeinsam geschaffene Beiträge in einem Produkt.",
+  "nennen geschützte Werkarten: Text, Bild, Musik, Video.",
+  "kennzeichnen Zitate und fremde Teile mit Quelle.",
+  "wissen, dass Abrufbarkeit im Netz keine Erlaubnis bedeutet.",
+  "respektieren die Leistung anderer und klären Erlaubnis, bevor sie nutzen.",
+  "nennen Wege zulässiger Nutzung: Erlaubnis, Lizenz, gesetzliche Ausnahme.",
+  "beurteilen einen Fall begründet und benennen offene Fragen."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Urheberschaft bei KI-Ergebnissen einordnen",
+  "erklaerung": "Wer schuf ein KI-Bild? Die Rechtslage ist offen. Lernende ordnen Fälle ein, kennzeichnen KI-Anteile und nutzen verlässliche Quellen.",
+  "beispiel": "Zwei ausgedruckte Bilder: eines von Hand, eines per KI. Die Klasse sammelt Argumente zur Urheberschaft und markiert Offenes.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "begründen, warum die Nutzung von KI-Ergebnissen geprüft werden muss.",
+   "kennzeichnen KI-Anteile und nennen eine verlässliche Quelle für Rechtsfragen.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Eigener und fremder Code", "aktion": "Lernende unterscheiden in einem Projekt eigenen und fremden Code, indem sie Herkunft vermerken; Ergebnis: Tabelle mit Quelle und Nutzungsweg."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Songtext-Fall", "aktion": "Lernende erklären Urheberschaft an einem englischen Songtext-Fall, indem sie Original und Kopie vergleichen; Ergebnis: begründetes Urteil."},
+  {"fach": "Deutsch", "jg": "5/6", "stufe": 0, "thema": "Zitate kennzeichnen", "aktion": "Lernende trennen eigene von fremden Sätzen, indem sie Zitate kennzeichnen und die Quelle nennen; Ergebnis: Text mit markierten Zitaten."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Formeln und Grafiken belegen", "aktion": "Lernende kennzeichnen übernommene Formeln und Grafiken, indem sie die Herkunft notieren; Ergebnis: Quellenliste zu ihrem Beitrag."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Eigene und fremde Abbildungen", "aktion": "Lernende trennen eigene Messdiagramme von übernommenen Abbildungen, indem sie jede Abbildung beschriften; Ergebnis: belegte Abbildungsliste."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Wem gehört eine Idee?", "aktion": "Lernende erörtern „Wem gehört eine Idee?“, indem sie Argumente an Fällen prüfen; Ergebnis: begründetes Urteil mit offener Frage."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Reform und Betriebsunterlagen", "aktion": "PGW: Interessen von Urhebern und Nutzenden zu einer Reform gegenüberstellen; AuB: Fall klären, wie Logos und Unterlagen eines Betriebs genutzt werden dürfen."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Alte Texte, neue Übersetzungen", "aktion": "Lernende unterscheiden bei alten Texten und neuen Übersetzungen Urheberschaft und Gemeinfreiheit, indem sie Fälle ordnen; Ergebnis: Zuordnungstabelle."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Zitat, Inspiration, Kopie", "aktion": "Lernende vergleichen Zitat, Inspiration und Kopie, indem sie Werke gegenüberstellen; Ergebnis: begründete Grenzziehung."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Cover und Original", "aktion": "Lernende betrachten Komposition, Text und Aufnahme eines Covers getrennt; Ergebnis: Übersicht, wer woran Urheber ist."},
+  {"fach": "Geschichte", "jg": "7/8", "stufe": 1, "thema": "Bildquellen im Museum", "aktion": "Lernende klären bei Bildquellen aus einem Museumsarchiv Urheber und Nutzungsbedingungen, indem sie Angaben lesen; Ergebnis: Quellenvermerk."},
+  {"fach": "Geographie", "jg": "5/6", "stufe": 0, "thema": "Kartenmaterial und Fotos", "aktion": "Lernende kennzeichnen in einem Plakat Karten und Fotos mit Quelle, indem sie Herkunft notieren; Ergebnis: Plakat mit Quellenzeile."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Tierfotos im Referat", "aktion": "Lernende trennen eigene von fremden Tierfotos in einem Referat, indem sie Herkunft vermerken; Ergebnis: Referat mit Quellenangaben."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Abbildungen im Referat", "aktion": "Lernende kennzeichnen übernommene Formeln, Bilder und Daten in einem Referat, indem sie die Herkunft belegen; Ergebnis: Quellenliste."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Zitat und Plagiat", "aktion": "Lernende unterscheiden Zitat, Paraphrase und Plagiat, indem sie Textstellen vergleichen; Ergebnis: Prüfprotokoll zu einem Projekttext."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Trainingsdaten und Urheberrecht", "aktion": "Lernende diskutieren Trainingsdaten und Urheberrecht, indem sie Fälle von KI-Ausgaben nach Herkunft prüfen; Ergebnis: Fallübersicht mit offenen Fragen."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Text und Originale", "aktion": "Lernende vergleichen einen KI-Text mit bekannten Quellen, indem sie Parallelen markieren; Ergebnis: Vergleichstabelle mit Einschätzung."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "KI-Anteile kennzeichnen", "aktion": "Lernende kennzeichnen in ihren Texten KI-Anteile, indem sie einen Vermerk schreiben; Ergebnis: Text mit Kennzeichnung und Begründung."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Beweisskizzen prüfen", "aktion": "Lernende prüfen KI-erzeugte Beweisskizzen auf Herkunft, indem sie Gedanken zuordnen; Ergebnis: Skizze mit gekennzeichneten Übernahmen."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Abbildungen prüfen", "aktion": "Lernende prüfen KI-erzeugte Abbildungen auf Herkunft und Kennzeichnung, indem sie Angaben vergleichen; Ergebnis: Prüfliste vor der Nutzung."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Wer hat das gemacht?", "aktion": "Lernende fragen „Wer hat das gemacht?“, indem sie ausgedruckte KI- und Handbilder vergleichen (unplugged); Ergebnis: Argumentliste."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "KI-Training und Rechtsstreit", "aktion": "PGW: Meldung zu einem Rechtsstreit über KI-Training auswerten, Positionen ordnen; AuB: KI-Texte in Betriebsunterlagen kennzeichnen und Folgen abwägen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "KI-Texte im Stil heiliger Texte", "aktion": "Lernende erörtern, ob KI-Texte im Stil religiöser Texte Respekt wahren, indem sie Beispiele prüfen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bilder im Stil von Künstlern", "aktion": "Lernende vergleichen KI-Bilder im Stil bekannter Künstler mit Originalen, indem sie Merkmale gegenüberstellen; Ergebnis: Grenzen der Stilnachahmung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musik und Rechte", "aktion": "Lernende hören KI-erzeugte Musik, indem sie Ähnlichkeit zu Vorbildern prüfen; Ergebnis: Argumentliste, wer Rechte an Melodie und Stil haben könnte."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "KI-Bilder als Quellen", "aktion": "Lernende prüfen KI-erzeugte historische Bilder auf Herkunft und Kennzeichnung, indem sie sie mit Quellenbildern vergleichen; Ergebnis: Prüfprotokoll."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "KI-Karten kennzeichnen", "aktion": "Lernende kennzeichnen KI-gestützte Karten und Fotos in einem Plakat, indem sie Herkunft und Anteil vermerken; Ergebnis: Plakat mit Kennzeichnung."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Abbildungen im Referat", "aktion": "Lernende prüfen KI-erzeugte Abbildungen eines Organismus auf Herkunft und Richtigkeit, indem sie sie belegen; Ergebnis: Prüfliste mit Kennzeichnung."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Texte in Referaten", "aktion": "Lernende kennzeichnen KI-gestützte Textteile eines Referats, indem sie Anteil und Zweck vermerken; Ergebnis: Referat mit Nutzungsvermerk."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Anteile im Projekt", "aktion": "Lernende dokumentieren KI-Anteile ihres Projekttexts, indem sie Eingabe, Zweck und Änderung festhalten; Ergebnis: Nutzungsvermerk im Anhang."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Eigene und fremde Teile eines Produkts unterscheiden und die Nutzung begründen.",
+  "sichtbar": {
+   "ergebnis": "Gekennzeichnetes Produkt mit begründeter Beurteilung zur Nutzung fremder Teile liegt vor.",
+   "merkmale": [
+    "Eigene, fremde und KI-Teile getrennt gekennzeichnet",
+    "Fremde Teile mit Quelle und Nutzungsweg benannt",
+    "Urteil begründet, offene Rechtsfragen als offen benannt"
+   ]
+  },
+  "bausteine": [
+   {
+    "afb": "I",
+    "auftrag": "Ordne fünf Elemente eines Produkts als eigen, fremd oder zitiert ein und nenne das Merkmal.",
+    "nachweis": "Fünf Einordnungen mit Merkmal"
+   },
+   {
+    "afb": "II",
+    "auftrag": "Kennzeichne in einem vorgelegten Produkt eigene und fremde Teile und lege je Fremdteil einen zulässigen Nutzungsweg fest.",
+    "nachweis": "Markiertes Produkt, Tabelle: Fremdteil, Quelle, Nutzungsweg"
+   },
+   {
+    "afb": "III",
+    "auftrag": "Beurteile einen neuen Streitfall: Begründe, warum das Werk nicht frei nutzbar ist; nenne zwei zulässige Wege.",
+    "nachweis": "Urteil mit Begründung, zwei Wegen, offener Frage"
+   }
+  ],
+  "vorbereitung": [
+   {
+    "titel": "Unterscheiden vormachen",
+    "lernende": "Lernende markieren in einem Beispielprodukt Eigenes, Fremdes und Zitate.",
+    "methodik": "Lehrkraft zeigt die Unterscheidung laut denkend und gibt ein Raster vor: Teil, Herkunft, Nutzungsweg.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Fallprodukt prüfen",
+    "lernende": "Lernende kennzeichnen in einem neuen Produkt alle Teile und legen Nutzungswege fest.",
+    "methodik": "Lehrkraft stellt ein Produkt mit zehn Elementen bereit und gibt Rückmeldung zum Raster; Lernende überarbeiten.",
+    "zeit": "45 Min"
+   },
+   {
+    "titel": "Streitfall beurteilen",
+    "lernende": "Lernende beurteilen einen neuen Streitfall und benennen offene Fragen.",
+    "methodik": "Lehrkraft legt einen erfundenen Fall vor; Lernende prüfen ihn anhand des Rasters und sichern das Urteil.",
+    "zeit": "45 Min"
+   }
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedrucktes Produkt mit zehn Elementen und Herkunftsangaben; Raster",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Elemente einordnen, Nutzungsweg festlegen, Streitfall beurteilen",
+    "medium": "Papier: Raster und Antwortbogen",
+    "nachweis": "Raster belegt Einordnung und Urteil; digitale Herkunftsprüfung bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Digitales Produkt mit Fremdteilen; Herkunftsangaben als Linkdokument",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Teile markieren, Herkunft prüfen, Nutzungsweg festlegen, Fall beurteilen",
+    "medium": "Markiertes Produkt und Dokumentationsvorlage im Abgabeordner",
+    "nachweis": "Markierung und Vorlage belegen die Einordnung; die Herkunftsprüfung ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Eigenes Produkt der Lernenden, Raster für Teil, Herkunft, Nutzungsweg",
+    "zugang": "Raster in der Lernplattform; Produkt und Quellen im Dateiordner",
+    "abfolge": "Teile kennzeichnen, Zwischenstand sichern, Streitfall wählen, begründen, abgeben",
+    "medium": "Fallmappe im Abgabeordner",
+    "nachweis": "Mappe belegt Kennzeichnung und Urteil; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Einordnung und Urteil. Soll auch die digitale Herkunftsprüfung geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Rechte-Fallmappe zu einem eigenen Produkt",
+  "ampel": "GELB",
+  "lernprodukt": "Fallmappe: Produkt mit gekennzeichneten Teilen und begründetem Urteil zu einem Streitfall",
+  "formativ": "Rückmeldung zum Raster der Zwischenfassung; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende ordnen ein Element live zu und begründen ihr Urteil zum Streitfall",
+  "prozessdokumente": "Raster und Zwischenfassung gehen als summativer Leistungsnachweis in die Bewertung ein.",
+  "ki_regel": {
+   "uebung": "KI darf Begriffe erklären; Rechtsfragen werden an verlässlichen Quellen geprüft",
+   "material": "Eine vorgelegte KI-Auskunft zu einem Rechtsfall ist Material und wird geprüft",
+   "live": "Live-KI erlaubt, nur zum Erklären von Begriffen; das Urteil bilden die Lernenden",
+   "ohne_live": "Kurzgespräch und Live-Zuordnung ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Wem gehört das?",
+  "ablauf": "Gruppen (3–4) erhalten ein Produkt mit zehn Elementen. In 8 Min. sortieren sie: eigen, fremd mit Erlaubnis, fremd ohne Klärung. Plenum klärt Streitfälle.",
+  "moderation": "Keine Rechtsberatung. Grundbegriffe sichern, Grenzfälle als offen benennen.",
+  "leitfrage": "Welche Fälle aus Ihrem Fachalltag eignen sich, damit Lernende Urheberschaft selbst entscheiden?"
+ },
+ "_unsicher": [
+  "Urheberschaft bei KI-Ergebnissen: Rechtslage offen; nicht als Fakt dargestellt.",
+  "Rechtliche Grundlagen allgemein formuliert, nicht in fakten_belegt.md; keine Rechtsberatung, vor Veröffentlichung gegenprüfen.",
+  "Gesetzliche Ausnahmen (Zitat, schulische Nutzung) nur genannt, nicht ausgeführt.",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge; Seminar (S1, S2) Verortung nicht belegt.",
+  "Zeitangaben in der Vorbereitung sind Richtwerte."
+ ]
+}

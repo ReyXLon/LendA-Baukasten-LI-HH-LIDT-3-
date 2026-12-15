@@ -1,0 +1,147 @@
+{
+ "nr": "6.1.1",
+ "titel": "Gestaltungsmittel und Darstellungsformen digitaler Medienangebote erkennen, analysieren und bewerten",
+ "satz": "Ich kann Gestaltungsmittel benennen, ihre Wirkung belegen und die Gestaltung bewerten.",
+ "erklaerung": "Medien wirken durch Gestaltung: Ausschnitt, Schnitt, Ton, Farbe, Schrift, Achsen. Lernende benennen Mittel, belegen die Wirkung und bewerten, ob sie informiert, lenkt oder überredet.",
+ "beispiel": "Zwei Ausschnitte desselben Fotos zeigen eine Menschenmenge: einmal leer, einmal dicht. Lernende vergleichen Wirkung und Absicht.",
+ "begriffe": [
+  ["Gestaltungsmittel", "Bewusst gewählt: Ausschnitt, Perspektive, Schnitt, Ton, Farbe, Schrift, Skalierung."],
+  ["Darstellungsform", "Art der Präsentation: Kurzvideo, Infografik, Diagramm, Beitrag, Podcast."],
+  ["Wirkungsabsicht", "Ziel der Gestaltung: informieren, unterhalten, überzeugen oder verkaufen."]
+ ],
+ "indikatoren": [
+  "benennen drei Gestaltungsmittel eines Beitrags mit Fachbegriffen.",
+  "belegen die Wirkung eines Mittels am Material.",
+  "begründen, ob die Gestaltung sachgerecht oder lenkend ist."
+ ],
+ "stolpersteine": [
+  ["Eindruck statt Analyse", "„Wirkt cool“ nennt kein Mittel. Erst benennen, dann deuten, dann bewerten."],
+  ["Gestaltung gleich Manipulation", "Jede Gestaltung wirkt. Täuschung zeigt sich erst an Absicht und Belegen."]
+ ],
+ "koennen": [
+  "wissen, dass jedes Medienangebot durch Auswahl und Gestaltung Wirkung erzeugt.",
+  "benennen Ausschnitt, Schnitt, Ton, Farbe und Skalierung mit Fachbegriffen.",
+  "vergleichen zwei Fassungen desselben Inhalts und beschreiben die Wirkung.",
+  "prüfen Diagramme auf Achsenbeginn, Skalierung und Ausschnitt.",
+  "erkennen die Wirkungsabsicht eines Beitrags und belegen sie am Material.",
+  "nehmen die eigene Wahrnehmung als beeinflussbar ernst.",
+  "beurteilen begründet, ob Gestaltung informiert, lenkt oder überredet."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Gestaltung KI-erzeugter Medien analysieren",
+  "erklaerung": "KI-Bilder und -Texte wirken glatt und typisch. Lernende wenden ihre Analysemittel an und vergleichen mit menschlicher Gestaltung.",
+  "beispiel": "Lernende vergleichen ein KI-erzeugtes mit einem selbst gestalteten Plakat und benennen Mittel und sichtbare Absicht.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "benennen Mittel und Wirkung an einem KI-erzeugten Medium.",
+   "begründen, warum glatte Gestaltung kein Echtheitsbeleg ist.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Diagramm-Achsen und Wirkung", "aktion": "Lernende vergleichen ein Diagramm mit gekappter und mit voller Achse, indem sie Skalierung benennen; Ergebnis: Tabelle Mittel, Wirkung, Absicht."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Werbeclip: Bild und Ton", "aktion": "Lernende analysieren einen englischen Werbeclip, indem sie Schnitt, Musik und Schrift benennen; Ergebnis: Wirkungstabelle mit Belegen."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Schlagzeile und Bildwahl", "aktion": "Lernende vergleichen zwei Beiträge zum selben Ereignis, indem sie Bildwahl und Überschrift markieren; Ergebnis: begründetes Urteil zur Lenkung."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Skalierung in Statistiken", "aktion": "Lernende zeichnen dieselben Daten mit zwei Skalierungen, indem sie Achsen verändern; Ergebnis: Vergleich der Wirkung beider Diagramme."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Messdiagramm: Ausschnitt", "aktion": "Lernende bewerten ein Messdiagramm mit gewähltem Ausschnitt, indem sie den Achsenbereich prüfen; Ergebnis: Urteil, ob der Ausschnitt lenkt."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Gefühl statt Argument", "aktion": "Lernende analysieren einen Beitrag, der Gefühle statt Argumente nutzt, indem sie Mittel markieren; Ergebnis: Trennung von Wirkung und Begründung."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Kampagnenclip und Stellenanzeige", "aktion": "PGW: Clip eines fiktiven Vereins auf Mittel und Wirkungsabsicht prüfen; AuB: Imagevideo und Stellenanzeige eines Betriebs auf Gestaltung und Absicht prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Bildsprache zu Glaubensthemen", "aktion": "Lernende analysieren ein Kurzvideo zu einem Glaubensthema, indem sie Musik und Bildwahl benennen; Ergebnis: Notiz zu Wirkung und Absicht."},
+  {"fach": "Kunst", "jg": "7/8", "stufe": 1, "thema": "Bildausschnitt und Perspektive", "aktion": "Lernende fotografieren ein Motiv mit zwei Ausschnitten, indem sie die Perspektive wechseln; Ergebnis: Wirkungsvergleich mit Fachbegriffen."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Filmmusik und Wirkung", "aktion": "Lernende hören eine Filmszene mit zwei Tonspuren, indem sie Tempo und Klang beschreiben; Ergebnis: Tabelle zur Wirkung auf die Szene."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Propagandaplakat analysieren", "aktion": "Lernende analysieren ein historisches Plakat, indem sie Farbe, Schrift und Bildaufbau benennen; Ergebnis: Deutung der Wirkungsabsicht."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Karte, Klassen und Farben", "aktion": "Lernende vergleichen zwei Karten derselben Daten, indem sie Farbskala und Klassen benennen; Ergebnis: Urteil, welche Karte lenkt."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Tierdoku: Bild und Ton", "aktion": "Lernende analysieren eine Tierdokumentation, indem sie Musik, Ton und Schnitt benennen; Ergebnis: Notiz, wie Wirkung Sachaussagen färbt."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Produktwerbung und Sachlage", "aktion": "Lernende analysieren eine Reinigerwerbung, indem sie Bildsprache und Fachwörter markieren; Ergebnis: Tabelle Mittel, Wirkung, Sachaussage."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Darstellung in Projektquellen", "aktion": "Lernende analysieren Diagramme und Bilder ihrer Projektquellen, indem sie Gestaltungsmittel benennen; Ergebnis: Quellenvermerk zur Wirkung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "S1", "stufe": 3, "thema": "KI-Bilder: typische Muster", "aktion": "Lernende vergleichen mehrere KI-Bilder zum selben Auftrag, indem sie Gestaltungsmuster zählen; Ergebnis: Protokoll typischer Mittel und Absicht."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "KI-Werbetext analysieren", "aktion": "Lernende analysieren einen KI-erzeugten englischen Werbetext, indem sie Wortwahl und Tonfall markieren; Ergebnis: Wirkungsliste mit Belegen."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Text und Menschentext", "aktion": "Lernende vergleichen KI- und Menschentext zum selben Thema, indem sie Stilmittel markieren; Ergebnis: Tabelle zu Gestaltung und Absicht."},
+  {"fach": "Mathematik", "jg": "S1", "stufe": 3, "thema": "KI-Diagramm prüfen", "aktion": "Lernende prüfen ein KI-erzeugtes Diagramm, indem sie Achsen gegen die Daten abgleichen; Ergebnis: Korrektur mit Urteil zur Wirkung."},
+  {"fach": "Physik", "jg": "S1", "stufe": 3, "thema": "KI-Grafik zu Messreihe", "aktion": "Lernende prüfen eine KI-Grafik zu einer Messreihe, indem sie Skala und Ausschnitt nachprüfen; Ergebnis: Vermerk, ob die Grafik lenkt."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "KI-Bildwelten zu „Glück“", "aktion": "Lernende analysieren KI-Bilder zu „Glück“, indem sie Mittel benennen; Ergebnis: Urteil, welche Vorstellungen die Gestaltung nahelegt."},
+  {"fach": "PGW / AuB", "jg": "S1", "stufe": 3, "thema": "KI-Plakat und KI-Anzeige", "aktion": "PGW: KI-erzeugtes Plakat zu einem Gemeinwohlthema auf Mittel prüfen; AuB: KI-erzeugte Stellenanzeige auf Lenkung und Aussagekraft prüfen."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "KI-Bilder zu Glaubensthemen", "aktion": "Lernende prüfen KI-Bilder zu einem Glaubensthema, indem sie Motive benennen; Ergebnis: Urteil, welche Sichtweise die Gestaltung bevorzugt."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "KI-Bild und eigene Skizze", "aktion": "Lernende vergleichen ein KI-Bild und eine eigene Skizze zum selben Motiv, indem sie Komposition benennen; Ergebnis: Analyse mit Fachbegriffen."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musik und Komposition", "aktion": "Lernende hören KI-Musik und ein komponiertes Stück zur selben Szene, indem sie Mittel beschreiben; Ergebnis: Wirkungsvergleich."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Bild historischer Szene", "aktion": "Lernende prüfen ein KI-Bild einer historischen Szene, indem sie Details gegen Quellen abgleichen; Ergebnis: Urteil zu Wirkung und Belegbarkeit."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Karte und Datentabelle", "aktion": "Lernende prüfen eine KI-erzeugte Karte, indem sie Klassen und Farben gegen die Datentabelle abgleichen; Ergebnis: Urteil zur Lenkung."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Bild eines Lebensraums", "aktion": "Lernende prüfen ein KI-Bild eines Lebensraums, indem sie Gestaltung und Sachrichtigkeit vergleichen; Ergebnis: Liste der Wirkungsmittel."},
+  {"fach": "Chemie", "jg": "S1", "stufe": 3, "thema": "KI-Infografik zu Stoffen", "aktion": "Lernende prüfen eine KI-Infografik zu einem Stoff, indem sie Aussagen und Darstellung abgleichen; Ergebnis: Urteil, ob die Gestaltung lenkt."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Abbildungen im Projekt", "aktion": "Lernende bewerten KI-erzeugte Abbildungen für ihr Projekt, indem sie Wirkung und Belegbarkeit prüfen; Ergebnis: begründete Verwendungsentscheidung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Gestaltungsmittel eines Medienbeitrags analysieren: benennen, Wirkung belegen, Gestaltung bewerten.",
+  "sichtbar": {
+   "ergebnis": "Analyse mit Mitteln, belegter Wirkung und begründeter Bewertung liegt vor.",
+   "merkmale": [
+    "Mittel mit Fachbegriffen benannt und am Material verortet",
+    "Wirkung beschrieben und am Beispiel belegt",
+    "Bewertung begründet: informiert, lenkt oder überredet"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Benenne drei Gestaltungsmittel an einem vorgelegten Beitrag mit Fachbegriffen.", "nachweis": "Drei Mittel mit Fachbegriff und Fundort im Material"},
+   {"afb": "II", "auftrag": "Analysiere zwei Fassungen desselben Inhalts: Mittel, Wirkung, Beleg. Prüfe das Diagramm auf Achse und Ausschnitt.", "nachweis": "Vergleichstabelle mit Mitteln, Wirkung und Belegen"},
+   {"afb": "III", "auftrag": "Bewerte einen neuen Beitrag: Informiert, lenkt oder überredet die Gestaltung? Begründe mit Belegen.", "nachweis": "Bewertung mit Begründung und zwei Belegen"}
+  ],
+  "vorbereitung": [
+   {"titel": "Analyse vormachen", "lernende": "Lernende benennen an einem Beitrag Gestaltungsmittel und halten Wirkung und Absicht fest.", "methodik": "Lehrkraft analysiert laut denkend einen Beitrag und stellt ein Raster bereit: Mittel, Wirkung, Beleg, Bewertung.", "zeit": "45 Min"},
+   {"titel": "Eigene Analyse mit Rückmeldung", "lernende": "Lernende analysieren die Gestaltung eines neuen Beitrags allein; Mittel, Wirkung, Bewertung.", "methodik": "Lehrkraft stellt Beitrag und Diagrammpaar bereit und gibt Rückmeldung am Raster; Lernende überarbeiten.", "zeit": "45 Min"},
+   {"titel": "Transfer: neue Darstellungsform", "lernende": "Lernende analysieren Gestaltungsmittel einer ungeübten Darstellungsform und bewerten begründet.", "methodik": "Lehrkraft legt eine unbekannte Form vor, etwa ein Podcast-Transkript; Ergebnisse werden schriftlich gesichert.", "zeit": "45 Min"}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Ausgedruckter Beitrag, zwei Fassungen, Diagrammpaar, Raster",
+    "zugang": "Material liegt als Heft vor; keine Geräte nötig",
+    "abfolge": "Mittel benennen, Wirkung belegen, Gestaltung bewerten",
+    "medium": "Papier: Antwortbogen mit Feldern für Mittel, Wirkung, Bewertung",
+    "nachweis": "Bogen belegt die Analyse; digitales Prüfen von Medien bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Vorab geprüfte Beiträge als Dateien oder Links, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Beitrag öffnen, Mittel benennen, Wirkung belegen, bewerten, dokumentieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt die Analyse; Arbeit am digitalen Beitrag ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei Medienbeiträge zum selben Thema und Analysevorlage",
+    "zugang": "Beiträge und Vorlage in der Lernplattform",
+    "abfolge": "Analysieren in Phase 1, Zwischenstand sichern, überarbeiten in Phase 2, abgeben",
+    "medium": "Digitale Vorlage im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Vorlage mit Analyse; Eigenleistung im Kurzgespräch zu einem Mittel"
+   }
+  },
+  "formatwahl": "Papier belegt Analyse und Bewertung. Soll die Arbeit an digitalen Beiträgen geprüft werden, wähle eine hybride Variante."
+ },
+ "kel": {
+  "titel": "Analyse zweier Beiträge zum selben Thema",
+  "ampel": "ROT",
+  "lernprodukt": "Analysevorlage zu zwei Beiträgen: Mittel, belegte Wirkung, begründete Bewertung",
+  "formativ": "Rückmeldung zum Zwischenstand am Raster; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende analysieren live ein Gestaltungsmittel und begründen ihre Bewertung",
+  "ki_regel": {
+   "uebung": "Keine eigene KI-Nutzung; Übung an vorgelegten Beiträgen",
+   "material": "Keine; die Beiträge sind von Menschen gestaltet",
+   "live": "Nicht vorgesehen: keine Live-KI",
+   "ohne_live": "Analyse und Kurzgespräch vollständig ohne KI",
+   "nachweis": "Entfällt, keine Live-KI"
+  }
+ },
+ "fobi": {
+  "titel": "Ausschnitt-Labor",
+  "ablauf": "Gruppen (3–4) erhalten ein Foto mit zwei Ausschnitten und eine Diagrammvariante mit gekappter Achse. In 8 Min. benennen sie Mittel, Wirkung und Absicht und stellen ihr Ergebnis in 60 Sek. vor.",
+  "moderation": "Erst benennen, dann deuten, dann bewerten. Auf Fachbegriffe statt Eindrücke bestehen.",
+  "leitfrage": "Welches Gestaltungsmittel bewerten Ihre Lernenden bisher nur nach Gefühl – und wie machen Sie es benennbar?"
+ },
+ "_unsicher": [
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt.",
+  "Zeitangaben (45 Min) in der Vorbereitung sind Richtwerte."
+ ]
+}

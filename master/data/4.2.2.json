@@ -1,0 +1,153 @@
+{
+ "nr": "4.2.2",
+ "titel": "Privatsphäre in digitalen Umgebungen durch geeignete Maßnahmen schützen, Datenschutz und Datensparsamkeit berücksichtigen",
+ "satz": "Ich kann Berechtigungen begrenzen und gebe nur Daten preis, die nötig sind.",
+ "erklaerung": "Privatsphäre schützen heißt: Berechtigungen begrenzen, Sichtbarkeit steuern, nur nötige Daten angeben. Lernende prüfen, was ein Dienst braucht.",
+ "beispiel": "Eine fiktive Übungs-App verlangt Standort, Kontakte, Mikrofon. Lernende begrenzen auf das Nötige und begründen.",
+ "begriffe": [
+  ["Berechtigung", "Erlaubnis für eine Anwendung, auf Funktionen oder Daten des Geräts zuzugreifen."],
+  ["Datensparsamkeit", "Nur Daten erheben und angeben, die für den Zweck nötig sind."],
+  ["Sichtbarkeit", "Einstellung, wer Beiträge, Profil oder Standort einsehen kann."]
+ ],
+ "indikatoren": [
+  "begrenzen in einer Übungsanwendung Berechtigungen und halten die Änderung fest.",
+  "begründen, welche Daten ein Dienst für seinen Zweck braucht.",
+  "stellen die Sichtbarkeit eines Übungsprofils auf das nötige Maß ein."
+ ],
+ "stolpersteine": [
+  ["Erlauben, um weiterzukommen", "Schnelles Zustimmen spart Zeit, kostet Kontrolle. Berechtigungen einzeln prüfen."],
+  ["Privat heißt unsichtbar", "Ein privates Profil schützt nicht vor Weitergabe durch Kontakte."]
+ ],
+ "koennen": [
+  "wissen, dass Anwendungen nur die Zugriffe brauchen, die ihr Zweck verlangt.",
+  "begrenzen in den Datenschutz-Einstellungen die Berechtigungen einer Übungsanwendung.",
+  "stellen die Sichtbarkeit eines Übungsprofils ein und prüfen sie aus Sicht Fremder.",
+  "unterscheiden nötige von bequemen Datenangaben.",
+  "halten Datensparsamkeit für eine eigene Schutzmaßnahme.",
+  "beurteilen begründet, ob ein Dienst zu viele Daten verlangt."
+ ],
+ "tool_mehrwert": [
+  {
+   "tool": "Datenschutz-Einstellungen des Betriebssystems",
+   "warum": "Zeigt je Anwendung alle Berechtigungen an einem Ort. Lernende sehen reale Zugriffe.",
+   "wie": "Übungsanwendung öffnen, Zugriffe einzeln ausschalten, Wirkung auf die Funktion notieren."
+  }
+ ],
+ "ki_block": {
+  "titel": "Mit KI: Berechtigungen von KI-Anwendungen bewerten",
+  "erklaerung": "KI-Apps fordern oft Mikrofon, Kamera oder Dateien. Lernende prüfen, ob das nötig ist und was die Hinweise zur Datennutzung sagen.",
+  "beispiel": "Eine fiktive KI-Foto-App will alle Bilder. Lernende begrenzen auf einzelne Bilder und lesen die Hinweise zur weiteren Nutzung.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "unterscheiden nötige von unnötigen Berechtigungen einer KI-Anwendung.",
+   "finden in den Datenschutzhinweisen, ob Eingaben weiterverwendet werden.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Berechtigungen prüfen", "aktion": "Lernende begrenzen die Berechtigungen einer Übungs-App, indem sie Zweck und Zugriff abgleichen; Ergebnis: Liste Erlaubt oder Verweigert mit Begründung."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Privacy settings", "aktion": "Lernende lesen englische Datenschutz-Einstellungen einer fiktiven App, indem sie Optionen übersetzen; Ergebnis: zweisprachige Einstellliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "Datenschutzerklärung untersuchen", "aktion": "Lernende untersuchen eine fiktive Datenschutzerklärung, indem sie Zweck und Weitergabe markieren; Ergebnis: Zusammenfassung in einfacher Sprache."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Umfrage zu Berechtigungen", "aktion": "Lernende werten eine Klassenumfrage zu erteilten Berechtigungen aus, indem sie Häufigkeiten darstellen; Ergebnis: Diagramm mit Deutung."},
+  {"fach": "Physik", "jg": "7/8", "stufe": 1, "thema": "Sensoren im Smartphone", "aktion": "Lernende ordnen Sensoren eines Smartphones den Berechtigungen zu, indem sie Messgrößen benennen; Ergebnis: Tabelle zu Sensor, Zweck und Risiko."},
+  {"fach": "Philosophie", "jg": "9/10", "stufe": 2, "thema": "Privatsphäre und Würde", "aktion": "Lernende erörtern, warum Privatsphäre schützenswert ist, indem sie Argumente an Fällen prüfen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Einwilligung und Datensparsamkeit", "aktion": "PGW: fiktive Einwilligung auf Datensparsamkeit prüfen; AuB: Berechtigungen einer fiktiven Betriebs-App für Mitarbeitende bewerten, Ergebnis: Empfehlung."},
+  {"fach": "Religion", "jg": "7/8", "stufe": 1, "thema": "Was darf geheim bleiben", "aktion": "Lernende erörtern, was Menschen geheim halten dürfen, indem sie fiktive Fälle prüfen; Ergebnis: begründete Regel zum Schutz der Privatsphäre."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Profilbild und Sichtbarkeit", "aktion": "Lernende gestalten ein Profilbild ohne erkennbare Person, indem sie verräterische Bilddetails vermeiden; Ergebnis: Bild und Notiz zur Sichtbarkeit."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Hörverhalten und Daten", "aktion": "Lernende prüfen, was ein Musikdienst aus Hörgewohnheiten ableiten kann, indem sie fiktive Hörlisten auswerten; Ergebnis: Notiz zu Datensparsamkeit."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Überwachung früher und heute", "aktion": "Lernende vergleichen Überwachung in einem historischen Staat mit heutigen Datenspuren, indem sie Quellen auswerten; Ergebnis: Vergleichstabelle mit Urteil."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Standortfreigabe begrenzen", "aktion": "Lernende begrenzen die Standortfreigabe einer Karten-App, indem sie Zweck und Genauigkeit abwägen; Ergebnis: Einstellung mit Begründung."},
+  {"fach": "Biologie", "jg": "7/8", "stufe": 1, "thema": "Gesundheits-App begrenzen", "aktion": "Lernende begrenzen die Berechtigungen einer fiktiven Gesundheits-App, indem sie Zugriffe dem Zweck zuordnen; Ergebnis: Einstellliste mit Begründung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Experimentier-App prüfen", "aktion": "Lernende prüfen die Berechtigungen einer fiktiven Experimentier-App, indem sie Zugriffe dem Zweck zuordnen; Ergebnis: Entscheidungstabelle."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Recherche-Tool prüfen", "aktion": "Lernende prüfen die Berechtigungen eines Recherche-Tools für das Projekt, indem sie Zweck und Daten abgleichen; Ergebnis: Einstellung mit Begründung."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Berechtigungen einer KI-App", "aktion": "Lernende prüfen die Berechtigungen einer fiktiven KI-App, indem sie Zugriffe dem Zweck zuordnen; Ergebnis: Entscheidungstabelle mit Begründung."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Hinweise eines KI-Dienstes", "aktion": "Lernende suchen in englischen Hinweisen eines fiktiven KI-Dienstes Aussagen zu Eingaben und Training, indem sie markieren; Ergebnis: Fundstellenliste."},
+  {"fach": "Deutsch", "jg": "S1", "stufe": 3, "thema": "KI-Auskunft und Erklärung", "aktion": "Lernende vergleichen die Datenschutzerklärung eines fiktiven KI-Dienstes mit der KI-Auskunft, indem sie Fundstellen prüfen; Ergebnis: Abweichungsliste."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "Welche Daten braucht die KI", "aktion": "Lernende streichen Merkmale aus einer fiktiven Tabelle und vergleichen die Vorhersage, indem sie Treffer zählen; Ergebnis: Urteil, welche Daten nötig sind."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Sensordaten für KI-Auswertung", "aktion": "Lernende prüfen, welche Sensordaten eine fiktive KI-App für die Messauswertung braucht, indem sie Freigaben begrenzen; Ergebnis: Vergleich der Funktion."},
+  {"fach": "Philosophie", "jg": "S2", "stufe": 3, "thema": "Datensparsamkeit und KI-Nutzen", "aktion": "Lernende erörtern, ob Datensparsamkeit mit KI-Nutzen vereinbar ist, indem sie Argumente gewichten; Ergebnis: begründete Position."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Einwilligung bei KI-Diensten", "aktion": "PGW: Einwilligung bei einem fiktiven KI-Dienst bewerten; AuB: KI-Funktion einer Betriebs-Software auf nötige Berechtigungen prüfen, Ergebnis: Empfehlung."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Würde und Gesichtserkennung", "aktion": "Lernende erörtern Würde und Privatsphäre bei KI-Gesichtserkennung, indem sie fiktive Fälle abwägen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Rechte bei Bild-KI-Apps", "aktion": "Lernende prüfen, welche Rechte eine Bild-KI-App an hochgeladenen Bildern verlangt, indem sie Hinweise lesen; Ergebnis: Notiz zu Nutzung, Rechten, Entscheidung."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "Mikrofon und KI-Musik-App", "aktion": "Lernende prüfen die Berechtigungen einer fiktiven KI-Musik-App, indem sie den Mikrofonzugriff dem Zweck zuordnen; Ergebnis: Entscheidung mit Begründung."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "Registrierung früher, KI heute", "aktion": "Lernende vergleichen historische Registrierung von Bürgern mit KI-Datensammlung heute, indem sie Zwecke zuordnen; Ergebnis: Urteil mit Beleg."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Routen-App und Standort", "aktion": "Lernende prüfen eine fiktive KI-Routen-App auf Standortzugriffe, indem sie Freigaben begrenzen; Ergebnis: Vergleich der Funktion vor und nach Begrenzung."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Gesundheits-App bewerten", "aktion": "Lernende bewerten eine fiktive KI-Gesundheits-App, indem sie Berechtigungen und Hinweise zur Datennutzung prüfen; Ergebnis: Empfehlung mit Begründung."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Stoffbestimmung per Kamera", "aktion": "Lernende prüfen eine fiktive KI-App zur Stoffbestimmung per Kamera, indem sie Zugriffe dem Zweck zuordnen; Ergebnis: Berechtigungstabelle."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Recherchewerkzeug prüfen", "aktion": "Lernende prüfen ein KI-Recherchewerkzeug für das Projekt, indem sie Berechtigungen und Datennutzung festhalten; Ergebnis: Entscheidung für oder gegen Nutzung."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Berechtigungen und Sichtbarkeit einer Anwendung auf das Nötige begrenzen und begründen.",
+  "sichtbar": {
+   "ergebnis": "Begrenzte Einstellungen mit Vorher-nachher-Liste und Begründung je Zugriff liegen vor.",
+   "merkmale": [
+    "Einstellung belegt: Berechtigungen und Sichtbarkeit vorher und nachher",
+    "Zweckbezug klar: je Zugriff nötig oder nicht nötig begründet",
+    "Datensparsamkeit erkennbar: Pflicht- und Zusatzdaten getrennt"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Benenne drei Berechtigungen aus der Vorlage einer fiktiven Anwendung.", "nachweis": "Drei Berechtigungen mit Zugriffsart"},
+   {"afb": "II", "auftrag": "Begrenze in einer Übungsanwendung die Berechtigungen und stelle die Sichtbarkeit des Profils ein.", "nachweis": "Einstellliste vorher und nachher mit Begründung je Zugriff"},
+   {"afb": "III", "auftrag": "Beurteile, welche Daten ein Dienst für seinen Zweck braucht, und begründe deine Einstellung.", "nachweis": "Urteil mit Begründung, Pflicht- und Zusatzdaten getrennt"}
+  ],
+  "vorbereitung": [
+   {"titel": "Begrenzen vormachen", "lernende": "Lernende begrenzen Berechtigungen einer Übungsanwendung und begründen jede Entscheidung mit dem Zweck.", "methodik": "Lehrkraft begrenzt laut denkend vor; Raster: Zweck, Zugriff, nötig, Entscheidung."},
+   {"titel": "Selbstständig begrenzen", "lernende": "Lernende begrenzen die Berechtigungen einer zweiten Anwendung allein und halten Vorher und Nachher fest.", "methodik": "Lehrkraft stellt Übungsgeräte ohne echte Konten bereit und gibt Rückmeldung am Raster; Lernende überarbeiten."},
+   {"titel": "Transfer: neue Anwendung", "lernende": "Lernende begrenzen die Berechtigungen einer neuen Anwendung und begründen, was der Dienst braucht.", "methodik": "Lehrkraft legt die Abbildung einer neuen Berechtigungsliste vor; Sicherung als begründete Einstellliste."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Abbildung der Berechtigungsliste einer fiktiven Anwendung mit Einstellliste",
+    "zugang": "Aufgabenheft; keine Geräte nötig",
+    "abfolge": "Berechtigungen lesen, Notwendigkeit entscheiden, Einstellliste ausfüllen, begründen",
+    "medium": "Papier: Einstellliste und Antwortbogen",
+    "nachweis": "Entscheidung und Begründung belegt; das Einstellen am Gerät bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Übungsanwendung auf Übungsgerät ohne echte Konten, für alle gleich",
+    "zugang": "Bereitstellung durch die Schule; Vorlage über Lernplattform",
+    "abfolge": "Berechtigungen öffnen, begrenzen, Sichtbarkeit einstellen, Vorher und Nachher dokumentieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage belegt Einstellung und Begründung; das Begrenzen ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Übungsdienst, Vorlage für Auditbericht mit Vorher-nachher-Tabelle",
+    "zugang": "Vorlage in der Lernplattform; Übungsdienst der Schule",
+    "abfolge": "Audit durchführen, Zwischenstand sichern, überarbeiten, Empfehlung abgeben",
+    "medium": "Digitaler Auditbericht im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Bericht mit Vorher-nachher-Tabelle; Eigenleistung in Demonstration am Übungsgerät"
+   }
+  },
+  "formatwahl": "Papier belegt Entscheidung und Begründung. Soll auch das Begrenzen am Gerät geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Privatsphäre-Audit eines Übungsdienstes",
+  "ampel": "GELB",
+  "lernprodukt": "Auditbericht: Berechtigungen, Datenbedarf, Einstellungen vorher und nachher, Empfehlung",
+  "formativ": "Rückmeldung zu Zwischenstand und Begründungen am Raster; nicht benotet",
+  "eigenleistung": "Demonstration: Lernende begrenzen eine Berechtigung am Übungsgerät und begründen die Entscheidung",
+  "ki_regel": {
+   "uebung": "KI darf Datenschutzbegriffe erklären; Aussagen werden am Dienst geprüft",
+   "material": "Vorgelegte KI-Auskunft zu einem Dienst ist Material und wird an den Hinweisen geprüft",
+   "live": "Live-KI erlaubt, nur zum Klären von Begriffen; keine echten Personendaten",
+   "ohne_live": "Demonstration am Übungsgerät und Kurzgespräch ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Berechtigungs-Check",
+  "ablauf": "Paare erhalten die Berechtigungsliste einer fiktiven Anwendung. In 6 Min. streichen sie Unnötiges, begründen jede Entscheidung und vergleichen mit einem anderen Paar.",
+  "moderation": "Zweck zuerst, Einstellung danach. Unterschiede zwischen den Paaren als Diskussionsanlass nutzen.",
+  "leitfrage": "Welche Berechtigung würden Ihre Lernenden heute erteilen, ohne sie zu hinterfragen?"
+ },
+ "_unsicher": [
+  "Menüführung des Betriebssystems variiert je Gerät und Version; vor Einsatz am Schulgerät prüfen.",
+  "Speicherung und Weiterverwendung von Eingaben variiert je Dienst; Hinweise des Dienstes lesen.",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt."
+ ]
+}

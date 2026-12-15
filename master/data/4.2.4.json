@@ -1,0 +1,148 @@
+{
+ "nr": "4.2.4",
+ "titel": "Jugendschutz- und Verbraucherschutzmaßnahmen berücksichtigen",
+ "satz": "Ich kann Dienste auf Altersfreigabe, Schutz und Kosten prüfen und entscheiden.",
+ "erklaerung": "Altersfreigaben, Schutzoptionen und Verbraucherrechte helfen bei der Auswahl digitaler Dienste. Kostenfallen entstehen durch unklare Abos, In-App-Käufe und Probezeiträume. Lernende prüfen vor der Nutzung.",
+ "beispiel": "Ein fiktiver Spieldienst wirbt mit „gratis“. Lernende finden Altersfreigabe, Kaufoptionen und Kündigungsfrist und entscheiden begründet.",
+ "begriffe": [
+  ["Altersfreigabe", "Kennzeichnung, ab welchem Alter ein Inhalt oder Dienst als geeignet gilt."],
+  ["Kostenfalle", "Angebot, bei dem unklare Hinweise zu ungewollten Zahlungen führen."],
+  ["Schutzoption", "Einstellung, die Nutzung begrenzt: Kaufsperre, Zeitlimit, Inhaltsfilter."]
+ ],
+ "indikatoren": [
+  "finden Altersfreigabe, Schutzoptionen und Kündigungsfrist eines Beispieldienstes.",
+  "benennen Kostenfallen: Abo, In-App-Kauf, Probezeitraum.",
+  "berechnen Gesamtkosten und entscheiden begründet über die Nutzung."
+ ],
+ "stolpersteine": [
+  ["Gratis heißt kostenlos", "Dienste finanzieren sich über Daten oder spätere Käufe. Kosten sind mehr als Euro."],
+  ["Altersfreigabe als Garantie", "Kennzeichnungen geben Orientierung. Inhalt und Nutzung bewerten Lernende mit."]
+ ],
+ "koennen": [
+  "wissen, dass Altersfreigaben Orientierung bieten und nicht jede Gefahr abdecken.",
+  "finden in einem Dienst Schutzoptionen wie Kaufbegrenzung und Zeitlimit.",
+  "erkennen Kostenfallen wie unklare Abos, In-App-Käufe und Probezeiträume.",
+  "berechnen die Gesamtkosten eines Angebots über die Laufzeit.",
+  "wissen, wo sie bei Zweifeln Rat einholen.",
+  "halten Prüfen vor dem Kaufen für eine eigene Schutzmaßnahme.",
+  "beurteilen begründet, ob ein Dienst altersgerecht und preiswert ist."
+ ],
+ "tool_mehrwert": [],
+ "ki_block": {
+  "titel": "Mit KI: Altersgrenzen und Kosten bei KI-Diensten prüfen",
+  "erklaerung": "KI-Dienste haben Altersgrenzen, Abo-Modelle und Bedingungen. Lernende prüfen sie an den Originalangaben, nicht nur an einer KI-Auskunft.",
+  "beispiel": "Lernende vergleichen Altersangabe und Preismodell eines fiktiven KI-Dienstes mit der Auskunft eines KI-Chats und notieren Abweichungen.",
+  "tools": [],
+  "ampel": "GELB",
+  "indikatoren_ki": [
+   "prüfen Altersgrenze und Kostenmodell eines KI-Dienstes in den Nutzungsbedingungen.",
+   "begründen, warum KI-Auskünfte zu Verbraucherfragen am Original geprüft werden.",
+   "entscheiden begründet, ob und wofür sie KI nutzen – auch dagegen."
+  ]
+ },
+ "karten_ohne_ki": [
+  {"fach": "Informatik", "jg": "7/8", "stufe": 1, "thema": "Schutzoptionen finden", "aktion": "Lernende prüfen die Schutzoptionen eines fiktiven Dienstes, indem sie Kaufsperre und Zeitlimit suchen; Ergebnis: Raster mit Fundstellen."},
+  {"fach": "Englisch", "jg": "7/8", "stufe": 1, "thema": "Price list in English", "aktion": "Lernende lesen die englische Preisübersicht eines fiktiven Dienstes, indem sie Probezeit und Abo-Bedingungen markieren; Ergebnis: Kostenübersicht."},
+  {"fach": "Deutsch", "jg": "7/8", "stufe": 1, "thema": "Gratis-Werbung untersuchen", "aktion": "Lernende untersuchen Werbetexte für Gratis-Angebote, indem sie Kleingedrucktes und Lockformulierungen markieren; Ergebnis: Analyse der Werbewirkung."},
+  {"fach": "Mathematik", "jg": "7/8", "stufe": 1, "thema": "Gesamtkosten eines Abos", "aktion": "Lernende berechnen die Gesamtkosten eines fiktiven Abos, indem sie Probemonat, Laufzeit und Preise verrechnen; Ergebnis: Rechnung und Vergleich."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "Werbeversprechen nachrechnen", "aktion": "Lernende prüfen die Werbeaussagen einer fiktiven Smartwatch, indem sie Messgrößen und Kosten nachrechnen; Ergebnis: Tabelle zu Versprechen und Befund."},
+  {"fach": "Philosophie", "jg": "7/8", "stufe": 1, "thema": "Was heißt gratis?", "aktion": "Lernende erörtern, was „gratis“ bedeutet, indem sie Zahlung mit Daten und Aufmerksamkeit vergleichen; Ergebnis: begründete Stellungnahme."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "Verbraucherschutz und Portale", "aktion": "PGW: Verbraucherschutz an einem fiktiven Abo-Fall prüfen; AuB: fiktive Ausbildungsportale auf versteckte Kosten und Bedingungen prüfen."},
+  {"fach": "Religion", "jg": "9/10", "stufe": 2, "thema": "Verantwortung der Anbieter", "aktion": "Lernende erörtern Verantwortung von Anbietern gegenüber jungen Nutzern, indem sie Geschäftsmodelle an Fällen prüfen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Lenkung durch Gestaltung", "aktion": "Lernende analysieren die Gestaltung eines fiktiven Kauf-Buttons, indem sie Farbe und Platzierung vergleichen; Ergebnis: Befund zu Lenkungsmitteln."},
+  {"fach": "Musik", "jg": "7/8", "stufe": 1, "thema": "Abo-Modelle vergleichen", "aktion": "Lernende vergleichen Abo-Modelle fiktiver Musikdienste, indem sie Preis, Laufzeit und Altersfreigabe tabellieren; Ergebnis: Vergleichstabelle mit Empfehlung."},
+  {"fach": "Geschichte", "jg": "9/10", "stufe": 2, "thema": "Werbeplakate früher", "aktion": "Lernende untersuchen historische Werbeplakate, indem sie Zielgruppe und Lockmittel erfassen; Ergebnis: Vergleich mit heutiger Gratis-Werbung."},
+  {"fach": "Geographie", "jg": "7/8", "stufe": 1, "thema": "Reiseangebot mit Nebenkosten", "aktion": "Lernende vergleichen den Preis eines fiktiven Reiseangebots mit seinen Nebenkosten, indem sie Gesamtkosten berechnen; Ergebnis: Kostenübersicht."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "Versprechen einer Gesundheits-App", "aktion": "Lernende prüfen Versprechen einer fiktiven Gesundheits-App mit Abo, indem sie Aussagen und Kosten belegen; Ergebnis: Raster zu Versprechen, Beleg, Kosten."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "Reiniger-Abo und Wirkversprechen", "aktion": "Lernende prüfen die Werbung für ein fiktives Reiniger-Abo, indem sie Wirkversprechen mit dem Datenblatt abgleichen; Ergebnis: Raster zu Versprechen und Beleg."},
+  {"fach": "Seminar", "jg": "S1", "stufe": 3, "thema": "Bedingungen eines Rechercheportals", "aktion": "Lernende prüfen Nutzungsbedingungen eines fiktiven Rechercheportals, indem sie Kosten, Alter und Datennutzung belegen; Ergebnis: Entscheidungsvorlage."}
+ ],
+ "karten_mit_ki": [
+  {"fach": "Informatik", "jg": "9/10", "stufe": 2, "thema": "Bedingungen eines KI-Dienstes", "aktion": "Lernende prüfen Altersgrenze und Preismodell eines fiktiven KI-Dienstes in den Bedingungen, indem sie Fundstellen notieren; Ergebnis: Raster mit Urteil."},
+  {"fach": "Englisch", "jg": "9/10", "stufe": 2, "thema": "Terms und KI-Zusammenfassung", "aktion": "Lernende vergleichen die englischen Terms eines fiktiven KI-Dienstes mit einer KI-Zusammenfassung, indem sie Fundstellen prüfen; Ergebnis: Abweichungsliste."},
+  {"fach": "Deutsch", "jg": "9/10", "stufe": 2, "thema": "KI-Zusammenfassung von AGB", "aktion": "Lernende prüfen eine KI-Zusammenfassung von Nutzungsbedingungen, indem sie Aussagen am Originaltext belegen; Ergebnis: Korrekturliste."},
+  {"fach": "Mathematik", "jg": "9/10", "stufe": 2, "thema": "KI-Kostenrechnung prüfen", "aktion": "Lernende prüfen eine KI-Kostenrechnung zu einem Abo, indem sie die Rechnung nachrechnen; Ergebnis: Rechnung mit markierten Fehlern."},
+  {"fach": "Physik", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu Gerätekosten", "aktion": "Lernende prüfen KI-Auskünfte zu Kosten und Energiebedarf eines fiktiven Geräts am Datenblatt, indem sie Werte vergleichen; Ergebnis: Tabelle mit Abweichungen."},
+  {"fach": "Philosophie", "jg": "S1", "stufe": 3, "thema": "Schutz oder Bevormundung", "aktion": "Lernende erörtern, ob Altersgrenzen bei KI-Diensten schützen oder bevormunden, indem sie Argumente prüfen; Ergebnis: begründete Position."},
+  {"fach": "PGW / AuB", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu Verbraucherfragen", "aktion": "PGW: KI-Auskunft zu Verbraucherfragen am Originaltext prüfen; AuB: KI-Abo für Bewerbungstraining auf Kosten und Nutzen prüfen, Ergebnis: Entscheidung."},
+  {"fach": "Religion", "jg": "S1", "stufe": 3, "thema": "Fürsorge und Selbstbestimmung", "aktion": "Lernende erörtern Fürsorge und Selbstbestimmung bei KI-Begleitern für Jugendliche, indem sie Fallbeispiele abwägen; Ergebnis: Stellungnahme."},
+  {"fach": "Kunst", "jg": "9/10", "stufe": 2, "thema": "Bedingungen eines Bild-KI-Dienstes", "aktion": "Lernende prüfen Altersangabe und Rechte eines fiktiven Bild-KI-Dienstes, indem sie die Bedingungen lesen; Ergebnis: Entscheidungsnotiz."},
+  {"fach": "Musik", "jg": "9/10", "stufe": 2, "thema": "KI-Musikdienst und Rechte", "aktion": "Lernende prüfen Kosten und Rechte eines fiktiven KI-Musikdienstes, indem sie Abo und Nutzungsrechte vergleichen; Ergebnis: Vergleichstabelle."},
+  {"fach": "Geschichte", "jg": "S1", "stufe": 3, "thema": "KI-Behauptung zu Verbraucherschutz", "aktion": "Lernende prüfen KI-Behauptungen über historischen Verbraucherschutz an Quellen, indem sie Aussagen belegen; Ergebnis: Tabelle gestützt oder nicht gestützt."},
+  {"fach": "Geographie", "jg": "9/10", "stufe": 2, "thema": "KI-Reisepreise prüfen", "aktion": "Lernende prüfen KI-Reisepreise gegen Anbieterangaben, indem sie Gesamtkosten nachrechnen; Ergebnis: Abweichungsliste."},
+  {"fach": "Biologie", "jg": "9/10", "stufe": 2, "thema": "KI-Gesundheits-App und Belege", "aktion": "Lernende prüfen Werbeversprechen einer fiktiven KI-Gesundheits-App, indem sie Belege suchen; Ergebnis: Raster mit Quellenvermerk."},
+  {"fach": "Chemie", "jg": "9/10", "stufe": 2, "thema": "KI-Auskunft zu Inhaltsstoffen", "aktion": "Lernende prüfen eine KI-Auskunft zu Inhaltsstoffen eines Produkts am Datenblatt, indem sie Angaben abgleichen; Ergebnis: Korrekturliste."},
+  {"fach": "Seminar", "jg": "S2", "stufe": 3, "thema": "KI-Recherchedienste vergleichen", "aktion": "Lernende bewerten Kosten und Bedingungen KI-gestützter Recherchedienste für das Projekt, indem sie Angebote vergleichen; Ergebnis: Entscheidungsvorlage."}
+ ],
+ "pruefung": {
+  "kernhandlung": "Dienste auf Altersfreigabe, Schutzoptionen und Kosten prüfen und die Nutzung begründet entscheiden.",
+  "sichtbar": {
+   "ergebnis": "Fundstellen, Kostenrechnung und begründete Entscheidung zu einem Dienst liegen vor.",
+   "merkmale": [
+    "Befund belegt: Altersfreigabe, Schutzoptionen und Kündigungsfrist gefunden",
+    "Kosten nachvollziehbar: Gesamtkosten über die Laufzeit berechnet",
+    "Entscheidung begründet: Alter, Kosten und Schutz herangezogen"
+   ]
+  },
+  "bausteine": [
+   {"afb": "I", "auftrag": "Entnimm der Beschreibung eines fiktiven Dienstes Altersfreigabe und Preis.", "nachweis": "Altersangabe und Preis mit Fundstelle"},
+   {"afb": "II", "auftrag": "Prüfe einen fiktiven Dienst: Finde Schutzoptionen, Kündigungsfrist; benenne Kostenfallen (Abo, Probezeit); berechne die Kosten.", "nachweis": "Fundstellen, benannte Kostenfallen, Kostenrechnung"},
+   {"afb": "III", "auftrag": "Beurteile begründet, ob du den Dienst nutzt; stütze dich auf Alter, Kosten und Schutzoptionen.", "nachweis": "Entscheidung mit Begründung aus drei Prüfkriterien"}
+  ],
+  "vorbereitung": [
+   {"titel": "Dienst prüfen vormachen", "lernende": "Lernende prüfen einen fiktiven Dienst mit Raster und halten Altersfreigabe, Schutzoptionen und Kosten fest.", "methodik": "Lehrkraft prüft einen Dienst laut denkend vor und stellt ein Raster bereit: Alter, Schutz, Kosten, Urteil."},
+   {"titel": "Neuen Dienst selbstständig prüfen", "lernende": "Lernende prüfen einen zweiten Dienst allein, berechnen die Gesamtkosten und notieren Fundstellen.", "methodik": "Lehrkraft stellt fiktive Dienstbeschreibungen bereit und gibt Rückmeldung am Raster; Lernende überarbeiten."},
+   {"titel": "Zwei Angebote vergleichen", "lernende": "Lernende prüfen zwei Angebote, vergleichen Kosten und Schutz und entscheiden begründet.", "methodik": "Lehrkraft legt zwei fiktive Angebote vor; Sicherung als Vergleichstabelle und begründete Entscheidung."}
+  ],
+  "varianten": {
+   "ka_papier": {
+    "material": "Fiktive Dienstbeschreibung mit Preisliste und Schutzoptionen auf Papier",
+    "zugang": "Aufgabenheft; keine Geräte nötig",
+    "abfolge": "Beschreibung lesen, Alter und Schutz entnehmen, Kosten berechnen, Urteil schreiben",
+    "medium": "Papier: Raster und Antwortbogen",
+    "nachweis": "Raster, Rechnung und Urteil belegt; digitales Auffinden bleibt ungeprüft"
+   },
+   "ka_hybrid": {
+    "material": "Fiktive Dienstseite mit Bedingungen als Datei oder Linkdokument, für alle gleich",
+    "zugang": "Bereitstellung über schulische Cloud oder Lernplattform als Dateiordner",
+    "abfolge": "Seite öffnen, Fundstellen suchen, Kosten berechnen, Urteil dokumentieren",
+    "medium": "Digitale Dokumentationsvorlage; Abgabe im Abgabeordner",
+    "nachweis": "Vorlage zeigt Fundstellen, Rechnung, Urteil; das Auffinden ist beobachtbar"
+   },
+   "kel_hybrid": {
+    "material": "Zwei fiktive Dienste und eine Vorlage für den Prüfbericht",
+    "zugang": "Dienste und Vorlage in der Lernplattform",
+    "abfolge": "Dienst prüfen, Zwischenstand sichern, überarbeiten, Empfehlung abgeben",
+    "medium": "Digitaler Prüfbericht im Abgabeordner; Sicherung der Zwischenstände",
+    "nachweis": "Prüfbericht mit Fundstellen, Rechnung, Empfehlung; Eigenleistung im Kurzgespräch"
+   }
+  },
+  "formatwahl": "Papier belegt Befund, Rechnung und Urteil. Soll auch das digitale Auffinden von Bedingungen geprüft werden, wähle eine hybride Variante mit digitaler Arbeitsphase."
+ },
+ "kel": {
+  "titel": "Prüfbericht zu einem fiktiven Dienst",
+  "ampel": "GELB",
+  "lernprodukt": "Prüfbericht: Altersfreigabe, Schutzoptionen, Kostenrechnung, begründete Empfehlung",
+  "formativ": "Rückmeldung zu Zwischenstand und Rechnung am Raster; nicht benotet",
+  "eigenleistung": "Kurzgespräch: Lernende prüfen einen neuen Dienst und begründen ihre Entscheidung",
+  "ki_regel": {
+   "uebung": "KI darf Prüffragen zu Diensten stellen; Aussagen werden am Original geprüft",
+   "material": "Vorgelegte KI-Auskunft zu einem Dienst ist Material und wird an den Bedingungen geprüft",
+   "live": "Live-KI erlaubt, nur zum Auffinden von Bedingungsstellen; Beleg am Original",
+   "ohne_live": "Kurzgespräch zur Entscheidung ohne KI",
+   "nachweis": "Verlangt, da Live-KI erlaubt: Tool-Art, Zweck, Eingabe, eigene Änderung"
+  }
+ },
+ "fobi": {
+  "titel": "Kostenfallen-Detektive",
+  "ablauf": "Kleingruppen erhalten die fiktive Beschreibung eines Gratis-Dienstes. In 8 Min. finden sie Altersfreigabe, Kosten und Schutzoptionen und tragen Befunde in ein Raster ein.",
+  "moderation": "Kosten breit fassen: Geld, Daten, Zeit. Keine echten Dienste nennen lassen.",
+  "leitfrage": "Welche Kostenfalle erwischt Ihre Lernenden im Alltag am ehesten?"
+ },
+ "_unsicher": [
+  "Rechtsstand zu Widerruf und Jugendschutz nicht geprüft und nicht dargestellt; aktuelle Verbraucherinformation heranziehen.",
+  "Schutzoptionen (Kaufsperre, Zeitlimit) variieren je Dienst; im Unterricht an fiktivem Dienst zeigen.",
+  "Fach- und Bandzuordnung der Karten sind Vorschläge, nicht gegen Bildungspläne geprüft.",
+  "Seminar (S1, S2) als Verortung ist Vorschlag; Verortung im Bildungsplan nicht belegt."
+ ]
+}
