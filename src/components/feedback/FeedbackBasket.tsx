@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { versionState } from '../../services/contentVersion';
 import type { FeedbackEntry } from '../../types';
 import { useStore } from '../../hooks/store';
 import { STATUS_LABEL, toCsv, toJson, download, entryAsText, FileExportProvider, HttpFeedbackProvider, mailProvider, unconfiguredProviders } from '../../services/feedback';
@@ -67,6 +68,7 @@ export function FeedbackBasket() {
                 <label className="check no-print" style={{ minHeight: 24 }}><input type="checkbox" checked={sel.has(e.feedbackId)} onChange={() => setSel((s) => { const n = new Set(s); if (n.has(e.feedbackId)) n.delete(e.feedbackId); else n.add(e.feedbackId); return n; })} /><span className="sr-only">Auswählen</span></label>
                 <strong>{e.category}</strong><span>{e.elementLabel}</span>{e.subject && <span>Fach: {e.subject}</span>}{e.gradeBand && <span>Jg {e.gradeBand}</span>}
                 <span className={`status ${e.status}`}>{STATUS_LABEL[e.status]}</span>
+                <VersionBadge e={e} />
                 <time dateTime={e.timestamp}>{new Date(e.timestamp).toLocaleString('de-DE')}</time>
               </div>
               <p style={{ margin: '4px 0' }}>{e.feedback}</p>
@@ -85,4 +87,15 @@ export function FeedbackBasket() {
       <p className="filter-scope no-print">JSON-Export: <code>{toJson([]).length > 0 ? 'lenda-feedback' : ''}</code> mit feedbackId, competencyId, elementId, category, subject … zur späteren Auswertung nach Fach, Kompetenz und Kategorie.</p>
     </div>
   );
+}
+
+const VERSION_TEXT = {
+  aktuell: ['Bezieht sich auf die aktuelle Inhaltsversion', 'ok'],
+  veraltet: ['Inhalt wurde seitdem überarbeitet: Rückmeldung bezieht sich auf eine frühere Version', 'warn'],
+  unbekannt: ['Inhaltsversion bei der Rückmeldung nicht erfasst', 'none'],
+  entfallen: ['Inhalt existiert in dieser Fassung nicht mehr', 'warn'],
+} as const;
+function VersionBadge({ e }: { e: FeedbackEntry }) {
+  const [t, k] = VERSION_TEXT[versionState(e)];
+  return <span className={`fb-ver fb-ver-${k}`} title={e.contentVersion ? `Version ${e.contentVersion}` : undefined}>{t}</span>;
 }

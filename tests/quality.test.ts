@@ -71,3 +71,27 @@ describe('Pilotdaten (Alignment, Eignung, KI-Kontexte, Raster)', () => {
     expect(validatePilots(f, competencies).length).toBe(5);
   });
 });
+
+import { contentVersionOf, versionState, hash8 } from '../src/services/contentVersion';
+import { CATEGORIES } from '../src/services/feedback';
+import type { FeedbackEntry } from '../src/types';
+describe('Versionsbezogenes Feedback', () => {
+  const mk = (over: Partial<FeedbackEntry>): FeedbackEntry => ({ feedbackId: 'x', schemaVersion: 1, applicationVersion: 't', contentRevision: 'v0.4', competencyId: '1.2.1', competencyTitle: 't', elementId: '1.2.1-lenda-afb2', elementType: 'afb-aufgabe', elementLabel: 'l', subject: null, gradeBand: null, aiMode: null, category: 'Sonstiges', feedback: 'f', suggestion: '', source: '', timestamp: '', updatedAt: '', deepLink: '', contentSnapshot: '', status: 'local', ...over });
+  it('Version ist stabil und je Element verschieden', () => {
+    const a = contentVersionOf('1.2.1', '1.2.1-lenda-afb2', 'afb-aufgabe'), b = contentVersionOf('1.2.1', '1.2.1-lenda-afb3', 'afb-aufgabe');
+    expect(a).toMatch(/^v0\.4-[0-9a-f]{8}$/); expect(a).toBe(contentVersionOf('1.2.1', '1.2.1-lenda-afb2', 'afb-aufgabe')); expect(a).not.toBe(b);
+  });
+  it('erkennt aktuell, veraltet, unbekannt und entfallen', () => {
+    const v = contentVersionOf('1.2.1', '1.2.1-lenda-afb2', 'afb-aufgabe')!;
+    expect(versionState(mk({ contentVersion: v }))).toBe('aktuell');
+    expect(versionState(mk({ contentVersion: 'v0.4-00000000' }))).toBe('veraltet');
+    expect(versionState(mk({}))).toBe('unbekannt');
+    expect(versionState(mk({ contentVersion: v, elementId: 'gibt-es-nicht' }))).toBe('entfallen');
+  });
+  it('alle Elementtypen der Oberfläche sind auflösbar', () => {
+    for (const [id, t] of [['1.2.1', 'kompetenz'], ['1.2.1-ohneki-beschreibung', 'kompetenzbeschreibung'], ['1.2.1-mitki-beschreibung', 'ki-beispiel'], ['1.2.1-ohneki-indikatoren', 'indikatoren'], ['1.2.1-ohneki-werkzeug', 'werkzeug'], ['1.2.1-lenda-sichtbar', 'bewertung'], ['1.2.1-lenda-kel', 'kel-variante'], ['1.2.1-lenda-ka-papier', 'ka-variante'], ['1.2.1-lenda-preparation-01', 'unterrichtsaktivitaet'], ['1.2.1-ohneki-geschichte', 'fachbeispiel']]) expect(contentVersionOf('1.2.1', id, t), t).not.toBeNull();
+  });
+  it('hash8 reagiert auf Änderungen; neue Kategorien vorhanden', () => {
+    expect(hash8('a')).not.toBe(hash8('b')); expect(CATEGORIES).toEqual(expect.arrayContaining(['Curriculare Zuordnung', 'Prüfungsdidaktik', 'Technischer Fehler']));
+  });
+});

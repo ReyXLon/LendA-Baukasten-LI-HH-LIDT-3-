@@ -5,6 +5,7 @@ export const CATEGORIES = [
   'Kompetenzzuordnung', 'AFB-Zuordnung', 'Prüfungsanforderung', 'Bewertung und Nachweisbarkeit',
   'Werkzeug oder App', 'KI-bezogene Rückmeldung', 'Verständlichkeit', 'Layout und Bedienbarkeit',
   'Positives Feedback', 'Sonstiges',
+  'Curriculare Zuordnung', 'Digitale Kompetenzzuordnung', 'Prüfungsdidaktik', 'Praxistauglichkeit', 'Technischer Fehler', 'Verbesserungsvorschlag',
 ];
 export const STATUS_LABEL: Record<FeedbackStatus, string> = {
   local: 'lokal gespeichert',
@@ -22,7 +23,7 @@ export function csvCell(v: unknown): string {
 }
 const CSV_COLS: (keyof FeedbackEntry)[] = [
   'feedbackId', 'competencyId', 'competencyTitle', 'elementId', 'elementType', 'elementLabel', 'subject', 'gradeBand', 'aiMode',
-  'category', 'feedback', 'suggestion', 'source', 'timestamp', 'deepLink', 'contentSnapshot', 'schemaVersion', 'applicationVersion', 'contentRevision', 'status',
+  'category', 'feedback', 'suggestion', 'source', 'timestamp', 'deepLink', 'contentSnapshot', 'schemaVersion', 'applicationVersion', 'contentRevision', 'contentVersion', 'processingStatus', 'status',
 ];
 export function toCsv(list: FeedbackEntry[]): string {
   const head = CSV_COLS.map(csvCell).join(';');

@@ -93,6 +93,10 @@ export interface FeedbackEntry {
   category: string; feedback: string; suggestion: string; source: string;
   timestamp: string; updatedAt: string; deepLink: string; contentSnapshot: string;
   status: FeedbackStatus;
+  /** Version des konkreten Inhaltselements zum Zeitpunkt der Rückmeldung (v0.6). Fehlt bei älteren Rückmeldungen. */
+  contentVersion?: string;
+  /** Bearbeitungsstand durch die Redaktion, Standard „neu“. */
+  processingStatus?: 'neu' | 'in-pruefung' | 'umgesetzt' | 'abgelehnt';
 }
 export interface FeedbackTarget {
   competencyId: string; elementId: string; elementType: string; elementLabel: string;

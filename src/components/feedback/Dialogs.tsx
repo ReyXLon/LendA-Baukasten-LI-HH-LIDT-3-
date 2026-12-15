@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FeedbackEntry } from '../../types';
 import { competencyById, CONTENT_REVISION } from '../../data';
+import { contentVersionOf } from '../../services/contentVersion';
 import { absoluteLink } from '../../services/router';
 import { CATEGORIES } from '../../services/feedback';
 import { parseWorkspace, exportWorkspace } from '../../services/storage';
@@ -44,7 +45,7 @@ export function FeedbackDialog() {
       subject: t.subject ?? null, gradeBand: t.gradeBand ?? null, aiMode: t.aiMode ?? null,
       category, feedback: feedback.trim(), suggestion: suggestion.trim(), source: source.trim(),
       timestamp: now, updatedAt: now, deepLink: absoluteLink({ kind: 'competency', id: c.id, tab: t.elementId.includes('-mitki-') ? 'mit-ki' : t.elementId.includes('-lenda-') ? 'lenda' : 'ohne-ki', example: t.elementId === c.id ? undefined : t.elementId }),
-      contentSnapshot: t.preview, status: 'local',
+      contentSnapshot: t.preview, status: 'local', contentVersion: contentVersionOf(c.id, t.elementId, t.elementType) ?? undefined, processingStatus: 'neu',
     };
     addFeedback(entry);
     if (another) { setFeedback(''); setSuggestion(''); setSource(''); setSaved((n) => n + 1); } else closeFeedback();

@@ -56,3 +56,6 @@ Die Tabelle lässt sich als CSV herunterladen. Für die Auswertung mit `aggregat
 - **Vorteile:** Keine Drittanbieter über GitHub hinaus, keine neue Infrastruktur.
 - **Nachteile:** Nicht automatisch. Ein GitHub-Token dürfte im Frontend nicht stehen, daher gibt es keine direkte Übertragung aus der App in Issues. Öffentliche Issues mit Nutzerfeedback nur mit Zustimmung der Nutzenden.
 - **Ablauf:** Nutzende exportieren JSON und senden es (z. B. per E-Mail); die Projektleitung legt die Dateien in `feedback-data/` ab (lokal, nicht eingecheckt) und wertet mit `aggregate.mjs` aus.
+
+## Versionsbezug (v0.6, Entwurf)
+Jede Rückmeldung speichert zusätzlich `contentVersion` (Stand der Inhaltsreihe plus 8-stellige Prüfsumme der Quelldaten des konkreten Elements, siehe `src/services/contentVersion.ts`) und `processingStatus` (Standard „neu“, wird nur redaktionell geändert). Im Sammelkorb zeigt jede Rückmeldung, ob sie sich auf die aktuelle Inhaltsversion bezieht oder auf eine frühere, weil der Inhalt seitdem überarbeitet wurde. Ältere Rückmeldungen ohne Version werden als „nicht erfasst“ gekennzeichnet. Neue Kategorien: Curriculare Zuordnung, Digitale Kompetenzzuordnung, Prüfungsdidaktik, Praxistauglichkeit, Technischer Fehler, Verbesserungsvorschlag. Es gibt weiter keine automatische Übertragung und keine neue Datenübertragung.
