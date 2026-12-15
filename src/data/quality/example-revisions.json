@@ -1,6 +1,123 @@
 {
  "schemaVersion": 1,
  "revisions": {
+  "1.1.1-ohneki-biologie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Englisch austauschbar. Der Zweck der Informationen und drei bis fünf Teilfragen (Indikatoren 2 und 3) fehlten.",
+   "revised": {
+    "topic": "Frage zu einem Lebensraum",
+    "action": "Lernende formulieren zu einem Lebensraum (z. B. einer Hecke am Schulweg) eine untersuchbare Leitfrage, indem sie Art, Ort und Aspekt eingrenzen, notieren drei bis fünf Teilfragen und begründen, wofür sie die Informationen brauchen; Ergebnis: Leitfrage mit Teilfragen und Zweck."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
+  "1.1.1-ohneki-englisch": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Biologie austauschbar. Englischspezifisch ist der Bezug zu einem Thema der Unit. Zweck der Informationen fehlte (Indikator 3).",
+   "revised": {
+    "topic": "Englische Leitfrage eingrenzen",
+    "action": "Lernende formulieren zu einem Thema der Unit eine englische Leitfrage (z. B. „How do teenagers in London use social media?“), indem sie Thema, Ort und Aspekt eingrenzen, notieren drei Teilfragen und begründen, wofür sie die Informationen brauchen; Ergebnis: Frage mit drei Teilfragen und Zweck."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Englisch"
+   ]
+  },
+  "1.1.4-ohneki-chemie": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Stoffangaben mit Werten und Widersprüchen sind fachspezifisch und decken alle Indikatoren ab.",
+   "openChecks": []
+  },
+  "1.1.4-ohneki-informatik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Religion austauschbar. Es fehlten Relevanzbegründung und Widerspruch oder Lücke (Indikatoren 1 und 3). Fachfrage der Informatik als Gegenstand.",
+   "revised": {
+    "topic": "Quellentabelle anlegen",
+    "action": "Lernende wählen zur Fachfrage „Wie funktioniert eine Suchmaschine?“ drei Quellen aus, begründen ihre Relevanz und führen Aussagen mit Fundstellen in einer Tabelle zusammen; Ergebnis: Quellentabelle mit benanntem Widerspruch oder benannter Lücke."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
+   ]
+  },
+  "1.2.2-mitki-deutsch": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Seminar austauschbar. Die KI-Indikatoren verlangen den Abgleich am Original und die Kennzeichnung, was das Original stützt. Deutschspezifisch ist die Lektüre als Original.",
+   "revised": {
+    "topic": "KI-Angaben zur Lektüre prüfen",
+    "action": "Lernende prüfen KI-Angaben zu einem Roman (Zitat, Kapitel, Seitenzahl) an der Lektüre, halten Fundstelle und Ergebnis fest und markieren, welche Aussage der KI-Zusammenfassung der Text stützt; Ergebnis: Prüfprotokoll mit Fundstellen."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "2.2.1-mitki-biologie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung mit Checkliste und die Nutzung nur schulisch bereitgestellter KI-Dienste. Das Beispiel ließ offen, welcher Dienst gemeint ist.",
+   "revised": {
+    "topic": "Exkursionsfotos mit Personen",
+    "action": "Lernende prüfen mit einer Checkliste, welche Exkursionsfotos Personen zeigen, und entscheiden, welche sie in einen schulisch bereitgestellten KI-Dienst hochladen dürfen; Ergebnis: Auswahl mit begründeter Checkliste."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie",
+    "Schulischen KI-Dienst und Datenschutz klären"
+   ]
+  },
+  "2.2.1-mitki-chemie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung mit Checkliste auf Personendaten und die Nutzung nur schulisch bereitgestellter KI-Dienste.",
+   "revised": {
+    "topic": "Versuchsdaten und KI-Tools",
+    "action": "Lernende prüfen mit einer Checkliste, welche Versuchsdaten (Gruppenprotokoll, Namen, Fotos von Mitlernenden) in einen schulisch bereitgestellten KI-Dienst dürfen; Ergebnis: Freigabeprotokoll mit Begründung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie",
+    "Schulischen KI-Dienst und Datenschutz klären"
+   ]
+  },
+  "2.2.1-mitki-geschichte": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachspezifisch bleibt das Schwärzen von Archivmaterial. Ergänzt: Prüfung mit Checkliste und nur schulisch bereitgestellter KI-Dienst (KI-Indikatoren).",
+   "revised": {
+    "topic": "Archivmaterial und KI",
+    "action": "Lernende prüfen mit einer Checkliste, ob Archivmaterial mit Personenangaben in einen schulisch bereitgestellten KI-Dienst darf, schwärzen die Angaben und begründen die Entscheidung; Ergebnis: Entscheidung mit Begründung und geschwärztem Auszug."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte",
+    "Schulischen KI-Dienst und Datenschutz klären"
+   ]
+  },
+  "2.2.2-mitki-informatik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Philosophie austauschbar. Informatikspezifisch sind Dokumentation und fremder Code mit Quellenangabe.",
+   "revised": {
+    "topic": "KI-Anteile kennzeichnen",
+    "action": "Lernende kennzeichnen KI-Anteile in der Dokumentation ihres Programmprojekts (Erklärtext, Kommentare), indem sie Prompt, Antwort und eigene Änderung festhalten und die Herkunft fremden Codes angeben; Ergebnis: Kennzeichnungsprotokoll mit Quellenverzeichnis."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
+   ]
+  },
+  "2.3.1-mitki-chemie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen festgelegte Rollen und einen Beleg im Protokoll, was die KI ordnete und was korrigiert wurde. Das Beispiel hatte nur eine Einzelprüfung der KI.",
+   "revised": {
+    "topic": "KI-Prüfung von Messreihen",
+    "action": "Lernende legen in der Gruppe Rollen fest (wer die KI-Eingabe formuliert, wer nachrechnet, wer verantwortet), lassen eine KI die gemeinsame Messreihe auf Ausreißer prüfen, rechnen die Befunde nach und belegen im Protokoll, was die KI ordnete und was korrigiert wurde; Ergebnis: Rollenprotokoll mit Entscheidung über die Übernahme."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
+   ]
+  },
   "2.3.2-ohneki-kunst": {
    "outcome": "revised",
    "problem": "P1",
@@ -25,6 +142,256 @@
     "Fachdidaktische Prüfung Musik"
    ]
   },
+  "2.5.1-ohneki-biologie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Physik austauschbar. Der Indikator zur Datensparsamkeit fehlte. Neu: Entscheidung, welche Angaben bei einer Anmeldung gemacht werden.",
+   "revised": {
+    "topic": "Gesundheitsportale prüfen",
+    "action": "Lernende prüfen ein fiktives Gesundheitsportal auf Betreiber, Finanzierung und Quellenangaben zu Studien und entscheiden, welche Angaben sie bei einer Anmeldung machen würden; Ergebnis: Echtheitsurteil mit Begründung und datensparsamer Angabenliste."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie",
+    "Fiktives Portal muss bereitgestellt werden"
+   ]
+  },
+  "2.5.1-ohneki-physik": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Wetterdienst, Datenquelle (Messstationen) und Aktualität sind physiknah. Die Prüfhandlung folgt dem Indikator zur Echtheit, die Ähnlichkeit liegt im Satzbau.",
+   "openChecks": []
+  },
+  "2.5.3-mitki-chemie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Physik austauschbar. Beteiligung verlangt einen Vorschlag mit Beleg, KI-Gegenargumente werden ausgewählt.",
+   "revised": {
+    "topic": "KI-Argumente zu Umweltfragen",
+    "action": "Lernende prüfen KI-Gegenargumente zu ihrem Vorschlag für die Schule (z. B. Entsorgung von Laborabfällen) an Messdaten, wählen die belastbaren aus und überarbeiten ihren Beitrag; Ergebnis: Beitrag mit Beleg und begründeter Auswahl."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "2.5.3-mitki-physik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Chemie austauschbar. Beteiligung verlangt einen Vorschlag mit Beleg, KI-Gegenargumente werden ausgewählt.",
+   "revised": {
+    "topic": "KI-Argumente zu Energie",
+    "action": "Lernende prüfen KI-Gegenargumente zu ihrem Energiesparvorschlag für die Schule an Verbrauchsmessungen, wählen die belastbaren aus und überarbeiten ihren Beitrag; Ergebnis: Beitrag mit Beleg und begründeter Auswahl."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "3.1.3-ohneki-biologie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Religion austauschbar. Fünf Prüffragen vor und nach der Änderung fehlten.",
+   "revised": {
+    "topic": "Bestimmungshelfer ändern",
+    "action": "Lernende ändern den Auftrag eines Bestimmungshelfers an einer Stelle und testen fünf Prüffragen zu Merkmalen (z. B. Blattform) vor und nach der Änderung; Ergebnis: Wirkungsprotokoll mit Urteil."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
+  "3.1.3-ohneki-deutsch": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geschichte austauschbar. Fünf Prüffragen vor und nach der Änderung fehlten. Deutschspezifische Prüffragen.",
+   "revised": {
+    "topic": "Auftrag für einen Schreibhelfer",
+    "action": "Lernende schärfen den Auftrag eines Schreibhelfers und testen fünf Prüffragen (z. B. zur Gliederung einer Erörterung) vor und nach der Änderung; Ergebnis: Protokoll zur Wirkung mit Urteil."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "3.1.3-ohneki-geschichte": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Religion austauschbar. Die Kompetenz verlangt fünf Prüffragen vor und nach der Änderung. Geschichtsspezifische Prüffragen zum Quellenbezug.",
+   "revised": {
+    "topic": "Quellenbezug im Auftrag",
+    "action": "Lernende ergänzen den Auftrag eines Geschichtshelfers um den Quellenbezug und testen fünf Prüffragen (z. B. „Wer hat diese Quelle verfasst?“) vor und nach der Änderung; Ergebnis: Protokoll vorher und nachher mit Urteil zur Wirkung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
+  "3.1.3-ohneki-religion": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geschichte austauschbar. Die Kompetenz verlangt fünf Prüffragen vor und nach der Änderung. Prüffragen zur neutralen Darstellung strittiger Glaubensfragen.",
+   "revised": {
+    "topic": "Respektregeln im Auftrag",
+    "action": "Lernende ändern die Respektregeln eines Gesprächspartners für interreligiöse Fragen und testen fünf Prüffragen zu strittigen Glaubensfragen vor und nach der Änderung; Ergebnis: Protokoll, ob Positionen respektvoll und neutral dargestellt werden."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Religion",
+    "Prüffragen sensibel auswählen"
+   ]
+  },
+  "3.2.2-mitki-informatik": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: KI-Erklärung zu einem Fachbegriff an Quellen prüfen, Fehler korrigieren und Änderungsliste führen deckt die Indikatoren ab. Der Austausch mit Biologie ändert den Gegenstand.",
+   "openChecks": []
+  },
+  "3.2.2-ohneki-deutsch": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Philosophie austauschbar. Prüfung an einer zweiten Quelle und Änderungsvermerk (Indikatoren 1 und 2) fehlten.",
+   "revised": {
+    "topic": "Sachtext einarbeiten",
+    "action": "Lernende arbeiten einen Sachtext in ihren Text ein, indem sie die Angaben an einer zweiten Quelle prüfen, paraphrasieren, Änderungen vermerken und belegen; Ergebnis: Text mit Quellenangabe und Änderungsvermerk."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "3.3.1-mitki-biologie": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: KI-Abbildung eines Organismus auf Herkunft und Richtigkeit ist fachspezifisch, Prüfliste mit Kennzeichnung deckt die Indikatoren ab.",
+   "openChecks": []
+  },
+  "3.3.1-mitki-physik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Biologie austauschbar. Physikalische Richtigkeit als Prüfgegenstand ergänzt.",
+   "revised": {
+    "topic": "KI-Abbildungen prüfen",
+    "action": "Lernende prüfen eine KI-erzeugte Abbildung eines Versuchsaufbaus auf Herkunft, Kennzeichnung und physikalische Richtigkeit (z. B. Schaltzeichen), indem sie Angaben vergleichen; Ergebnis: Prüfliste vor der Nutzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "3.3.3-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Die Kompetenz verlangt das Prüfen je Person und die Dokumentation von Einwilligung oder Unkenntlichmachung. Das Beispiel nannte nur das Unkenntlichhalten.",
+   "revised": {
+    "topic": "Erkundung mit Fotos",
+    "action": "Lernende dokumentieren eine Stadterkundung mit Fotos, prüfen vor dem Teilen je Foto, welche Personen erkennbar sind, und halten Einwilligung oder Unkenntlichmachung fest; Ergebnis: Fotoserie mit Prüfprotokoll je Foto."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "3.3.4-mitki-chemie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Einordnung mit einer verlässlichen Quelle und den Vermerk mit Prompts, Antworten, Änderungen. Das Beispiel nannte nur Kennzeichnung und Datenprüfung.",
+   "revised": {
+    "topic": "KI im Auswertungsbericht",
+    "action": "Lernende kennzeichnen KI-gestützte Textteile eines Berichts, prüfen sie an Daten, erstellen einen Vermerk mit Prompts, Antworten und Änderungen und ordnen den KI-Einsatz mit einer verlässlichen Quelle der Schulregel zu; Ergebnis: Bericht mit Vermerk."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie",
+    "Schulregel zur KI-Nutzung muss vorliegen"
+   ]
+  },
+  "4.1.2-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Schutzplan der Kompetenz verlangt mindestens vier Maßnahmen mit Zuständigkeit und Rhythmus und die Einrichtung von zwei Maßnahmen. Das Beispiel nannte nur Speicherorte und Rechte.",
+   "revised": {
+    "topic": "Musikprojekte sichern",
+    "action": "Lernende planen die Sicherung eines Gruppen-Musikprojekts (Aufnahmen, Projektdatei, Noten), indem sie vier Schutzmaßnahmen mit Speicherort, Zuständigkeit und Rhythmus festlegen und zwei davon am Übungskonto einrichten; Ergebnis: Schutzplan mit Einrichtungsprotokoll."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "4.2.2-mitki-musik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Informatik austauschbar. Der Indikator verlangt auch den Blick in die Datenschutzhinweise. Aufnahmen als musikspezifischer Gegenstand.",
+   "revised": {
+    "topic": "Mikrofon und KI-Musik-App",
+    "action": "Lernende prüfen die Berechtigungen einer fiktiven KI-Musik-App (Mikrofon, Dateizugriff, Standort), ordnen jede dem Zweck zu und lesen in den Datenschutzhinweisen, ob Aufnahmen weiterverwendet werden; Ergebnis: Entscheidung mit Begründung je Berechtigung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik",
+    "Fiktive Datenschutzhinweise müssen bereitgestellt werden"
+   ]
+  },
+  "4.2.3-mitki-informatik": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Die Handlung (KI-Hinweis am Menü abgleichen) ist durch die Kompetenz vorgegeben, der Gegenstand (Sicherheitseinstellungen) ist informatiknah. Die Beispiele unterscheiden sich im Gegenstand.",
+   "openChecks": []
+  },
+  "4.2.3-mitki-musik": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Freigaben der Musik-Software sind fachspezifischer Gegenstand. Die Handlung ist durch die Kompetenz vorgegeben.",
+   "openChecks": []
+  },
+  "4.2.3-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Indikator verlangt, Freigaben zu widerrufen und Datum, Änderung, Grund und Ergebnis zu protokollieren. Das Beispiel endete bei der Kontrolle.",
+   "revised": {
+    "topic": "Freigaben einer Karten-App",
+    "action": "Lernende prüfen die Freigaben einer Karten-Anwendung (Standort, Kamera), widerrufen eine nicht mehr benötigte und protokollieren Datum, Änderung, Grund und Ergebnis am Übungsgerät; Ergebnis: Änderungsprotokoll."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "4.2.3-ohneki-informatik": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Update-Stand, Freigaben, Kontoschutz und Änderungsprotokoll mit Datum decken die Indikatoren ab, der Gegenstand ist informatiknah.",
+   "openChecks": []
+  },
+  "4.2.3-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Indikator verlangt, Freigaben zu widerrufen und Datum, Änderung, Grund und Ergebnis zu protokollieren.",
+   "revised": {
+    "topic": "Musik-Software aktuell halten",
+    "action": "Lernende prüfen Update-Stand und Freigaben der Musik-Software am Übungsgerät, widerrufen eine nicht benötigte Freigabe und protokollieren Datum, Änderung, Grund und Ergebnis; Ergebnis: Änderungsprotokoll."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "5.1.1-ohneki-geschichte": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Indikator verlangt mindestens fünf Anforderungen, geordnet nach Muss und Kann mit Begründung. Das Beispiel nannte nur eine Liste.",
+   "revised": {
+    "topic": "Projekt: Quellenablage",
+    "action": "Lernende leiten für ein Projekt zur Ortsgeschichte mindestens fünf Anforderungen an Quellenablage, Zugriff und Dateiformat ab und ordnen sie nach Muss und Kann; Ergebnis: Anforderungsliste mit Begründung der Einordnung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
+  "5.1.3-mitki-kunst": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Kompetenz verlangt zwei Lösungshypothesen, Tests und die Bewertung mit Kriterium. Das Beispiel nannte nur eine Tipp-Tabelle.",
+   "revised": {
+    "topic": "KI-Tipps zu Bildproblemen",
+    "action": "Lernende formulieren zu einem Bildproblem (z. B. Datei zu groß, Farben verändert) zwei Lösungshypothesen, erproben KI-Tipps an ihrer Datei und bewerten mit je einem vorab festgelegten Kriterium, ob das Problem behoben ist; Ergebnis: Tipp-Tabelle mit Kriterium und Befund."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Kunst"
+   ]
+  },
+  "5.1.3-ohneki-biologie": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Sensorausfall und Messreihe sind fachspezifisch. Die Ähnlichkeit zu Seminar liegt im Satzbau, nicht im Gegenstand.",
+   "openChecks": []
+  },
   "5.2.2-mitki-physik": {
    "outcome": "revised",
    "problem": "P0",
@@ -35,6 +402,126 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "5.2.2-ohneki-deutsch": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen vier prüfbare Kriterien mit Begründung aus der Aufgabe und Gewichtung. Das Beispiel nannte nur eine Begründung.",
+   "revised": {
+    "topic": "Kriterien begründen",
+    "action": "Lernende formulieren für ein Schreibwerkzeug vier prüfbare Kriterien (z. B. Rechtschreibhilfe, Datenschutz, Offline-Nutzung, Kosten), begründen jedes mit einem Beleg aus der Schreibaufgabe und gewichten sie; Ergebnis: gewichtete Kriterienliste."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "5.2.2-ohneki-physik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen prüfbare Kriterien mit Begründung aus der Aufgabe und Gewichtung. Das Beispiel nannte nur Eigenschaften.",
+   "revised": {
+    "topic": "Messwerkzeug: Anforderungen",
+    "action": "Lernende formulieren vier prüfbare Kriterien für ein Messwerkzeug (z. B. Messbereich, Auflösung, Datenexport, Kosten), begründen jedes aus der Messaufgabe und gewichten sie; Ergebnis: gewichtete Kriterienliste."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "5.2.3-mitki-kunst": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der KI-Indikator verlangt den Abgleich der KI-Empfehlungen mit der eigenen Kriterienmatrix. Das Beispiel testete nur Vorschläge ohne eigene Kriterien.",
+   "revised": {
+    "topic": "KI-Werkzeugvorschläge testen",
+    "action": "Lernende gleichen KI-Werkzeugvorschläge mit ihrer Kriterienmatrix ab, testen zwei davon an einer eigenen Gestaltungsaufgabe (z. B. Plakatentwurf) und benennen, wo ein Vorschlag nicht zur Aufgabe passt; Ergebnis: Testprotokoll mit ausgefüllter Matrix."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Kunst"
+   ]
+  },
+  "5.2.3-ohneki-chemie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Physik austauschbar. Die Indikatoren verlangen eigene Kriterien in der Matrix und eine begründete Wahl.",
+   "revised": {
+    "topic": "Auswertung von Messdaten",
+    "action": "Lernende wählen ein Werkzeug zur Auswertung, indem sie dieselben Versuchsdaten in zwei Werkzeugen darstellen (z. B. Konzentrations-Zeit-Diagramm), eigene Kriterien wie Datenexport in einer Matrix prüfen und die Wahl in drei Sätzen begründen; Ergebnis: Matrix mit begründeter Wahl."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "5.2.3-ohneki-deutsch": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geschichte austauschbar. Eigene Kriterien in der Matrix und Begründung in drei Sätzen fehlten.",
+   "revised": {
+    "topic": "Schreibwerkzeug erproben",
+    "action": "Lernende erproben zwei Schreibwerkzeuge an demselben Textabschnitt, vergleichen sie in einer Matrix mit eigenen Kriterien (z. B. Rechtschreibhilfe, Kommentare) und begründen die Wahl in drei Sätzen; Ergebnis: Matrix mit begründeter Wahl."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "5.2.3-ohneki-physik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Chemie austauschbar. Eigene Kriterien in der Matrix und begründete Wahl fehlten. Physikspezifische Kriterien ergänzt.",
+   "revised": {
+    "topic": "Auswertungswerkzeug wählen",
+    "action": "Lernende wählen ein Auswertungswerkzeug, indem sie Messdaten in zwei Werkzeugen darstellen, eigene Kriterien (z. B. Ausgleichsgerade, Messunsicherheit) in einer Matrix prüfen und die Wahl in drei Sätzen begründen; Ergebnis: Matrix mit begründeter Wahl."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "5.2.4-ohneki-deutsch": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Erklärung des Nutzens und das Zurücksetzen auf den Ausgangszustand.",
+   "revised": {
+    "topic": "Schreibvorlage einrichten",
+    "action": "Lernende richten eine Schreibvorlage ein, indem sie Schrift, Absätze und Ränder festlegen, erklären ihren Nutzen und stellen den Ausgangszustand wieder her; Ergebnis: gespeicherte Vorlage mit Nutzenerklärung und Rücksetzweg."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "5.2.4-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Erklärung des Nutzens und das Zurücksetzen auf den Ausgangszustand.",
+   "revised": {
+    "topic": "Aufnahmeumgebung einrichten",
+    "action": "Lernende richten ihre Aufnahmeumgebung ein, indem sie Lautstärkegrenzen und Vorlagen festlegen, erklären den Nutzen und stellen den Ausgangszustand wieder her; Ergebnis: Vorlage mit Pegelgrenzen und Rücksetzweg."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "5.3.1-ohneki-biologie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geographie austauschbar. Konkrete Hürde und allein gelöste Kontrollaufgabe (Indikator 3) fehlten.",
+   "revised": {
+    "topic": "Beobachtungen dokumentieren",
+    "action": "Lernende benennen eine Hürde beim digitalen Dokumentieren (z. B. Beobachtungen mit Foto und Datum einheitlich erfassen), planen Übungen mit Zeitraum und lösen ein neues Kontrollprotokoll allein; Ergebnis: Plan, gelöstes Kontrollprotokoll und begründete Selbsteinschätzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
+  "5.3.1-ohneki-chemie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geographie austauschbar. Konkrete Hürde und allein gelöste Kontrollaufgabe fehlten.",
+   "revised": {
+    "topic": "Versuchsdaten auswerten",
+    "action": "Lernende benennen eine Hürde bei der Auswertung von Versuchsdaten (z. B. ein Diagramm aus Messwerten erstellen), planen Übungen mit Zeitraum und lösen eine Kontrollaufgabe mit neuen Daten allein; Ergebnis: Plan, gelöste Kontrollaufgabe und begründete Selbsteinschätzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
    ]
   },
   "5.3.1-ohneki-englisch": {
@@ -49,6 +536,30 @@
     "Fachdidaktische Prüfung Englisch"
    ]
   },
+  "5.3.1-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Biologie austauschbar. Konkrete Hürde und allein gelöste Kontrollaufgabe fehlten.",
+   "revised": {
+    "topic": "Digitale Karten nutzen",
+    "action": "Lernende benennen eine Hürde bei digitalen Karten (z. B. Ebenen ein- und ausblenden, Maßstab ablesen), planen Übungen mit Zeitraum und lösen eine Kontrollaufgabe an einer neuen Karte allein; Ergebnis: Plan, gelöste Kontrollaufgabe und begründete Selbsteinschätzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "5.3.1-ohneki-geschichte": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Wortlaut war mit Seminar austauschbar. Die Hürde war nicht konkret, die Kontrollaufgabe wurde nicht allein gelöst (Indikator 3).",
+   "revised": {
+    "topic": "Quellenrecherche üben",
+    "action": "Lernende benennen eine konkrete Hürde bei der Quellenrecherche in einem digitalen Archiv (z. B. passende Suchbegriffe für zeitgenössische Begriffe), planen Übungen mit Ziel und Zeitraum und lösen eine neue Kontrollrecherche allein; Ergebnis: Übungsplan, Kontrollrecherche und begründete Selbsteinschätzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
   "5.3.1-ohneki-informatik": {
    "outcome": "revised",
    "problem": "P1",
@@ -61,11 +572,83 @@
     "Fachdidaktische Prüfung Informatik"
    ]
   },
+  "5.3.1-ohneki-mathematik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Musik austauschbar. Konkrete Hürde und allein gelöste Kontrollaufgabe fehlten.",
+   "revised": {
+    "topic": "Tabellenkalkulation üben",
+    "action": "Lernende benennen eine Hürde bei der Tabellenkalkulation (z. B. Formel mit relativem Bezug kopieren), planen Übungen mit Beispielen und lösen eine Kontrollaufgabe allein; Ergebnis: Plan, gelöste Kontrollaufgabe und begründete Selbsteinschätzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Mathematik"
+   ]
+  },
   "5.3.1-ohneki-musik": {
    "outcome": "kept",
    "problem": "P2",
    "reason": "Geprüft: Aufnahmetechnik mit Kontrollaufnahme ist fachlich spezifisch, der Austausch mit Mathematik verändert die Denkhandlung. Hohe Ähnlichkeit liegt im gemeinsamen Satzbau der Karten, nicht im Inhalt.",
    "openChecks": []
+  },
+  "5.3.1-ohneki-physik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geschichte austauschbar. Der unsichere Schritt war nicht konkret, die Kontrollmessreihe wurde nicht allein ausgewertet.",
+   "revised": {
+    "topic": "Datenauswertung üben",
+    "action": "Lernende benennen einen unsicheren Schritt bei der Datenauswertung (z. B. Ausgleichsgerade im Diagramm zeichnen), planen Übungsschritte mit Zeitraum und werten eine neue Kontrollmessreihe allein aus; Ergebnis: Übungsplan, ausgewertete Kontrollmessreihe und begründete Selbsteinschätzung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "5.3.1-ohneki-seminar": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Informatik austauschbar. Konkrete Hürde und Kontrollaufgabe (Indikator 3) fehlten.",
+   "revised": {
+    "topic": "Literaturverwaltung üben",
+    "action": "Lernende benennen eine Hürde bei der Literaturverwaltung (z. B. Quellenangaben vollständig erfassen), planen Übungen und lösen eine Kontrollaufgabe allein: zehn Quellen erfassen und ein Literaturverzeichnis erzeugen; Ergebnis: Übungsplan mit gelöster Kontrollaufgabe."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Seminar"
+   ]
+  },
+  "5.3.2-mitki-kunst": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen, nur begründete Hinweise zu übernehmen und die Anleitung mit einer realen Person zu testen.",
+   "revised": {
+    "topic": "KI-Hinweise zur Anschaulichkeit",
+    "action": "Lernende überarbeiten ihre bebilderte Techniken-Anleitung (z. B. Siebdruck), prüfen KI-Hinweise zur Anschaulichkeit, übernehmen nur begründete und testen die Fassung mit einer realen Person; Ergebnis: Vorher-Nachher-Fassung mit Testrückmeldung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Kunst"
+   ]
+  },
+  "5.3.2-mitki-philosophie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen, nur begründete Hinweise zu übernehmen und die Fassung mit einer realen Person zu testen. Das Beispiel markierte nur Lücken.",
+   "revised": {
+    "topic": "KI-Hinweise zum Gedankengang",
+    "action": "Lernende erklären ihren Gedankengang in Schritten, prüfen KI-Hinweise auf Lücken in der Begründung, übernehmen nur begründete Hinweise und lassen die überarbeitete Fassung von einer Mitlernenden gegenlesen; Ergebnis: überarbeitete Begründung mit Rückmeldung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Philosophie"
+   ]
+  },
+  "5.3.2-mitki-physik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen, nur begründete Hinweise zu übernehmen und die Anleitung mit einer realen Person zu testen. Das Beispiel hörte bei der Änderungsliste auf.",
+   "revised": {
+    "topic": "Versuchsanleitung mit KI prüfen",
+    "action": "Lernende überarbeiten ihre Versuchsanleitung, indem sie KI-Hinweise zu fehlenden Schritten prüfen, nur begründete übernehmen und die Fassung von einer Mitlernenden durchführen lassen; Ergebnis: Änderungsliste mit Testrückmeldung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
   },
   "5.3.2-ohneki-geographie": {
    "outcome": "revised",
@@ -79,6 +662,66 @@
     "Fachdidaktische Prüfung Geographie, Passung Höhenlinienkarte zu Jahrgang 9/10"
    ]
   },
+  "5.3.2-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geographie austauschbar. Test durch eine zweite Person und Überarbeitung (Indikator 2) fehlten.",
+   "revised": {
+    "topic": "Aufnahmetechnik erklären",
+    "action": "Lernende erstellen eine Anleitung zu einer Aufnahmetechnik (nummerierte Schritte, Bilder, Hörbeispiel), lassen sie von einer Mitlernenden ausprobieren und überarbeiten sie; Ergebnis: getestete Anleitung mit Überarbeitung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "5.3.3-ohneki-chemie": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Sicherheitstext mit Vergrößerung und Vorlesen ist chemienah, Nutzen und Verstehen werden festgehalten. Ähnlichkeit zu Englisch liegt im Satzbau.",
+   "openChecks": []
+  },
+  "5.4.1-ohneki-chemie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Geographie austauschbar. Messung des Könnens vor und nach der Nutzung (Indikator 3) fehlte. Chemische Aufgabe konkret benannt.",
+   "revised": {
+    "topic": "Angebote zu Reaktionsgleichungen",
+    "action": "Lernende vergleichen zwei Lernangebote zu Reaktionsgleichungen, indem sie mit beiden dieselbe Aufgabe lösen (Gleichung ausgleichen) und ihr Können vor und nach der Nutzung prüfen; Ergebnis: Vergleich mit Begründung und Messung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "5.4.1-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Seminar austauschbar. Der Indikator verlangt zusätzlich die Messung des Könnens vorher und nachher.",
+   "revised": {
+    "topic": "Kartenangebote vergleichen",
+    "action": "Lernende vergleichen zwei digitale Kartenangebote, indem sie mit beiden dieselbe Aufgabe lösen (Entfernung und Höhenunterschied bestimmen) und ihr Können vor und nach der Nutzung an einer Kontrollaufgabe prüfen; Ergebnis: Vergleich mit begründeter Empfehlung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "5.5.1-mitki-geographie": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Die Kompetenz verlangt Training, Anwendung und eine Grenze durch einseitige Daten. Das Beispiel endete bei einer Trefferliste.",
+   "revised": {
+    "topic": "Kartenausschnitte klassifizieren",
+    "action": "Lernende leiten aus beschrifteten Kartenausschnitten (Siedlung, Wald, Gewässer) eine Regel ab, wenden sie auf neue Ausschnitte an und benennen, wo einseitige Trainingsdaten (z. B. nur Mitteleuropa) das Ergebnis verzerren; Ergebnis: Regel, Trefferliste und benannte Grenze."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "5.5.2-ohneki-biologie": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Bestimmungsschlüssel als Ablaufplan ist biologiespezifisch und deckt Bedingung und Wiederholung ab. Ähnlichkeit zu Chemie liegt im Satzbau.",
+   "openChecks": []
+  },
   "5.5.3-ohneki-geographie": {
    "outcome": "revised",
    "problem": "P0",
@@ -89,6 +732,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "5.5.3-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Indikator verlangt Bedingung, Test mit drei Eingaben einschließlich Grenzfall und Überarbeitung. Das Beispiel hörte bei Ablaufplan und Melodie auf. Fachaustausch mit Kunst fast identisch.",
+   "revised": {
+    "topic": "Melodiefolge per Ablauf",
+    "action": "Lernende planen einen Ablauf mit Bedingung und Wiederholung, der eine Melodiefolge erzeugt (z. B. Rhythmusmuster, das bei Taktende wiederholt wird), setzen ihn um, testen mit drei Eingaben einschließlich Grenzfall (z. B. leeres Muster) und überarbeiten ihn; Ergebnis: Melodie, Ablaufplan und Testprotokoll."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
    ]
   },
   "6.1.2-mitki-physik": {
@@ -104,6 +759,18 @@
     "Passung zu 6.1.2 (algorithmisch beeinflusste Sichtbarkeit) bleibt indirekt"
    ]
   },
+  "6.1.2-ohneki-physik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Englisch austauschbar. Der Indikator verlangt drei Unterschiede als Beobachtung und gekennzeichnete Vermutungen. Das Beispiel ordnete Quellenarten.",
+   "revised": {
+    "topic": "Treffer zu Energiefragen",
+    "action": "Lernende vergleichen die Trefferlisten zweier Suchen zu einer Energiefrage (z. B. mit und ohne Anmeldung), halten drei Unterschiede als Beobachtung fest und kennzeichnen Vermutungen zu den Ursachen; Ergebnis: Protokoll mit getrennten Beobachtungen und Vermutungen."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
   "6.2.1-ohneki-chemie": {
    "outcome": "revised",
    "problem": "P0",
@@ -114,6 +781,30 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "6.2.2-ohneki-biologie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Indikator verlangt Folgen für zwei Gruppen und einen abgewogenen Zielkonflikt. Das Beispiel endete bei einer Tabelle.",
+   "revised": {
+    "topic": "Automatisierung im Labor",
+    "action": "Lernende ordnen Tätigkeiten im Labor vor und nach Automatisierung (bleibt, verändert sich, entfällt), benennen Folgen für Beschäftigte und Betrieb und formulieren einen Zielkonflikt (z. B. Genauigkeit gegen Arbeitsplätze) mit abgewogenem Urteil; Ergebnis: Tabelle mit Folgen und Urteil."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
+  "6.2.2-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Der Indikator verlangt Folgen für zwei Gruppen und einen abgewogenen Zielkonflikt. Das Beispiel endete bei einer Tabelle.",
+   "revised": {
+    "topic": "Musikproduktion im Wandel",
+    "action": "Lernende vergleichen Musikproduktion früher und heute (Aufnahme, Mischen, Mastering), ordnen die Tätigkeiten, benennen Folgen für Musikschaffende und Studios und formulieren einen Zielkonflikt (z. B. Zugang für alle gegen faire Vergütung) mit abgewogenem Urteil; Ergebnis: Tabelle mit Folgen und Urteil."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
    ]
   },
   "6.2.4-mitki-geographie": {
@@ -139,6 +830,19 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "6.2.4-ohneki-physik": {
+   "outcome": "revised",
+   "problem": "P1",
+   "reason": "Fachaustausch-Test: Text war mit Chemie austauschbar. Physikalische Plausibilität (Energieerhaltung) als fachlicher Prüfschritt ergänzt.",
+   "revised": {
+    "topic": "Experimentvideo prüfen",
+    "action": "Lernende prüfen ein fiktives Video zu einem angeblichen Perpetuum mobile auf Herkunft (Rückwärtssuche) und physikalische Plausibilität (Energieerhaltung); Ergebnis: Protokoll mit Entscheidung zur Weitergabe."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik",
+    "Fiktives Video muss bereitgestellt werden"
    ]
   }
  }
