@@ -1,0 +1,382 @@
+{
+ "schemaVersion": 1,
+ "generatedBy": "scripts/quality/extract-bp-fundstellen.mjs",
+ "note": "Seite und wörtlicher Ausschnitt aus dem Bildungsplan, wo der Wortlaut der KMK-Teilkompetenz (2016) im Plantext gefunden wurde. Nichts ergänzt.",
+ "docs": {
+  "bp-gym-sek1-informatik": {
+   "1.1.4": {
+    "page": 13,
+    "quote": "und Aufbewahren Die Schülerinnen und Schüler • identifizieren relevante Quellen und führen sie zusammen, • analysieren und interpretieren Informationen und Daten und"
+   },
+   "2.1.1": {
+    "page": 14,
+    "quote": "und Kooperieren Die Schülerinnen und Schüler • kommunizieren mithilfe verschiedener digitaler Kommunikationsmöglichkeiten, • wählen digitale Kommunikationsmöglichkeiten zielgerichtet und"
+   },
+   "2.1.2": {
+    "page": 14,
+    "quote": "verschiedener digitaler Kommunikationsmöglichkeiten, • wählen digitale Kommunikationsmöglichkeiten zielgerichtet und situationsgerecht aus, • nutzen digitale Werkzeuge für die Zusammenarbeit bei der"
+   },
+   "2.3.1": {
+    "page": 14,
+    "quote": "zielgerichtet und situationsgerecht aus, • nutzen digitale Werkzeuge für die Zusammenarbeit bei der Zusammenführung von Informationen, Daten und Ressourcen, • nutzen digitale Werkzeuge bei der gemeinsamen"
+   },
+   "2.3.2": {
+    "page": 14,
+    "quote": "von Informationen, Daten und Ressourcen, • nutzen digitale Werkzeuge bei der gemeinsamen Erarbeitung von Dokumenten, • kennen Verhaltensregeln bei digitaler Interaktion und Kooperation und wenden diese an,"
+   },
+   "4.1.1": {
+    "page": 14,
+    "quote": "Schülerinnen und Schüler • kennen, reflektieren und berücksichtigen Risiken und Gefahren in digitalen Umgebungen, • entwickeln und nutzen Strategien zum Schutz, • berücksichtigen Maßnahmen für"
+   },
+   "4.4.1": {
+    "page": 14,
+    "quote": "für soziales Wohlergehen sowie zur Eingliederung, • berücksichtigen Umweltauswirkungen digitaler Technologien. 14"
+   },
+   "5.2.1": {
+    "page": 15,
+    "quote": "finden Lösungen und entwickeln Lösungsstrategien, • kennen eine Vielzahl von digitalen Werkzeugen und wenden diese kreativ an, • formulieren Anforderungen an digitale Werkzeuge, •"
+   },
+   "5.5.2": {
+    "page": 15,
+    "quote": "Prinzipien der digitalen Welt, • erkennen und formulieren algorithmische Strukturen in genutzten digitalen Tools, • planen und verwenden strukturierte algorithmische"
+   },
+   "5.5.3": {
+    "page": 15,
+    "quote": "in genutzten digitalen Tools, • planen und verwenden strukturierte algorithmische Sequenzen zur Lösung von Problemen. Anforderungsbereiche Die prozessbezogenen und die"
+   }
+  },
+  "bp-gym-sek1-englisch": {},
+  "bp-gym-sek1-deutsch": {
+   "1.1.2": {
+    "page": 16,
+    "quote": "eine elektronische Rechtschreibhilfe und wenden dabei verschiedene Suchstrategien an, • nutzen digitale Rechtschreibtools. 16"
+   },
+   "2.2.2": {
+    "page": 23,
+    "quote": "bei der Veröffentlichung eigener Produkte (3.3) • Einführung in die Referenzierungspraxis unter Berücksichtigung digitaler Quellen (2.2) 23"
+   }
+  },
+  "bp-gym-sek1-mathematik": {
+   "1.1.1": {
+    "page": 32,
+    "quote": "Die Schülerinnen und Schüler … D1.1. Suchen • klären Arbeits- und Suchinteressen und legen diese fest. und Filtern • nutzen Suchstrategien in digitalen Umgebungen und"
+   },
+   "1.1.2": {
+    "page": 32,
+    "quote": "und Suchinteressen und legen diese fest. und Filtern • nutzen Suchstrategien in digitalen Umgebungen und entwickeln diese weiter. • identifizieren relevante Quellen"
+   },
+   "1.1.4": {
+    "page": 32,
+    "quote": "digitalen Umgebungen und entwickeln diese weiter. • identifizieren relevante Quellen und führen diese zusammen. • überprüfen die Plausibilität von Vermutungen an Beispielen"
+   },
+   "2.1.1": {
+    "page": 40,
+    "quote": "Die Schülerinnen und Schüler … D2.1. Interagie- • kommunizieren mithilfe verschiedener digitaler Kommunikationsmöglichkeiten. ren • wählen zielgerichtet und situationsgerecht digitale"
+   },
+   "2.2.1": {
+    "page": 32,
+    "quote": "wichtige Rolle. Die Schülerinnen und Schüler … D2.2. Teilen • teilen Dateien, Informationen und Links. • beherrschen eine Referenzierungspraxis (Quellenangaben). D2.3. Zusammenarbeiten •"
+   },
+   "2.2.2": {
+    "page": 32,
+    "quote": "Teilen • teilen Dateien, Informationen und Links. • beherrschen eine Referenzierungspraxis (Quellenangaben). D2.3. Zusammenarbeiten • nutzen digitale Werkzeuge für die"
+   },
+   "2.3.1": {
+    "page": 32,
+    "quote": "(Quellenangaben). D2.3. Zusammenarbeiten • nutzen digitale Werkzeuge für die Zusammenarbeit bei der Zusammenführung von Informationen, Daten und Ressourcen. • nutzen digitale Werkzeuge bei der gemeinsamen"
+   },
+   "2.3.2": {
+    "page": 32,
+    "quote": "von Informationen, Daten und Ressourcen. • nutzen digitale Werkzeuge bei der gemeinsamen Erarbeitung von Dokumenten. D2.5. An der Ge- • nutzen öffentliche und private Dienste. sellschaft aktiv • geben"
+   },
+   "3.3.1": {
+    "page": 33,
+    "quote": "teilen sie in verschiedenen Formaten. D3.3. Rechtliche • kennen die Bedeutung von Urheberrecht und geistigem Eigentum. Vorgaben be- • berücksichtigen Urheber- und Nutzungsrechte (Lizenzen) bei eigenen und"
+   },
+   "3.3.2": {
+    "page": 33,
+    "quote": "Urheberrecht und geistigem Eigentum. Vorgaben be- • berücksichtigen Urheber- und Nutzungsrechte (Lizenzen) bei eigenen und fremden Werachten ken. • beachten Persönlichkeitsrechte. D5"
+   },
+   "5.2.1": {
+    "page": 33,
+    "quote": "Schwächen. Die Schülerinnen und Schüler … D5.2. Werk- • kennen eine Vielzahl von digitalen Werkzeugen und wenden diese kreativ an. zeuge bedarfs- • formulieren Anforderungen an digitale"
+   },
+   "5.4.1": {
+    "page": 33,
+    "quote": "Gebrauch an. D5.4. Digitale • finden, bewerten und nutzen effektive digitale Lernmöglichkeiten. Werkzeuge und • können ein persönliches System von vernetzten digitalen Lernressourcen"
+   },
+   "5.5.2": {
+    "page": 33,
+    "quote": "zu erweitern. sen nutzen D5.5. Algorith- • erkennen und formulieren algorithmische Strukturen in genutzten digitalen Tools. men erkennen und formulieren • planen und verwenden eine"
+   },
+   "5.5.3": {
+    "page": 33,
+    "quote": "erkennen und formulieren • planen und verwenden eine strukturierte, algorithmische Sequenz zur Lösung eines Problems. • beschreiben, wählen und bewerten Vorgehensweisen und"
+   },
+   "6.1.1": {
+    "page": 34,
+    "quote": "Die Schülerinnen und Schüler … D6.1 Medien • kennen und bewerten Gestaltungsmittel von digitalen Medienangeboten. analysieren und bewerten • erkennen und beurteilen interessengeleitete Setzung,"
+   },
+   "6.1.2": {
+    "page": 34,
+    "quote": "Medienangeboten. analysieren und bewerten • erkennen und beurteilen interessengeleitete Setzung, Verbreitung und Dominanz von Themen in digitalen Umgebungen. • analysieren Wirkungen von"
+   },
+   "6.1.3": {
+    "page": 34,
+    "quote": "und Dominanz von Themen in digitalen Umgebungen. • analysieren Wirkungen von Medien in der digitalen Welt (z. B. mediale Konstrukte, • Computerspiele, mediale Darstellungen von Statistiken) und"
+   }
+  },
+  "bp-gym-sek1-philosophie": {},
+  "bp-gym-sek1-pgw-aub": {},
+  "bp-gym-sek1-religion": {},
+  "bp-gym-sek1-kunst": {},
+  "bp-gym-sek1-musik": {},
+  "bp-gym-sek1-geschichte": {
+   "1.1.2": {
+    "page": 15,
+    "quote": "in die Studienstufe Die Schülerinnen und Schüler… • nutzen gezielt Suchstrategien, um in digitalen und analogen Umgebungen Informationen zur • nennen Möglichkeiten, wo sie"
+   }
+  },
+  "bp-gym-sek1-geographie": {
+   "1.1.1": {
+    "page": 18,
+    "quote": "Fähigkeiten und Fertigkeiten sowie die Bereitschaft, D1 Arbeits- und Suchinteressen zu klären und festzulegen, Informationen in verschiedenen digitalen Umgebungen zu suchen"
+   },
+   "1.1.3": {
+    "page": 18,
+    "quote": "Arbeits- und Suchinteressen zu klären und festzulegen, Informationen in verschiedenen digitalen Umgebungen zu suchen und dabei relevante Quellen zu identifizieren, die gewonnenen Informationen und Daten"
+   },
+   "1.1.4": {
+    "page": 18,
+    "quote": "in verschiedenen digitalen Umgebungen zu suchen und dabei relevante Quellen zu identifizieren, die gewonnenen Informationen und Daten zu analysieren, zu"
+   },
+   "2.2.1": {
+    "page": 18,
+    "quote": "zusammenzufassen, zu organisieren und strukturiert aufzubewahren, D2 Dateien, Informationen und Links zu teilen sowie die Referenzierungspraxis (Quellenangaben) zu beherrschen. Ziel ist u."
+   },
+   "2.2.2": {
+    "page": 18,
+    "quote": "D2 Dateien, Informationen und Links zu teilen sowie die Referenzierungspraxis (Quellenangaben) zu beherrschen. Ziel ist u. a., als selbstbestimmte Bürgerinnen bzw."
+   },
+   "4.4.1": {
+    "page": 18,
+    "quote": "basieren, zur Anwendung gebracht und kritisch hinterfragt werden, D4 Umweltauswirkungen digitaler Technologien zu berücksichtigen, um Natur und Umwelt zu schützen, D5 eine Vielzahl von digitalen"
+   },
+   "5.2.1": {
+    "page": 18,
+    "quote": "zu berücksichtigen, um Natur und Umwelt zu schützen, D5 eine Vielzahl von digitalen Werkzeugen zu kennen und kreativ anzuwenden, passende Werkzeuge zur Lösung zu identifizieren sowie"
+   },
+   "6.1.2": {
+    "page": 18,
+    "quote": "zum Lernen, Arbeiten und zur Problemlösung genutzt werden, D6 eine interessengeleitete Setzung, Verbreitung und Dominanz von Themen in digitalen Umgebungen zu erkennen und zu"
+   }
+  },
+  "bp-gym-sek2-informatik": {
+   "1.1.4": {
+    "page": 13,
+    "quote": "und Aufbewahren Die Schülerinnen und Schüler • identifizieren relevante Quellen und führen sie zusammen, • analysieren und interpretieren Informationen und Daten und"
+   },
+   "2.1.1": {
+    "page": 13,
+    "quote": "und Kooperieren Die Schülerinnen und Schüler • kommunizieren mithilfe verschiedener digitaler Kommunikationsmöglichkeiten, • wählen digitale Kommunikationsmöglichkeiten zielgerichtet und"
+   },
+   "2.1.2": {
+    "page": 13,
+    "quote": "verschiedener digitaler Kommunikationsmöglichkeiten, • wählen digitale Kommunikationsmöglichkeiten zielgerichtet und situationsgerecht aus, • nutzen digitale Werkzeuge für die Zusammenarbeit bei der"
+   },
+   "2.3.1": {
+    "page": 13,
+    "quote": "zielgerichtet und situationsgerecht aus, • nutzen digitale Werkzeuge für die Zusammenarbeit bei der Zusammenführung von Informationen, Daten und Ressourcen, • nutzen digitale Werkzeuge bei der gemeinsamen"
+   },
+   "2.3.2": {
+    "page": 13,
+    "quote": "von Informationen, Daten und Ressourcen, • nutzen digitale Werkzeuge bei der gemeinsamen Erarbeitung von Dokumenten, • kennen Verhaltensregeln bei digitaler Interaktion und Kooperation und wenden diese an,"
+   },
+   "4.1.1": {
+    "page": 13,
+    "quote": "Schülerinnen und Schüler • kennen, reflektieren und berücksichtigen Risiken und Gefahren in digitalen Umgebungen, • entwickeln und nutzen Strategien zum Schutz, • berücksichtigen Maßnahmen für"
+   },
+   "4.4.1": {
+    "page": 14,
+    "quote": "• berücksichtigen Umweltauswirkungen digitaler Technologien. D5 Problemlösen und handeln Die Schülerinnen und Schüler • formulieren Anforderungen an"
+   },
+   "5.2.1": {
+    "page": 14,
+    "quote": "finden Lösungen und entwickeln Lösungsstrategien, • kennen eine Vielzahl von digitalen Werkzeugen und wenden diese kreativ an, • formulieren Anforderungen an digitale Werkzeuge, •"
+   },
+   "5.5.2": {
+    "page": 14,
+    "quote": "Prinzipien der digitalen Welt, • erkennen und formulieren algorithmische Strukturen in genutzten digitalen Tools, • planen und verwenden strukturierte algorithmische"
+   },
+   "5.5.3": {
+    "page": 14,
+    "quote": "in genutzten digitalen Tools, • planen und verwenden strukturierte algorithmische Sequenzen zur Lösung von Problemen. Inhalte Themenfeld 1 (Softwareentwicklung) mit dem Modul"
+   }
+  },
+  "bp-gym-sek2-englisch": {},
+  "bp-gym-sek2-deutsch": {},
+  "bp-gym-sek2-mathematik": {
+   "1.1.1": {
+    "page": 22,
+    "quote": "und Filtern Die Schülerinnen und Schüler … • klären Arbeits- und Suchinteressen und legen diese fest. • nutzen Suchstrategien in digitalen Umgebungen und entwickeln"
+   },
+   "1.1.2": {
+    "page": 22,
+    "quote": "• klären Arbeits- und Suchinteressen und legen diese fest. • nutzen Suchstrategien in digitalen Umgebungen und entwickeln diese weiter. • identifizieren relevante Quellen"
+   },
+   "1.1.4": {
+    "page": 22,
+    "quote": "digitalen Umgebungen und entwickeln diese weiter. • identifizieren relevante Quellen und führen diese zusammen. • überprüfen die Plausibilität von Vermutungen an Beispielen"
+   },
+   "1.2.2": {
+    "page": 23,
+    "quote": "• analysieren, Informationsquellen analysieren und bewerten diese kritisch. D1.3 Speichern und Abrufen Die Schülerinnen und Schüler … •"
+   },
+   "2.1.1": {
+    "page": 23,
+    "quote": "D2.1 Interagieren Die Schülerinnen und Schüler … • kommunizieren mithilfe verschiedener digitaler Kommunikationsmöglichkeiten. • wählen zielgerichtet und situationsgerecht digitale"
+   },
+   "2.2.1": {
+    "page": 23,
+    "quote": "aus. D2.2 Teilen Die Schülerinnen und Schüler … • teilen Dateien, Informationen und Links. • beherrschen eine Referenzierungspraxis (Quellenangaben). D2.3 Zusammenarbeiten Die"
+   },
+   "2.2.2": {
+    "page": 23,
+    "quote": "… • teilen Dateien, Informationen und Links. • beherrschen eine Referenzierungspraxis (Quellenangaben). D2.3 Zusammenarbeiten Die Schülerinnen und Schüler … • nutzen digitale"
+   },
+   "2.3.1": {
+    "page": 23,
+    "quote": "Zusammenarbeiten Die Schülerinnen und Schüler … • nutzen digitale Werkzeuge für die Zusammenarbeit bei der Zusammenführung von Informationen, Daten und Ressourcen. • verwenden digitale Werkzeuge bei der"
+   },
+   "2.3.2": {
+    "page": 23,
+    "quote": "von Informationen, Daten und Ressourcen. • verwenden digitale Werkzeuge bei der gemeinsamen Erarbeitung von Dokumenten. D2.5 An der Gesellschaft aktiv teilhaben Die Schülerinnen und Schüler … • nutzen"
+   },
+   "3.3.1": {
+    "page": 24,
+    "quote": "Vorgaben beachten Die Schülerinnen und Schüler … • kennen die Bedeutung von Urheberrecht und geistigem Eigentum. • berücksichtigen Urheber- und Nutzungsrechte (Lizenzen) bei eigenen und fremden •"
+   },
+   "3.3.2": {
+    "page": 24,
+    "quote": "Bedeutung von Urheberrecht und geistigem Eigentum. • berücksichtigen Urheber- und Nutzungsrechte (Lizenzen) bei eigenen und fremden • Werken. • beachten Persönlichkeitsrechte. D4"
+   },
+   "4.1.1": {
+    "page": 24,
+    "quote": "gebündelt, die Schülerinnen und Schüler erwerben müssen, um sich der Risiken und Gefahren in digitalen Umgebungen bewusst zu sein und damit umgehen zu können. D4.1 Sicher in digitalen Umgebungen agieren"
+   },
+   "5.4.1": {
+    "page": 25,
+    "quote": "nutzen Die Schülerinnen und Schüler … • finden, bewerten und nutzen effektive digitale Lernmöglichkeiten. • können ein persönliches System von vernetzten digitalen Lernressourcen selbst"
+   },
+   "5.5.2": {
+    "page": 25,
+    "quote": "Die Schülerinnen und Schüler … • erkennen und formulieren algorithmische Strukturen in genutzten digitalen Tools. • planen und verwenden eine strukturierte, algorithmische"
+   },
+   "5.5.3": {
+    "page": 25,
+    "quote": "digitalen Tools. • planen und verwenden eine strukturierte, algorithmische Sequenz zur Lösung eines Problems. • beschreiben, wählen und bewerten Vorgehensweisen und"
+   },
+   "6.1.2": {
+    "page": 25,
+    "quote": "digitaler Medienangebote. • erkennen und beurteilen interessengeleitete Setzung, Verbreitung und Dominanz von Themen in digitalen Umgebungen. • analysieren Wirkungen von"
+   },
+   "6.1.3": {
+    "page": 25,
+    "quote": "und Dominanz von Themen in digitalen Umgebungen. • analysieren Wirkungen von Medien in der digitalen Welt (z. B. mediale Konstrukte, • Computerspiele, mediale Darstellungen von Statistiken) und"
+   }
+  },
+  "bp-gym-sek2-philosophie": {
+   "1.1.2": {
+    "page": 10,
+    "quote": "Darstellungen und Daten unterschiedlicher Art entwickeln und Suchstrategien bewusst und eigenständig anwenden, um in digitalen und analogen Umgebungen Informationen"
+   },
+   "3.3.2": {
+    "page": 12,
+    "quote": "Medien umgehen und rechtliche Vorgaben, insbesondere Urheber- und Nutzungsrechte bei eigenen und fremden Werken, berücksichtigen sowie die Bedeutung digitaler Medien für"
+   }
+  },
+  "bp-gym-sek2-pgw-aub": {},
+  "bp-gym-sek2-religion": {},
+  "bp-gym-sek2-kunst": {
+   "5.5.2": {
+    "page": 5,
+    "quote": "von gestalteten Produkten. Ferner ermöglicht der Kunstunterricht algorithmische Strukturen in künstlerischen Arbeiten zu erkennen, zu analysieren und selbst herzustellen. Das"
+   }
+  },
+  "bp-gym-sek2-musik": {},
+  "bp-gym-sek2-geschichte": {
+   "1.1.2": {
+    "page": 14,
+    "quote": "Darstellungen und Daten unterM14. schiedlicher Art erarbeiten, M15. Suchstrategien versiert anwenden, um in digitalen und analogen Umgebungen Informationen zur Beantwortung"
+   }
+  },
+  "bp-gym-sek2-geographie": {
+   "1.1.1": {
+    "page": 16,
+    "quote": "Bedeutung: Die Schülerinnen und Schüler können … E1 Arbeits- und Suchinteressen klären und festlegen, Informationen in verschiedenen digitalen Umgebungen suchen und"
+   },
+   "1.1.3": {
+    "page": 16,
+    "quote": "… E1 Arbeits- und Suchinteressen klären und festlegen, Informationen in verschiedenen digitalen Umgebungen suchen und dabei relevante Quellen identifizieren, die gewonnenen Informationen und Daten"
+   },
+   "1.1.4": {
+    "page": 16,
+    "quote": "Informationen in verschiedenen digitalen Umgebungen suchen und dabei relevante Quellen identifizieren, die gewonnenen Informationen und Daten analysieren, interpretieren sowie"
+   },
+   "1.2.1": {
+    "page": 16,
+    "quote": "suchen und dabei relevante Quellen identifizieren, die gewonnenen Informationen und Daten analysieren, interpretieren sowie kritisch bewerten, um sie zusammenfassen, zu organisieren und"
+   },
+   "2.2.1": {
+    "page": 16,
+    "quote": "zusammenfassen, zu organisieren und strukturiert aufzubewahren. E2 Dateien, Informationen und Links teilen sowie die Referenzierungspraxis (Quellenangaben) beherrschen. Ziel ist u. a., als"
+   },
+   "2.2.2": {
+    "page": 16,
+    "quote": "aufzubewahren. E2 Dateien, Informationen und Links teilen sowie die Referenzierungspraxis (Quellenangaben) beherrschen. Ziel ist u. a., als selbstbestimmter Bürger aktiv an der"
+   },
+   "4.4.1": {
+    "page": 17,
+    "quote": "E4 Umweltauswirkungen digitaler Technologien berücksichtigen, um die Natur und Umwelt zu schützen. E5 eine Vielzahl von digitalen"
+   },
+   "5.2.1": {
+    "page": 17,
+    "quote": "berücksichtigen, um die Natur und Umwelt zu schützen. E5 eine Vielzahl von digitalen Werkzeugen kennen und kreativ anwenden, passende Werkzeuge zur Lösung identifizieren sowie digitale"
+   },
+   "6.1.2": {
+    "page": 17,
+    "quote": "zum Lernen und Arbeiten sowie zur Problemlösung nutzen. E6 interessengeleitete Setzung, Verbreitung und Dominanz von Themen in digitalen Umgebungen erkennen sowie beurteilen."
+   }
+  },
+  "bp-gym-sek2-seminar": {
+   "1.1.1": {
+    "page": 11,
+    "quote": "ein (eigenes) Forschungsvorhaben bestimmen und hierbei Arbeits- und Suchinteressen klären und festlegen, Suchstrategien nutzen und weiterentwickeln, in verschiedenen (auch"
+   },
+   "1.1.2": {
+    "page": 11,
+    "quote": "und hierbei Arbeits- und Suchinteressen klären und festlegen, Suchstrategien nutzen und weiterentwickeln, in verschiedenen (auch digitalen) Umgebungen suchen sowie"
+   },
+   "1.1.4": {
+    "page": 11,
+    "quote": "in verschiedenen (auch digitalen) Umgebungen suchen sowie relevante Quellen identifizieren und zusammenführen (W8), • die Durchführung und das Ergebnis der eigenen"
+   },
+   "1.2.2": {
+    "page": 11,
+    "quote": "finden, bewerten und nutzen sowie Informationen, Daten und Informationsquellen analysieren und kritisch bewerten (W7), • geeignete Forschungsmethoden für ein (eigenes)"
+   },
+   "2.2.2": {
+    "page": 11,
+    "quote": "der eigenen Arbeit in einer Facharbeit dokumentieren, dabei die Referenzierungspraxis anwenden und Urheber- und Nutzungsrechte bei eigenen und fremden Werken berücksichtigen"
+   },
+   "3.3.2": {
+    "page": 11,
+    "quote": "dokumentieren, dabei die Referenzierungspraxis anwenden und Urheber- und Nutzungsrechte bei eigenen und fremden Werken berücksichtigen (W9), • die Durchführung und das Ergebnis"
+   },
+   "4.1.1": {
+    "page": 11,
+    "quote": "weitergeben und in kommunikative Prozesse einbringen sowie Risiken und Gefahren in digitalen Umgebungen darstellen, reflektieren und berücksichtigen (W10), • die Durchführung eines eigenen"
+   }
+  }
+ }
+}

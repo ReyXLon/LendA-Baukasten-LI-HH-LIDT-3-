@@ -9,7 +9,9 @@ export const DEFAULT_STATUS: QualityStatus = { source: 'none', review: 'none', t
 export const statusOf = (id: string): QualityStatus => ({ ...DEFAULT_STATUS, ...(overrides.status[id] ?? {}) });
 
 import kmkJson from '../data/quality/kmk-zuordnung.json';
+import fundJson from '../data/quality/bp-fundstellen.json';
 import { exampleById } from '../data';
+const fund = (fundJson as unknown as { docs: Record<string, Record<string, { page: number; quote: string }>> }).docs;
 const kmk = (kmkJson as unknown as { docs: Record<string, { listPage: number | null; codes: Record<string, number> }> }).docs;
 export const bpDocIdOf = (subjectId: string, gradeOriginal: string) => `bp-${/^S/.test(gradeOriginal) ? 'gym-sek2' : 'gym-sek1'}-${subjectId}`;
 
@@ -26,6 +28,8 @@ export const curricularOf = (exampleId: string): CurricularRecord => {
       if (page) return { exampleId, status: 'verified', basis: 'kmk-zuordnung', reference: { document: doc, locator: `PDF-Seite ${page}: Aufstellung der dem Fach zugeordneten KMK-Kompetenzen, Eintrag ${code}` } };
       return { exampleId, status: 'open', reference: null, note: `Der Bildungsplan führt die Kompetenz ${code} (Aufstellung auf PDF-Seite ${k.listPage}) nicht als dem Fach zugeordnet auf. Fachbezug prüfen.` };
     }
+    const f = fund[doc]?.[e.competencyId];
+    if (f) return { exampleId, status: 'verified', basis: 'einzelstelle', reference: { document: doc, locator: `PDF-Seite ${f.page}: „${f.quote}“` }, note: 'Der Plan nennt diese Teilkompetenz im Wortlaut des KMK-Rahmens. Ob das einzelne Beispiel fachlich dazu passt, ist noch zu prüfen.' };
   }
   return { exampleId, status: 'open', reference: null };
 };
