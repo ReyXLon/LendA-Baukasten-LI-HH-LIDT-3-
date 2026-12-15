@@ -24,7 +24,7 @@ Index: `src/data/quality/curriculum-index.json` (29 Bildungsplan-Dokumente, URL,
 - Wortlaut-Abgleich, Qualitätsmodell, Herkunftsangabe (siehe Commits b241372, 66bcc9a).
 - Korrekturen nach externem Feedback: einheitliche Quelle der kontextabhängigen KI-Ampel (`derivedKelAmpel`: bei Piloten gleich „Prüfung mit Live-KI“, sonst nie freier als die Lern-Ampel), vier überarbeitete Prüfbausteine mit sichtbarem Original (1.2.1, 2.2.2, 3.1.2 AFB III, 5.1.3 AFB II), KMK-Beschlussdatum und Seitenbezug in der Herkunftsangabe, einklappbarer Bildungsplanbezug je Beispiel (nur mit Dokument und Seite, sonst „offen“), Feedback auf 12 Kategorien mit Inhalts-ID und Inhaltsversion, Bewertungsraster als Liste mehrerer Kriterien.
 - Übertragung der Qualitätsarchitektur auf die 59 weiteren Kompetenzen, bereichsweise, als redaktionelle Entwürfe (Alignment, LendA-Eignung, sechs KI-Kontexte, Bewertungsraster). Wo die KEL-Ampel ROT ist, steht „Keine Live-KI“.
-- Fachbeispiele: 75 von 330 bearbeitet. 64 überarbeitet (Fachaustausch-Test, fehlende Indikatorbezüge), 11 geprüft und unverändert. Das v0.4-Original bleibt sichtbar.
+- Fachbeispiele: 330 von 330 bearbeitet. 316 überarbeitet (Fachaustausch-Test, fehlende Indikatorbezüge, bei KI-Beispielen Kennzeichnung und Entscheidung für oder gegen KI), 14 geprüft und unverändert. Das v0.4-Original bleibt sichtbar. Redaktionelle Entwürfe einer KI-gestützten Überarbeitung, fachlich nicht geprüft; jeder Eintrag trägt die offene Prüfung (z. B. „Fachdidaktische Prüfung Physik“).
 - Pilotstruktur (Alignment, LendA-Eignung A bis D, KI-Kontexte, Bewertungsraster) für 1.2.1, 2.2.2, 3.1.2, 4.2.1, 5.1.3, 6.2.4 (76a44d4). Evaluation: `docs/qualitaet/pilot-evaluation.md`.
 
 ## 4. Kennzahlen
@@ -34,7 +34,7 @@ Index: `src/data/quality/curriculum-index.json` (29 Bildungsplan-Dokumente, URL,
 | Kompetenzen mit Qualitätsarchitektur | 65 von 65 (alle als Entwurf, keine fachlich geprüft) |
 | Fachbeispiele vorgeprüft (statistisch) | 1.950 |
 | Fachbeispiele priorisiert (Priorität ≥ 60) | 330 |
-| Fachbeispiele bearbeitet | 75 von 330 (64 überarbeitet, 11 beibehalten), 255 offen |
+| Fachbeispiele bearbeitet | 330 von 330 (316 überarbeitet, 14 beibehalten), 0 offen; fachliche Prüfung aller offen |
 | Fachbeispiele curricular verifiziert | 2 mit Dokument und Seite; 2 plausibel; KMK-Zuordnung nur für Physik, Biologie, Chemie ableitbar; übrige offen |
 | Überarbeitete Prüfbausteine | 4 |
 | Feedback-Kategorien | 12 (vorher 20) |
@@ -42,4 +42,4 @@ Index: `src/data/quality/curriculum-index.json` (29 Bildungsplan-Dokumente, URL,
 | Tests | 35 bestanden |
 
 ## 5. Offene Punkte
-Menschliche Fachprüfung aller Inhalte, institutionelle Freigabe, BSFB-Gütekriterien, Erprobung der Raster, Überarbeitung der übrigen 255 priorisierten Fachbeispiele, curriculare Verifizierung weiterer Beispiele (Fachpläne außer Physik, Biologie, Chemie nennen keine KMK-Codes), Prüfung der Barrierefreiheit (axe), Impressum und Datenschutz mit echten Angaben.
+Menschliche Fachprüfung aller Inhalte, institutionelle Freigabe, BSFB-Gütekriterien, Erprobung der Raster, curriculare Verifizierung weiterer Beispiele (Fachpläne außer Physik, Biologie, Chemie nennen keine KMK-Codes), Prüfung der Barrierefreiheit (axe), Impressum und Datenschutz mit echten Angaben.
