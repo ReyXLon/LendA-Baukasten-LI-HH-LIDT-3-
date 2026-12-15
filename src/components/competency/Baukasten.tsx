@@ -109,18 +109,18 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
         <div className="bk-sec lenda">
           <h4><span className="tag">LENDA</span>Vorbereiten und Prüfen</h4>
           {has('bausteine') && comps.length > 0 && (<>
-            <h5 className="xb-sec">Prüfungsbausteine nach Anforderungsbereich</h5>
+            <h5 className="xb-sec xb-label">Prüfungsbausteine nach Anforderungsbereich</h5>
             <table className="afb-table"><tbody>{comps.map((x) => (
               <tr key={x.id}><td><AfbChip afb={x.afb} /></td><td><span className="lbl">Auftrag</span>{x.task}</td><td><span className="lbl">Nachweis</span>{x.evidence}</td></tr>
             ))}</tbody></table>
             <VisibleBlock a={a} />
           </>)}
           {has('vorbereitung') && <>
-            <h5 className="xb-sec">Vorbereitende Unterrichtsaktivitäten <small>aufeinander aufbauend</small></h5>
+            <h5 className="xb-sec xb-label">Vorbereitende Unterrichtsaktivitäten <small>aufeinander aufbauend</small></h5>
             <PrepBars prep={a.preparation} />
           </>}
           {has('pruefung') && <>
-            <h5 className="xb-sec">Prüfungsaufbau und Durchführung</h5>
+            <h5 className="xb-sec xb-label">Prüfungsaufbau und Durchführung</h5>
             {vars.length === 0 ? <p className="empty">Kein Format passt zum Formatfilter.</p> : <VariantBars vars={vars} kel={a.kel} />}
             <FormatChoice text={a.formatChoice} />
           </>}

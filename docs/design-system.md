@@ -27,3 +27,16 @@ Regeln:
 7. Toggle-Gruppen (`.seg`) brechen auf Schmalbildschirmen um und verbreitern die Seite nie.
 
 Geprüft bei 1920, 1440, 1024 und 390 px, Info an/aus: kein horizontaler Überlauf, gleiche Außenkanten (17 px) in den ersten Kompetenzen, keine Konsolenfehler.
+
+## Typo-Skala Prüfungsbausteine (v0.5)
+
+Gilt für Prüfungsbausteine, Vorbereitende Aktivitäten, Prüfungsaufbau (Querbalken), „Woran sichtbar“ und die Umsetzungshilfe, in Gesamtansicht, Einzelseiten und Druck. Klassen: `.xb-label`, `.xb-title`, `.xb`/`.xb-info` (Text).
+
+| Rolle | Stil |
+|---|---|
+| Label (AUFTRAG, NACHWEIS, MATERIAL, Woran sichtbar …) | 12 px / 1,3 · 800 · Versalien · Farbe `--mute` (Kontrast ≥ 4,5:1 auf Weiß) |
+| Text und Aufzählung | `--fs-1` (15 px, nie unter Basisschrift) / 1,5 · `--ink`; Listen mit 4 px Abstand zwischen Punkten |
+| Titel (Format, Aktivität) | `--fs-3` / 1,3 · 700 · `--ka`, keine Versalien |
+| Abschnittsüberschrift | 13 px · 800 · Versalien · `--ka` |
+
+Abstände: Label zu Text 4 px, Absatz zu Liste 8 px, neues Label im selben Block 12 px, Block zu Block `--bk-gap`. Kein Element setzt eigene Schriftgrößen außerhalb dieser Rollen. Globale `h5`/`h6`-Regeln der Gesamtansicht werden durch die Klassen überstimmt.

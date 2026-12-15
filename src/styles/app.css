@@ -654,3 +654,29 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .xb-steps ul { min-width: 0; }
 @media (max-width: 760px) { .xb-steps > div { grid-template-columns: 1fr; } }
 @media (max-width: 1200px) { .bk-bar .seg-wrap { max-width: 100%; } .bk-bar .seg { flex-wrap: wrap; border-radius: var(--r-2); max-width: 100%; } }
+
+/* ---- Typo-Skala Prüfungsbausteine (ein Stil je Rolle, überall gleich) ----
+   Label: 12px/1.3 · 800 · Versalien · --mute  |  Text und Liste: --fs-1/1.5 · --ink  |  Titel: --fs-3/1.3 · 700 · --ka, keine Versalien
+   Abstände: Label zu Text 4px, Absatz zu Liste 8px, Block zu Block --bk-gap, neues Label in Block 12px. */
+.xb, .xb-info { font-size: var(--fs-1); line-height: 1.5; color: var(--ink); }
+.xb-label, .xb .xb-label, .xb-info .xb-label, .bk-sec .xb-label {
+  margin: 0; font-size: 12px; line-height: 1.3; letter-spacing: .5px; text-transform: uppercase; font-weight: 800; color: var(--mute);
+}
+.bk-sec h5.xb-sec { color: var(--ka); font-size: 13px; letter-spacing: .5px; }
+.xb .xb-title, .bk-sec .xb .xb-title { margin: 0; font-size: var(--fs-3); line-height: 1.3; font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--ka); }
+.xb-info p, .xb-info ul, .xb-info dl, .xb p, .xb ul { margin: 0; font-size: var(--fs-1); line-height: 1.5; }
+.xb-info ul { padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--s-1); }
+.xb-split > div, .xb-info.xb-split > div { display: block; }
+.xb-split > div > .xb-label + * { margin-top: 4px; }
+.xb-split > div > * + .xb-label { margin-top: var(--s-3); }
+.xb-split > div > p + ul, .xb-split > div > ul + p { margin-top: var(--s-2); }
+.xb-dl dt { font-size: 12px; line-height: 1.3; letter-spacing: .5px; padding-top: 4px; }
+.xb-dl dd { font-size: var(--fs-1); line-height: 1.5; }
+.xb-steps h6.xb-label { color: var(--ka); }
+.xb-phase { font-size: var(--fs-0); line-height: 1.3; }
+.xb-sub { font-size: var(--fs-0); line-height: 1.3; }
+.bk-sec.lenda .afb-table td { font-size: var(--fs-1); line-height: 1.5; }
+.bk-sec.lenda .afb-table .lbl { margin-bottom: 4px; line-height: 1.3; letter-spacing: .5px; }
+.xb-prep-head { align-items: flex-start; }
+.xb-prep-head > div { gap: 4px; }
+@media print { .xb { break-inside: avoid; } .xb-help > summary { color: #000; } }
