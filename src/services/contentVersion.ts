@@ -18,6 +18,8 @@ export function resolveContent(competencyId: string, elementId: string, elementT
     case 'kompetenzbeschreibung': { const w = c.withoutAI; return { h: w.headline, e: w.explanation, x: w.example, k: w.concepts }; }
     case 'ki-beispiel': { const m = c.withAI; return { h: m.headline, e: m.explanation, x: m.example, a: m.ampel }; }
     case 'indikatoren': return elementId.includes('-mitki-') ? c.withAI.indicators : c.withoutAI.indicators;
+    case 'stolpersteine': return c.withoutAI.pitfalls;
+    case 'lernende-koennen': return c.withoutAI.can;
     case 'werkzeug': return c.withoutAI.toolValue;
     case 'bewertung': return a.visible;
     case 'kel-variante': return elementId === a.kel.id ? a.kel : (a.variants.find((v) => v.id === elementId) ?? null);

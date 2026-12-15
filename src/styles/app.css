@@ -737,3 +737,12 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .rev { font-size: var(--fs-0); color: var(--mute); }
 .rev > summary { cursor: pointer; display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
 .rev p { margin: 4px 0 0; line-height: 1.4; }
+
+/* Baukasten-Ansicht: Feedbacksymbol in der oberen rechten Ecke jedes Segments, ohne Layoutverschiebung */
+.fb-corner { position: absolute; top: 6px; right: 6px; z-index: 2; width: 28px; height: 28px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--mute); opacity: .75; }
+.fb-corner:hover, .fb-corner:focus-visible { opacity: 1; color: var(--ka); border-color: var(--ka-2); background: var(--ka-bg); }
+.fb-corner svg { width: 15px; height: 15px; }
+.bk-head, .bk-sec, .bk-box, .afb-table td:last-child, .xb-head, .xb-prep-head { position: relative; }
+.bk-sec > h4, .bk-head h3, .bk-box > h5 { padding-right: 34px; }
+.xb-after { position: static; }
+@media print { .fb-corner { display: none; } }

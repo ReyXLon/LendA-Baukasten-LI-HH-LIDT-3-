@@ -9,6 +9,17 @@ import { useStore } from '../../hooks/store';
 import { truncate } from '../../utils/text';
 import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
 import { FeedbackButton } from './CompetencyView';
+
+/** Kleines Feedbacksymbol, absolut in der oberen rechten Ecke des Elternelements. Verschiebt keinen Inhalt. */
+function Corner({ c, id, type, label, preview, ai }: { c: Competency; id: string; type: string; label: string; preview: string; ai?: 'ohne KI' | 'mit KI' }) {
+  const { openFeedback } = useStore();
+  return (
+    <button type="button" className="fb-corner" aria-label={`Feedback zu: ${label}`} title={`Feedback zu: ${label}`}
+      onClick={() => openFeedback({ competencyId: c.id, elementId: id, elementType: type, elementLabel: label, preview: truncate(preview, 280), ...(ai ? { aiMode: ai } : {}) })}>
+      <Icon name="comment" />
+    </button>
+  );
+}
 import { Blocks } from './Overviews';
 import { PilotPanel } from './PilotPanel';
 import { ProvenanceBox } from '../common/ProvenanceBox';
@@ -57,26 +68,27 @@ function InfoBlock({ c, ohne, mit, ampelFull }: { c: Competency; ohne: boolean; 
   return (
     <>
       <div className="bk-sec info-lede">
+        <Corner c={c} id={`${c.id}-kmk`} type="kompetenz" label="KMK-Wortlaut und Kernsatz" preview={c.statement} />
         <p><span className="lab">KMK-Wortlaut</span>{c.kmkWording}</p>
         <p className="satz"><span className="lab">a · In einem Satz</span>„{c.statement}“</p>
         <ProvenanceBox c={c} />
       </div>
       {ohne && (
-        <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{w.headline}</h4>
+        <div className="bk-sec ohne"><Corner c={c} id={`${c.id}-ohneki-beschreibung`} type="kompetenzbeschreibung" label="Kompetenzbeschreibung (ohne KI)" preview={w.explanation} ai="ohne KI" /><h4><span className="tag">OHNE KI</span>{w.headline}</h4>
           <div className="bk-cols">
             <div className="bk-cell"><h5>b · Erklärung</h5><p>{w.explanation}</p><h5>f · Beispiel</h5><p className="example-box">{w.example}</p></div>
             <div className="bk-cell"><h5>c · Schlüsselbegriffe</h5><ul className="defs">{w.concepts.map((t) => <li key={t.term}><strong>{t.term}:</strong> {t.text}</li>)}</ul></div>
             <div className="bk-cell"><h5>d · Indikatoren <small>Lernende …</small></h5><ul className="checks">{w.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
           </div>
-          {w.pitfalls.length > 0 && <div className="bk-box box-pitfall"><h5>e · Stolpersteine</h5>
+          {w.pitfalls.length > 0 && <div className="bk-box box-pitfall"><Corner c={c} id={`${c.id}-ohneki-stolpersteine`} type="stolpersteine" label="Stolpersteine (ohne KI)" preview={w.pitfalls.map((t) => t.text).join(' ')} ai="ohne KI" /><h5>e · Stolpersteine</h5>
             <div className="bk-split">{w.pitfalls.map((t) => <div className="item" key={t.term}><strong>{t.term}:</strong> {t.text}</div>)}</div></div>}
-          {w.toolValue.length > 0 && <div className="bk-box box-tool"><h5>Werkzeug-Mehrwert: Warum dieses Tool – und wie korrekt nutzen?</h5>
+          {w.toolValue.length > 0 && <div className="bk-box box-tool"><Corner c={c} id={`${c.id}-ohneki-werkzeug`} type="werkzeug" label="Werkzeug-Mehrwert" preview={w.toolValue.map((t) => t.why + ' ' + t.how).join(' ')} ai="ohne KI" /><h5>Werkzeug-Mehrwert: Warum dieses Tool – und wie korrekt nutzen?</h5>
             {w.toolValue.map((t) => <div className="row" key={t.name}><strong>{t.name}</strong><p><strong>Warum:</strong> {t.why}</p><p><strong>Wie:</strong> {t.how}</p></div>)}</div>}
-          {w.can.length > 0 && <div className="bk-box box-can"><h5>Die Lernenden …</h5><ul>{w.can.map((t, i) => <li key={i}>{t}</li>)}</ul></div>}
+          {w.can.length > 0 && <div className="bk-box box-can"><Corner c={c} id={`${c.id}-ohneki-lernende`} type="lernende-koennen" label="Die Lernenden … (ohne KI)" preview={w.can.join(' ')} ai="ohne KI" /><h5>Die Lernenden …</h5><ul>{w.can.map((t, i) => <li key={i}>{t}</li>)}</ul></div>}
         </div>
       )}
       {mit && (
-        <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{m.headline} <AmpelBadge ampel={m.ampel} /></h4>
+        <div className="bk-sec mit"><Corner c={c} id={`${c.id}-mitki-beschreibung`} type="ki-beispiel" label="KI-Beschreibung (mit KI)" preview={m.explanation} ai="mit KI" /><h4><span className="tag">MIT KI</span>{m.headline} <AmpelBadge ampel={m.ampel} /></h4>
           <div className="bk-cols">
             <div className="bk-cell"><h5>Erklärung</h5><p>{m.explanation}</p><h5>Beispiel</h5><p className="example-box">{m.example}</p></div>
             <div className="bk-cell"><h5>Indikatoren <small>Lernende …</small></h5><ul className="checks">{m.indicators.map((t, i) => <li key={i}>{t}</li>)}</ul></div>
@@ -105,28 +117,30 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
       <div className="bk-head">
         <span className="no">{c.id}</span>
         <h3 id={`bkh-${c.id}`}><a href={hrefFor({ kind: 'competency', id: c.id, tab: 'ohne-ki' })}>{c.title}</a></h3>
+        <Corner c={c} id={c.id} type="kompetenz" label="Gesamte Kompetenz" preview={c.statement} />
       </div>
       {has('info') && <InfoBlock c={c} ohne={modeAllowed(f, 'ohneki')} mit={modeAllowed(f, 'mitki')} ampelFull={ampelSel} />}
-      {!has('info') && ampelSel && modeAllowed(f, 'mitki') && <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{c.withAI.headline} <AmpelBadge ampel={c.withAI.ampel} /></h4><AmpelBox ampel={c.withAI.ampel} full /></div>}
+      {!has('info') && ampelSel && modeAllowed(f, 'mitki') && <div className="bk-sec mit"><Corner c={c} id={`${c.id}-mitki-beschreibung`} type="ki-beispiel" label="KI-Beschreibung (mit KI)" preview={c.withAI.explanation} ai="mit KI" /><h4><span className="tag">MIT KI</span>{c.withAI.headline} <AmpelBadge ampel={c.withAI.ampel} /></h4><AmpelBox ampel={c.withAI.ampel} full /></div>}
       {showEx && ohne.length > 0 && <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{ohne.length} Fachbeispiele</h4><MiniCards c={c} cards={ohne} ki={false} /></div>}
       {showEx && mit.length > 0 && <div className="bk-sec mit"><h4><span className="tag">MIT KI</span>{mit.length} Fachbeispiele <AmpelBadge ampel={c.withAI.ampel} /></h4><MiniCards c={c} cards={mit} ki /></div>}
       {(has('bausteine') || has('vorbereitung') || has('pruefung')) && (
         <div className="bk-sec lenda">
+          <Corner c={c} id={c.id} type="kompetenz" label="Gesamte Kompetenz (LendA)" preview={a.crossSubject} />
           <h4><span className="tag">LENDA</span>Vorbereiten und Prüfen</h4>
           {has('bausteine') && comps.length > 0 && (<>
             <h5 className="xb-sec xb-label">Prüfungsbausteine nach Anforderungsbereich</h5>
             <table className="afb-table"><tbody>{comps.map((x) => (
-              <tr key={x.id}><td><AfbChip afb={x.afb} /></td><td><span className="lbl">Auftrag</span>{x.task}</td><td><span className="lbl">Nachweis</span>{x.evidence}</td></tr>
+              <tr key={x.id}><td><AfbChip afb={x.afb} /></td><td><span className="lbl">Auftrag</span>{x.task}</td><td><span className="lbl">Nachweis</span>{x.evidence}<Corner c={c} id={x.id} type="afb-aufgabe" label={`Prüfungsbaustein AFB ${x.afb}`} preview={x.task} /></td></tr>
             ))}</tbody></table>
             <VisibleBlock a={a} />
           </>)}
           {has('vorbereitung') && <>
             <h5 className="xb-sec xb-label">Vorbereitende Unterrichtsaktivitäten <small>aufeinander aufbauend</small></h5>
-            <PrepBars prep={a.preparation} />
+            <PrepBars prep={a.preparation} after={(p) => <Corner c={c} id={p.id} type="unterrichtsaktivitaet" label={`Vorbereitende Unterrichtsaktivität ${p.number}: ${p.title}`} preview={`${p.learners} ${p.method}`} />} />
           </>}
           {has('pruefung') && <>
             <h5 className="xb-sec xb-label">Prüfungsaufbau und Durchführung</h5>
-            {vars.length === 0 ? <p className="empty">Kein Format passt zum Formatfilter.</p> : <VariantBars vars={vars} kel={a.kel} />}
+            {vars.length === 0 ? <p className="empty">Kein Format passt zum Formatfilter.</p> : <VariantBars vars={vars} kel={a.kel} after={(v) => <Corner c={c} id={v.id} type={v.id.includes('kel') ? 'kel-variante' : 'ka-variante'} label={`Prüfungsvariante ${v.title}`} preview={v.fields.map((f) => f.text).join(' ')} />} />}
             <FormatChoice text={a.formatChoice} />
             <PilotPanel c={c} />
           </>}
