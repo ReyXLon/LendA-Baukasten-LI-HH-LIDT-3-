@@ -13,6 +13,8 @@ export interface CurricularRecord {
   /** Pflicht bei `verified`: Dokument und Fundstelle. Niemals erfinden. */
   reference: { document: string; locator: string } | null;
   note?: string;
+  /** Art des Belegs: Zuordnung der KMK-Kompetenz zum Fach in der Aufstellung des Bildungsplans, oder eine Einzelstelle (Themenfeld, Kompetenzformulierung). */
+  basis?: 'kmk-zuordnung' | 'einzelstelle' | 'redaktionell';
 }
 
 export interface Provenance {

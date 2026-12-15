@@ -2,7 +2,17 @@ import type { Area, Competency, ExampleCard, Group, AiMode } from '../types';
 
 const modules = import.meta.glob('./competencies/F*.json', { eager: true, import: 'default' }) as Record<string, Area>;
 
-export const areas: Area[] = Object.values(modules).sort((a, b) => a.number - b.number);
+import revisionsJson from './quality/example-revisions.json';
+type RevFile = { revisions: Record<string, { outcome: 'revised' | 'kept'; problem: string; reason: string; revised?: { topic: string; action: string } }> };
+const revisions = (revisionsJson as unknown as RevFile).revisions;
+/** Überlagert überarbeitete Fachbeispiele. Die JSON-Dateien aus der Migration bleiben unverändert (v0.4-Parität). */
+const applyRevision = (e: ExampleCard): ExampleCard => {
+  const r = revisions[e.id];
+  if (!r || r.outcome !== 'revised' || !r.revised) return e;
+  return { ...e, topic: r.revised.topic, action: r.revised.action, revision: { problem: r.problem, reason: r.reason, original: { topic: e.topic, action: e.action } } };
+};
+const patch = (a: Area): Area => ({ ...a, competencies: a.competencies.map((c) => ({ ...c, withoutAI: { ...c.withoutAI, examples: c.withoutAI.examples.map(applyRevision) }, withAI: { ...c.withAI, examples: c.withAI.examples.map(applyRevision) } })) });
+export const areas: Area[] = Object.values(modules).sort((a, b) => a.number - b.number).map(patch);
 export const competencies: Competency[] = areas.flatMap((a) => a.competencies);
 export const groups: Group[] = areas.flatMap((a) => a.groups);
 

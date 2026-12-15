@@ -733,3 +733,7 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 
 .fb-ver { font-size: var(--fs-0); border-radius: 999px; padding: 0 8px; border: 1px solid var(--line); color: var(--mute); }
 .fb-ver-warn { border-color: #b98a1a; color: #7a5a08; }
+
+.rev { font-size: var(--fs-0); color: var(--mute); }
+.rev > summary { cursor: pointer; display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; }
+.rev p { margin: 4px 0 0; line-height: 1.4; }

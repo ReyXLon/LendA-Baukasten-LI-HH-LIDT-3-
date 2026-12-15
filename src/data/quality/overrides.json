@@ -197,7 +197,32 @@
    "source": "verified"
   }
  },
- "curricular": {},
+ "curricular": {
+  "5.2.2-mitki-physik": {
+   "status": "plausible",
+   "reference": null,
+   "note": "Messwerkzeuge und Messunsicherheit sind Gegenstand des Physikunterrichts, Fundstelle nicht einzeln geprüft."
+  },
+  "5.3.1-ohneki-englisch": {
+   "status": "verified",
+   "reference": {
+    "document": "hh-teil-c",
+    "locator": "PDF-Seite 22, Fachbezogene digitale Kompetenz (Fremdsprachen): „adressaten-, situations- und zweckangemessene Nutzung fachspezifischer digitaler Hilfsmittel (z. B. Wörterbücher, Übersetzungsprogramme …)“"
+   }
+  },
+  "6.1.2-mitki-physik": {
+   "status": "plausible",
+   "reference": null,
+   "note": "Quellenvergleich im Fach Physik (Studienstufe, K2), Bezug zu 6.1.2 nur indirekt."
+  },
+  "6.2.4-mitki-physik": {
+   "status": "verified",
+   "reference": {
+    "document": "bp-gym-sek2-physik",
+    "locator": "PDF-Seite 17, Fachliche Kompetenzen: „K2 prüfen verwendete Quellen hinsichtlich der Kriterien Korrektheit, Fachsprache und Re…“"
+   }
+  }
+ },
  "provenance": {
   "1.1.1": {
    "verification": "verified",

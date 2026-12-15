@@ -3,7 +3,10 @@ export type AiMode = 'ohneki' | 'mitki';
 export type GradeBand = '5-6' | '7-8' | '9-10' | 'S1-S2' | 'S3-S4';
 export type ReviewStatus = 'draft' | 'editorial' | 'subject-reviewed' | 'classroom-tested' | 'approved';
 
+export interface ExampleRevision { problem: string; reason: string; original: { topic: string; action: string } }
 export interface ExampleCard {
+  /** Gesetzt, wenn das Beispiel in v0.6 redaktionell überarbeitet wurde. Der Originaltext bleibt hier erhalten. */
+  revision?: ExampleRevision;
   id: string;
   subject: string;
   subjectId: string;
