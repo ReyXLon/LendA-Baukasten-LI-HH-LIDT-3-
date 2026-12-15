@@ -9,6 +9,7 @@ import { truncate } from '../../utils/text';
 import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
 import { FeedbackButton } from './CompetencyView';
 import { Blocks } from './Overviews';
+import { PilotPanel } from './PilotPanel';
 import { ProvenanceBox } from '../common/ProvenanceBox';
 import { AmpelBox } from '../common/AmpelBox';
 import { VariantBars, PrepBars, FormatChoice, VisibleBlock } from './ExamBars';
@@ -125,6 +126,7 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
             <h5 className="xb-sec xb-label">Prüfungsaufbau und Durchführung</h5>
             {vars.length === 0 ? <p className="empty">Kein Format passt zum Formatfilter.</p> : <VariantBars vars={vars} kel={a.kel} />}
             <FormatChoice text={a.formatChoice} />
+            <PilotPanel c={c} />
           </>}
           {formatSel && !has('pruefung') && <p className="filter-scope" style={{ margin: '8px 0 0' }}>Formatfilter aktiv: „Prüfungsaufbau und KEL“ unter „Inhalte“ einblenden.</p>}
         </div>

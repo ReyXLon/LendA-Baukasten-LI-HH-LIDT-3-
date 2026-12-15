@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { statusOf, curricularOf, provenanceOf, validateQuality, overrides } from '../src/services/quality';
+import { statusOf, curricularOf, provenanceOf, validateQuality, overrides, validatePilots, pilotFile, pilotOf } from '../src/services/quality';
 import { competencies, allExamples } from '../src/data';
 import type { QualityOverrides } from '../src/types/quality';
 
@@ -46,5 +46,28 @@ describe('Herkunft der Kompetenzwortlaute', () => {
       expect(statusOf(c.id).source, c.id).toBe('verified');
       expect(statusOf(c.id).release, c.id).toBe('draft');
     }
+  });
+});
+
+describe('Pilotdaten (Alignment, Eignung, KI-Kontexte, Raster)', () => {
+  it('je Kompetenzbereich liegt mindestens ein Pilot vor', () => {
+    const areas = new Set(Object.keys(pilotFile.pilots).map((i) => i[0]));
+    expect([...areas].sort()).toEqual(['1', '2', '3', '4', '5', '6']);
+  });
+  it('Pilotdaten sind strukturell gültig', () => { expect(validatePilots(pilotFile, competencies)).toEqual([]); });
+  it('Eignung unterscheidet Formate, keine pauschale Einstufung', () => {
+    for (const id of Object.keys(pilotFile.pilots)) {
+      const lv = Object.values(pilotOf(id)!.eignung.variants).map((v) => v.level);
+      expect(new Set(lv).size, id).toBeGreaterThan(1);
+    }
+  });
+  it('Validierung erkennt Fehler', () => {
+    const f = JSON.parse(JSON.stringify(pilotFile));
+    f.pilots['1.2.1'].ki.contexts.mitLive.light = 'GRÜN';
+    f.pilots['1.2.1'].rubric.levels[3] = f.pilots['1.2.1'].rubric.levels[2];
+    f.pilots['1.2.1'].eignung.variants['ka-hybrid'].conditions = [];
+    f.pilots['2.2.2'].ki.sources = [{ id: 'gibt-es-nicht', locator: 'x' }];
+    f.pilots['9.9.9'] = f.pilots['3.1.2'];
+    expect(validatePilots(f, competencies).length).toBe(5);
   });
 });

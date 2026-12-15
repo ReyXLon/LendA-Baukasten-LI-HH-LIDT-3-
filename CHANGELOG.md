@@ -2,6 +2,7 @@
 
 ## Unveröffentlicht
 - Qualitätsmodell (vier Dimensionen, curriculare Einordnung, Herkunft je Kompetenz, einklappbar in der Gesamtansicht) und Vorprüfung der 1.950 Beispiele (`docs/quality-model.md`, `docs/qualitaet/`). Alle Inhalte bleiben Entwurf.
+- Pilotstruktur für sechs Kompetenzen (1.2.1, 2.2.2, 3.1.2, 4.2.1, 5.1.3, 6.2.4): Aussagekraft des Nachweises mit AFB-Begründung, LendA-Eignung A bis D je Format, KI-Nutzung nach sechs Kontexten, Bewertungsraster Stufen 0 bis 3; einklappbar unter „Prüfungsaufbau“. Redaktionelle Entwürfe.
 - Qualitätsaudit Phase 1: Bestandsaufnahme (`docs/LendA-Baukasten_Qualitaetsaudit.md`, `scripts/audit/inventory.mjs`). Keine Inhaltsänderungen.
 
 ## 0.5.0 (Entwicklungsstand)

@@ -42,3 +42,60 @@ export function validateQuality(o: QualityOverrides, exampleIds: Set<string>, co
   for (const id of Object.keys(o.provenance)) if (!contentIds.has(id)) err.push(`Herkunft für unbekannte Kompetenz ${id}`);
   return err;
 }
+
+/* ---- Pilotdaten ---- */
+import type { PilotFile, PilotEntry, SourceDoc, AiContextId, VariantId } from '../types/quality';
+import pilotsJson from '../data/quality/pilots.json';
+import sourcesJson from '../data/quality/sources.json';
+export const pilotFile = pilotsJson as unknown as PilotFile;
+export const sources = sourcesJson as unknown as Record<string, SourceDoc>;
+export const pilotOf = (id: string): PilotEntry | undefined => pilotFile.pilots[id];
+
+export const AI_CONTEXTS: AiContextId[] = ['unterricht', 'uebung', 'ohneLive', 'mitLive', 'vorgelegt', 'eigenleistung'];
+export const VARIANT_IDS: VariantId[] = ['ka-papier', 'ka-hybrid', 'kel-hybrid'];
+
+/** Strukturprüfung der Pilotdaten. Prüft Form und Verweise, keine fachliche Richtigkeit. */
+export function validatePilots(f: PilotFile, comps: Competency[]): string[] {
+  const err: string[] = [];
+  const byId = new Map(comps.map((c) => [c.id, c]));
+  const roles = new Set(['tutor', 'sparring', 'feedback', 'assistenz', 'kreativ', 'analysegegenstand', 'vorgelegtesMaterial', 'pruefungshilfsmittel', 'ersatz']);
+  const refs = (id: string, r: { id: string; locator: string }[], where: string) => {
+    if (!r.length) err.push(`${id}: ${where} ohne Quellenbezug`);
+    for (const s of r) { if (!sources[s.id]) err.push(`${id}: ${where} unbekannte Quelle ${s.id}`); if (!s.locator.trim()) err.push(`${id}: ${where} Quelle ohne Fundstelle`); }
+  };
+  for (const [id, p] of Object.entries(f.pilots)) {
+    const c = byId.get(id); if (!c) { err.push(`Pilot für unbekannte Kompetenz ${id}`); continue; }
+    const al = p.alignment;
+    for (const k of ['assessable', 'notAssessable'] as const) if (!al[k].trim()) err.push(`${id}: Alignment ${k} leer`);
+    for (const k of ['I', 'II', 'III'] as const) if (!al.afb[k].trim()) err.push(`${id}: AFB-Begründung ${k} leer`);
+    refs(id, al.sources, 'Alignment');
+    for (const v of VARIANT_IDS) {
+      const e = p.eignung.variants[v];
+      if (!e) { err.push(`${id}: Eignung ${v} fehlt`); continue; }
+      if (!['A', 'B', 'C', 'D'].includes(e.level)) err.push(`${id}: Eignung ${v} ungültige Stufe`);
+      if (!e.reason.trim() || !e.limits.trim() || !e.digitalShare.trim()) err.push(`${id}: Eignung ${v} unvollständig`);
+      if (e.level === 'B' && !e.conditions.length) err.push(`${id}: Eignung ${v} Stufe B braucht Bedingungen`);
+      if (!c.assessment.variants.some((x) => x.id.endsWith(v))) err.push(`${id}: Variante ${v} existiert nicht im Baustein`);
+    }
+    refs(id, p.eignung.sources, 'Eignung');
+    for (const cx of AI_CONTEXTS) {
+      const k = p.ki.contexts[cx];
+      if (!k) { err.push(`${id}: KI-Kontext ${cx} fehlt`); continue; }
+      const applicable = k.applicable !== false;
+      if (applicable && !['GRÜN', 'GELB', 'ROT'].includes(k.light ?? '')) err.push(`${id}: KI-Kontext ${cx} ohne Ampel`);
+      if (!applicable && k.light !== null) err.push(`${id}: KI-Kontext ${cx} nicht anwendbar, aber mit Ampel`);
+      if (applicable && (!k.reason.trim() || !k.allowed.trim() || !k.notAllowed.trim())) err.push(`${id}: KI-Kontext ${cx} unvollständig`);
+      if (k.roles.some((r) => !roles.has(r))) err.push(`${id}: KI-Kontext ${cx} unbekannte Rolle`);
+      if (cx === 'mitLive' && (!k.documentation || !k.ownWork)) err.push(`${id}: Live-KI braucht Dokumentation und Eigenleistungsnachweis`);
+      if (cx === 'mitLive' && k.light === 'GRÜN') err.push(`${id}: Live-KI in der Prüfung nicht ohne Bedingungen „grün“`);
+    }
+    if (!p.ki.redCase.description.trim() || !p.ki.redCase.why.trim()) err.push(`${id}: Beispiel für ungeeignete Nutzung fehlt`);
+    refs(id, p.ki.sources, 'KI-Regeln');
+    const r = p.rubric;
+    if (r.levels.length !== 4 || r.levels.some((l) => !l.trim())) err.push(`${id}: Raster braucht vier Stufen`);
+    if (new Set(r.levels).size !== 4) err.push(`${id}: Rasterstufen nicht unterscheidbar`);
+    if (!r.notRated.trim()) err.push(`${id}: Raster ohne Angabe, was nicht bewertet wird`);
+    for (const e of r.evidence) if (!c.assessment.components.some((x) => x.id === e)) err.push(`${id}: Raster verweist auf unbekannten Baustein ${e}`);
+  }
+  return err;
+}

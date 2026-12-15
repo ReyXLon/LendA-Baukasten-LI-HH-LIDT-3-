@@ -1,0 +1,6 @@
+{
+  "kmk-2026": { "title": "KMK-Kompetenzrahmen „Bildung in der digitalen Welt“, Aktualisierung im Kontext Künstlicher Intelligenz (2026)", "version": "Beschluss der Bildungsministerkonferenz vom 16.10.2026", "scope": "bundesweit (KMK)", "binding": "Referenzrahmen" },
+  "hh-teil-c": { "title": "Bildungsplan Gymnasium Sekundarstufe I, Teil C Leistungsbewertung (Freie und Hansestadt Hamburg)", "version": "Ausgabedatum der lokalen Datei nicht geprüft", "scope": "Hamburg, Gymnasium Sek I", "binding": "verbindliche Vorgabe" },
+  "lenda-qk": { "title": "LendA-Qualitätskriterien", "version": "NEU, 02.11.2026 (Arbeitsstand, nicht als Freigabe erkennbar)", "scope": "LendA-Entwicklung", "binding": "interner Arbeitsentwurf" },
+  "redaktion": { "title": "Redaktionelle Einschätzung des LendA-Baukasten-Projekts", "version": "Entwurf", "scope": "Projekt", "binding": "redaktioneller Entwurf" }
+}

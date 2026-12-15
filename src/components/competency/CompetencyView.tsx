@@ -1,4 +1,5 @@
 import { AmpelBox } from '../common/AmpelBox';
+import { PilotPanel } from './PilotPanel';
 import { VariantBars, PrepBars, FormatChoice } from './ExamBars';
 import { useEffect, useState } from 'react';
 import type { Competency, ExampleCard, FeedbackTarget, Route, TabKey, AiMode } from '../../types';
@@ -156,6 +157,7 @@ function LendaPanel({ c, targetId }: { c: Competency; targetId?: string }) {
             <VariantBars vars={vars} decorate={t} after={(v) => <FeedbackButton target={tgt(c, v.id, v.id.includes('kel') ? 'kel-variante' : 'ka-variante', `Prüfungsvariante ${v.title}`, v.fields.map((f) => f.text).join(' '))} label="" />} />
           )}
           <FormatChoice text={a.formatChoice} />
+          <PilotPanel c={c} />
         </div>
 
         {showKel && (

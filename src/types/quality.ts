@@ -32,3 +32,20 @@ export interface QualityOverrides {
   curricular: Record<string, Omit<CurricularRecord, 'exampleId'>>;
   provenance: Record<string, { verification: 'unverified' | 'verified'; verificationNote?: string }>;
 }
+
+/* ---- Pilotstrukturen (Entwurf): Alignment, LendA-Eignung, KI-Kontexte, Bewertungsraster ---- */
+export interface SourceRef { id: string; locator: string }
+export interface SourceDoc { title: string; version: string; scope: string; binding: string }
+export type EignungLevel = 'A' | 'B' | 'C' | 'D'; // A als LendA-Format konzipiert, B unter Bedingungen geeignet, C vorbereitend/ergänzend, D noch zu prüfen
+export type VariantId = 'ka-papier' | 'ka-hybrid' | 'kel-hybrid';
+export type AiRole = 'tutor' | 'sparring' | 'feedback' | 'assistenz' | 'kreativ' | 'analysegegenstand' | 'vorgelegtesMaterial' | 'pruefungshilfsmittel' | 'ersatz';
+export type AiContextId = 'unterricht' | 'uebung' | 'ohneLive' | 'mitLive' | 'vorgelegt' | 'eigenleistung';
+export type Light = 'GRÜN' | 'GELB' | 'ROT';
+export interface Alignment { assessable: string; notAssessable: string; risks: string[]; afb: { I: string; II: string; III: string }; openQuestions: string[]; sources: SourceRef[] }
+export interface EignungVariant { level: EignungLevel; reason: string; digitalShare: string; conditions: string[]; limits: string }
+export interface Eignung { digitalCompetence: string; variants: Record<VariantId, EignungVariant>; sources: SourceRef[] }
+export interface AiContext { applicable?: boolean; light: Light | null; roles: AiRole[]; allowed: string; notAllowed: string; reason: string; documentation?: string; ownWork?: string; comparability?: string; tech?: string }
+export interface KiRules { contexts: Record<AiContextId, AiContext>; redCase: { description: string; why: string }; sources: SourceRef[] }
+export interface Rubric { criterion: string; levels: [string, string, string, string]; evidence: string[]; notRated: string }
+export interface PilotEntry { alignment: Alignment; eignung: Eignung; ki: KiRules; rubric: Rubric }
+export interface PilotFile { schemaVersion: 1; pilots: Record<string, PilotEntry> }
