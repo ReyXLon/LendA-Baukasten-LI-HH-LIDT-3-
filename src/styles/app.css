@@ -768,3 +768,5 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .bk-body[hidden] { display: none; }
 .bk-comp.collapsed > .bk-head { border-bottom-width: 0; }
 @media print { .bk-comp.collapsed, .print-off, .bk-toggle { display: none !important; } }
+.bk-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-left: auto; align-self: flex-end; }
+.bk-bar .info { flex: 1 1 auto; white-space: nowrap; text-align: right; }

@@ -165,7 +165,7 @@ function Tog({ on, onClick, children, dot, title }: { on: boolean; onClick: () =
   return <button type="button" className="seg-btn" aria-pressed={on} onClick={onClick} title={title}>{dot && <i className="dot" style={{ background: dot }} aria-hidden="true" />}{children}</button>;
 }
 
-function Toggles({ view, idp, extra }: { view: 'voll' | 'beispiele'; idp: string; extra?: React.ReactNode }) {
+function Toggles({ view, idp, extra, trailing }: { view: 'voll' | 'beispiele'; idp: string; extra?: React.ReactNode; trailing?: React.ReactNode }) {
   const { state, setFilters } = useStore();
   const f = state.filters;
   const set = <K extends keyof typeof f>(k: K, v: (typeof f)[K]) => setFilters((c) => ({ ...c, [k]: v }));
@@ -202,6 +202,7 @@ function Toggles({ view, idp, extra }: { view: 'voll' | 'beispiele'; idp: string
           <div className="seg" role="group" aria-labelledby={idp + 'lbl-jg'}>
             {GRADE_BANDS.map((g) => <Tog key={g.id} on={f.grades.includes(g.id)} onClick={() => set('grades', toggle(f.grades, g.id))}>{g.label}</Tog>)}
           </div></div>
+        {trailing && <div className="bk-actions">{trailing}</div>}
       </div>
       {extra && <p className="bk-hint">{extra}</p>}
     </>
@@ -329,12 +330,13 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
           </div>
           <button className="seg-single" aria-pressed={toolNote} onClick={() => setToolNote((v) => !v)} title="Toolempfehlungen (in Vorbereitung)">Tools · folgt</button>
           <button className="btn small" onClick={() => { setLimit(Infinity); setTimeout(() => window.print(), 150); }}><Icon name="print" /> Drucken</button>
-          <button className="btn small ghost" onClick={() => setFilters(emptyFilters())} disabled={active === 0}>Alle Filter zurücksetzen</button>
-          <button type="button" className="btn small ghost" onClick={() => setCollapsed((s) => setAllCollapsed(s, listIds, true))} disabled={list.items.length === 0 || nCollapsed === list.items.length} title="Alle angezeigten Unterkompetenzen einklappen">Alle einklappen</button>
-          <button type="button" className="btn small ghost" onClick={() => setCollapsed((s) => setAllCollapsed(s, listIds, false))} disabled={nCollapsed === 0} title="Alle angezeigten Unterkompetenzen ausklappen">Alle ausklappen</button>
           <span className="info" role="status">{list.items.length} Kompetenzen{nCollapsed > 0 ? ` (${nCollapsed} eingeklappt)` : ''} · {list.cards} Fachbeispiele{list.hidden ? ` · ${list.hidden} ohne passendes Beispiel ausgeblendet` : ''}</span>
         </div>
-        <Toggles view={view} idp="" />
+        <Toggles view={view} idp="" trailing={<>
+          <button type="button" className="btn small ghost" onClick={() => setCollapsed((s) => setAllCollapsed(s, listIds, true))} disabled={list.items.length === 0 || nCollapsed === list.items.length} title="Alle angezeigten Unterkompetenzen einklappen">Alle einklappen</button>
+          <button type="button" className="btn small ghost" onClick={() => setCollapsed((s) => setAllCollapsed(s, listIds, false))} disabled={nCollapsed === 0} title="Alle angezeigten Unterkompetenzen ausklappen">Alle ausklappen</button>
+          <button className="btn small ghost" onClick={() => setFilters(emptyFilters())} disabled={active === 0}>Alle Filter zurücksetzen</button>
+        </>} />
         {toolNote && <div className="notice info" style={{ margin: '8px 0 0' }} role="status">Toolempfehlungen sind für einen späteren Schritt vorgesehen. Dann lassen sich je Kompetenz Tools, Plattformen und Websites ein- und ausblenden. Bisher sind keine Inhalte hinterlegt.</div>}
       </div>
       <CompactBar view={view} visible={stuck} count={list.items.length} cards={list.cards} onTop={() => barRef.current?.scrollIntoView({ block: 'start' })} />
