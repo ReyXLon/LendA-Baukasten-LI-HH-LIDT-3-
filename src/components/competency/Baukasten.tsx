@@ -10,6 +10,7 @@ import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
 import { FeedbackButton } from './CompetencyView';
 import { Blocks } from './Overviews';
 import { AmpelBox } from '../common/AmpelBox';
+import { VariantBars, PrepBars, FormatChoice, VisibleBlock } from './ExamBars';
 import { Inline } from '../common/Inline';
 import type { Area } from '../../types';
 
@@ -89,8 +90,7 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
   const mit = modeAllowed(f, 'mitki') ? c.withAI.examples.filter((e) => cardMatches(e, f)) : [];
   const a = c.assessment;
   const comps = a.components.filter((x) => !f.afb.length || f.afb.includes(x.afb));
-  const vars = a.variants.filter((v) => !v.id.endsWith('kel-hybrid') && (!f.formats.length || f.formats.some((x) => v.id.endsWith(x))));
-  const showKel = !f.formats.length || f.formats.includes('kel-hybrid');
+  const vars = a.variants.filter((v) => !f.formats.length || f.formats.some((x) => v.id.endsWith(x)));
   const has = (p: import('../../types').Part) => view === 'voll' && (!f.parts.length || f.parts.includes(p));
   const showEx = view === 'beispiele' || !f.parts.length || f.parts.includes('beispiele');
   const formatSel = f.formats.length > 0;
@@ -108,29 +108,28 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
       {(has('bausteine') || has('vorbereitung') || has('pruefung')) && (
         <div className="bk-sec lenda">
           <h4><span className="tag">LENDA</span>Vorbereiten und Prüfen</h4>
-          {has('bausteine') && comps.length > 0 && (
+          {has('bausteine') && comps.length > 0 && (<>
+            <h5 className="xb-sec">Prüfungsbausteine nach Anforderungsbereich</h5>
             <table className="afb-table"><tbody>{comps.map((x) => (
               <tr key={x.id}><td><AfbChip afb={x.afb} /></td><td><span className="lbl">Auftrag</span>{x.task}</td><td><span className="lbl">Nachweis</span>{x.evidence}</td></tr>
             ))}</tbody></table>
-          )}
-          {has('vorbereitung') && <div className="bk-mini">
-            {a.preparation.map((p) => <div key={p.id}><div className="prep-title"><span className="num">{p.number}</span><span>{p.title}<span className="zt">{p.duration}</span></span></div><p style={{ margin: 0 }}>{p.learners}</p></div>)}
-          </div>}
-          {has('pruefung') && <div className="bk-mini">
-            {vars.map((v) => <div key={v.id}><div className="vtitle">{v.title}</div><dl className="dl">{v.fields.slice(0, 5).map((x) => <FragmentRow key={x.label} l={x.label} t={x.text} />)}</dl></div>)}
-            {showKel && (
-              <div className="kel"><div className="vtitle" style={{ color: 'var(--kel)' }}>KEL: {a.kel.title} <AmpelBadge ampel={a.kel.ampel} /></div>
-                {a.kel.products.map((p) => <p key={p.label} style={{ margin: '0 0 6px' }}><span className="lbl">{p.label}</span>{p.text}</p>)}
-                {a.kel.aiRules.map((r) => <p key={r.label} style={{ margin: '0 0 6px', fontSize: 'var(--fs-0)' }}><span className="lbl">KI-Regel · {r.label}</span>{r.text}</p>)}</div>
-            )}
-          </div>}
+            <VisibleBlock a={a} />
+          </>)}
+          {has('vorbereitung') && <>
+            <h5 className="xb-sec">Vorbereitende Unterrichtsaktivitäten <small>aufeinander aufbauend</small></h5>
+            <PrepBars prep={a.preparation} />
+          </>}
+          {has('pruefung') && <>
+            <h5 className="xb-sec">Prüfungsaufbau und Durchführung</h5>
+            {vars.length === 0 ? <p className="empty">Kein Format passt zum Formatfilter.</p> : <VariantBars vars={vars} kel={a.kel} />}
+            <FormatChoice text={a.formatChoice} />
+          </>}
           {formatSel && !has('pruefung') && <p className="filter-scope" style={{ margin: '8px 0 0' }}>Formatfilter aktiv: „Prüfungsaufbau und KEL“ unter „Inhalte“ einblenden.</p>}
         </div>
       )}
     </section>
   );
 }
-function FragmentRow({ l, t }: { l: string; t: string }) { return <><dt>{l}</dt><dd>{t}</dd></>; }
 
 function Tog({ on, onClick, children, dot, title }: { on: boolean; onClick: () => void; children: React.ReactNode; dot?: string; title?: string }) {
   return <button type="button" className="seg-btn" aria-pressed={on} onClick={onClick} title={title}>{dot && <i className="dot" style={{ background: dot }} aria-hidden="true" />}{children}</button>;

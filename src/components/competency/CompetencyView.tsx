@@ -1,5 +1,6 @@
 import { AmpelBox } from '../common/AmpelBox';
-import { Fragment, useEffect, useState } from 'react';
+import { VariantBars, PrepBars, FormatChoice } from './ExamBars';
+import { useEffect, useState } from 'react';
 import type { Competency, ExampleCard, FeedbackTarget, Route, TabKey, AiMode } from '../../types';
 import { areaById, groupById } from '../../data';
 import { absoluteLink, hrefFor } from '../../services/router';
@@ -147,29 +148,14 @@ function LendaPanel({ c, targetId }: { c: Competency; targetId?: string }) {
         </div>
 
         <div className={`lenda-block`}><div className="sub-head">Vorbereitende Unterrichtsaktivitäten <small>aufeinander aufbauend: Modellieren · selbstständig anwenden mit Rückmeldung · Transfer</small></div>
-          <div className="cols3">
-            {a.preparation.map((p) => (
-              <div key={p.id} id={p.id} className={t(p.id).trim()}>
-                <div className="prep-title"><span className="num">{p.number}</span><span>{p.title}<span className="zt">{p.duration}</span></span></div>
-                <p><span className="lbl">Lernende</span>{p.learners}</p><p><span className="lbl">Methodik</span>{p.method}</p>
-                <FeedbackButton target={tgt(c, p.id, 'unterrichtsaktivitaet', `Vorbereitende Unterrichtsaktivität ${p.number}: ${p.title}`, `${p.learners} ${p.method}`)} label="" />
-              </div>
-            ))}
-          </div>
-        </div>
+          <PrepBars prep={a.preparation} decorate={t} after={(p) => <FeedbackButton target={tgt(c, p.id, 'unterrichtsaktivitaet', `Vorbereitende Unterrichtsaktivität ${p.number}: ${p.title}`, `${p.learners} ${p.method}`)} label="" />} />
+                </div>
 
         <div className="lenda-block"><div className="sub-head">Prüfungsaufbau und Durchführung von Leistungsnachweisen mit digitalen Anteilen (LendA)</div>
           {vars.length === 0 && !showKel ? <p className="empty">Keine Variante passt zum Formatfilter.</p> : (
-            <div className="cols3">
-              {vars.map((v) => (
-                <div key={v.id} id={v.id} className={t(v.id).trim()}><div className="vtitle">{v.title}</div>
-                  <dl className="dl">{v.fields.map((f) => <Fragment key={f.label}><dt>{f.label}</dt><dd>{f.text}</dd></Fragment>)}</dl>
-                  <FeedbackButton target={tgt(c, v.id, v.id.includes('kel') ? 'kel-variante' : 'ka-variante', `Prüfungsvariante ${v.title}`, v.fields.map((f) => f.text).join(' '))} label="" />
-                </div>
-              ))}
-            </div>
+            <VariantBars vars={vars} decorate={t} after={(v) => <FeedbackButton target={tgt(c, v.id, v.id.includes('kel') ? 'kel-variante' : 'ka-variante', `Prüfungsvariante ${v.title}`, v.fields.map((f) => f.text).join(' '))} label="" />} />
           )}
-          <p className="formatwahl" style={{ margin: 12 }}><strong>Formatwahl:</strong> {a.formatChoice}</p>
+          <FormatChoice text={a.formatChoice} />
         </div>
 
         {showKel && (
