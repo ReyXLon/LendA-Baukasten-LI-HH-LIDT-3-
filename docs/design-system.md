@@ -40,3 +40,13 @@ Gilt für Prüfungsbausteine, Vorbereitende Aktivitäten, Prüfungsaufbau (Querb
 | Abschnittsüberschrift | 13 px · 800 · Versalien · `--ka` |
 
 Abstände: Label zu Text 4 px, Absatz zu Liste 8 px, neues Label im selben Block 12 px, Block zu Block `--bk-gap`. Kein Element setzt eigene Schriftgrößen außerhalb dieser Rollen. Globale `h5`/`h6`-Regeln der Gesamtansicht werden durch die Klassen überstimmt.
+
+## Hierarchie in der Gesamtansicht (v0.5)
+
+| Ebene | Stil |
+|---|---|
+| Bereich (`.bk-area`, z. B. „1 Suchen, Verarbeiten und Aufbewahren“) | 1,375 rem · 800 · farbige Fläche (Bereichsfarbe) |
+| Unterkompetenz (`.bk-head`, z. B. „1.1.1 Arbeits- und Suchinteressen klären“) | 1,25 rem · 800 · Nummern-Badge gleicher Größe · 4 px Oberkante, 3 px Unterkante, 16 px Innenabstand, 32 px Abstand zum vorigen Block |
+| Abschnitt im Block (`.bk-sec > h4`, Labels) | siehe Typo-Skala |
+
+Eine Stufe Abstand zwischen Bereich und Unterkompetenz (1,375 → 1,25 rem). Unter 760 px: 1,25 → 1,125 rem. Gruppen (z. B. 1.1) erscheinen in der Navigation, nicht als eigene Überschrift der Gesamtansicht.
