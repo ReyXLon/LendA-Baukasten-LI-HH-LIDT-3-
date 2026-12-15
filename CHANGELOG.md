@@ -1,6 +1,10 @@
 # Changelog
 
 ## Unveröffentlicht
+- Qualitätsarchitektur für alle 65 Unterkompetenzen (Aussagekraft, LendA-Eignung, KI-Kontexte, Bewertungsraster mit mehreren Kriterien), redaktioneller Entwurf.
+- KI-Ampel aus einer Quelle abgeleitet: Prüfung mit Live-KI nie freier als die Lern-Ampel; vier Prüfbausteine überarbeitet (Original sichtbar).
+- Feedback: 12 Kategorien, Inhalts-ID und Inhaltsversion im Dialog. KMK-Herkunft mit Beschlussdatum und Seite. Bildungsplanbezug je Beispiel einklappbar.
+- Fachbeispiele: 75 von 330 bearbeitet.
 - Baukasten-Gesamtansicht: kleines Feedbacksymbol oben rechts an jedem Segment (Kompetenz, Wortlaut, Beschreibung ohne/mit KI, Stolpersteine, Werkzeug, Prüfungsbausteine, Unterrichtsaktivitäten, Varianten), ohne Layoutverschiebung.
 - Überarbeitete Fachbeispiele (Batch 1: 12 von 330) als Überlagerung mit sichtbarem v0.4-Original; KMK-Zuordnung aus Bildungsplänen (Physik, Biologie, Chemie).
 - Qualitätsmodell (vier Dimensionen, curriculare Einordnung, Herkunft je Kompetenz, einklappbar in der Gesamtansicht) und Vorprüfung der 1.950 Beispiele (`docs/quality-model.md`, `docs/qualitaet/`). Alle Inhalte bleiben Entwurf.

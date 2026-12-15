@@ -23,3 +23,10 @@ describe('Konsistenz der KI-Ampel', () => {
     for (const x of rev) { expect(x.revision!.reason.length).toBeGreaterThan(20); expect(x.revision!.original.task).not.toBe(x.task); }
   });
 });
+
+describe('Qualitätsarchitektur vollständig', () => {
+  it('Alle 65 Kompetenzen haben Prüfqualitätseinträge mit mindestens einem Bewertungskriterium', () => {
+    expect(Object.keys(pilotFile.pilots).length).toBe(competencies.length);
+    for (const c of competencies) { const p = pilotFile.pilots[c.id]; expect(p, c.id).toBeDefined(); expect(p.rubrics.length, c.id).toBeGreaterThan(0); }
+  });
+});
