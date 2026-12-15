@@ -1,0 +1,104 @@
+{
+ "kompetenzen": 65,
+ "fachbeispiele": 1950,
+ "pruefqualitaet": 65,
+ "formate": 195,
+ "raster": 65,
+ "mehrdimensional": 2,
+ "priorisiert": 330,
+ "ueberarbeitet": 316,
+ "beibehalten": 14,
+ "bezugsebenen": {
+  "digital": {
+   "verified": 280,
+   "plausible": 2,
+   "open": 1668
+  },
+  "fachlich": {
+   "to-check": 280,
+   "open": 1670,
+   "verified": 0
+  },
+  "gegenstand": {
+   "open": 1950,
+   "verified": 0
+  }
+ },
+ "jeFach": {
+  "Informatik": {
+   "verified": 20,
+   "plausible": 0,
+   "open": 110
+  },
+  "Englisch": {
+   "verified": 1,
+   "plausible": 0,
+   "open": 129
+  },
+  "Deutsch": {
+   "verified": 4,
+   "plausible": 0,
+   "open": 126
+  },
+  "Mathematik": {
+   "verified": 35,
+   "plausible": 0,
+   "open": 95
+  },
+  "Physik": {
+   "verified": 77,
+   "plausible": 2,
+   "open": 51
+  },
+  "Philosophie": {
+   "verified": 3,
+   "plausible": 0,
+   "open": 127
+  },
+  "PGW / AuB": {
+   "verified": 0,
+   "plausible": 0,
+   "open": 130
+  },
+  "Religion": {
+   "verified": 0,
+   "plausible": 0,
+   "open": 130
+  },
+  "Kunst": {
+   "verified": 1,
+   "plausible": 0,
+   "open": 129
+  },
+  "Musik": {
+   "verified": 0,
+   "plausible": 0,
+   "open": 130
+  },
+  "Geschichte": {
+   "verified": 2,
+   "plausible": 0,
+   "open": 128
+  },
+  "Geographie": {
+   "verified": 17,
+   "plausible": 0,
+   "open": 113
+  },
+  "Biologie": {
+   "verified": 52,
+   "plausible": 0,
+   "open": 78
+  },
+  "Chemie": {
+   "verified": 54,
+   "plausible": 0,
+   "open": 76
+  },
+  "Seminar": {
+   "verified": 14,
+   "plausible": 0,
+   "open": 116
+  }
+ }
+}

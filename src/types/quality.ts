@@ -15,7 +15,14 @@ export interface CurricularRecord {
   note?: string;
   /** Art des Belegs: Zuordnung der KMK-Kompetenz zum Fach in der Aufstellung des Bildungsplans, oder eine Einzelstelle (Themenfeld, Kompetenzformulierung). */
   basis?: 'kmk-zuordnung' | 'einzelstelle' | 'redaktionell';
+  /** Optional, rückwärtskompatibel: fachlicher Kompetenzbezug und Gegenstandsbezug, nur mit menschlicher Prüfung zu setzen. */
+  fachlich?: LevelStatus;
+  gegenstand?: LevelStatus;
 }
+
+/** Drei Bezugsebenen (A2), nicht voneinander abgeleitet. `verified` = am Original belegt, `to-check` = Bezug noch zu prüfen, `unavailable` = Referenz nicht verfügbar, `open` = Bezug noch offen. */
+export type LevelStatus = 'verified' | 'plausible' | 'to-check' | 'unavailable' | 'open';
+export interface CurricularLevels { digital: LevelStatus; fachlich: LevelStatus; gegenstand: LevelStatus }
 
 export interface Provenance {
   competencyId: string;

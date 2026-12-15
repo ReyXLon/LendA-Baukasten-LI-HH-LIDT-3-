@@ -1,5 +1,5 @@
 import type { Competency } from '../types';
-import type { CurricularRecord, Provenance, QualityOverrides, QualityStatus } from '../types/quality';
+import type { CurricularLevels, LevelStatus, CurricularRecord, Provenance, QualityOverrides, QualityStatus } from '../types/quality';
 import overridesJson from '../data/quality/overrides.json';
 
 export const overrides = overridesJson as unknown as QualityOverrides;
@@ -32,6 +32,13 @@ export const curricularOf = (exampleId: string): CurricularRecord => {
     if (f) return { exampleId, status: 'verified', basis: 'einzelstelle', reference: { document: doc, locator: `PDF-Seite ${f.page}: „${f.quote}“` }, note: 'Der Plan nennt diese Teilkompetenz im Wortlaut des KMK-Rahmens. Ob das einzelne Beispiel fachlich dazu passt, ist noch zu prüfen.' };
   }
   return { exampleId, status: 'open', reference: null };
+};
+
+/** Drei Bezugsebenen. Digitaler Bezug: aus dem Beleg. Fachlicher und Gegenstandsbezug werden nie abgeleitet, sondern nur durch einen Eintrag nach menschlicher Prüfung gesetzt; sonst „noch zu prüfen“ bzw. „offen“. Fach „PGW / AuB“: nur der PGW-Plan ist beschafft, AuB-Plan nicht verfügbar. */
+export const curricularLevelsOf = (exampleId: string): CurricularLevels => {
+  const r = curricularOf(exampleId);
+  const digital: LevelStatus = r.status === 'verified' ? 'verified' : r.status === 'plausible' ? 'plausible' : 'open';
+  return { digital, fachlich: r.fachlich ?? (r.status === 'verified' ? 'to-check' : 'open'), gegenstand: r.gegenstand ?? 'open' };
 };
 
 export const provenanceOf = (c: Competency): Provenance => {

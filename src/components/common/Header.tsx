@@ -30,7 +30,7 @@ export function Header({ go, onSettings, onHelp, onToggleNav, onToggleFilter, in
         <button className="icon-btn" aria-label="Navigation ein- oder ausblenden" onClick={onToggleNav}><Icon name="menu" /></button>
         <a className="brand" href="#/">
           <strong>LendA-Baukasten</strong>
-          <span>v0.5 · Entwicklungsstand</span>
+          <span>v0.6 · Entwicklungsstand</span>
         </a>
         <div className="search" ref={wrap} role="search"
           onBlur={(e) => { if (!wrap.current?.contains(e.relatedTarget as Node)) setOpen(false); }}>
@@ -57,8 +57,8 @@ export function Header({ go, onSettings, onHelp, onToggleNav, onToggleFilter, in
           )}
         </div>
         <div className="header-actions">
-          <a className="icon-btn" href="#/merkliste"><Icon name="star" /><span className="lbl-txt">Merkliste</span>{state.favorites.length > 0 && <span className="count" aria-label={`${state.favorites.length} Einträge`}>{state.favorites.length}</span>}</a>
-          <a className="icon-btn" href="#/feedback"><Icon name="comment" /><span className="lbl-txt">Feedback</span>{feedback.length > 0 && <span className="count" aria-label={`${feedback.length} Rückmeldungen`}>{feedback.length}</span>}</a>
+          <a className="icon-btn" href="#/merkliste" aria-label="Merkliste"><Icon name="star" /><span className="lbl-txt">Merkliste</span>{state.favorites.length > 0 && <span className="count" aria-label={`${state.favorites.length} Einträge`}>{state.favorites.length}</span>}</a>
+          <a className="icon-btn" href="#/feedback" aria-label="Feedback"><Icon name="comment" /><span className="lbl-txt">Feedback</span>{feedback.length > 0 && <span className="count" aria-label={`${feedback.length} Rückmeldungen`}>{feedback.length}</span>}</a>
           <button className="icon-btn" onClick={onToggleFilter} aria-label="Filter ein- oder ausblenden"><Icon name="filter" /><span className="lbl-txt">Filter</span></button>
           <button className="icon-btn" onClick={onSettings} aria-label="Einstellungen"><Icon name="gear" /><span className="lbl-txt">Einstellungen</span></button>
           <button className="icon-btn" onClick={onHelp} aria-label="Hilfe"><Icon name="help" /><span className="lbl-txt">Hilfe</span></button>
