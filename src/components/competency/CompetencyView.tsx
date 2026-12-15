@@ -46,11 +46,12 @@ function Cards({ c, cards, mode, targetId }: { c: Competency; cards: ExampleCard
               <Level level={e.level} title={e.levelTitle} />
               <h4 className="thema" style={{ margin: 0 }}>{e.topic}</h4>
               <p className="act" style={{ margin: 0 }}>{e.action}</p>
-              <RevMark e={e} /><CurricularRef e={e} />
-          <RevMark e={e} />
               <div className="card-foot">
+                <CurricularRef e={e} /><RevMark e={e} />
+                <span className="card-act">
                 <FeedbackButton target={tgt(c, e.id, ki ? 'fachbeispiel-ki' : 'fachbeispiel', `Fachbeispiel ${e.subject}: ${e.topic}`, `${e.topic}. ${e.action}`, { subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI' })} label="" />
                 <CopyLink route={{ kind: 'competency', id: c.id, tab: ki ? 'mit-ki' : 'ohne-ki', example: e.id }} />
+                </span>
               </div>
             </article>
           ))}
