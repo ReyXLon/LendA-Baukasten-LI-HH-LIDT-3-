@@ -7,6 +7,7 @@ import { jumpedRecently } from './services/baukasten';
 import { useStore } from './hooks/store';
 import { Header } from './components/common/Header';
 import { Impressum, Datenschutz } from './components/legal/LegalPages';
+import { showImpressum } from './config/legal';
 import { Footer } from './components/common/Footer';
 import { Landing } from './components/landing/Landing';
 import { Navigation } from './components/navigation/Navigation';
@@ -66,7 +67,7 @@ export function App() {
     case 'baukasten': page = <Baukasten view={route.view} />; break;
     case 'favorites': page = <Favorites />; break;
     case 'feedback': page = <FeedbackBasket />; break;
-    case 'legal': page = route.page === 'impressum' ? <Impressum /> : <Datenschutz />; break;
+    case 'legal': page = route.page === 'impressum' ? (showImpressum() ? <Impressum /> : <div className="overview-head"><h1>Seite nicht gefunden</h1><p><a href="#/">Zur Startseite</a></p></div>) : <Datenschutz />; break;
     case 'search': page = <SearchPage q={route.q} />; break;
     default: page = <div className="overview-head"><h1>Seite nicht gefunden</h1><p><a href="#/">Zur Startseite</a></p></div>;
   }

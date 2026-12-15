@@ -22,4 +22,7 @@ export const LEGAL: Legal = {
   feedbackRecipient: '',
 };
 export const REPO_URL = 'https://github.com/ReyXLon/LendA-Baukasten-LI-HH-LIDT-3-';
+/** Impressum wird nur angezeigt und verlinkt, wenn alle Pflichtangaben vorliegen (derzeit bewusst nicht veröffentlicht). */
+export const showImpressum = (l: Legal = LEGAL): boolean => legalMissing(l).length === 0;
+export const PROFILE_URL = 'https://github.com/ReyXLon';
 export const legalMissing = (l: Legal = LEGAL): string[] => (['name', 'street', 'city', 'email'] as const).filter((k) => !l[k].trim());

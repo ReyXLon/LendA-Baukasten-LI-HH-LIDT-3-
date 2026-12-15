@@ -24,9 +24,6 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run check:legal
-        env:
-          VITE_FEEDBACK_ENDPOINT: ${{ vars.FEEDBACK_ENDPOINT }}
       - run: npm run migrate
       - run: npm run validate
       - run: npm run parity

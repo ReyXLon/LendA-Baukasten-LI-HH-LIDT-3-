@@ -1,4 +1,4 @@
-import { LEGAL, REPO_URL, legalMissing } from '../../config/legal';
+import { LEGAL, REPO_URL, PROFILE_URL, legalMissing, showImpressum } from '../../config/legal';
 import { HttpFeedbackProvider } from '../../services/feedback';
 
 const STAND = '14.12.2026';
@@ -34,9 +34,10 @@ export function Datenschutz() {
   return (
     <article className="legal">
       <h1>Datenschutzerklärung</h1>
-      <Missing />
-      <h2>1. Verantwortliche Person</h2>
-      <p><Val v={LEGAL.name} />, <Val v={LEGAL.street} />, <Val v={LEGAL.city} />, E-Mail: <Val v={LEGAL.email} /></p>
+      <h2>1. Betreiber und Kontakt</h2>
+      {showImpressum()
+        ? <p><Val v={LEGAL.name} />, <Val v={LEGAL.street} />, <Val v={LEGAL.city} />, E-Mail: <Val v={LEGAL.email} /></p>
+        : <p>Betrieben als Entwicklungsprojekt vom GitHub-Nutzer „ReyXLon“. Kontakt über das GitHub-Profil: <a href={PROFILE_URL}>{PROFILE_URL}</a>.</p>}
       <h2>2. Hosting über GitHub Pages</h2>
       <p>Diese Seite wird über GitHub Pages ausgeliefert (GitHub, Inc., ein Unternehmen der Microsoft-Gruppe, USA). Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten, insbesondere die IP-Adresse, Datum und Uhrzeit sowie die angeforderte Datei und Browserangaben, um die Seite auszuliefern und den Betrieb zu sichern. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren Bereitstellung). Auf diese Verarbeitung hat die verantwortliche Person keinen Einfluss. Näheres steht in der Datenschutzerklärung von GitHub.</p>
       <h2>3. Keine Cookies, kein Tracking</h2>
@@ -49,7 +50,7 @@ export function Datenschutz() {
         <li><strong>Export als Datei:</strong> Die Datei entsteht lokal auf deinem Gerät.</li>
         <li><strong>E-Mail:</strong> Die Seite öffnet dein E-Mail-Programm mit vorbereitetem Text. Gesendet wird erst, wenn du dort auf „Senden“ klickst; dann gelten die Regeln deines E-Mail-Anbieters.</li>
         {central
-          ? <li><strong>Zentrale Sammelstelle:</strong> Nach ausdrücklicher Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) werden die ausgewählten Rückmeldungen an die Sammelstelle von <Val v={LEGAL.feedbackRecipient} /> gesendet. Übermittelt werden die Texte der Rückmeldung mit Bezug zu Kompetenz und Inhalt sowie die technischen Verbindungsdaten, die beim Senden zwangsläufig anfallen. Du kannst die Einwilligung durch Nichtsenden verweigern; eine bereits erteilte Einwilligung kannst du mit Wirkung für die Zukunft widerrufen und die Löschung deiner Rückmeldung verlangen (Kontakt oben).</li>
+          ? <li><strong>Zentrale Sammelstelle:</strong> Nach ausdrücklicher Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) werden die ausgewählten Rückmeldungen an die Sammelstelle von <Val v={LEGAL.feedbackRecipient} /> gesendet. Übermittelt werden die Texte der Rückmeldung mit Bezug zu Kompetenz und Inhalt sowie die technischen Verbindungsdaten, die beim Senden zwangsläufig anfallen. Du kannst die Einwilligung durch Nichtsenden verweigern; eine bereits erteilte Einwilligung kannst du mit Wirkung für die Zukunft widerrufen und die Löschung deiner Rückmeldung verlangen (Kontakt siehe Abschnitt 1).</li>
           : <li><strong>Zentrale Sammelstelle:</strong> Derzeit nicht eingerichtet. Es werden keine Rückmeldungen an einen Server übermittelt.</li>}
       </ul>
       <h2>6. Deine Rechte</h2>
