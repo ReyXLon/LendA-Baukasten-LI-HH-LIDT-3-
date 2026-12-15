@@ -64,7 +64,7 @@ describe('Pilotdaten (Alignment, Eignung, KI-Kontexte, Raster)', () => {
   it('Validierung erkennt Fehler', () => {
     const f = JSON.parse(JSON.stringify(pilotFile));
     f.pilots['1.2.1'].ki.contexts.mitLive.light = 'GRÜN';
-    f.pilots['1.2.1'].rubric.levels[3] = f.pilots['1.2.1'].rubric.levels[2];
+    f.pilots['1.2.1'].rubrics[0].levels[3] = f.pilots['1.2.1'].rubrics[0].levels[2];
     f.pilots['1.2.1'].eignung.variants['ka-hybrid'].conditions = [];
     f.pilots['2.2.2'].ki.sources = [{ id: 'gibt-es-nicht', locator: 'x' }];
     f.pilots['9.9.9'] = f.pilots['3.1.2'];
@@ -73,7 +73,7 @@ describe('Pilotdaten (Alignment, Eignung, KI-Kontexte, Raster)', () => {
 });
 
 import { contentVersionOf, versionState, hash8 } from '../src/services/contentVersion';
-import { CATEGORIES } from '../src/services/feedback';
+import { CATEGORIES, categoryOf } from '../src/services/feedback';
 import type { FeedbackEntry } from '../src/types';
 describe('Versionsbezogenes Feedback', () => {
   const mk = (over: Partial<FeedbackEntry>): FeedbackEntry => ({ feedbackId: 'x', schemaVersion: 1, applicationVersion: 't', contentRevision: 'v0.4', competencyId: '1.2.1', competencyTitle: 't', elementId: '1.2.1-lenda-afb2', elementType: 'afb-aufgabe', elementLabel: 'l', subject: null, gradeBand: null, aiMode: null, category: 'Sonstiges', feedback: 'f', suggestion: '', source: '', timestamp: '', updatedAt: '', deepLink: '', contentSnapshot: '', status: 'local', ...over });
@@ -91,7 +91,7 @@ describe('Versionsbezogenes Feedback', () => {
   it('alle Elementtypen der Oberfläche sind auflösbar', () => {
     for (const [id, t] of [['1.2.1', 'kompetenz'], ['1.2.1-ohneki-beschreibung', 'kompetenzbeschreibung'], ['1.2.1-mitki-beschreibung', 'ki-beispiel'], ['1.2.1-ohneki-indikatoren', 'indikatoren'], ['1.2.1-ohneki-werkzeug', 'werkzeug'], ['1.2.1-lenda-sichtbar', 'bewertung'], ['1.2.1-lenda-kel', 'kel-variante'], ['1.2.1-lenda-ka-papier', 'ka-variante'], ['1.2.1-lenda-preparation-01', 'unterrichtsaktivitaet'], ['1.2.1-ohneki-geschichte', 'fachbeispiel']]) expect(contentVersionOf('1.2.1', id, t), t).not.toBeNull();
   });
-  it('hash8 reagiert auf Änderungen; neue Kategorien vorhanden', () => {
-    expect(hash8('a')).not.toBe(hash8('b')); expect(CATEGORIES).toEqual(expect.arrayContaining(['Curriculare Zuordnung', 'Prüfungsdidaktik', 'Technischer Fehler']));
+  it('hash8 reagiert auf Änderungen; 12 konsolidierte Kategorien', () => {
+    expect(hash8('a')).not.toBe(hash8('b')); expect(CATEGORIES.length).toBe(12); expect(categoryOf('AFB-Zuordnung')).toBe('Prüfungsdidaktik'); expect(CATEGORIES).toEqual(expect.arrayContaining(['Curriculare Zuordnung', 'Prüfungsdidaktik', 'Layout, Bedienung oder technischer Fehler']));
   });
 });

@@ -1,0 +1,26 @@
+{
+ "schemaVersion": 1,
+ "note": "Redaktionelle Überarbeitung einzelner Prüfbausteine auf Grundlage der Pilot-Analyse (v0.6, Entwurf). Das v0.4-Original bleibt in der Anzeige einsehbar. Die migrierten Dateien F1–F6.json bleiben unverändert.",
+ "components": {
+  "1.2.1-lenda-afb3": {
+   "task": "Beurteile die vorgelegte KI-Antwort: markiere unbelegte und einseitige Aussagen, gewichte die beiden einander widersprechenden Befunde im Material nach ihrer Belegqualität und begründe dein Urteil.",
+   "evidence": "Markierungen, gewichtete Befunde und Urteil mit Beleg",
+   "reason": "Die Gewichtung widersprüchlicher Befunde unterscheidet AFB III von AFB II. Sie war nur als offene Frage vermerkt und steht jetzt im Auftrag. Das Material muss zwei widersprüchliche Befunde enthalten."
+  },
+  "2.2.2-lenda-afb3": {
+   "task": "Beurteile die Kennzeichnung eines neuen Beitrags, begründe, was Dritte damit nachprüfen können und was nicht, und trenne eigene Gedanken sichtbar von Übernommenem.",
+   "evidence": "Urteil mit Fundstelle und Begründung zur Nachprüfbarkeit; Eigenes sichtbar getrennt",
+   "reason": "AFB III verlangte bisher vor allem Mängelsuche. Die Begründung zur Nachprüfbarkeit macht aus der Suche ein Urteil."
+  },
+  "3.1.2-lenda-afb3": {
+   "task": "Beurteile zwei Veröffentlichungswege für ein vorgelegtes Produkt anhand der bereitgestellten Angaben zu Zielgruppe und Rechten und begründe, welcher passt.",
+   "evidence": "Begründete Wahl mit Bezug auf Zielgruppe und Rechte",
+   "reason": "Rechtefragen werden nur mit bereitgestellten Angaben beurteilt. Das war als offene Frage vermerkt und steht jetzt im Auftrag."
+  },
+  "5.1.3-lenda-afb2": {
+   "task": "Lege für jeden Test vorab ein Kriterium fest, teste beide Lösungsideen nacheinander und bewerte danach, ob das Problem behoben ist.",
+   "evidence": "Testprotokoll mit Kriterium und Ergebnis je Idee",
+   "reason": "Die Qualität der Testbewertung war nicht erfasst, nur eine Ergebnisnotiz. Das Kriterium je Test macht sie beurteilbar."
+  }
+ }
+}

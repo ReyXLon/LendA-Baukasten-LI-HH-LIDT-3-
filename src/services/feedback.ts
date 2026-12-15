@@ -1,12 +1,17 @@
 import type { FeedbackEntry, FeedbackStatus } from '../types';
 
 export const CATEGORIES = [
-  'Fachliche Korrektur', 'Bildungsplanbezug', 'Jahrgangsangemessenheit', 'Methodische Umsetzung',
-  'Kompetenzzuordnung', 'AFB-Zuordnung', 'Prüfungsanforderung', 'Bewertung und Nachweisbarkeit',
-  'Werkzeug oder App', 'KI-bezogene Rückmeldung', 'Verständlichkeit', 'Layout und Bedienbarkeit',
-  'Positives Feedback', 'Sonstiges',
-  'Curriculare Zuordnung', 'Digitale Kompetenzzuordnung', 'Prüfungsdidaktik', 'Praxistauglichkeit', 'Technischer Fehler', 'Verbesserungsvorschlag',
+  'Fachliche Korrektur', 'Curriculare Zuordnung', 'Jahrgangsangemessenheit', 'Methodische Umsetzung', 'Prüfungsdidaktik',
+  'Werkzeug oder App', 'KI-bezogene Rückmeldung', 'Verständlichkeit', 'Layout, Bedienung oder technischer Fehler',
+  'Verbesserungsvorschlag', 'Positives Feedback', 'Sonstiges',
 ];
+/** Frühere Kategorien (bis v0.5/Zwischenstand v0.6) werden in bereits gespeicherten Rückmeldungen unverändert angezeigt und beim Auswerten den neuen zugeordnet. */
+export const LEGACY_CATEGORY: Record<string, string> = {
+  'Bildungsplanbezug': 'Curriculare Zuordnung', 'Kompetenzzuordnung': 'Curriculare Zuordnung', 'Digitale Kompetenzzuordnung': 'Curriculare Zuordnung',
+  'AFB-Zuordnung': 'Prüfungsdidaktik', 'Prüfungsanforderung': 'Prüfungsdidaktik', 'Bewertung und Nachweisbarkeit': 'Prüfungsdidaktik',
+  'Praxistauglichkeit': 'Methodische Umsetzung', 'Layout und Bedienbarkeit': 'Layout, Bedienung oder technischer Fehler', 'Technischer Fehler': 'Layout, Bedienung oder technischer Fehler',
+};
+export const categoryOf = (c: string) => LEGACY_CATEGORY[c] ?? c;
 export const STATUS_LABEL: Record<FeedbackStatus, string> = {
   local: 'lokal gespeichert',
   exported: 'exportiert',

@@ -14,9 +14,7 @@
      "II": "Kriterien auf vorgelegtes Material anwenden und Grenzen eines Diagramms benennen.",
      "III": "Urteil zu einer unbekannten KI-Antwort mit eigener Gewichtung begründen. Das Neue liegt im Material und im Urteil, nicht in mehr Markierungen."
     },
-    "openQuestions": [
-     "AFB III: Gewichtung widersprüchlicher Befunde als Anforderung ergänzen, damit der Auftrag nicht nur eine Erweiterung von AFB II ist."
-    ],
+    "openQuestions": [],
     "sources": [
      {
       "id": "lenda-qk",
@@ -149,20 +147,36 @@
      }
     ]
    },
-   "rubric": {
-    "criterion": "Qualität der Quellenbewertung",
-    "levels": [
-     "Eine nachvollziehbare Prüfung fehlt.",
-     "Herkunft und Verfasser werden benannt, der Befund bleibt allgemein.",
-     "Aktualität, Absicht und Belege werden an konkreten Merkmalen des Materials geprüft, Grenzen der Aussage sind genannt.",
-     "Widersprüchliche Befunde werden gewichtet, Unsicherheit wird benannt, die Grenzen der eigenen Bewertung werden reflektiert."
-    ],
-    "evidence": [
-     "1.2.1-lenda-afb2",
-     "1.2.1-lenda-afb3"
-    ],
-    "notRated": "Textlänge, Gestaltung des Prüfbogens"
-   }
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Qualität der Quellenbewertung",
+     "levels": [
+      "Eine nachvollziehbare Prüfung fehlt.",
+      "Herkunft und Verfasser werden benannt, der Befund bleibt allgemein.",
+      "Aktualität, Absicht und Belege werden an konkreten Merkmalen des Materials geprüft, Grenzen der Aussage sind genannt.",
+      "Die Prüfung ist vollständig und auf Quelle, Diagramm und KI-Antwort übertragen. Die Grenzen der eigenen Bewertung werden benannt."
+     ],
+     "evidence": [
+      "1.2.1-lenda-afb2"
+     ],
+     "notRated": "Textlänge, Gestaltung des Prüfbogens"
+    },
+    {
+     "id": "k2",
+     "criterion": "Gewichtung widersprüchlicher Befunde im Urteil",
+     "levels": [
+      "Widersprüche im Material werden nicht bemerkt.",
+      "Widersprüche werden benannt, aber nicht gegeneinander abgewogen.",
+      "Die Befunde werden nach ihrer Belegqualität gewichtet, das Urteil folgt erkennbar daraus.",
+      "Die Gewichtung ist begründet, Unsicherheit und offene Prüfschritte werden benannt."
+     ],
+     "evidence": [
+      "1.2.1-lenda-afb3"
+     ],
+     "notRated": "Umfang der Markierungen, Gestaltung des Prüfbogens"
+    }
+   ]
   },
   "2.2.2": {
    "alignment": {
@@ -176,9 +190,7 @@
      "II": "Verzeichnis und KI-Kennzeichnung für eigene Texte und Bilder erstellen.",
      "III": "Die Kennzeichnung eines fremden Beitrags beurteilen und begründen, wie sie die Nachprüfbarkeit beeinflusst."
     },
-    "openQuestions": [
-     "AFB III verlangt bisher vor allem Mängelsuche. Eine Begründung zur Nachprüfbarkeit könnte den Auftrag schärfen."
-    ],
+    "openQuestions": [],
     "sources": [
      {
       "id": "lenda-qk",
@@ -306,20 +318,36 @@
      }
     ]
    },
-   "rubric": {
-    "criterion": "Kennzeichnung eigener, übernommener und KI-erzeugter Anteile",
-    "levels": [
-     "Übernommene oder KI-erzeugte Anteile sind nicht erkennbar gekennzeichnet.",
-     "Quellen sind teilweise angegeben, der KI-Anteil ist genannt, aber nicht abgrenzbar.",
-     "Angaben sind vollständig und nachprüfbar, eigene, zitierte und KI-Anteile sind getrennt erkennbar, KI-Nutzung ist mit Zweck und eigener Änderung dokumentiert.",
-     "Zusätzlich wird begründet, wo Kennzeichnung für Nachprüfbarkeit nötig ist, und es werden Grenzfälle (etwa KI nur für Rechtschreibung) begründet entschieden."
-    ],
-    "evidence": [
-     "2.2.2-lenda-afb2",
-     "2.2.2-lenda-afb3"
-    ],
-    "notRated": "Layout des Verzeichnisses, Zitierstil über das vereinbarte Maß hinaus"
-   }
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Kennzeichnung eigener, übernommener und KI-erzeugter Anteile",
+     "levels": [
+      "Übernommene oder KI-erzeugte Anteile sind nicht erkennbar gekennzeichnet.",
+      "Quellen sind teilweise angegeben, der KI-Anteil ist genannt, aber nicht abgrenzbar.",
+      "Angaben sind vollständig und nachprüfbar, eigene, zitierte und KI-Anteile sind getrennt erkennbar, KI-Nutzung ist mit Zweck und eigener Änderung dokumentiert.",
+      "Zusätzlich wird begründet, wo Kennzeichnung für Nachprüfbarkeit nötig ist, und es werden Grenzfälle (etwa KI nur für Rechtschreibung) begründet entschieden."
+     ],
+     "evidence": [
+      "2.2.2-lenda-afb2"
+     ],
+     "notRated": "Layout des Verzeichnisses, Zitierstil über das vereinbarte Maß hinaus"
+    },
+    {
+     "id": "k2",
+     "criterion": "Beurteilung der Nachprüfbarkeit einer Kennzeichnung",
+     "levels": [
+      "Es gibt keine Aussage zur Nachprüfbarkeit.",
+      "Die Kennzeichnung wird als vorhanden oder fehlend festgestellt.",
+      "Es wird benannt, was Dritte anhand der Angaben nachprüfen können und was nicht.",
+      "Die Wirkung fehlender Angaben auf die Nachprüfbarkeit wird begründet, eine konkrete Ergänzung wird vorgeschlagen."
+     ],
+     "evidence": [
+      "2.2.2-lenda-afb3"
+     ],
+     "notRated": "Formatierung des Quellenverzeichnisses, Länge der Begründung"
+    }
+   ]
   },
   "3.1.2": {
    "alignment": {
@@ -334,9 +362,7 @@
      "II": "Plan erstellen und das Produkt danach gestalten.",
      "III": "Zwei Veröffentlichungswege nach Zielgruppe und Rechten abwägen und begründet wählen."
     },
-    "openQuestions": [
-     "Rechtefragen in AFB III nur mit bereitgestellten Angaben prüfen."
-    ],
+    "openQuestions": [],
     "sources": [
      {
       "id": "lenda-qk",
@@ -465,20 +491,23 @@
      }
     ]
    },
-   "rubric": {
-    "criterion": "Passung von Plan, Produkt und Veröffentlichungsentscheidung",
-    "levels": [
-     "Ein Plan fehlt oder das Produkt hat keinen erkennbaren Bezug zu ihm.",
-     "Ziel, Zielgruppe und Format sind genannt, das Produkt setzt den Plan nur teilweise um.",
-     "Das Produkt setzt den Plan erkennbar um, passt zur Zielgruppe, der Veröffentlichungsweg ist begründet und die Rechte sind benannt.",
-     "Abweichungen zwischen Plan und Produkt werden begründet, Alternativen für Format und Weg abgewogen und Grenzen der eigenen Entscheidung reflektiert."
-    ],
-    "evidence": [
-     "3.1.2-lenda-afb2",
-     "3.1.2-lenda-afb3"
-    ],
-    "notRated": "Ästhetik, Länge, Werkzeugumfang, sofern nicht Kompetenzziel"
-   }
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Passung von Plan, Produkt und Veröffentlichungsentscheidung",
+     "levels": [
+      "Ein Plan fehlt oder das Produkt hat keinen erkennbaren Bezug zu ihm.",
+      "Ziel, Zielgruppe und Format sind genannt, das Produkt setzt den Plan nur teilweise um.",
+      "Das Produkt setzt den Plan erkennbar um, passt zur Zielgruppe, der Veröffentlichungsweg ist begründet und die Rechte sind benannt.",
+      "Abweichungen zwischen Plan und Produkt werden begründet, Alternativen für Format und Weg abgewogen und Grenzen der eigenen Entscheidung reflektiert."
+     ],
+     "evidence": [
+      "3.1.2-lenda-afb2",
+      "3.1.2-lenda-afb3"
+     ],
+     "notRated": "Ästhetik, Länge, Werkzeugumfang, sofern nicht Kompetenzziel"
+    }
+   ]
   },
   "4.2.1": {
    "alignment": {
@@ -620,19 +649,22 @@
      }
     ]
    },
-   "rubric": {
-    "criterion": "Begründung der Dateneingabe",
-    "levels": [
-     "Eine Entscheidung über Angaben ist nicht begründet.",
-     "Pflicht- und freiwillige Angaben sind unterschieden, die Begründung bleibt allgemein.",
-     "Für jede Angabe sind Zweck, Empfänger und Sensibilität genannt und die Entscheidung folgt daraus.",
-     "Zusätzlich werden Zielkonflikte (Nutzen gegen Preisgabe) und Alternativen abgewogen und die Grenzen der eigenen Einschätzung benannt."
-    ],
-    "evidence": [
-     "4.2.1-lenda-afb3"
-    ],
-    "notRated": "Technische Bedienung über das Kompetenzziel hinaus"
-   }
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Begründung der Dateneingabe",
+     "levels": [
+      "Eine Entscheidung über Angaben ist nicht begründet.",
+      "Pflicht- und freiwillige Angaben sind unterschieden, die Begründung bleibt allgemein.",
+      "Für jede Angabe sind Zweck, Empfänger und Sensibilität genannt und die Entscheidung folgt daraus.",
+      "Zusätzlich werden Zielkonflikte (Nutzen gegen Preisgabe) und Alternativen abgewogen und die Grenzen der eigenen Einschätzung benannt."
+     ],
+     "evidence": [
+      "4.2.1-lenda-afb3"
+     ],
+     "notRated": "Technische Bedienung über das Kompetenzziel hinaus"
+    }
+   ]
   },
   "5.1.3": {
    "alignment": {
@@ -647,9 +679,7 @@
      "II": "Beide Ideen testen und bewerten, ob das Problem behoben ist.",
      "III": "Einen Ersatzweg bei Ausfall beurteilen und verbessern."
     },
-    "openQuestions": [
-     "Bewertung der Testqualität (Kriterium je Test) ergänzen, nicht nur Ergebnisnotiz."
-    ],
+    "openQuestions": [],
     "sources": [
      {
       "id": "lenda-qk",
@@ -777,20 +807,23 @@
      }
     ]
    },
-   "rubric": {
-    "criterion": "Qualität der Hypothesenprüfung",
-    "levels": [
-     "Es werden keine nachvollziehbar getesteten Hypothesen vorgelegt.",
-     "Bedarf und Hypothesen sind genannt, die Tests sind lückenhaft oder das Ergebnis wird nicht auf das Problem bezogen.",
-     "Jede Hypothese wird mit einem passenden Test geprüft, das Ergebnis wird auf den Bedarf bezogen und ein tauglicher Ersatzweg beschrieben.",
-     "Zusätzlich werden Nebenwirkungen und Grenzen der Tests erkannt, die Lösung wird begründet verbessert."
-    ],
-    "evidence": [
-     "5.1.3-lenda-afb2",
-     "5.1.3-lenda-afb3"
-    ],
-    "notRated": "Anzahl der Hypothesen, Länge der Dokumentation"
-   }
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Qualität der Hypothesenprüfung",
+     "levels": [
+      "Es werden keine nachvollziehbar getesteten Hypothesen vorgelegt.",
+      "Bedarf und Hypothesen sind genannt, die Tests sind lückenhaft oder das Ergebnis wird nicht auf das Problem bezogen.",
+      "Jede Hypothese wird mit einem passenden Test geprüft, das Ergebnis wird auf den Bedarf bezogen und ein tauglicher Ersatzweg beschrieben.",
+      "Zusätzlich werden Nebenwirkungen und Grenzen der Tests erkannt, die Lösung wird begründet verbessert."
+     ],
+     "evidence": [
+      "5.1.3-lenda-afb2",
+      "5.1.3-lenda-afb3"
+     ],
+     "notRated": "Anzahl der Hypothesen, Länge der Dokumentation"
+    }
+   ]
   },
   "6.2.4": {
    "alignment": {
@@ -934,20 +967,23 @@
      }
     ]
    },
-   "rubric": {
-    "criterion": "Qualität von Herkunftsprüfung und Handlungsentscheidung",
-    "levels": [
-     "Es fehlt eine nachvollziehbare Prüfung oder Entscheidung.",
-     "Einzelne Prüfschritte werden genannt, die Entscheidung folgt nicht aus ihnen.",
-     "Herkunft, Kontext und Plausibilität werden belegt geprüft, der Zwischenstand wird ehrlich als belegt, unbestätigt oder widerlegt benannt und die Handlung folgt daraus.",
-     "Zusätzlich werden Unsicherheit und Folgen der Entscheidung abgewogen und die Grenzen der eigenen Prüfung reflektiert."
-    ],
-    "evidence": [
-     "6.2.4-lenda-afb2",
-     "6.2.4-lenda-afb3"
-    ],
-    "notRated": "Erkennen einzelner Bildfehler, Länge des Protokolls"
-   }
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Qualität von Herkunftsprüfung und Handlungsentscheidung",
+     "levels": [
+      "Es fehlt eine nachvollziehbare Prüfung oder Entscheidung.",
+      "Einzelne Prüfschritte werden genannt, die Entscheidung folgt nicht aus ihnen.",
+      "Herkunft, Kontext und Plausibilität werden belegt geprüft, der Zwischenstand wird ehrlich als belegt, unbestätigt oder widerlegt benannt und die Handlung folgt daraus.",
+      "Zusätzlich werden Unsicherheit und Folgen der Entscheidung abgewogen und die Grenzen der eigenen Prüfung reflektiert."
+     ],
+     "evidence": [
+      "6.2.4-lenda-afb2",
+      "6.2.4-lenda-afb3"
+     ],
+     "notRated": "Erkennen einzelner Bildfehler, Länge des Protokolls"
+    }
+   ]
   }
  }
 }

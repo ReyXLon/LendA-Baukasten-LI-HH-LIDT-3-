@@ -48,6 +48,6 @@ export interface EignungVariant { level: EignungLevel; reason: string; digitalSh
 export interface Eignung { digitalCompetence: string; variants: Record<VariantId, EignungVariant>; sources: SourceRef[] }
 export interface AiContext { applicable?: boolean; light: Light | null; roles: AiRole[]; allowed: string; notAllowed: string; reason: string; documentation?: string; ownWork?: string; comparability?: string; tech?: string }
 export interface KiRules { contexts: Record<AiContextId, AiContext>; redCase: { description: string; why: string }; sources: SourceRef[] }
-export interface Rubric { criterion: string; levels: [string, string, string, string]; evidence: string[]; notRated: string }
-export interface PilotEntry { alignment: Alignment; eignung: Eignung; ki: KiRules; rubric: Rubric }
+export interface Rubric { id: string; criterion: string; levels: [string, string, string, string]; evidence: string[]; notRated: string }
+export interface PilotEntry { alignment: Alignment; eignung: Eignung; ki: KiRules; rubrics: Rubric[] }
 export interface PilotFile { schemaVersion: 1; pilots: Record<string, PilotEntry> }

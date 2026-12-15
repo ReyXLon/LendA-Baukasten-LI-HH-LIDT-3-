@@ -108,11 +108,17 @@ export function validatePilots(f: PilotFile, comps: Competency[]): string[] {
     }
     if (!p.ki.redCase.description.trim() || !p.ki.redCase.why.trim()) err.push(`${id}: Beispiel für ungeeignete Nutzung fehlt`);
     refs(id, p.ki.sources, 'KI-Regeln');
-    const r = p.rubric;
-    if (r.levels.length !== 4 || r.levels.some((l) => !l.trim())) err.push(`${id}: Raster braucht vier Stufen`);
-    if (new Set(r.levels).size !== 4) err.push(`${id}: Rasterstufen nicht unterscheidbar`);
-    if (!r.notRated.trim()) err.push(`${id}: Raster ohne Angabe, was nicht bewertet wird`);
-    for (const e of r.evidence) if (!c.assessment.components.some((x) => x.id === e)) err.push(`${id}: Raster verweist auf unbekannten Baustein ${e}`);
+    if (!p.rubrics?.length) err.push(`${id}: mindestens ein Bewertungskriterium nötig`);
+    const rids = new Set<string>();
+    for (const r of p.rubrics ?? []) {
+      if (!r.id || rids.has(r.id)) err.push(`${id}: Kriterium-ID fehlt oder doppelt`); rids.add(r.id);
+      if (!r.criterion.trim()) err.push(`${id}/${r.id}: Kriterium ohne Bezeichnung`);
+      if (r.levels.length !== 4 || r.levels.some((l) => !l.trim())) err.push(`${id}/${r.id}: Raster braucht vier Stufen`);
+      if (new Set(r.levels).size !== 4) err.push(`${id}/${r.id}: Rasterstufen nicht unterscheidbar`);
+      if (!r.notRated.trim()) err.push(`${id}/${r.id}: Raster ohne Angabe, was nicht bewertet wird`);
+      if (!r.evidence.length) err.push(`${id}/${r.id}: Kriterium ohne Prüfbaustein`);
+      for (const e of r.evidence) if (!c.assessment.components.some((x) => x.id === e)) err.push(`${id}/${r.id}: Raster verweist auf unbekannten Baustein ${e}`);
+    }
   }
   return err;
 }

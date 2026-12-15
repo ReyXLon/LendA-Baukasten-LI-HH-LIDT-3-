@@ -4,11 +4,11 @@ Erzeugt mit `node scripts/quality/evaluate-pilots.mjs`. Das ist eine strukturell
 
 | Kompetenz | Wortlaut am Original geprüft | AFB-Reihenfolge | Eignung (Papier/hybrid/KEL) | KI-Kontexte | Quellen | Raster | offene Prüffragen |
 |---|---|---|---|---|---|---|---|
-| 1.2.1 Informationen und Daten kritisch bewerten | ja | ok | C/B/A | 6/6 | ok | ok | 1 |
-| 2.2.2 Quellen angeben und KI-Beiträge kennzeichnen | ja | ok | C/B/A | 6/6 | ok | ok | 1 |
-| 3.1.2 Produktionen planen, gestalten und präsentieren | ja | ok | C/A/B | 5/6 | ok | ok | 1 |
+| 1.2.1 Informationen und Daten kritisch bewerten | ja | ok | C/B/A | 6/6 | ok | ok | 0 |
+| 2.2.2 Quellen angeben und KI-Beiträge kennzeichnen | ja | ok | C/B/A | 6/6 | ok | ok | 0 |
+| 3.1.2 Produktionen planen, gestalten und präsentieren | ja | ok | C/A/B | 5/6 | ok | ok | 0 |
 | 4.2.1 Datensicherheit und reflektierte Dateneingabe | ja | ok | C/B/D | 6/6 | ok | ok | 1 |
-| 5.1.3 Lösungen finden und Strategien entwickeln | ja | ok | C/B/B | 6/6 | ok | ok | 1 |
+| 5.1.3 Lösungen finden und Strategien entwickeln | ja | ok | C/B/B | 6/6 | ok | ok | 0 |
 | 6.2.4 Sensibel gegenüber Deepfakes und Desinformation | ja | ok | C/B/B | 6/6 | ok | ok | 1 |
 
 ## Änderungen der KI-Ampel durch Kontextbezug

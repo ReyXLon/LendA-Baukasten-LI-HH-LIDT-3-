@@ -28,7 +28,7 @@ export interface WithAI {
   headline: string; ampel: Ampel | null; explanation: string; example: string;
   indicators: string[]; examples: ExampleCard[];
 }
-export interface AfbComponent { id: string; afb: 'I' | 'II' | 'III'; task: string; evidence: string }
+export interface AfbComponent { id: string; afb: 'I' | 'II' | 'III'; task: string; evidence: string; revision?: { reason: string; original: { task: string; evidence: string } } }
 export interface Preparation { id: string; number: number; title: string; duration: string; learners: string; method: string }
 export interface Variant { id: string; title: string; fields: { label: string; text: string }[] }
 export interface Kel {

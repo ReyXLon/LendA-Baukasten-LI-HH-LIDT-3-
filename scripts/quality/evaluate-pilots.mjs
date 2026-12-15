@@ -17,7 +17,7 @@ for (const [id, p] of Object.entries(P)) {
   if (kelAmpel === 'GRÜN' && live !== 'GRÜN') find.push(`${id}: Ampel für KEL mit Live-KI von GRÜN (v0.4, pauschal) auf ${live} (Kontext Prüfung mit Live-KI) angepasst, weil die Prüfhandlung bei individueller KI-Nutzung nur mit Dokumentation und Eigenleistungsnachweis belegbar ist.`);
   if (['GRÜN', 'GELB', 'ROT'].indexOf(kelAmpel) > ['GRÜN', 'GELB', 'ROT'].indexOf(live)) find.push(`${id}: Kontextampel Live-KI grüner als v0.4-KEL-Ampel.`);
   r.quellen = [...p.alignment.sources, ...p.eignung.sources, ...p.ki.sources].every((s) => S[s.id]) ? 'ok' : 'unbekannt';
-  const rb = p.rubric.levels; r.raster = new Set(rb).size === 4 && rb.every((x, i) => i === 0 || x.length >= rb[i - 1].length * 0.6) ? 'ok' : 'prüfen';
+  const rb = p.rubrics[0].levels; r.raster = new Set(rb).size === 4 && rb.every((x, i) => i === 0 || x.length >= rb[i - 1].length * 0.6) ? 'ok' : 'prüfen';
   const textlen = rb.map((x) => x.length).join('/'); r.rasterLaenge = textlen;
   r.kontexte = Object.values(p.ki.contexts).filter((x) => x.applicable !== false).length + '/6';
   r.offen = p.alignment.openQuestions.length;

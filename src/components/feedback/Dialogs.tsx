@@ -66,6 +66,8 @@ export function FeedbackDialog() {
             {t.subject && <><dt>Fach</dt><dd>{t.subject}</dd></>}
             {t.gradeBand && <><dt>Jahrgang</dt><dd>{t.gradeBand}</dd></>}
             {t.aiMode && <><dt>KI-Modus</dt><dd>{t.aiMode}</dd></>}
+            <dt>Inhalts-ID</dt><dd>{t.elementId}</dd>
+            <dt>Inhaltsversion</dt><dd>{contentVersionOf(c.id, t.elementId, t.elementType) ?? 'nicht erfasst'}</dd>
           </dl>
           <blockquote>{t.preview}</blockquote>
         </div>

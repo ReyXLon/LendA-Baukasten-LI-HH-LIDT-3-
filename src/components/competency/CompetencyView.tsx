@@ -1,3 +1,5 @@
+import { CurricularRef } from '../common/CurricularRef';
+import { RevNote } from '../common/RevNote';
 import { RevMark } from '../common/RevMark';
 import { AmpelBox } from '../common/AmpelBox';
 import { PilotPanel } from './PilotPanel';
@@ -44,7 +46,7 @@ function Cards({ c, cards, mode, targetId }: { c: Competency; cards: ExampleCard
               <Level level={e.level} title={e.levelTitle} />
               <h4 className="thema" style={{ margin: 0 }}>{e.topic}</h4>
               <p className="act" style={{ margin: 0 }}>{e.action}</p>
-              <RevMark e={e} />
+              <RevMark e={e} /><CurricularRef e={e} />
           <RevMark e={e} />
               <div className="card-foot">
                 <FeedbackButton target={tgt(c, e.id, ki ? 'fachbeispiel-ki' : 'fachbeispiel', `Fachbeispiel ${e.subject}: ${e.topic}`, `${e.topic}. ${e.action}`, { subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI' })} label="" />
@@ -143,7 +145,7 @@ function LendaPanel({ c, targetId }: { c: Competency; targetId?: string }) {
               {comps.map((x) => (
                 <tr key={x.id} id={x.id} className={t(x.id).trim()}>
                   <td><AfbChip afb={x.afb} /></td>
-                  <td><span className="lbl">Auftrag</span>{x.task}</td>
+                  <td><span className="lbl">Auftrag</span>{x.task}<RevNote revision={x.revision} /></td>
                   <td><span className="lbl">Nachweis</span>{x.evidence}<div><FeedbackButton target={tgt(c, x.id, 'afb-aufgabe', `Prüfungsbaustein AFB ${x.afb}`, x.task)} label="" /></div></td>
                 </tr>
               ))}

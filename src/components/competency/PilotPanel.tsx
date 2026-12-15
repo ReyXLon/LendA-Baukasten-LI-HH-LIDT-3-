@@ -16,7 +16,7 @@ const Src = ({ refs }: { refs: { id: string; locator: string }[] }) => (
 export function PilotPanel({ c }: { c: Competency }) {
   const p = pilotOf(c.id);
   if (!p) return null;
-  const { alignment: al, eignung: eg, ki, rubric: ru } = p;
+  const { alignment: al, eignung: eg, ki, rubrics } = p;
   return (
     <details className="pq">
       <summary>Prüfqualität und Einordnung <span className="prov-chip">Redaktioneller Entwurf, nicht fachlich geprüft</span></summary>
@@ -64,11 +64,15 @@ export function PilotPanel({ c }: { c: Competency }) {
       </div>
       <Src refs={ki.sources} />
 
-      <h6 className="xb-label">Bewertungsraster (Pilot)</h6>
-      <p className="pq-p"><strong>Kriterium:</strong> {ru.criterion}. Beschreibende Stufen, keine Notenstufen.</p>
-      <ol className="pq-rubric" start={0}>{ru.levels.map((l, i) => <li key={i} value={i}><span className="pq-k">Stufe {i}</span>{l}</li>)}</ol>
-      <p className="pq-p"><span className="pq-k">Nicht bewertet</span>{ru.notRated}</p>
-      <p className="pq-p"><span className="pq-k">Verbunden mit</span>{ru.evidence.map((e) => c.assessment.components.find((x) => x.id === e)).filter(Boolean).map((x) => `AFB ${x!.afb}`).join(', ')}</p>
+      <h6 className="xb-label">Bewertungsraster {rubrics.length > 1 ? `(${rubrics.length} Kriterien, einzeln bewertbar)` : ''}</h6>
+      {rubrics.map((ru) => (
+        <div key={ru.id} className="pq-rub">
+          <p className="pq-p"><strong>Kriterium:</strong> {ru.criterion}. Beschreibende Stufen, keine Notenstufen.</p>
+          <ol className="pq-rubric" start={0}>{ru.levels.map((l, i) => <li key={i} value={i}><span className="pq-k">Stufe {i}</span>{l}</li>)}</ol>
+          <p className="pq-p"><span className="pq-k">Nicht bewertet</span>{ru.notRated}</p>
+          <p className="pq-p"><span className="pq-k">Verbunden mit</span>{ru.evidence.map((e) => c.assessment.components.find((x) => x.id === e)).filter(Boolean).map((x) => `AFB ${x!.afb}`).join(', ')}</p>
+        </div>
+      ))}
     </details>
   );
 }
