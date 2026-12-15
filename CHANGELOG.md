@@ -1,5 +1,8 @@
 # Changelog
 
+## Unveröffentlicht
+- Baukasten-Ansicht: jede Unterkompetenz per Toggle ein- und ausklappbar (aria-expanded, Tastatur), „Alle einklappen/ausklappen“ für die gefilterte Liste. Zustand bleibt beim Filtern, Ansichtswechsel und Neuladen erhalten (sessionStorage). Druck und PDF enthalten nur aufgeklappte Unterkompetenzen; Sprung aus der Seitenleiste klappt das Ziel auf. Logik, Aufbau und Design unverändert.
+
 ## 0.6.1 (Entwicklungsstand)
 - Semantische curriculare Fundierung (Pilot: Englisch, Deutsch, Religion, Musik, PGW/AuB, Informatik, Sek I): 50 wörtlich geprüfte Referenzeinträge mit PDF-Seite, 62 Beispiele zugeordnet, Status „im Plan ausdrücklich genannt“ und „semantisch begründet“, getrennt von menschlicher Prüfung. Plan „Berufliche Orientierung“ (Stadtteilschule, 2024) als AuB-Quelle erschlossen. 1.1.1 KA hybrid: Begründung an die Abfolge angeglichen. 49 Tests.
 

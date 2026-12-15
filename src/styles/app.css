@@ -762,3 +762,9 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .pq-rub + .pq-rub { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px dashed var(--line); }
 .cref-levels { margin: 4px 0 0; padding-left: 16px; line-height: 1.4; }
 .cref-verified, .cref-semantic { border-color: var(--gr-b); } .cref-src { font-size: var(--fs-0); }
+.bk-toggle { flex: none; align-self: center; min-width: 36px; min-height: 36px; border: 1.5px solid var(--ohne-b2); border-radius: 8px; background: #fff; color: inherit; font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.bk-toggle:hover { background: var(--ohne-l); }
+.bk-toggle:focus-visible { outline: 3px solid var(--focus, #1a56db); outline-offset: 2px; }
+.bk-body[hidden] { display: none; }
+.bk-comp.collapsed > .bk-head { border-bottom-width: 0; }
+@media print { .bk-comp.collapsed, .print-off, .bk-toggle { display: none !important; } }

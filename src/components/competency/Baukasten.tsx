@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Competency, ExampleCard } from '../../types';
 import { areas, subjects } from '../../data';
 import { buildList, takePendingJump } from '../../services/baukasten';
+import { loadCollapsed, saveCollapsed, toggleCollapsed, setAllCollapsed } from '../../services/collapse';
 import { hrefFor } from '../../services/router';
 import { cardMatches, modeAllowed, activeFilterCount, FORMATS, GRADE_BANDS, PARTS, AFB_LEVELS, toggle, emptyFilters } from '../../services/filters';
 import { useStore } from '../../hooks/store';
@@ -102,7 +103,7 @@ function InfoBlock({ c, ohne, mit, ampelFull }: { c: Competency; ohne: boolean; 
   );
 }
 
-function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
+function Block({ c, view, collapsed, onToggle }: { c: Competency; view: 'voll' | 'beispiele'; collapsed: boolean; onToggle: () => void }) {
   const { state } = useStore();
   const f = state.filters;
   const ohne = modeAllowed(f, 'ohneki') ? c.withoutAI.examples.filter((e) => cardMatches(e, f)) : [];
@@ -115,12 +116,17 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
   const formatSel = f.formats.length > 0;
   const ampelSel = view === 'voll' && f.parts.includes('ampel');
   return (
-    <section className="bk-comp" id={`bk-${c.id}`} aria-labelledby={`bkh-${c.id}`}>
+    <section className={`bk-comp${collapsed ? ' collapsed' : ''}`} id={`bk-${c.id}`} aria-labelledby={`bkh-${c.id}`}>
       <div className="bk-head">
+        <button type="button" className="bk-toggle" aria-expanded={!collapsed} aria-controls={`bkb-${c.id}`} aria-label={`Unterkompetenz ${c.id} ${collapsed ? 'ausklappen' : 'einklappen'}`} title={collapsed ? 'Ausklappen' : 'Einklappen'} onClick={onToggle}>
+          <span aria-hidden="true">{collapsed ? '▸' : '▾'}</span>
+        </button>
         <span className="no">{c.id}</span>
         <h3 id={`bkh-${c.id}`}><a href={hrefFor({ kind: 'competency', id: c.id, tab: 'ohne-ki' })}>{c.title}</a></h3>
         <Corner c={c} id={c.id} type="kompetenz" label="Gesamte Kompetenz" preview={c.statement} />
       </div>
+      <div className="bk-body" id={`bkb-${c.id}`} hidden={collapsed}>
+      {!collapsed && <>
       {has('info') && <InfoBlock c={c} ohne={modeAllowed(f, 'ohneki')} mit={modeAllowed(f, 'mitki')} ampelFull={ampelSel} />}
       {!has('info') && ampelSel && modeAllowed(f, 'mitki') && <div className="bk-sec mit"><Corner c={c} id={`${c.id}-mitki-beschreibung`} type="ki-beispiel" label="KI-Beschreibung (mit KI)" preview={c.withAI.explanation} ai="mit KI" /><h4><span className="tag">MIT KI</span>{c.withAI.headline} <AmpelBadge ampel={c.withAI.ampel} /></h4><AmpelBox ampel={c.withAI.ampel} full /></div>}
       {showEx && ohne.length > 0 && <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{ohne.length} Fachbeispiele</h4><MiniCards c={c} cards={ohne} ki={false} /></div>}
@@ -149,6 +155,8 @@ function Block({ c, view }: { c: Competency; view: 'voll' | 'beispiele' }) {
           {formatSel && !has('pruefung') && <p className="filter-scope" style={{ margin: '8px 0 0' }}>Formatfilter aktiv: „Prüfungsaufbau und KEL“ unter „Inhalte“ einblenden.</p>}
         </div>
       )}
+      </>}
+      </div>
     </section>
   );
 }
@@ -254,6 +262,8 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
   const { state, setFilters } = useStore();
   const f = state.filters;
   const [limit, setLimit] = useState(STEP);
+  const [collapsed, setCollapsed] = useState<Set<string>>(loadCollapsed);
+  useEffect(() => saveCollapsed(collapsed), [collapsed]);
   const [toolNote, setToolNote] = useState(false);
   const sentinel = useRef<HTMLDivElement>(null);
   const barRef = useRef<HTMLDivElement>(null);
@@ -289,6 +299,7 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
     const go = () => { const id = takePendingJump(); if (id) setTarget(id); };
     go(); window.addEventListener('bk-jump', go); return () => window.removeEventListener('bk-jump', go);
   }, []);
+  useEffect(() => { if (target) setCollapsed((s) => (s.has(target) ? setAllCollapsed(s, [target], false) : s)); }, [target]);
   const targetIdx = target ? list.items.findIndex((x) => x.c.id === target) : -1;
   const effLimit = Math.max(limit, targetIdx >= 0 ? targetIdx + STEP : 0);
   useEffect(() => {
@@ -302,6 +313,8 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
   const shown = list.items.slice(0, effLimit);
   let lastArea = '';
   const active = activeFilterCount(f);
+  const listIds = list.items.map((x) => x.c.id);
+  const nCollapsed = listIds.filter((id) => collapsed.has(id)).length;
   const GRADE_DOT = undefined;
   void GRADE_DOT; void subjects; void cardMatches; void modeAllowed; void FORMATS; void GRADE_BANDS;
 
@@ -317,7 +330,9 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
           <button className="seg-single" aria-pressed={toolNote} onClick={() => setToolNote((v) => !v)} title="Toolempfehlungen (in Vorbereitung)">Tools · folgt</button>
           <button className="btn small" onClick={() => { setLimit(Infinity); setTimeout(() => window.print(), 150); }}><Icon name="print" /> Drucken</button>
           <button className="btn small ghost" onClick={() => setFilters(emptyFilters())} disabled={active === 0}>Alle Filter zurücksetzen</button>
-          <span className="info" role="status">{list.items.length} Kompetenzen · {list.cards} Fachbeispiele{list.hidden ? ` · ${list.hidden} ohne passendes Beispiel ausgeblendet` : ''}</span>
+          <button type="button" className="btn small ghost" onClick={() => setCollapsed((s) => setAllCollapsed(s, listIds, true))} disabled={list.items.length === 0 || nCollapsed === list.items.length} title="Alle angezeigten Unterkompetenzen einklappen">Alle einklappen</button>
+          <button type="button" className="btn small ghost" onClick={() => setCollapsed((s) => setAllCollapsed(s, listIds, false))} disabled={nCollapsed === 0} title="Alle angezeigten Unterkompetenzen ausklappen">Alle ausklappen</button>
+          <span className="info" role="status">{list.items.length} Kompetenzen{nCollapsed > 0 ? ` (${nCollapsed} eingeklappt)` : ''} · {list.cards} Fachbeispiele{list.hidden ? ` · ${list.hidden} ohne passendes Beispiel ausgeblendet` : ''}</span>
         </div>
         <Toggles view={view} idp="" />
         {toolNote && <div className="notice info" style={{ margin: '8px 0 0' }} role="status">Toolempfehlungen sind für einen späteren Schritt vorgesehen. Dann lassen sich je Kompetenz Tools, Plattformen und Websites ein- und ausblenden. Bisher sind keine Inhalte hinterlegt.</div>}
@@ -326,11 +341,12 @@ export function Baukasten({ view }: { view: 'voll' | 'beispiele' }) {
       {list.items.length === 0 && <p className="empty">Keine Kompetenz passt zur Filterauswahl. Filter anpassen oder zurücksetzen.</p>}
       {shown.map(({ c }) => {
         const head = c.areaId !== lastArea ? (lastArea = c.areaId, areas.find((a) => a.id === c.areaId)!) : null;
+        const allOff = head ? list.items.filter((x) => x.c.areaId === c.areaId).every((x) => collapsed.has(x.c.id)) : false;
         return (
           <div key={c.id}>
-            {head && <h2 className="bk-area">{head.number} {head.name}</h2>}
-            {head && view === 'voll' && (!f.parts.length || f.parts.includes('info')) && <AreaInfo area={head} />}
-            <Block c={c} view={view} />
+            {head && <h2 className={`bk-area${allOff ? ' print-off' : ''}`}>{head.number} {head.name}</h2>}
+            {head && view === 'voll' && (!f.parts.length || f.parts.includes('info')) && <div className={allOff ? 'print-off' : undefined}><AreaInfo area={head} /></div>}
+            <Block c={c} view={view} collapsed={collapsed.has(c.id)} onToggle={() => setCollapsed((s) => toggleCollapsed(s, c.id))} />
           </div>
         );
       })}
