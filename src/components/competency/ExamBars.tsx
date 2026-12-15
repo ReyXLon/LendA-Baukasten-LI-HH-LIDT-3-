@@ -52,8 +52,8 @@ export function VariantBars({ vars, kel, withHelp = true, decorate, after }: {
           <article key={v.id} id={v.id} className={`xb xb-${k}${decorate ? decorate(v.id) : ''}`} aria-label={v.title}>
             <header className="xb-head"><span className="xb-tag">{s.tag}</span><h5 className="xb-title">{v.title}</h5><span className="xb-sub">{s.sub}</span>{after && <span className="xb-after">{after(v)}</span>}</header>
             <div className="xb-split">
-              <div><h6 className="xb-label">Material, Zugriff, Abfolge</h6><Rows v={v} labels={LEFT} /></div>
-              <div><h6 className="xb-label">Medium und Nachweis</h6><Rows v={v} labels={RIGHT} /></div>
+              <div><Rows v={v} labels={LEFT} /></div>
+              <div><Rows v={v} labels={RIGHT} /></div>
             </div>
             {k === 'kel-hybrid' && kel && <KelBlock kel={kel} />}
             {withHelp && <Umsetzungshilfe k={k} />}

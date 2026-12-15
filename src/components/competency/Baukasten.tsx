@@ -37,13 +37,13 @@ function MiniCards({ c, cards, ki }: { c: Competency; cards: ExampleCard[]; ki: 
     <div className="cards">
       {cards.map((e) => (
         <article key={e.id} id={e.id} className={`card${ki ? ' ki' : ''}`} aria-label={`${e.subject}, ${e.topic}`}>
-          <div className="card-head"><span className="fach">{e.subject}</span><span className="jg">{e.gradeOriginal}</span></div>
+          <div className="card-head"><span className="fach">{e.subject}</span><span className="jg">{e.gradeOriginal}</span><span className="card-act"><FeedbackButton label="" target={{ competencyId: c.id, elementId: e.id, elementType: ki ? 'fachbeispiel-ki' : 'fachbeispiel', elementLabel: `Fachbeispiel ${e.subject}: ${e.topic}`, subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI', preview: truncate(`${e.topic}. ${e.action}`, 280) }} /></span></div>
           <Level level={e.level} title={e.levelTitle} />
           <h5 className="thema" style={{ margin: 0 }}>{e.topic}</h5>
           <p className="act" style={{ margin: 0 }}>{e.action}</p>
           <div className="card-foot">
             <CurricularRef e={e} /><RevMark e={e} />
-            <span className="card-act"><FeedbackButton label="" target={{ competencyId: c.id, elementId: e.id, elementType: ki ? 'fachbeispiel-ki' : 'fachbeispiel', elementLabel: `Fachbeispiel ${e.subject}: ${e.topic}`, subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI', preview: truncate(`${e.topic}. ${e.action}`, 280) }} /></span>
+            
           </div>
         </article>
       ))}
