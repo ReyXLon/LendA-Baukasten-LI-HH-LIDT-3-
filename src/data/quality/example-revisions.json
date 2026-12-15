@@ -409,6 +409,18 @@
     "Schulischen KI-Dienst und Datenschutz klären"
    ]
   },
+  "2.2.1-ohneki-geschichte": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen eine Freigabe mit Leserechten für die richtige Personengruppe, eindeutige Dateinamen nach Muster und einen Satz zu Inhalt und Quelle je Link.",
+   "revised": {
+    "topic": "Quellensammlung teilen",
+    "action": "Lernende teilen eine Quellensammlung mit Leserechten für die richtige Gruppe, benennen die Dateien eindeutig nach vereinbartem Muster und ergänzen jeden Link um einen Satz zu Inhalt und Quelle; Ergebnis: Linkliste mit Kurzkommentaren und geprüfter Freigabe."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
   "2.2.1-ohneki-informatik": {
    "outcome": "revised",
    "problem": "P0",
@@ -445,6 +457,18 @@
     "Fachdidaktische Prüfung Philosophie"
    ]
   },
+  "2.2.2-mitki-physik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Kennzeichnung mit Prompts, Antwort und eigener Änderung, den angehängten Ausgabetext und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Literaturwert prüfen",
+    "action": "Lernende kennzeichnen einen von der KI genannten Literaturwert mit Prompt, Antwort und eigener Änderung, hängen den Ausgabetext an, belegen den Wert an einer echten Quelle und entscheiden begründet, ob und wofür sie KI für Literaturwerte nutzen, auch dagegen; Ergebnis: Tabelle mit Prüfvermerk, Anhang und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
   "2.2.2-mitki-religion": {
    "outcome": "revised",
    "problem": "P0",
@@ -455,6 +479,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Religion"
+   ]
+  },
+  "2.2.2-ohneki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen Angaben zu Texten und Bildern, ein Quellenverzeichnis aller Quellen und die sichtbare Trennung eigener und übernommener Gedanken.",
+   "revised": {
+    "topic": "Quellen für Bilder und Texte",
+    "action": "Lernende geben zu Texten und Bildern eines Vortrags Autor, Titel, Datum und Link an, legen ein Quellenverzeichnis aller Quellen an und trennen eigene Gedanken sichtbar von übernommenen Inhalten; Ergebnis: Verzeichnis zum Vortrag mit sichtbarer Trennung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
    ]
   },
   "2.2.2-ohneki-physik": {
@@ -649,6 +685,18 @@
     "Fachdidaktische Prüfung Biologie"
    ]
   },
+  "2.4.1-mitki-chemie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Bewertung der Formulierungsvorschläge an der Netiquette, die Begründung von Änderung oder Ablehnung und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Versuchsrückfrage verbessern",
+    "action": "Lernende lassen eine Rückfrage zu einem Versuch per KI verbessern, bewerten die Formulierungsvorschläge anhand der Netiquette und auf Eindeutigkeit, begründen, warum sie eine Variante ändern oder ablehnen, und entscheiden begründet, ob und wofür sie KI für Rückfragen nutzen, auch dagegen; Ergebnis: Vergleich beider Fassungen mit Begründung und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
+   ]
+  },
   "2.4.1-mitki-seminar": {
    "outcome": "revised",
    "problem": "P0",
@@ -709,6 +757,18 @@
     "Fachdidaktische Prüfung Physik"
    ]
   },
+  "2.4.4-ohneki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen zwei mögliche Deutungen, die Überarbeitung einer missverständlichen Formulierung und den Ersatz von Redewendungen und Kürzeln durch klare Wörter.",
+   "revised": {
+    "topic": "Symbole und Piktogramme",
+    "action": "Lernende testen Piktogramme einer Oberfläche an Mitlernenden, erklären zwei mögliche Deutungen eines Symbols, überarbeiten eine missverständliche Formulierung der Oberfläche für eine vielfältige Gruppe und ersetzen Redewendungen und Kürzel durch klare, einfache Wörter; Ergebnis: Tabelle missverständlicher Symbole mit überarbeiteten Texten."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
+   ]
+  },
   "2.5.1-mitki-biologie": {
    "outcome": "revised",
    "problem": "P0",
@@ -722,6 +782,18 @@
     "Nur erfundene Beispielfälle verwenden"
    ]
   },
+  "2.5.1-mitki-geschichte": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung der Chatbot-Auskünfte an der offiziellen Quelle, die Benennung nicht mitgeteilter persönlicher Daten und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Archivauskunft prüfen",
+    "action": "Lernende prüfen KI-Angaben zu Archivbeständen am Online-Archiv, indem sie Signaturen suchen, nennen, welche persönlichen Daten sie einem Chatbot bei Archivanfragen nicht mitteilen, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Protokoll auffindbar oder nicht mit Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
   "2.5.1-mitki-kunst": {
    "outcome": "revised",
    "problem": "P0",
@@ -732,6 +804,30 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Kunst"
+   ]
+  },
+  "2.5.1-mitki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Benennung nicht mitgeteilter persönlicher Daten und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Ticketberatung prüfen",
+    "action": "Lernende prüfen die Auskunft eines Beispiel-Chatbots zu Konzertkarten an der Veranstalterseite, nennen, welche persönlichen Daten sie einem Chatbot bei der Kartenbuchung nicht mitteilen, und entscheiden begründet, ob und wofür sie den Chatbot nutzen, auch dagegen; Ergebnis: Urteil mit Beleg und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "2.5.1-mitki-religion": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Benennung nicht mitgeteilter persönlicher Daten und die Entscheidung für oder gegen KI. Religionszugehörigkeit ist besonders schützenswert.",
+   "revised": {
+    "topic": "Bot-Auskunft zu Gemeinde",
+    "action": "Lernende prüfen die Auskunft eines Beispiel-Chatbots zu Gemeindeangeboten an der Gemeindeseite, nennen, welche persönlichen Daten sie einem Chatbot nicht mitteilen (z. B. Religionszugehörigkeit), und entscheiden begründet, ob und wofür sie den Chatbot nutzen, auch dagegen; Ergebnis: Abweichungsliste mit Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Religion"
    ]
   },
   "2.5.1-ohneki-biologie": {
@@ -778,6 +874,18 @@
     "Fachdidaktische Prüfung Chemie"
    ]
   },
+  "2.5.2-ohneki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen eine Kurzanleitung mit drei bis fünf Schritten, den Bericht mit Beispiel zu Gelungenem und Misslungenem und das sachliche Beantworten von Rückfragen mit Ergänzung.",
+   "revised": {
+    "topic": "Anleitung für ein Werkzeug",
+    "action": "Lernende schreiben eine Kurzanleitung zu einem Werkzeug mit drei bis fünf Schritten und Bildschirmfotos, berichten mit einem Beispiel, was gut und was schlecht funktionierte, beantworten Rückfragen sachlich und ergänzen die Anleitung; Ergebnis: getestete Anleitung mit Ergänzungen."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
+   ]
+  },
   "2.5.2-ohneki-kunst": {
    "outcome": "revised",
    "problem": "P0",
@@ -788,6 +896,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Kunst"
+   ]
+  },
+  "2.5.2-ohneki-seminar": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen eine Kurzanleitung mit drei bis fünf Schritten, den Bericht mit Beispiel und das sachliche Beantworten von Rückfragen mit Ergänzung der Anleitung.",
+   "revised": {
+    "topic": "Recherchewerkzeug vermitteln",
+    "action": "Lernende erstellen eine Kurzanleitung mit drei bis fünf Schritten zu einem Recherchewerkzeug, berichten mit einem Beispiel zu Suchstrategie und Stolperstellen, was gut und was schlecht funktionierte, beantworten Rückfragen sachlich und ergänzen die Anleitung; Ergebnis: Kurzanleitung mit Rückfragerunde und Ergänzungen."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Seminar"
    ]
   },
   "2.5.3-mitki-chemie": {
@@ -827,6 +947,18 @@
     "Übungsmodus bereitstellen"
    ]
   },
+  "3.1.1-mitki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Festlegung eigener Ideen vor dem KI-Einsatz mit Kennzeichnung der KI-Ideen, die Begründung mit zwei Kriterien und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Logoentwürfe vergleichen",
+    "action": "Lernende legen eigene Logoideen vor dem KI-Einsatz fest, lassen KI Entwürfe erzeugen und kennzeichnen diese, vergleichen sie mit den eigenen nach Wirkung und Aufwand, begründen mit zwei Kriterien, warum sie eine Idee übernehmen oder verwerfen, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Kriterientabelle mit gekennzeichneten KI-Ideen und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
+   ]
+  },
   "3.1.1-ohneki-chemie": {
    "outcome": "revised",
    "problem": "P0",
@@ -837,6 +969,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "3.1.1-ohneki-religion": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen denselben Entwurf in zwei Werkzeugen mit Wirkung und Aufwand, zwei verbessernde Funktionen und die Begründung mit Ziel und Zielgruppe.",
+   "revised": {
+    "topic": "Bild zu einem Psalm",
+    "action": "Lernende erproben denselben Entwurf eines Bildes zu einem Psalm in zwei Werkzeugen (Bildbearbeitung und Textsatz) und notieren Wirkung und Aufwand, benennen zwei Funktionen, die ihre Gestaltungsidee verbessern, und begründen die Werkzeugwahl mit Ziel und Zielgruppe; Ergebnis: Bild mit kurzer Begründung der Werkzeugwahl."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Religion"
    ]
   },
   "3.1.2-mitki-informatik": {
@@ -911,6 +1055,18 @@
     "Fachdidaktische Prüfung Philosophie"
    ]
   },
+  "3.1.3-mitki-biologie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen jede Änderung mit Testergebnis vorher und nachher, einen benannten Fehler samt Gegenmaßnahme und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Fachhelfer prüfen und ändern",
+    "action": "Lernende testen einen Fachhelfer mit Fangfragen zum Stoffwechsel, ändern den Auftrag und testen erneut, protokollieren jede Änderung mit Testergebnis vorher und nachher, benennen einen Fehler des Fachhelfers mit Gegenmaßnahme und entscheiden begründet, ob und wofür sie ihn nutzen, auch dagegen; Ergebnis: Protokoll mit Wirkung, Fehler, Gegenmaßnahme und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
   "3.1.3-mitki-chemie": {
    "outcome": "revised",
    "problem": "P0",
@@ -957,6 +1113,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
+  "3.1.3-mitki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen jede Änderung mit Testergebnis, einen benannten Fehler samt Gegenmaßnahme und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Assistenten ändern und testen",
+    "action": "Lernende ändern den Auftrag eines Assistenten, führen dieselben Prüffragen vorher und nachher durch, protokollieren jede Änderung mit Testergebnis, benennen einen Fehler des Assistenten mit Gegenmaßnahme und entscheiden begründet, ob und wofür sie ihn nutzen, auch dagegen; Ergebnis: Testprotokoll mit Urteil, Fehler und Gegenmaßnahme."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
    ]
   },
   "3.1.3-mitki-musik": {
@@ -1092,6 +1260,18 @@
     "Prüffragen sensibel auswählen"
    ]
   },
+  "3.2.1-mitki-biologie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen KI-Feedback erst nach der eigenen Fassung, die Benennung umgesetzter Hinweise mit Grund und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Bericht auf Lesbarkeit prüfen",
+    "action": "Lernende schreiben zuerst ihren Beobachtungsbericht, holen erst danach KI-Feedback zur Lesbarkeit ein, kontrollieren Fachaussagen selbst, benennen, welche KI-Hinweise sie umgesetzt haben und warum, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Bericht mit Änderungsvermerk und Begründung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
   "3.2.1-mitki-informatik": {
    "outcome": "revised",
    "problem": "P0",
@@ -1114,6 +1294,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "3.2.1-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen nachvollziehbare Vereinheitlichung und die getrennte Ablage von Arbeitsdatei und Export mit Quellenangabe.",
+   "revised": {
+    "topic": "Länderporträt zusammenführen",
+    "action": "Lernende führen Karte, Diagramm, Foto und Text zu einem Länderporträt zusammen, vereinheitlichen Schrift und Bildformat nachvollziehbar, legen Arbeitsdatei und Export getrennt ab und nennen die Quellen; Ergebnis: Porträt mit Quellenangabe und getrennter Ablage."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
    ]
   },
   "3.2.1-ohneki-informatik": {
@@ -1169,6 +1361,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
+  "3.2.2-ohneki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Prüfung eines übernommenen Inhalts mit einer zweiten Quelle, geänderte Inhalte mit Vermerk und die Begründung (übernommen, geändert, verworfen).",
+   "revised": {
+    "topic": "Fremde Vorlage überarbeiten",
+    "action": "Lernende prüfen einen übernommenen Inhalt einer fremden Vorlage mit einer zweiten Quelle, ändern ihn für ihr Ziel, vermerken jede Änderung und begründen für jede Stelle, ob sie übernommen, geändert oder verworfen wurde; Ergebnis: Endfassung mit Änderungsliste und Begründung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
    ]
   },
   "3.3.1-mitki-biologie": {
@@ -1305,6 +1509,19 @@
     "Schulregel zur KI-Nutzung muss vorliegen"
    ]
   },
+  "3.3.4-mitki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Einordnung mit verlässlicher Quelle statt KI-Antworten, den Vermerk mit Prompts, Antworten und Änderungen und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Karten kennzeichnen",
+    "action": "Lernende belegen jede Einordnung einer KI-Regel mit einer verlässlichen Quelle statt mit KI-Antworten, kennzeichnen KI-gestützte Auswertungen in einem Kartenprodukt mit einem Vermerk zu Prompts, Antworten und Änderungen und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Produkt mit Vermerk und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie",
+    "Rechtliche Aussagen von der Lehrkraft prüfen"
+   ]
+  },
   "3.3.4-ohneki-informatik": {
    "outcome": "revised",
    "problem": "P0",
@@ -1353,6 +1570,19 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "4.1.2-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen einen Schutzplan mit mindestens vier Maßnahmen für ein Übungskonto, zwei eingerichtete Maßnahmen mit Zuständigkeit und Rhythmus und einen Kontrollschritt mit Widerspruchsweg.",
+   "revised": {
+    "topic": "Gemeinsames Kartenprojekt",
+    "action": "Lernende entwickeln einen Schutzplan mit mindestens vier Maßnahmen für ein Übungskonto zu einem gemeinsamen Kartenprojekt, richten zwei Maßnahmen ein (z. B. Zugriffsrechte) und legen Zuständigkeit und Rhythmus fest und planen für eine automatische Entscheidung einen Kontrollschritt mit Widerspruchsweg; Ergebnis: Schutzplan mit Rechtetabelle und Zuständigkeiten."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie",
+    "Übungskonto bereitstellen"
    ]
   },
   "4.1.2-ohneki-musik": {
@@ -1517,6 +1747,19 @@
     "Übungsanwendung bereitstellen"
    ]
   },
+  "4.2.2-ohneki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die festgehaltene Begrenzung, die Begründung des Datenbedarfs und die Einstellung der Sichtbarkeit eines Übungsprofils.",
+   "revised": {
+    "topic": "Berechtigungen prüfen",
+    "action": "Lernende begrenzen in einer Übungs-App Berechtigungen und halten die Änderung fest, begründen, welche Daten die App für ihren Zweck braucht, und stellen die Sichtbarkeit eines Übungsprofils auf das nötige Maß ein; Ergebnis: Liste Erlaubt oder Verweigert mit Begründung und Profileinstellung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik",
+    "Übungsanwendung bereitstellen"
+   ]
+  },
   "4.2.3-mitki-englisch": {
    "outcome": "revised",
    "problem": "P0",
@@ -1527,6 +1770,19 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Englisch",
+    "Übungsgerät bereitstellen"
+   ]
+  },
+  "4.2.3-mitki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Kennzeichnung KI-stammender Schritte im Protokoll und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Hinweise zur Standortfreigabe",
+    "action": "Lernende prüfen KI-Hinweise zu Standortfreigaben am Einstellungsmenü des Übungsgeräts, führen die Schritte aus, kennzeichnen im Protokoll, welche Schritte aus KI-Hinweisen stammen, und entscheiden begründet, ob und wofür sie KI für Einstellungen nutzen, auch dagegen; Ergebnis: Korrekturliste mit gekennzeichneten KI-Schritten und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie",
     "Übungsgerät bereitstellen"
    ]
   },
@@ -1541,6 +1797,19 @@
    "problem": "P2",
    "reason": "Geprüft: Freigaben der Musik-Software sind fachspezifischer Gegenstand. Die Handlung ist durch die Kompetenz vorgegeben.",
    "openChecks": []
+  },
+  "4.2.3-mitki-physik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung am Einstellungsmenü des Übungsgeräts, die Kennzeichnung KI-stammender Schritte und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Empfehlung zur Firmware",
+    "action": "Lernende prüfen KI-Empfehlungen zur Geräte-Firmware am Herstellerhinweis und am Einstellungsmenü des Übungsgeräts, kennzeichnen im Protokoll, welche Schritte aus KI-Hinweisen stammen, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Protokoll mit Urteil und gekennzeichneten KI-Schritten."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik",
+    "Übungsgerät bereitstellen"
+   ]
   },
   "4.2.3-ohneki-geographie": {
    "outcome": "revised",
@@ -1621,6 +1890,18 @@
     "Fachdidaktische Prüfung Informatik"
    ]
   },
+  "4.2.4-mitki-kunst": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung von Altersgrenze und Kostenmodell, die Begründung der Prüfung am Original und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Bedingungen eines Bild-KI-Dienstes",
+    "action": "Lernende prüfen Altersgrenze, Kostenmodell und Rechte eines fiktiven Bild-KI-Dienstes in den Nutzungsbedingungen, begründen, warum KI-Auskünfte zu Verbraucherfragen am Original geprüft werden, und entscheiden begründet, ob und wofür sie den Dienst nutzen, auch dagegen; Ergebnis: Entscheidungsnotiz mit Fundstellen."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Kunst"
+   ]
+  },
   "4.2.4-ohneki-geographie": {
    "outcome": "revised",
    "problem": "P0",
@@ -1655,6 +1936,32 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Seminar"
+   ]
+  },
+  "4.3.2-mitki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen nur erfundene Profile statt eigener Gesundheitsdaten, die Begründung übernommener und verworfener Vorschläge und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Pausenpläne prüfen",
+    "action": "Lernende geben nur erfundene Profile statt eigener Gesundheitsdaten in die KI ein, prüfen KI-Vorschläge für Pausenpläne an Ergonomie-Regeln, begründen, welchen Vorschlag sie übernehmen und welchen nicht, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Prüfprotokoll mit Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik",
+    "Nur erfundene Beispielprofile verwenden"
+   ]
+  },
+  "4.3.2-mitki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen nur erfundene Profile statt eigener Gesundheitsdaten, die Begründung übernommener und verworfener Vorschläge und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Lautstärkeempfehlungen prüfen",
+    "action": "Lernende geben nur erfundene Profile statt eigener Gesundheitsdaten ein, prüfen automatische Lautstärkeempfehlungen an eigenen Messwerten, begründen, welche Empfehlung sie übernehmen und welche nicht, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Abgleichprotokoll mit Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik",
+    "Nur erfundene Beispielprofile verwenden"
    ]
   },
   "5.1.1-mitki-geschichte": {
@@ -1945,6 +2252,30 @@
     "Fachdidaktische Prüfung Deutsch"
    ]
   },
+  "5.2.1-ohneki-seminar": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen dieselbe Aufgabe mit zwei Werkzeugen und Vergleich, fünf Werkzeuge in Kategorien und die Kombination zweier Werkzeuge mit benannter Übergabe.",
+   "revised": {
+    "topic": "Projektergebnis aufbereiten",
+    "action": "Lernende lösen dieselbe Aufgabe zur Aufbereitung eines Projektergebnisses mit zwei Werkzeugen und vergleichen die Ergebnisse, ordnen fünf Werkzeuge nach Funktion in Kategorien und kombinieren zwei Werkzeuge (Auswertung und Textverarbeitung) zu einem Ergebnis, wobei sie die Übergabe benennen; Ergebnis: Ergebnisbericht mit Werkzeugvergleich."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Seminar"
+   ]
+  },
+  "5.2.2-mitki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Kennzeichnung der KI-Vorschläge in der Kriterienliste, die Begründung übernommener oder gestrichener Kriterien und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Kriterien Kartenwerkzeug",
+    "action": "Lernende kennzeichnen KI-Kriterien für Kartenwerkzeuge in ihrer Kriterienliste, testen sie an einer Beispielkarte, begründen, welche Kriterien sie übernommen oder gestrichen haben, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: bewertete Kriterien mit Kennzeichnung und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
   "5.2.2-mitki-kunst": {
    "outcome": "revised",
    "problem": "P0",
@@ -2039,6 +2370,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "5.2.3-mitki-deutsch": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen den Abgleich der KI-Empfehlungen mit der eigenen Kriterienmatrix, die Benennung der Passungslücke und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Belege für KI-Empfehlungen",
+    "action": "Lernende gleichen KI-Empfehlungen für ein Schreibwerkzeug mit ihrer eigenen Kriterienmatrix ab, kontrollieren Aussagen auf Belege, benennen, wo die Empfehlung nicht zur Aufgabe passt, und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Prüfliste mit Passung und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
    ]
   },
   "5.2.3-mitki-kunst": {
@@ -2329,6 +2672,18 @@
     "Fachdidaktische Prüfung Englisch"
    ]
   },
+  "5.3.2-mitki-informatik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Übernahme nur begründeter Hinweise, den Test mit einer realen Person und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Rückmeldung zur Anleitung",
+    "action": "Lernende prüfen die KI-Rückmeldung zu ihrer Anleitung, übernehmen nur begründete Hinweise und schließen damit Lücken, lassen die überarbeitete Anleitung von einer realen Person testen und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Liste geschlossener Lücken mit Testrückmeldung und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Informatik"
+   ]
+  },
   "5.3.2-mitki-kunst": {
    "outcome": "revised",
    "problem": "P0",
@@ -2600,6 +2955,18 @@
     "Fachdidaktische Prüfung Deutsch"
    ]
   },
+  "5.4.2-mitki-geschichte": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung am Fächerplan, den Verzicht auf personenbezogene Daten und fremde Dokumente und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Gliederung des Quellenordners",
+    "action": "Lernende prüfen eine KI-Gliederung ihres Quellenordners an ihrem Fächerplan, geben dafür keine personenbezogenen Daten oder fremde Dokumente in den KI-Dienst, kontrollieren Zuordnungen am Material und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: korrigierte Ordnung mit Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geschichte"
+   ]
+  },
   "5.4.2-mitki-kunst": {
    "outcome": "revised",
    "problem": "P0",
@@ -2610,6 +2977,30 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Kunst"
+   ]
+  },
+  "5.4.2-mitki-physik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Prüfung am Fächerplan, den Verzicht auf personenbezogene Daten und fremde Dokumente und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Benennung von Protokollen",
+    "action": "Lernende prüfen KI-Vorschläge zur Benennung ihrer Messprotokolle an ihrem Fächerplan, geben dafür keine personenbezogenen Daten oder fremde Dokumente in den KI-Dienst, wenden die Vorschläge an und entscheiden begründet, ob und wofür sie KI dafür nutzen, auch dagegen; Ergebnis: Namensregel mit Begründung und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "5.4.2-ohneki-deutsch": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen eine Ordner- und Namensstruktur für mindestens drei Fächer, verknüpfte Notizen mit Quellen und Aufgaben und eine Wiederholungsplanung mit festen Terminen.",
+   "revised": {
+    "topic": "Textfassungen ablegen",
+    "action": "Lernende legen eine Ordner- und Namensstruktur für mindestens drei Fächer an, legen Entwürfe, Quellen und Fassungen darin ab, verknüpfen Notizen mit Quellen und Aufgaben und planen eine Wiederholung mit festen Terminen; Ergebnis: geordneter Ordner mit Verknüpfungen und Wiederholungsplan."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
    ]
   },
   "5.5.1-mitki-chemie": {
@@ -2684,6 +3075,18 @@
     "Fachdidaktische Prüfung Geschichte"
    ]
   },
+  "5.5.2-mitki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Unterscheidung fester Regeln von gelernten Mustern, die Benennung des von außen nicht Erkennbaren und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "Musikempfehlungen",
+    "action": "Lernende untersuchen Musikempfehlungen bei geänderten Eingaben, unterscheiden feste Regeln (z. B. Genrefilter) von gelernten Mustern, benennen, was sich von außen nicht erkennen lässt, und entscheiden begründet, ob und wofür sie Empfehlungssysteme nutzen, auch dagegen; Ergebnis: Beschreibung von Vorschlagsmustern mit Unklarem und Entscheidung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
   "5.5.2-ohneki-biologie": {
    "outcome": "kept",
    "problem": "P2",
@@ -2700,6 +3103,48 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "5.5.2-ohneki-geographie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Regeln einer Funktion in eigenen Worten, die Erkennung von Bedingung und Wiederholung und die Darstellung als Ablaufplan oder Wenn-dann-Sätze.",
+   "revised": {
+    "topic": "Warnanzeige und Bedingung",
+    "action": "Lernende beschreiben die Regeln einer Warnanzeige in eigenen Worten, spielen Beispiele durch, erkennen darin eine Bedingung und eine Wiederholung und stellen das Beobachtete als Wenn-dann-Sätze oder Ablaufplan dar; Ergebnis: Wenn-dann-Regeln mit markierter Bedingung und Wiederholung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Geographie"
+   ]
+  },
+  "5.5.2-ohneki-informatik": {
+   "outcome": "kept",
+   "problem": "P2",
+   "reason": "Geprüft: Das Beispiel nennt Regeln einer Sortierfunktion, Wenn-dann-Sätze und Ablaufplan und deckt die Indikatoren ab. Die Erkennung von Bedingung und Wiederholung ist über die Sortierfunktion informatiknah gegeben.",
+   "openChecks": []
+  },
+  "5.5.2-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Regeln einer Funktion in eigenen Worten, die Erkennung von Bedingung und Wiederholung und die Darstellung als Ablaufplan oder Wenn-dann-Sätze.",
+   "revised": {
+    "topic": "Wiederholungen in Musiksoftware",
+    "action": "Lernende beschreiben die Regeln einer Wiederholungsfunktion in einer Musikanwendung in eigenen Worten, erkennen an Beispielen eine Bedingung und eine Wiederholung und stellen das Beobachtete als Ablaufplan oder in Wenn-dann-Sätzen dar; Ergebnis: Ablaufskizze mit markierter Bedingung und Wiederholung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "5.5.2-ohneki-physik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Regeln einer Funktion in eigenen Worten, die Erkennung von Bedingung und Wiederholung und die Darstellung als Ablaufplan oder Wenn-dann-Sätze.",
+   "revised": {
+    "topic": "Sensor-Schalter",
+    "action": "Lernende beschreiben die Regeln eines Sensor-Schalters in eigenen Worten, erkennen an Beispielen eine Bedingung und eine Wiederholung (z. B. wiederholte Messung) und stellen das Beobachtete in Wenn-dann-Regeln oder als Ablaufplan dar; Ergebnis: Regeltabelle mit markierter Bedingung und Wiederholung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Physik"
    ]
   },
   "5.5.3-mitki-biologie": {
@@ -2871,6 +3316,18 @@
     "Fachdidaktische Prüfung Biologie"
    ]
   },
+  "6.1.1-ohneki-englisch": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen drei Gestaltungsmittel mit Fachbegriffen, den Beleg der Wirkung und das Urteil sachgerecht oder lenkend.",
+   "revised": {
+    "topic": "Werbeclip: Bild und Ton",
+    "action": "Lernende analysieren einen englischen Werbeclip, benennen drei Gestaltungsmittel mit Fachbegriffen (z. B. cut, soundtrack, caption), belegen die Wirkung eines Mittels am Material und begründen, ob die Gestaltung sachgerecht oder lenkend ist; Ergebnis: Wirkungstabelle mit Belegen und Urteil."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Englisch"
+   ]
+  },
   "6.1.1-ohneki-informatik": {
    "outcome": "revised",
    "problem": "P0",
@@ -3016,6 +3473,18 @@
     "Fachdidaktische Prüfung Informatik"
    ]
   },
+  "6.1.2-ohneki-kunst": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen drei Unterschiede als Beobachtung, jede Ursache als begründete Vermutung mit Grund und fehlende Themen mit Suchweg.",
+   "revised": {
+    "topic": "Bildersuche vergleichen",
+    "action": "Lernende vergleichen Bildtreffer zu einem Begriff aus zwei Suchen, halten drei Unterschiede (z. B. gezählte Motive) als Beobachtung fest, kennzeichnen jede Ursache als begründete Vermutung mit Grund und benennen, welche Motive fehlen könnten und wie sie diese suchen; Ergebnis: Tabelle mit Beobachtung, Vermutung und Suchplan."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Kunst"
+   ]
+  },
   "6.1.2-ohneki-musik": {
    "outcome": "revised",
    "problem": "P0",
@@ -3038,6 +3507,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Physik"
+   ]
+  },
+  "6.1.2-ohneki-religion": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen drei Unterschiede als Beobachtung, jede Ursache als begründete Vermutung mit Grund und fehlende Themen mit Suchweg.",
+   "revised": {
+    "topic": "Treffer zu Glaubensfragen",
+    "action": "Lernende vergleichen Trefferlisten zu einer Glaubensfrage, halten drei Unterschiede (z. B. Anbieterarten) als Beobachtung fest, kennzeichnen jede Ursache als begründete Vermutung mit Grund und benennen, welche Sichtweisen fehlen könnten und wie sie diese suchen; Ergebnis: Protokoll mit Beobachtung, markierten Vermutungen und Suchplan."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Religion"
    ]
   },
   "6.1.3-mitki-geographie": {
@@ -3088,6 +3569,18 @@
     "Fachdidaktische Prüfung Religion"
    ]
   },
+  "6.1.3-ohneki-biologie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen ein belegtes Rollenbild mit mindestens drei Beispielen, eine mögliche Wirkung auf Selbstbild oder Meinung und drei begründete Umgangsregeln.",
+   "revised": {
+    "topic": "Körperideale und Gesundheit",
+    "action": "Lernende belegen ein Körperideal in Beiträgen durch Auszählen von mindestens drei Beispielen, vergleichen es mit biologischen Daten, benennen eine mögliche Wirkung auf Selbstbild oder Meinung und formulieren drei konkrete Umgangsregeln mit Begründung; Ergebnis: Urteil zur Wirkung mit Umgangsregeln."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Biologie"
+   ]
+  },
   "6.1.3-ohneki-musik": {
    "outcome": "revised",
    "problem": "P0",
@@ -3098,6 +3591,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Musik"
+   ]
+  },
+  "6.1.3-ohneki-philosophie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen ein belegtes Rollenbild mit mindestens drei Beispielen und drei begründete Umgangsregeln. Das Beispiel endete beim Pro-Kontra-Urteil.",
+   "revised": {
+    "topic": "Schönheitsideale und Selbstbild",
+    "action": "Lernende belegen ein Schönheitsideal in Beiträgen durch Auszählen von mindestens drei Beispielen, sammeln Begründungen, benennen eine mögliche Wirkung auf das Selbstbild und formulieren drei konkrete Umgangsregeln mit Begründung; Ergebnis: Pro-Kontra-Urteil zur Wirkung mit Umgangsregeln."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Philosophie"
    ]
   },
   "6.2.1-mitki-kunst": {
@@ -3281,6 +3786,30 @@
     "Fachdidaktische Prüfung Physik"
    ]
   },
+  "6.2.3-ohneki-chemie": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen die Rückverfolgung zur Quelle mit Verbreitungsweg, die Unterscheidung von Information, Meinung und Aufruf und den Vergleich zweier Beteiligungswege.",
+   "revised": {
+    "topic": "Emotionalisierte Umweltmeldung",
+    "action": "Lernende verfolgen die Aussage einer emotionalisierten Umweltmeldung zur Quelle zurück und beschreiben den Verbreitungsweg, unterscheiden Information, Meinung und Aufruf, trennen Behauptungen von Belegen und vergleichen zwei Beteiligungswege nach Aufwand und Einflussmöglichkeit; Ergebnis: Tabelle mit Verbreitungsweg, Einordnung und Wegevergleich."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Chemie"
+   ]
+  },
+  "6.2.4-mitki-deutsch": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die KI-Indikatoren verlangen die Erläuterung, warum visuelle Erkennung unzuverlässig ist, die Bewertung des Erkennungswerkzeugs als Hinweis und die Entscheidung für oder gegen KI.",
+   "revised": {
+    "topic": "KI-Meldung prüfen",
+    "action": "Lernende prüfen eine fiktive KI-erzeugte Meldung, indem sie Quellenangaben nachsuchen, erläutern, warum visuelle Erkennung unzuverlässig ist und Herkunftschecks zentral bleiben, bewerten die Ausgabe eines Erkennungswerkzeugs als Hinweis, nicht als Beweis, und entscheiden begründet, ob und wofür sie KI nutzen, auch dagegen; Ergebnis: Entscheidung: zurückstellen, prüfen oder melden, mit Begründung."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Deutsch"
+   ]
+  },
   "6.2.4-mitki-geographie": {
    "outcome": "revised",
    "problem": "P1",
@@ -3366,6 +3895,18 @@
    },
    "openChecks": [
     "Fachdidaktische Prüfung Mathematik"
+   ]
+  },
+  "6.2.4-ohneki-musik": {
+   "outcome": "revised",
+   "problem": "P0",
+   "reason": "Die Indikatoren verlangen einen protokollierten Herkunftscheck, die Begründung zu „Fehler im Bild suchen“ und die begründete dreiwertige Entscheidung.",
+   "revised": {
+    "topic": "Audio-Statement prüfen",
+    "action": "Lernende prüfen ein fiktives Audio-Statement einer erfundenen Sängerin mit einem Herkunftscheck und protokollieren ihn, begründen, warum „Fehler im Bild suchen“ (hier: Hören auf Auffälligkeiten) allein nicht reicht, und entscheiden begründet: Weitergabe zurückstellen, weiter prüfen oder melden; Ergebnis: Protokoll mit Entscheidung und nächstem Schritt."
+   },
+   "openChecks": [
+    "Fachdidaktische Prüfung Musik"
    ]
   },
   "6.2.4-ohneki-physik": {
