@@ -38,7 +38,7 @@ export function App() {
     if (narrow()) setPrefs({ filterOpen: false });
     if ((route.kind !== 'competency' || !route.example) && !jumpedRecently()) window.scrollTo({ top: 0 });
     const title = route.kind === 'competency' ? `${route.id} ${competencyById.get(route.id)?.title}` : route.kind === 'area' ? areaById.get(route.id)?.name : route.kind === 'group' ? groupById.get(route.id)?.title : '';
-    document.title = `${title ? title + ' · ' : ''}LendA-Baukasten · v0.6 · Entwicklungsstand`;
+    document.title = `${title ? title + ' · ' : ''}LendA-Baukasten · v0.6.1 · Entwicklungsstand`;
     document.getElementById('main')?.focus({ preventScroll: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [route.kind, (route as { id?: string }).id]);

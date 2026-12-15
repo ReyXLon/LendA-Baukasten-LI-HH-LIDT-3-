@@ -20,8 +20,9 @@ export interface CurricularRecord {
   gegenstand?: LevelStatus;
 }
 
+/** v0.6.1: `explicit` = der Plan nennt die digitale Kompetenz oder den KMK-Bereich ausdrücklich; `semantic` = semantisch begründet, Fundstelle am Original, menschliche Prüfung offen. */
 /** Drei Bezugsebenen (A2), nicht voneinander abgeleitet. `verified` = am Original belegt, `to-check` = Bezug noch zu prüfen, `unavailable` = Referenz nicht verfügbar, `open` = Bezug noch offen. */
-export type LevelStatus = 'verified' | 'plausible' | 'to-check' | 'unavailable' | 'open';
+export type LevelStatus = 'verified' | 'explicit' | 'semantic' | 'plausible' | 'to-check' | 'unavailable' | 'open';
 export interface CurricularLevels { digital: LevelStatus; fachlich: LevelStatus; gegenstand: LevelStatus }
 
 export interface Provenance {
@@ -58,3 +59,8 @@ export interface KiRules { contexts: Record<AiContextId, AiContext>; redCase: { 
 export interface Rubric { id: string; criterion: string; levels: [string, string, string, string]; evidence: string[]; notRated: string }
 export interface PilotEntry { alignment: Alignment; eignung: Eignung; ki: KiRules; rubrics: Rubric[] }
 export interface PilotFile { schemaVersion: 1; pilots: Record<string, PilotEntry> }
+
+/* ---- v0.6.1: semantisch begründete Zuordnungen (semantic-links.json) ---- */
+export interface SemanticRef { doc: string; dim: 'digital' | 'fachlich' | 'gegenstand'; quote: string; label: string; explicit: boolean; page: number }
+export interface SemanticExample { digital: string[]; fachlich: string[]; gegenstand: string[]; confidence: 'hoch' | 'mittel' | 'niedrig'; rationale: string }
+export interface SemanticFile { schemaVersion: 1; documents: Record<string, { id: string; title: string; publisher: string; stand: string; scope: string; url: string }>; refs: Record<string, SemanticRef>; examples: Record<string, SemanticExample> }

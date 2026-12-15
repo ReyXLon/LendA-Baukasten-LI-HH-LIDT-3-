@@ -10,95 +10,112 @@
  "beibehalten": 14,
  "bezugsebenen": {
   "digital": {
+   "open": 1616,
    "verified": 280,
-   "plausible": 2,
-   "open": 1668
+   "explicit": 41,
+   "semantic": 11,
+   "plausible": 2
   },
   "fachlich": {
-   "to-check": 280,
-   "open": 1670,
-   "verified": 0
+   "open": 1625,
+   "to-check": 276,
+   "semantic": 49
   },
   "gegenstand": {
-   "open": 1950,
-   "verified": 0
+   "open": 1937,
+   "semantic": 13
   }
  },
  "jeFach": {
   "Informatik": {
    "verified": 20,
    "plausible": 0,
-   "open": 110
+   "semantisch": 3,
+   "offen": 107
   },
   "Englisch": {
    "verified": 1,
    "plausible": 0,
-   "open": 129
+   "semantisch": 11,
+   "offen": 118
   },
   "Deutsch": {
    "verified": 4,
    "plausible": 0,
-   "open": 126
+   "semantisch": 14,
+   "offen": 112
   },
   "Mathematik": {
    "verified": 35,
    "plausible": 0,
-   "open": 95
+   "semantisch": 0,
+   "offen": 95
   },
   "Physik": {
    "verified": 77,
    "plausible": 2,
-   "open": 51
+   "semantisch": 0,
+   "offen": 51
   },
   "Philosophie": {
    "verified": 3,
    "plausible": 0,
-   "open": 127
+   "semantisch": 0,
+   "offen": 127
   },
   "PGW / AuB": {
    "verified": 0,
    "plausible": 0,
-   "open": 130
+   "semantisch": 7,
+   "offen": 123
   },
   "Religion": {
    "verified": 0,
    "plausible": 0,
-   "open": 130
+   "semantisch": 15,
+   "offen": 115
   },
   "Kunst": {
    "verified": 1,
    "plausible": 0,
-   "open": 129
+   "semantisch": 0,
+   "offen": 129
   },
   "Musik": {
    "verified": 0,
    "plausible": 0,
-   "open": 130
+   "semantisch": 8,
+   "offen": 122
   },
   "Geschichte": {
    "verified": 2,
    "plausible": 0,
-   "open": 128
+   "semantisch": 0,
+   "offen": 128
   },
   "Geographie": {
    "verified": 17,
    "plausible": 0,
-   "open": 113
+   "semantisch": 0,
+   "offen": 113
   },
   "Biologie": {
    "verified": 52,
    "plausible": 0,
-   "open": 78
+   "semantisch": 0,
+   "offen": 78
   },
   "Chemie": {
    "verified": 54,
    "plausible": 0,
-   "open": 76
+   "semantisch": 0,
+   "offen": 76
   },
   "Seminar": {
    "verified": 14,
    "plausible": 0,
-   "open": 116
+   "semantisch": 0,
+   "offen": 116
   }
  }
 }

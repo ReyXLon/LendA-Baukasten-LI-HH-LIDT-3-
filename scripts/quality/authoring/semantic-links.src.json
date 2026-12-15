@@ -1,0 +1,1245 @@
+{
+ "schemaVersion": 1,
+ "refs": {
+  "en-textmedien": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "Sachtexte in Form von Zeitungsartikeln, Informationstexten sowie Aufsätzen zu bestimmten Themen werden als Informationsquelle genutzt und in höheren Klassen auch ihre Funktion und Wirkung thematisiert",
+   "label": "Text- und Medienkompetenz: Sachtexte als Informationsquelle, Funktion und Wirkung",
+   "explicit": false
+  },
+  "en-zeitung": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "erkennen die wichtigsten Punkte in klar strukturierten Zeitungsartikeln und Berichten, die sich mit aktuellen Problemen beschäftigen und in denen bestimmte Standpunkte oder Sichtweisen vertreten werden",
+   "label": "Leseverstehen: Zeitungsartikel mit Standpunkten und Sichtweisen",
+   "explicit": false
+  },
+  "en-erschliessen": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "setzen grundlegende Texterschließungsverfahren ein, um die Wirkung und Funktion von authentischen Texten zu erkunden",
+   "label": "Umgang mit Texten und anderen Medien: Wirkung und Funktion authentischer Texte",
+   "explicit": false
+  },
+  "en-markieren": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "gegenstand",
+   "quote": "markieren inhaltlich oder stilistisch wichtige Passagen und strukturieren die entnommenen Informationen",
+   "label": "Umgang mit Texten und anderen Medien: Passagen markieren und strukturieren",
+   "explicit": false
+  },
+  "en-digital": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "digital",
+   "quote": "ihre Leistungsfähigkeit und Angemessenheit im Unterricht untersucht und thematisiert, wobei insbesondere auf die kulturell geprägten Aspekte von Kommunikation eingegangen wird",
+   "label": "Fachbezogene digitale Kompetenz: Leistungsfähigkeit und Angemessenheit digitaler Werkzeuge",
+   "explicit": false
+  },
+  "en-werbung": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "erfassen in groben Zügen authentisches oder geringfügig adaptiertes Material (z. B. Werbespots, Videoclips, Filme, Filmsequenzen, Hörtexte, Podcasts)",
+   "label": "Hör-Sehverstehen: Werbespots und Videoclips",
+   "explicit": false
+  },
+  "en-vielfalt": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "Der Englischunterricht trägt dazu bei, Unterschiede nicht zu leugnen oder zu nivellieren, sondern sie zu akzeptieren und Diversität als Bereicherung zu empfinden",
+   "label": "Interkulturelle Kompetenz: Unterschiede und Diversität",
+   "explicit": false
+  },
+  "en-missverst": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "räumen in einfachen realen oder digitalen Begegnungssituationen mögliche Missverständnisse aus und gehen konstruktiv mit Konflikten um",
+   "label": "Interkulturelle Kompetenz: Missverständnisse in digitalen Begegnungen",
+   "explicit": false
+  },
+  "en-mittlung": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "gesellschaftlich relevanten Sachtexten (z. B. weniger komplexen Zeitungsartikeln) in der jeweils anderen Sprache sinngemäß wieder",
+   "label": "Sprachmittlung: Sachtexte sinngemäß in der anderen Sprache wiedergeben",
+   "explicit": false
+  },
+  "en-ueberarb": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "überarbeiten die eigenen Texte mit analogen und digitalen Medien und Werkzeugen",
+   "label": "Schreiben: eigene Texte mit digitalen Werkzeugen überarbeiten",
+   "explicit": false
+  },
+  "en-schreiben": {
+   "doc": "bp-gym-sek1-englisch",
+   "dim": "fachlich",
+   "quote": "verfassen anwendungsorientierte Sachtexte wie Blogs, Leserbriefe, Lebenslauf, Bewerbungsschreiben",
+   "label": "Schreiben: anwendungsorientierte Sachtexte",
+   "explicit": false
+  },
+  "de-recherche": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "digital",
+   "quote": "Durchführung von Online-Recherchen sowie Reflexion und Bewertung des Verfahrens und der Ergebnisse (1.1, 1.2, 5.2, 5.4, 6.1, 6.2)",
+   "label": "Bildung in der digitalen Welt (D.2): Online-Recherche, Bewertung, Bereiche 1.1, 1.2, 6.1, 6.2",
+   "explicit": true
+  },
+  "de-analyse": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "digital",
+   "quote": "Analyse und Bewertung digitaler Medien (6.1, 6.2)",
+   "label": "Bildung in der digitalen Welt (D.2): Analyse und Bewertung digitaler Medien, Bereiche 6.1, 6.2",
+   "explicit": true
+  },
+  "de-referenz": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "digital",
+   "quote": "Einführung in die Referenzierungspraxis unter Berücksichtigung digitaler Quellen (2.2)",
+   "label": "Bildung in der digitalen Welt (D.3): Referenzierungspraxis, Bereich 2.2",
+   "explicit": true
+  },
+  "de-recht": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "digital",
+   "quote": "Beachtung der rechtlichen (insbesondere der persönlichkeits- und lizenzrechtlichen) Vorgaben bei der Veröffentlichung eigener Produkte (3.3)",
+   "label": "Bildung in der digitalen Welt (D.3): rechtliche Vorgaben, Bereich 3.3",
+   "explicit": true
+  },
+  "de-produktion": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "digital",
+   "quote": "Nutzung von Online-Tools zur Produktion und ggf. Online-Veröffentlichung eigener Hörtexte, Filme oder anderer audiovisueller Präsentationsformen (2.5, 5.2, 6.1, 6.2)",
+   "label": "Bildung in der digitalen Welt (D.2): Produktion eigener Hörtexte und Filme",
+   "explicit": true
+  },
+  "de-webseiten": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "fachlich",
+   "quote": "beurteilen Webseiten nach ihrer Seriosität und bewerten digitale Rechercheergebnisse im Hinblick auf ihre thematische Relevanz und Verlässlichkeit",
+   "label": "D.2 Sich im Medienangebot orientieren: Webseiten und Rechercheergebnisse beurteilen",
+   "explicit": false
+  },
+  "de-wirkung": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "fachlich",
+   "quote": "unterscheiden Nutzungsformen digitaler Formate und Umgebungen und stellen Zusammenhänge zwischen Intentionen, Gestaltung und Wirkung her",
+   "label": "D.2 Sich im Medienangebot orientieren: Intentionen, Gestaltung und Wirkung",
+   "explicit": false
+  },
+  "de-zitat": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "fachlich",
+   "quote": "wenden Zitiertechniken sicher an",
+   "label": "Schreiben: Zitiertechniken anwenden",
+   "explicit": false
+  },
+  "de-argum": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "gegenstand",
+   "quote": "argumentative Sachtexte aus einem aktuellen gesellschaftlichen Diskurs",
+   "label": "Pragmatische Texte (Jg. 9/10): argumentative Sachtexte",
+   "explicit": false
+  },
+  "de-digitexte": {
+   "doc": "bp-gym-sek1-deutsch",
+   "dim": "gegenstand",
+   "quote": "digitale Texte, z. B. Online-Zeitung, Online-Lexikon, Videos",
+   "label": "Pragmatische Texte (Jg. 9/10): digitale Texte, Online-Zeitung",
+   "explicit": false
+  },
+  "re-kritisch": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "digital",
+   "quote": "Der kritische Umgang mit digitalen Medieninhalten, insbesondere solchen mit Religionsbezug, wird immer wieder eingeübt und eingefordert",
+   "label": "Digitale Bildung im Religionsunterricht: kritischer Umgang mit digitalen Medieninhalten",
+   "explicit": true
+  },
+  "re-kb6": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "digital",
+   "quote": "Der besondere Fokus des Fachs im Bereich digitaler Bildung liegt im Analysieren und Reflektieren der Digitalität",
+   "label": "Digitale Bildung im Religionsunterricht: Fokus Analysieren und Reflektieren (KMK-Bereich 6)",
+   "explicit": true
+  },
+  "re-kb123": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "digital",
+   "quote": "Kommunizieren und Kooperieren, Produzieren und Präsentieren auch auf digitalem Weg",
+   "label": "Digitale Bildung im Religionsunterricht: Kommunizieren, Produzieren und Präsentieren digital",
+   "explicit": true
+  },
+  "re-quellen": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "Heilige Bücher/Texte und ihre Übersetzungen, mündliche Überlieferungen, Lieder, Bilder, Symbole und Riten sowie deren kultureller Kontext",
+   "label": "Quellenorientierung: Heilige Texte, Übersetzungen, Lieder, Bilder, Symbole",
+   "explicit": false
+  },
+  "re-stereo": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "Klischees und Stereotype gekennzeichnet ist",
+   "label": "Leitgedanken: Aufmerksamkeit gegenüber Klischees und Stereotypen",
+   "explicit": false
+  },
+  "re-original": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "originaler Materialien ermöglichen ein authentisches Kennenlernen und wirken Vorurteilen und distanzierter Beliebigkeit entgegen",
+   "label": "Authentizitätsorientierung: Einsatz originaler Materialien gegen Vorurteile",
+   "explicit": false
+  },
+  "re-vielfalt": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "lernen im Religionsunterricht die Vielfalt der Religionen, Kulturen, Lebensauffassungen und Lebensstile in unserer Gesellschaft kennen",
+   "label": "Dialogorientierung: Vielfalt der Religionen und Lebensauffassungen",
+   "explicit": false
+  },
+  "re-dialog": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "vermittelt die notwendigen Dialog-, Urteils- und Orientierungskompetenzen",
+   "label": "Dialog-, Urteils- und Orientierungskompetenz",
+   "explicit": false
+  },
+  "re-wuerde": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "Quellen insbesondere auch hinsichtlich ihres Bezugs zur Entdeckung, Förderung und Stärkung von Menschenwürde und Menschenrechten",
+   "label": "Quellenorientierung: Menschenwürde und Menschenrechte",
+   "explicit": false
+  },
+  "re-eigener": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "analysieren ihren eigenen Umgang mit digitalen Angeboten und reflektieren ihn im Hinblick auf ein selbstbestimmtes und sinnerfülltes Leben",
+   "label": "Digitale Bildung: eigenen Umgang mit digitalen Angeboten reflektieren",
+   "explicit": false
+  },
+  "re-urteil": {
+   "doc": "bp-gym-sek1-religion",
+   "dim": "fachlich",
+   "quote": "nehmen die Auswirkungen der Digitalisierung auf die Gesellschaft und auf weltweite Zusammenhänge wahr und beurteilen sie mit Blick auf eine menschenwürdige, gerechte und friedliche Entwicklung",
+   "label": "Digitale Bildung: Auswirkungen der Digitalisierung beurteilen",
+   "explicit": false
+  },
+  "mu-k1k6": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "digital",
+   "quote": "Im Rahmen von Recherche-Aufgaben kann ein mündiger und versierter Umgang mit Informationen aus dem Netz erlernt, gefördert und reflektiert werden",
+   "label": "Bildung in der digitalen Welt: Bezug zu K1 Suchen und Filtern und K6 Analysieren und Reflektieren",
+   "explicit": true
+  },
+  "mu-k3": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "digital",
+   "quote": "Digitale Medien können für Aufzeichnungen genutzt werden und ein eigenständiges musikalisches Produktionsmittel darstellen",
+   "label": "Bildung in der digitalen Welt: Bezug zu K3 Produzieren und Präsentieren, K4, K5",
+   "explicit": true
+  },
+  "mu-wirkung": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "fachlich",
+   "quote": "beschreiben begründet die Wirkung eines Musikstücks und reflektieren dabei auch seinen Entstehungszusammenhang",
+   "label": "Rezeption/Reflexion: Wirkung eines Musikstücks begründet beschreiben",
+   "explicit": false
+  },
+  "mu-hoer": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "fachlich",
+   "quote": "reflektieren ihre Hörgewohnheiten, erkennen Zusammenhänge zwischen Hörpräferenzen und Szenegebundenheit von Musik im Jugendalter",
+   "label": "Rezeption/Reflexion: Hörgewohnheiten und Hörpräferenzen",
+   "explicit": false
+  },
+  "mu-text": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "fachlich",
+   "quote": "setzen sich mit Texten vokaler Musik auseinander und klären in der Analyse auch in angemessener Form die Beziehung zwischen Musik und Text",
+   "label": "Analyse: Beziehung zwischen Musik und Text",
+   "explicit": false
+  },
+  "mu-film": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "gegenstand",
+   "quote": "Funktionen und Techniken von Filmmusik",
+   "label": "Modul 6 Musik auf Bühne und Bildschirm: Funktionen und Techniken von Filmmusik",
+   "explicit": false
+  },
+  "mu-social": {
+   "doc": "bp-gym-sek1-musik",
+   "dim": "gegenstand",
+   "quote": "Musik in Social Media: Wirkungsweisen, Trends und Interessen",
+   "label": "Modul 6 Musik auf Bühne und Bildschirm: Musik in Social Media",
+   "explicit": false
+  },
+  "pgw-herkunft": {
+   "doc": "bp-gym-sek1-pgw-aub",
+   "dim": "digital",
+   "quote": "anhand valider Kriterien die Herkunft und die Glaubwürdigkeit digitaler Veröffentlichungen zu prüfen, zu reflektieren und zu bewerten",
+   "label": "Leitperspektive D im PGW-Plan: Herkunft und Glaubwürdigkeit digitaler Veröffentlichungen prüfen",
+   "explicit": true
+  },
+  "pgw-urteil": {
+   "doc": "bp-gym-sek1-pgw-aub",
+   "dim": "fachlich",
+   "quote": "Informationen und ihre Herkunft müssen kritisch auf ihre Eignung geprüft werden, bevor eine eigene Position entwickelt werden kann",
+   "label": "Urteilskompetenz: Herkunft und Eignung von Informationen prüfen",
+   "explicit": false
+  },
+  "pgw-h8": {
+   "doc": "bp-gym-sek1-pgw-aub",
+   "dim": "digital",
+   "quote": "digitale und analoge Medien, die der Teilhabe an politischen, wirtschaftlichen und gesellschaftlichen Prozessen dienen, wahrnehmen und deren Möglichkeiten und Grenzen erproben",
+   "label": "Handlungskompetenz H8: Medien der Teilhabe",
+   "explicit": true
+  },
+  "pgw-gremien": {
+   "doc": "bp-gym-sek1-pgw-aub",
+   "dim": "gegenstand",
+   "quote": "schulische Gremien sowie ihre Zuständigkeiten und Arbeitsweisen",
+   "label": "Themenfeld Mitwirkung in der Schule: Gremien, Mitwirkungsrechte",
+   "explicit": false
+  },
+  "pgw-verbraucher": {
+   "doc": "bp-gym-sek1-pgw-aub",
+   "dim": "gegenstand",
+   "quote": "Verbraucherschutz und -macht",
+   "label": "Themenfeld Verbraucherschutz",
+   "explicit": false
+  },
+  "aub-bewerb": {
+   "doc": "bp-sts-berufl-orientierung",
+   "dim": "fachlich",
+   "quote": "wenden erworbenes Wissen an, um Bewerbungsunterlagen vorzubereiten",
+   "label": "Berufswahlbezogene Kompetenz: Bewerbungsunterlagen vorbereiten",
+   "explicit": false
+  },
+  "aub-digital": {
+   "doc": "bp-sts-berufl-orientierung",
+   "dim": "digital",
+   "quote": "Digitale Medien dienen der Kommunikation und der Verbreitung von Informationen. Sie verändern Arbeitsabläufe erheblich",
+   "label": "Leitperspektive D im Plan Berufliche Orientierung: digitale Medien in der Arbeitswelt",
+   "explicit": true
+  },
+  "inf-d1": {
+   "doc": "bp-gym-sek1-informatik",
+   "dim": "digital",
+   "quote": "analysieren und interpretieren Informationen und Daten und bewerten sie kritisch",
+   "label": "KMK-Kompetenz D1 im Informatikplan: Informationen und Daten kritisch bewerten",
+   "explicit": true
+  },
+  "inf-diagramm": {
+   "doc": "bp-gym-sek1-informatik",
+   "dim": "fachlich",
+   "quote": "interpretieren Diagramme, Grafiken sowie Ergebnisdaten",
+   "label": "Darstellen: Diagramme, Grafiken und Ergebnisdaten interpretieren",
+   "explicit": false
+  },
+  "inf-algo": {
+   "doc": "bp-gym-sek1-informatik",
+   "dim": "fachlich",
+   "quote": "erkennen und formulieren algorithmische Strukturen in genutzten digitalen Tools",
+   "label": "Algorithmische Strukturen in digitalen Tools erkennen und formulieren",
+   "explicit": false
+  },
+  "inf-netz": {
+   "doc": "bp-gym-sek1-informatik",
+   "dim": "gegenstand",
+   "quote": "Funktionsweisen von Rechnernetzen kennen und bauen dazu ein eigenes Netzwerk, beispielsweise mithilfe einer Simulationsumgebung, auf",
+   "label": "Themenfeld Rechnernetze: Funktionsweise, Simulationsumgebung",
+   "explicit": false
+  }
+ },
+ "links": [
+  {
+   "subject": "englisch",
+   "competencies": [
+    "1.2.1"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-textmedien",
+    "en-zeitung"
+   ],
+   "gegenstand": [
+    "en-markieren"
+   ],
+   "rationale": "Informationsprüfung an englischsprachigen Zeitungs- und Nachrichtentexten (Quelle, Ton, Belege; KI-Text gegen Zeitungsartikel) knüpft an die im Plan genannte Nutzung von Sachtexten als Informationsquelle samt Funktion und Wirkung an.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "1.2.2"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-zeitung",
+    "en-erschliessen"
+   ],
+   "gegenstand": [],
+   "rationale": "Der Abgleich einer Rede mit einem Zeitungsbericht (Zitate verorten) nutzt die im Plan genannte Arbeit an Zeitungsartikeln mit Standpunkten und Texterschließung zu Wirkung und Funktion.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "2.2.2"
+   ],
+   "only": [
+    "mitki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-ueberarb"
+   ],
+   "gegenstand": [],
+   "rationale": "Die Kennzeichnung von KI-Korrekturen am eigenen englischen Text knüpft an das im Plan genannte Überarbeiten eigener Texte mit digitalen Werkzeugen an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "2.4.4"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-vielfalt",
+    "en-missverst"
+   ],
+   "gegenstand": [],
+   "rationale": "Idioms durch klare Wörter ersetzen und Deutungen vergleichen verbindet interkulturelle Kompetenz und Sprachmittlung im Plan.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "2.4.4"
+   ],
+   "only": [
+    "mitki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-mittlung",
+    "en-vielfalt"
+   ],
+   "gegenstand": [],
+   "rationale": "Die Prüfung einer KI-Übersetzung nach Ton und Idioms entspricht der im Plan genannten Sprachmittlung von Sachtexten und der interkulturellen Kompetenz.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "5.3.2"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-schreiben"
+   ],
+   "gegenstand": [],
+   "rationale": "Ein englisches Tutorial mit nummerierten Schritten ist ein anwendungsorientierter Sachtext, wie ihn der Plan beim Schreiben nennt. Passung zur Anleitung nur teilweise.",
+   "confidence": "niedrig"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-werbung"
+   ],
+   "gegenstand": [],
+   "rationale": "Gestaltungsmittel eines englischen Werbeclips benennen knüpft an das im Plan genannte Hör-Sehverstehen mit Werbespots und Videoclips an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": [
+    "mitki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-erschliessen"
+   ],
+   "gegenstand": [],
+   "rationale": "Wortwahl und Tonfall eines KI-Werbetextes untersuchen entspricht der Texterschließung zu Wirkung und Funktion authentischer Texte im Plan.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "englisch",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [
+    "en-digital"
+   ],
+   "fachlich": [
+    "en-zeitung"
+   ],
+   "gegenstand": [],
+   "rationale": "Appell und Belege einer englischen Petition trennen verlangt das im Plan genannte Erkennen von Standpunkten und Sichtweisen in Texten zu aktuellen Problemen.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "1.2.1"
+   ],
+   "only": null,
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "de-recherche"
+   ],
+   "fachlich": [
+    "de-webseiten",
+    "de-wirkung"
+   ],
+   "gegenstand": [
+    "de-digitexte"
+   ],
+   "rationale": "Berichte vergleichen und KI-Antworten an Quellen prüfen entspricht im Plan der Bewertung digitaler Rechercheergebnisse nach Relevanz und Verlässlichkeit. Der Plan führt hierzu den KMK-Bereich 1.2 ausdrücklich auf.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "1.2.2"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "de-recherche"
+   ],
+   "fachlich": [
+    "de-zitat"
+   ],
+   "gegenstand": [],
+   "rationale": "Zitate und KI-Angaben zur Lektüre am Originaltext prüfen setzt den im Plan geforderten sicheren Umgang mit Zitiertechniken und die bewertende Recherche voraus.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "2.2.2"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "de-referenz"
+   ],
+   "fachlich": [
+    "de-zitat"
+   ],
+   "gegenstand": [],
+   "rationale": "Zitat und Paraphrase belegen sowie KI-Anteile kennzeichnen entspricht der im Plan genannten Referenzierungspraxis (KMK 2.2) und den Zitiertechniken.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "3.1.2"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "de-produktion"
+   ],
+   "fachlich": [],
+   "gegenstand": [],
+   "rationale": "Hörspiel und Podcast gestalten knüpft an die im Plan genannte Produktion eigener Hörtexte mit Online-Tools an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "3.3.1"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "de-recht"
+   ],
+   "fachlich": [
+    "de-zitat"
+   ],
+   "gegenstand": [],
+   "rationale": "Zitate kennzeichnen und KI-Anteile vermerken entspricht der Beachtung rechtlicher Vorgaben (KMK 3.3) und den Zitiertechniken im Plan.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "4.1.1"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [],
+   "fachlich": [
+    "de-wirkung"
+   ],
+   "gegenstand": [],
+   "rationale": "Appelle und Dringlichkeitsformeln in Betrugstexten analysieren verlangt das Herstellen von Zusammenhängen zwischen Intention, Gestaltung und Wirkung, wie im Plan genannt. Ein ausdrücklicher Bezug zu Betrug fehlt im Plan.",
+   "confidence": "niedrig"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": null,
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "de-analyse"
+   ],
+   "fachlich": [
+    "de-wirkung"
+   ],
+   "gegenstand": [
+    "de-digitexte"
+   ],
+   "rationale": "Schlagzeile, Bildwahl und Stilmittel vergleichen entspricht dem Plan-Auftrag, Gestaltung und Wirkung digitaler Formate zu analysieren.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": null,
+   "grades": [
+    "7/8"
+   ],
+   "digital": [
+    "de-analyse"
+   ],
+   "fachlich": [
+    "de-wirkung"
+   ],
+   "gegenstand": [],
+   "rationale": "Schlagzeile und Bildwahl vergleichen entspricht dem Plan-Auftrag, Gestaltung und Wirkung digitaler Formate zu analysieren.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": null,
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "de-analyse"
+   ],
+   "fachlich": [
+    "de-wirkung"
+   ],
+   "gegenstand": [
+    "de-argum"
+   ],
+   "rationale": "Information, Meinung und Aufruf eines Beitrags trennen und einen KI-Leserbrief prüfen entspricht der Analyse von Intention, Gestaltung und Wirkung sowie argumentativen Sachtexten (Jg. 9/10).",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "deutsch",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": null,
+   "grades": [
+    "7/8"
+   ],
+   "digital": [
+    "de-analyse"
+   ],
+   "fachlich": [
+    "de-wirkung"
+   ],
+   "gegenstand": [],
+   "rationale": "Information, Meinung und Aufruf eines Beitrags trennen entspricht der Analyse von Intention, Gestaltung und Wirkung digitaler Formate.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "1.2.1"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "re-kritisch"
+   ],
+   "fachlich": [
+    "re-stereo",
+    "re-original"
+   ],
+   "gegenstand": [],
+   "rationale": "Darstellungen einer Religion und KI-Texte auf Absicht, fehlende Sichtweisen und Stereotype prüfen entspricht der im Plan geforderten kritischen Aufmerksamkeit gegenüber Klischees und dem kritischen Umgang mit digitalen Medieninhalten mit Religionsbezug.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "1.2.2"
+   ],
+   "only": null,
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "re-kritisch"
+   ],
+   "fachlich": [
+    "re-quellen"
+   ],
+   "gegenstand": [],
+   "rationale": "Deutung und Schriftstelle abgleichen nutzt die im Plan genannten Quellen (Heilige Texte, Übersetzungen) in ihrem Zusammenhang.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "2.2.2"
+   ],
+   "only": null,
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "re-kb123"
+   ],
+   "fachlich": [
+    "re-quellen"
+   ],
+   "gegenstand": [],
+   "rationale": "Schriftstellen mit Ausgabe, Vers und Autor belegen entspricht der Quellenorientierung des Plans.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "2.4.4"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "re-kb123"
+   ],
+   "fachlich": [
+    "re-vielfalt",
+    "re-stereo"
+   ],
+   "gegenstand": [],
+   "rationale": "Symbole und Aussagen zu Religionen für verschiedene Adressaten verständlich und ohne Verallgemeinerung fassen entspricht dem Dialog- und Vielfaltsauftrag im Plan.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "3.1.2"
+   ],
+   "only": null,
+   "grades": [
+    "5/6",
+    "7/8"
+   ],
+   "digital": [
+    "re-kb123"
+   ],
+   "fachlich": [],
+   "gegenstand": [],
+   "rationale": "Einen Feiertag präsentieren und Pläne vergleichen gehört zum im Plan genannten Präsentieren auch auf digitalem Weg. Ein fachlicher Kompetenzbezug zum Feiertag wurde nicht gefunden.",
+   "confidence": "niedrig"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "3.3.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "7/8"
+   ],
+   "digital": [
+    "re-kb123"
+   ],
+   "fachlich": [
+    "re-quellen"
+   ],
+   "gegenstand": [],
+   "rationale": "Urheberschaft bei alten Texten und neuen Übersetzungen unterscheiden knüpft an die im Plan genannten Heiligen Texte und ihre Übersetzungen an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "4.1.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "re-kb6"
+   ],
+   "fachlich": [
+    "re-dialog",
+    "re-wuerde"
+   ],
+   "gegenstand": [],
+   "rationale": "Verantwortung gegenüber Betrugsopfern anhand der Würde erörtern knüpft an die im Plan genannte Menschenwürde und Urteilskompetenz an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "5.3.2"
+   ],
+   "only": [
+    "mitki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "re-kb6"
+   ],
+   "fachlich": [
+    "re-eigener"
+   ],
+   "gegenstand": [],
+   "rationale": "Reflexion, wann KI-Hilfe Mitlernende ersetzt, entspricht der im Plan genannten Reflexion des eigenen Umgangs mit digitalen Angeboten.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "5.5.2"
+   ],
+   "only": null,
+   "grades": [
+    "7/8"
+   ],
+   "digital": [
+    "re-kb6"
+   ],
+   "fachlich": [
+    "re-urteil",
+    "re-dialog"
+   ],
+   "gegenstand": [],
+   "rationale": "Regeln in Anwendungen mit ethischen Regeln vergleichen und fragen, wer Regeln festlegt, entspricht dem Plan-Fokus auf Analyse und Reflexion der Digitalität und der Beurteilung ihrer Auswirkungen.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "re-kritisch"
+   ],
+   "fachlich": [
+    "re-quellen"
+   ],
+   "gegenstand": [],
+   "rationale": "Bildsprache eines Kurzvideos zu einem Glaubensthema analysieren knüpft an die im Plan genannten Quellenformen (Lieder, Bilder, Symbole) und den kritischen Umgang mit Medieninhalten mit Religionsbezug an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "religion",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "re-kb6"
+   ],
+   "fachlich": [
+    "re-dialog"
+   ],
+   "gegenstand": [],
+   "rationale": "Respektvollen Streit zu einer Wertfrage üben entspricht der im Plan genannten Dialog- und Urteilskompetenz.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "musik",
+   "competencies": [
+    "1.2.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "mu-k1k6"
+   ],
+   "fachlich": [],
+   "gegenstand": [],
+   "rationale": "Angaben zu einem Hit an Quellenkriterien prüfen entspricht dem im Plan genannten Recherche-Auftrag mit mündigem Umgang mit Informationen aus dem Netz.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "musik",
+   "competencies": [
+    "3.1.2"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "mu-k3"
+   ],
+   "fachlich": [],
+   "gegenstand": [],
+   "rationale": "Einen Audiobeitrag über ein Musikstück planen knüpft an die im Plan genannte digitale Aufzeichnung und das musikalische Produktionsmittel an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "musik",
+   "competencies": [
+    "5.3.2"
+   ],
+   "only": null,
+   "grades": [
+    "7/8",
+    "9/10"
+   ],
+   "digital": [
+    "mu-k3"
+   ],
+   "fachlich": [],
+   "gegenstand": [],
+   "rationale": "Eine Anleitung zu Aufnahmetechnik erstellen und am Gerät prüfen knüpft an die im Plan genannte digitale Aufzeichnung an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "musik",
+   "competencies": [
+    "5.5.2"
+   ],
+   "only": [
+    "mitki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "mu-k1k6"
+   ],
+   "fachlich": [
+    "mu-hoer"
+   ],
+   "gegenstand": [],
+   "rationale": "Musikempfehlungen bei geänderten Eingaben untersuchen knüpft an die im Plan genannte Reflexion von Hörgewohnheiten und den Bezug zu K6 an.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "musik",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "mu-k1k6"
+   ],
+   "fachlich": [
+    "mu-wirkung"
+   ],
+   "gegenstand": [
+    "mu-film"
+   ],
+   "rationale": "Filmmusik und KI-Musik zur selben Szene vergleichen entspricht der im Plan geforderten begründeten Beschreibung der Wirkung von Musik und dem Modul Musik und bewegte Bilder.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "musik",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [
+    "mu-k1k6"
+   ],
+   "fachlich": [
+    "mu-text",
+    "mu-wirkung"
+   ],
+   "gegenstand": [
+    "mu-social"
+   ],
+   "rationale": "Ein Protestlied nach Text, Klang und Aufruf analysieren entspricht der im Plan genannten Analyse der Beziehung von Musik und Text und der Wirkung.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "pgw-aub",
+   "competencies": [
+    "1.2.1"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [
+    "pgw-herkunft"
+   ],
+   "fachlich": [
+    "pgw-urteil"
+   ],
+   "gegenstand": [],
+   "rationale": "PGW: Umfrage und KI-Zusammenfassung auf Herkunft und Eignung prüfen entspricht dem Plan (Herkunft und Glaubwürdigkeit digitaler Veröffentlichungen). AuB-Anteil (Stellenanzeige, Berufsauskunft): im Plan Berufliche Orientierung keine passende Fundstelle gefunden.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "pgw-aub",
+   "competencies": [
+    "1.2.2"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [
+    "pgw-herkunft"
+   ],
+   "fachlich": [
+    "pgw-urteil"
+   ],
+   "gegenstand": [],
+   "rationale": "PGW: Behauptung am Gesetzestext prüfen entspricht der Prüfung von Informationen und ihrer Herkunft im Plan. AuB-Anteil ohne Fundstelle.",
+   "confidence": "niedrig"
+  },
+  {
+   "subject": "pgw-aub",
+   "competencies": [
+    "2.2.2"
+   ],
+   "only": [
+    "mitki"
+   ],
+   "grades": null,
+   "digital": [
+    "pgw-herkunft",
+    "aub-digital"
+   ],
+   "fachlich": [
+    "aub-bewerb"
+   ],
+   "gegenstand": [],
+   "rationale": "PGW: KI-Anteile im Referat kennzeichnen und prüfen entspricht der Prüfung digitaler Veröffentlichungen. AuB: Bewerbungsunterlagen vorbereiten im Plan Berufliche Orientierung (Stadtteilschule).",
+   "confidence": "niedrig"
+  },
+  {
+   "subject": "pgw-aub",
+   "competencies": [
+    "4.1.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [],
+   "fachlich": [],
+   "gegenstand": [
+    "pgw-verbraucher"
+   ],
+   "rationale": "PGW: Betrugsmaschen nach Folgen und Meldewegen ordnen gehört in das Themenfeld Verbraucherschutz. AuB-Anteil ohne Fundstelle.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "pgw-aub",
+   "competencies": [
+    "5.3.2"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "7/8"
+   ],
+   "digital": [],
+   "fachlich": [],
+   "gegenstand": [
+    "pgw-verbraucher"
+   ],
+   "rationale": "PGW: Anleitung für einen Verbrauchervorgang (z. B. Kündigung) gehört in das Themenfeld Verbraucherschutz. AuB-Anteil ohne Fundstelle.",
+   "confidence": "niedrig"
+  },
+  {
+   "subject": "pgw-aub",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "7/8"
+   ],
+   "digital": [
+    "pgw-h8"
+   ],
+   "fachlich": [],
+   "gegenstand": [
+    "pgw-gremien"
+   ],
+   "rationale": "PGW: Beteiligungswege (Petition, Schülervertretung) vergleichen entspricht dem Themenfeld Mitwirkung in der Schule und H8 Medien der Teilhabe. AuB-Anteil (Mitbestimmung im Betrieb) ohne Fundstelle.",
+   "confidence": "mittel"
+  },
+  {
+   "subject": "informatik",
+   "competencies": [
+    "1.2.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": null,
+   "digital": [
+    "inf-d1"
+   ],
+   "fachlich": [],
+   "gegenstand": [],
+   "rationale": "Webseite bewerten entspricht der KMK-Kompetenz D1 im Plan (Informationsquellen analysieren und kritisch bewerten).",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "informatik",
+   "competencies": [
+    "5.5.2"
+   ],
+   "only": null,
+   "grades": null,
+   "digital": [],
+   "fachlich": [
+    "inf-algo"
+   ],
+   "gegenstand": [],
+   "rationale": "Sortierregeln und Empfehlungsregeln beschreiben entspricht dem Erkennen und Formulieren algorithmischer Strukturen in digitalen Tools im Plan.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "informatik",
+   "competencies": [
+    "6.1.1"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [],
+   "fachlich": [
+    "inf-diagramm"
+   ],
+   "gegenstand": [],
+   "rationale": "Diagramme mit gekappter und voller Achse vergleichen entspricht dem Interpretieren von Diagrammen und Ergebnisdaten im Plan.",
+   "confidence": "hoch"
+  },
+  {
+   "subject": "informatik",
+   "competencies": [
+    "6.2.3"
+   ],
+   "only": [
+    "ohneki"
+   ],
+   "grades": [
+    "9/10"
+   ],
+   "digital": [],
+   "fachlich": [],
+   "gegenstand": [
+    "inf-netz"
+   ],
+   "rationale": "Die Weitergabe einer Aussage im Netzwerkmodell simulieren knüpft an das Themenfeld Rechnernetze mit Simulationsumgebung im Plan an.",
+   "confidence": "mittel"
+  }
+ ],
+ "documents": {
+  "bp-sts-berufl-orientierung": {
+   "id": "bp-sts-berufl-orientierung",
+   "title": "Bildungsplan Stadtteilschule, Berufliche Orientierung (Leben, Arbeit und Beruf), Jahrgangsstufen 5 bis 11",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Stadtteilschule, Jahrgangsstufen 5 bis 11 (nicht Gymnasium). Löst den älteren Lernbereich Arbeit und Beruf (Hamburg 2011) ab; dieser enthält keine digitalen Kompetenzen und wird nicht verwendet.",
+   "url": "https://www.hamburg.de/resource/blob/798360/6aff268bf4e31e9a9761304cbf3bca4c/berufliche-orientierung-leben-arbeit-beruf-data.pdf",
+   "txt": "aub-berufl-orientierung"
+  }
+ }
+}

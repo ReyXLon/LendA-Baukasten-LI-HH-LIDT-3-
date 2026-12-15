@@ -36,14 +36,14 @@
      },
      "ka-hybrid": {
       "level": "B",
-      "reason": "Die Fragen werden digital verfasst und an einer Beispielsuche überprüft. Der digitale Anteil liegt im Arbeitsprozess.",
-      "digitalShare": "Digitale Dokumente und eine begrenzte Beispielsuche",
+      "reason": "Leitfrage, Teilfragen und Zweck werden in einer digitalen Vorlage verfasst, Entwurf und Endfassung bleiben als getrennte Fassungen erhalten. Der digitale Anteil liegt in der Dokumentation des Arbeitsprozesses. Eine Suche ist nicht Teil der Prüfung.",
+      "digitalShare": "Digitale Vorlage mit getrennten Fassungen von Entwurf und Endfassung",
       "conditions": [
        "Bereitstellung über schulische Plattform",
        "Gleiche Geräte- und Bedienbedingungen",
        "Zugangsbarrieren und Nachteilsausgleich geprüft"
       ],
-      "limits": "Die Eingrenzung wird nicht an echten Recherchen über mehrere Sitzungen belegt."
+      "limits": "Ob die Eingrenzung an echten Suchergebnissen trägt, wird nicht geprüft; dafür fehlt in der Abfolge eine Suche. Die digitale Vorlage allein ist kein Beleg für digitale Handlungskompetenz."
      },
      "kel-hybrid": {
       "level": "A",

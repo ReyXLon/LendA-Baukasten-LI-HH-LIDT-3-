@@ -1,5 +1,6 @@
 import type { Competency } from '../types';
-import type { CurricularLevels, LevelStatus, CurricularRecord, Provenance, QualityOverrides, QualityStatus } from '../types/quality';
+import semanticJson from '../data/quality/semantic-links.json';
+import type { SemanticFile, SemanticRef, SemanticExample, CurricularLevels, LevelStatus, CurricularRecord, Provenance, QualityOverrides, QualityStatus } from '../types/quality';
 import overridesJson from '../data/quality/overrides.json';
 
 export const overrides = overridesJson as unknown as QualityOverrides;
@@ -34,11 +35,24 @@ export const curricularOf = (exampleId: string): CurricularRecord => {
   return { exampleId, status: 'open', reference: null };
 };
 
-/** Drei Bezugsebenen. Digitaler Bezug: aus dem Beleg. Fachlicher und Gegenstandsbezug werden nie abgeleitet, sondern nur durch einen Eintrag nach menschlicher Prüfung gesetzt; sonst „noch zu prüfen“ bzw. „offen“. Fach „PGW / AuB“: nur der PGW-Plan ist beschafft, AuB-Plan nicht verfügbar. */
+export const semantic = semanticJson as unknown as SemanticFile;
+/** Semantisch begründete Zuordnung (v0.6.1) mit aufgelösten Referenzen, falls vorhanden. */
+export const semanticOf = (exampleId: string): (SemanticExample & { refs: { digital: SemanticRef[]; fachlich: SemanticRef[]; gegenstand: SemanticRef[] } }) | null => {
+  const x = semantic.examples[exampleId];
+  if (!x) return null;
+  const pick = (ids: string[]) => ids.map((i) => semantic.refs[i]);
+  return { ...x, refs: { digital: pick(x.digital), fachlich: pick(x.fachlich), gegenstand: pick(x.gegenstand) } };
+};
+
+/** Drei Bezugsebenen. Digitaler Bezug: am Wortlaut belegt, im Plan ausdrücklich genannt oder semantisch begründet. Fachlicher Bezug und Gegenstandsbezug werden nie aus dem digitalen Bezug abgeleitet, sondern nur über eine eigene Fundstelle (semantic-links.json) oder einen Eintrag nach menschlicher Prüfung gesetzt; sonst „noch zu prüfen“ bzw. „offen“. Fach „PGW / AuB“: Gymnasium nur PGW; der AuB-Anteil stützt sich, wo vorhanden, auf den Stadtteilschulplan Berufliche Orientierung. */
 export const curricularLevelsOf = (exampleId: string): CurricularLevels => {
   const r = curricularOf(exampleId);
-  const digital: LevelStatus = r.status === 'verified' ? 'verified' : r.status === 'plausible' ? 'plausible' : 'open';
-  return { digital, fachlich: r.fachlich ?? (r.status === 'verified' ? 'to-check' : 'open'), gegenstand: r.gegenstand ?? 'open' };
+  const sem = semanticOf(exampleId);
+  let digital: LevelStatus = r.status === 'verified' ? 'verified' : r.status === 'plausible' ? 'plausible' : 'open';
+  if (digital !== 'verified' && sem && sem.refs.digital.length) digital = sem.refs.digital.some((x) => x.explicit) ? 'explicit' : 'semantic';
+  const fachlich: LevelStatus = r.fachlich ?? (sem && sem.refs.fachlich.length ? 'semantic' : r.status === 'verified' ? 'to-check' : 'open');
+  const gegenstand: LevelStatus = r.gegenstand ?? (sem && sem.refs.gegenstand.length ? 'semantic' : 'open');
+  return { digital, fachlich, gegenstand };
 };
 
 export const provenanceOf = (c: Competency): Provenance => {

@@ -76,7 +76,7 @@ export function mailProvider(to: string): FeedbackProvider {
     id: 'mail', label: 'E-Mail vorbereiten', available: () => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to),
     async submit(entries) {
       const body = entries.map(entryAsText).join('\n\n----------\n\n');
-      const url = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(`LendA-Baukasten v0.6 Rückmeldungen (${entries.length})`)}&body=${encodeURIComponent(body)}`;
+      const url = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(`LendA-Baukasten v0.6.1 Rückmeldungen (${entries.length})`)}&body=${encodeURIComponent(body)}`;
       if (url.length > 1800) return { ok: false, status: 'local', message: 'Zu viele Rückmeldungen für eine E-Mail. Bitte als JSON-Datei exportieren und anhängen.' };
       window.location.href = url;
       return { ok: true, status: 'mail-handed-over', message: 'An das E-Mail-Programm übergeben. Ob die Nachricht versendet wurde, ist nicht bekannt.' };

@@ -30,7 +30,7 @@ export function Header({ go, onSettings, onHelp, onToggleNav, onToggleFilter, in
         <button className="icon-btn" aria-label="Navigation ein- oder ausblenden" onClick={onToggleNav}><Icon name="menu" /></button>
         <a className="brand" href="#/">
           <strong>LendA-Baukasten</strong>
-          <span>v0.6 · Entwicklungsstand</span>
+          <span>v0.6.1 · Entwicklungsstand</span>
         </a>
         <div className="search" ref={wrap} role="search"
           onBlur={(e) => { if (!wrap.current?.contains(e.relatedTarget as Node)) setOpen(false); }}>

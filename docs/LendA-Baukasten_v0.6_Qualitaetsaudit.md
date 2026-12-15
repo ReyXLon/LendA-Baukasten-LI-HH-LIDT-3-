@@ -1,6 +1,6 @@
 # LendA-Baukasten v0.6: Qualitätsaudit (laufendes Protokoll)
 
-Stand: 15.12.2026. Alle Zahlen stammen aus tatsächlich ausgeführten Schritten. KI-gestützte Prüfungen ersetzen weder eine menschliche Fachprüfung noch eine institutionelle Freigabe, beide stehen aus. Die Anwendung trägt die Kennzeichnung „LendA-Baukasten v0.6 – Entwicklungsstand“; Inhalte sind Entwurf, nicht fachlich oder institutionell freigegeben.
+Stand: 15.12.2026. Alle Zahlen stammen aus tatsächlich ausgeführten Schritten. KI-gestützte Prüfungen ersetzen weder eine menschliche Fachprüfung noch eine institutionelle Freigabe, beide stehen aus. Die Anwendung trägt die Kennzeichnung „LendA-Baukasten v0.6.1 – Entwicklungsstand“ (v0.6 als technisch weitgehend fertiger Stand, v0.6.1 mit semantischer curricularer Fundierung); Inhalte sind Entwurf, nicht fachlich oder institutionell freigegeben.
 
 ## 1. Ausgangszustand
 6 Bereiche, 65 Unterkompetenzen, 195 Inhaltsbereiche, 1.950 Fachbeispiele, 15 Fächer. Alle Kompetenzen `draft`. Details: `docs/LendA-Baukasten_Qualitaetsaudit.md` (Phase 1).
@@ -82,3 +82,33 @@ Informatik 38 · Physik 33 · Musik 32 · Biologie 29 · Chemie 27 · Deutsch 27
 
 ## 9. Bekannte Einschränkungen
 BSFB-Gütekriterien und AuB-Plan nicht beschafft; verbindliche Hamburger KI-Prüfungsregel für allgemeinbildende Schulen liegt nur als Leitlinie vor, grüne Ampeln sind keine prüfungs- oder datenschutzrechtliche Freigabe; Raster nicht erprobt; Lighthouse nicht ausgeführt (nur axe-Basistest); 2 von 65 Rastern mehrdimensional.
+
+## 10. v0.6.1: semantische curriculare Fundierung (Pilotstichprobe)
+Methodenwechsel: Statt Wortlaut- und Nummernabgleich wird je Beispiel Fach, Jahrgang und Denkhandlung bestimmt, eine tatsächlich vorhandene Plan-Fundstelle gesucht und die Zuordnung begründet (`scripts/quality/authoring/semantic-links.src.py` → `build-semantic-links.mjs` → `src/data/quality/semantic-links.json`). Das Build-Skript bricht ab, wenn ein Wortlaut nicht wörtlich im Plantext steht; die PDF-Seite wird aus dem Text bestimmt (50 von 50 Wortlauten gefunden). Wiederverwendbare Referenzeinträge (50) sind über 46 Zuordnungsregeln mit den Beispielen verknüpft; Passung je Beispiel wurde beim Lesen der Beispieltexte beurteilt (Sicherheit hoch, mittel, niedrig).
+
+Neue Erkenntnis aus den Quellen: Die Pläne Deutsch, Religion, Musik, PGW und Informatik nennen digitale Kompetenzen und KMK-Bereiche ausdrücklich (Deutsch „Bildung in der digitalen Welt“ mit Bereichsnummern, Religion mit KMK-Bereichen 1, 2, 3, 6, Musik mit K1 bis K6, PGW Leitperspektive D und H8, Informatik D1 bis D6). Die frühere Aussage „nennen die Teilkompetenzen nicht im Wortlaut“ war damit als Blocker nicht haltbar; ausdrückliche Bereichsbezüge sind jetzt als „im Plan ausdrücklich genannt“ geführt.
+
+Quellen AuB: „Berufliche Orientierung – Leben, Arbeit und Beruf“ (Stadtteilschule, Jg. 5 bis 11, Hamburg 2024) ist der aktuelle Plan und enthält die Leitperspektive D. Der ältere Lernbereich „Arbeit und Beruf“ (Stadtteilschule, 2011) enthält keine digitalen Kompetenzen und wird nicht verwendet. Geltungsbereich: Stadtteilschule, nicht Gymnasium; der App-Filter „PGW / AuB“ bleibt eine gemeinsame Kategorie, der Plan wird nur für den AuB-Anteil genutzt, wo eine Fundstelle vorliegt.
+
+| Kennzahl (1.950 Beispiele) | Wert |
+|---|---|
+| Digitaler Bezug am Wortlaut belegt (explizit, v0.6) | 280 |
+| Digitaler Bezug im Plan ausdrücklich genannt (Bereichs-/Kompetenzbezug) | 41 |
+| Digitaler Bezug semantisch begründet | 11 |
+| Digitaler Bezug plausibel (ohne Fundstelle) | 2 |
+| Digitaler Bezug offen | 1.616 |
+| Fachlicher Kompetenzbezug semantisch, mit Fundstelle | 49 |
+| Fachlicher Kompetenzbezug „noch zu prüfen“ (digitaler Bezug belegt, fachlicher fehlt) | 276 |
+| Fachlicher Kompetenzbezug offen | 1.625 |
+| Unterrichtlicher Gegenstandsbezug semantisch, mit Fundstelle | 13 |
+| Gegenstandsbezug offen | 1.937 |
+| Beispiele mit mindestens einer semantischen Zuordnung (Pilot: Englisch, Deutsch, Religion, Musik, PGW/AuB, Informatik; nur Sek I) | 62 |
+| Ausstehende menschliche Fachprüfungen | alle 62 semantischen Zuordnungen, alle 316 überarbeiteten Beispiele, alle 280 belegten Fundstellen (Passung) |
+
+Getrennt dokumentiert je Beispiel: Originalfundstelle vorhanden, Qualität der redaktionellen Zuordnung, ausstehende menschliche Prüfung. Keine Zuordnung ist freigegeben.
+
+Abgleich der 330 priorisierten Fälle (Inhalts-ID, Test `tests/release.test.ts`): 330 vorhanden und bearbeitet; 316 substanziell überarbeitet, 14 geprüft und unverändert; 316 mit ausstehender Fachprüfung; 0 offen. Keine Änderung zur Erreichung einer Zielzahl.
+
+Prüfungsdidaktik: Diskrepanz 1.1.1 KA hybrid behoben. Die Eignungsbegründung nannte eine „begrenzte Beispielsuche“, die in der Abfolge nicht vorkommt. Begründung, digitaler Anteil und Grenzen entsprechen nun der Abfolge (digitale Vorlage, getrennte Fassungen von Entwurf und Endfassung, keine Suche); der Hinweis, dass eine digital ausgefüllte Vorlage allein kein Beleg für digitale Handlungskompetenz ist, steht in den Grenzen. Die übrigen 64 Kompetenzen wurden heuristisch auf vergleichbare Fälle durchsucht (Begriffe der Begründung, die in der Abfolge fehlen): kein weiterer Treffer; eine inhaltliche Durchsicht aller Varianten steht aus.
+
+Offene Zuordnungen und Gründe: Für Englisch 3.1.2, 3.3.1, 4.1.1, 5.5.2, Musik 2.x, 3.3.1 (Urheberrecht), 4.1.1, Religion 3.1.2 (fachlich) und den AuB-Anteil bei PGW/AuB wurde im Plan keine passende Fundstelle gefunden; sie bleiben offen, statt erzwungen zu werden. Studienstufe (S1 bis S4) und die übrigen neun Fächer sind in v0.6.1 nicht bearbeitet. Das Verfahren ist auf diese Bestände zu übertragen (wiederverwendbare Referenzen vorhanden).

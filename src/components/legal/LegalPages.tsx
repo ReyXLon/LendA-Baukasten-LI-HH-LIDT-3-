@@ -22,7 +22,7 @@ export function Impressum() {
       <h2>Verantwortlich für den Inhalt (§ 18 Abs. 2 MStV)</h2>
       <p><Val v={LEGAL.name} />, Anschrift wie oben.</p>
       <h2>Art des Angebots</h2>
-      <p>Der LendA-Baukasten ist ein <strong>community-getriebenes, nicht kommerzielles Entwicklungsprojekt</strong>. Er befindet sich im Entwicklungsstand v0.6. Die Inhalte sind Entwürfe und <strong>nicht fachlich freigegeben</strong>. Sie sind keine offizielle Verlautbarung der Kultusministerkonferenz (KMK) oder einer Behörde. Die Zuordnungen von Fächern, Jahrgängen und Themen sind didaktische Vorschläge.</p>
+      <p>Der LendA-Baukasten ist ein <strong>community-getriebenes, nicht kommerzielles Entwicklungsprojekt</strong>. Er befindet sich im Entwicklungsstand v0.6.1. Die Inhalte sind Entwürfe und <strong>nicht fachlich freigegeben</strong>. Sie sind keine offizielle Verlautbarung der Kultusministerkonferenz (KMK) oder einer Behörde. Die Zuordnungen von Fächern, Jahrgängen und Themen sind didaktische Vorschläge.</p>
       <p>Der Quellcode und die Entwicklungshistorie sind öffentlich: <a href={REPO_URL}>{REPO_URL}</a>. Rückmeldungen sind über den <a href="#/feedback">Feedback-Sammelkorb</a> der Seite möglich.</p>
       <p className="legal-stand">Stand: {STAND}</p>
     </article>
@@ -56,7 +56,7 @@ export function Datenschutz() {
       <h2>6. Deine Rechte</h2>
       <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21) sowie das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren. Zuständig ist für Hamburg der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit.</p>
       <h2>7. Hinweis zum Projekt</h2>
-      <p>Der LendA-Baukasten ist ein community-getriebenes, nicht kommerzielles Entwicklungsprojekt im Entwicklungsstand v0.6. Die Inhalte sind Entwürfe ohne fachliche Freigabe.</p>
+      <p>Der LendA-Baukasten ist ein community-getriebenes, nicht kommerzielles Entwicklungsprojekt im Entwicklungsstand v0.6.1. Die Inhalte sind Entwürfe ohne fachliche Freigabe.</p>
       <p className="legal-stand">Stand: {STAND}</p>
     </article>
   );

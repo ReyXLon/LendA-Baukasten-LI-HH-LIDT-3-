@@ -761,3 +761,4 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .cref-n { font-style: italic; }
 .pq-rub + .pq-rub { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px dashed var(--line); }
 .cref-levels { margin: 4px 0 0; padding-left: 16px; line-height: 1.4; }
+.cref-verified, .cref-semantic { border-color: var(--gr-b); } .cref-src { font-size: var(--fs-0); }
