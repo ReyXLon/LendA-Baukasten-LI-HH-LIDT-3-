@@ -690,3 +690,16 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .bk-comp { margin-top: var(--s-6); }
 .bk-area + .bk-areainfo + .bk-comp, .bk-area + .bk-comp { margin-top: 0; }
 @media (max-width: 760px) { .bk-head h2, .bk-head h3 { font-size: 1.125rem; } .bk-head .no { font-size: 1.125rem; padding: 1px 10px; } .bk-area { font-size: 1.25rem; } }
+
+/* Herkunft und Status (zurückhaltend, einklappbar) */
+.prov { font-size: var(--fs-0); color: var(--mute); }
+.prov > summary { cursor: pointer; font-weight: 700; color: var(--ka); display: inline-flex; gap: var(--s-2); align-items: center; }
+.prov[open] > summary { margin-bottom: var(--s-2); }
+.prov-dl { display: flex; flex-direction: column; gap: var(--s-2); margin: 0; }
+.prov-dl > div { display: grid; grid-template-columns: minmax(120px, 22%) minmax(0, 1fr); gap: var(--s-3); }
+.prov-dl dt { font-size: 12px; line-height: 1.3; letter-spacing: .5px; text-transform: uppercase; font-weight: 800; padding-top: 3px; }
+.prov-dl dd { margin: 0; color: var(--ink); font-size: var(--fs-1); line-height: 1.5; }
+.prov-note { display: block; color: var(--mute); font-size: var(--fs-0); margin-top: 2px; }
+.prov-chips { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; }
+.prov-chip { background: var(--ka-bg); border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; font-size: var(--fs-0); color: var(--ink); font-weight: 600; }
+@media (max-width: 760px) { .prov-dl > div { grid-template-columns: 1fr; gap: 2px; } }

@@ -9,6 +9,7 @@ import { truncate } from '../../utils/text';
 import { AmpelBadge, AfbChip, Level, Icon } from '../common/Badges';
 import { FeedbackButton } from './CompetencyView';
 import { Blocks } from './Overviews';
+import { ProvenanceBox } from '../common/ProvenanceBox';
 import { AmpelBox } from '../common/AmpelBox';
 import { VariantBars, PrepBars, FormatChoice, VisibleBlock } from './ExamBars';
 import { Inline } from '../common/Inline';
@@ -55,6 +56,7 @@ function InfoBlock({ c, ohne, mit, ampelFull }: { c: Competency; ohne: boolean; 
       <div className="bk-sec info-lede">
         <p><span className="lab">KMK-Wortlaut</span>{c.kmkWording}</p>
         <p className="satz"><span className="lab">a · In einem Satz</span>„{c.statement}“</p>
+        <ProvenanceBox c={c} />
       </div>
       {ohne && (
         <div className="bk-sec ohne"><h4><span className="tag">OHNE KI</span>{w.headline}</h4>
