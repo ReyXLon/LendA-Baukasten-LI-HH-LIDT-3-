@@ -55,22 +55,6 @@ export function Landing() {
         </a>
       </section>
 
-      <section className="ld-section" aria-labelledby="ld-video">
-        <div className="ld-head"><h2 id="ld-video">Kurz erklärt: so nutzt du den Baukasten</h2><p>Ein Video von gut einer Minute zeigt Gesamtansicht, Filter und Rückmeldung. Ohne Ton, mit Untertiteln.</p></div>
-        <figure className="ld-video">
-          <video controls preload="metadata" playsInline muted poster={`${import.meta.env.BASE_URL}video/erklaervideo-poster.png`} width={1280} height={720} aria-describedby="ld-video-alt">
-            <source src={`${import.meta.env.BASE_URL}video/erklaervideo.webm`} type="video/webm" />
-            <track kind="captions" srcLang="de" label="Deutsch" src={`${import.meta.env.BASE_URL}video/erklaervideo.vtt`} />
-            Dein Browser kann das Video nicht abspielen. Die Textalternative steht unter dem Video.
-          </video>
-          <figcaption id="ld-video-alt">
-            <details><summary>Textalternative zum Video</summary>
-              <p>Das Video zeigt in zehn Schritten: Startseite und Button „LendA-Baukasten öffnen“, die Gesamtansicht mit Sprungliste, Fächerauswahl im Filterbereich, Seitentyp und Jahrgang in der Leiste, die Inhalte-Schalter (Info, KI-Ampel, Prüfungsaufbau), Format und Anforderungsbereich, Sprung zu einer Kompetenz, Feedback am Inhalt und das Zurücksetzen aller Filter. Die Untertitel enthalten dieselben Erklärungen als Text.</p>
-            </details>
-          </figcaption>
-        </figure>
-      </section>
-
       <section className="ld-section" aria-labelledby="ld-areas">
         <div className="ld-head"><h2 id="ld-areas">Oder einzeln: die sechs Kompetenzbereiche</h2><p>Jeder Bereich als eigenes Kapitel mit Gruppen und Unterkompetenzen.</p></div>
         <div className="ld-areas">
