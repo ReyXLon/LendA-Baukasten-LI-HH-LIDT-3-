@@ -142,7 +142,7 @@ export function HelpDialog({ onClose }: { onClose: () => void }) {
   return (
     <Modal title="Hilfe" labelId="help-title" onClose={onClose} foot={<button className="btn primary" onClick={onClose}>Schließen</button>}>
       <div className="dlg-body">
-        <div className="notice">LendA-Baukasten v0.5 ist ein Entwicklungsstand. Alle Inhalte sind Entwurf und fachlich noch nicht freigegeben. Fach- und Jahrgangsangaben sind didaktische Vorschläge.</div>
+        <div className="notice">LendA-Baukasten v0.6 ist ein Entwicklungsstand. Alle Inhalte sind Entwurf und fachlich noch nicht freigegeben. Fach- und Jahrgangsangaben sind didaktische Vorschläge.</div>
         <h3>Navigation</h3><p>Links stehen die Kompetenzbereiche, Gruppen und Unterkompetenzen. Jede Ebene hat eine eigene Übersicht und einen festen Link.</p>
         <h3>Reiter</h3><p>Jede Unterkompetenz hat die Reiter Ohne KI, Mit KI und LendA sowie eine zusammenhängende Leseansicht.</p>
         <h3>Filter</h3><p>Fächer und Jahrgänge wirken auf die Fachbeispielkarten. Mehrfachauswahl ist möglich. Innerhalb einer Gruppe gilt ODER, zwischen Gruppen UND.</p>

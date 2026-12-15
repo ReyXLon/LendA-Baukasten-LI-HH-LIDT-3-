@@ -1,4 +1,4 @@
-# LendA-Baukasten v0.5 (Entwicklungsstand)
+# LendA-Baukasten v0.6 (Entwicklungsstand)
 
 Der LendA-Baukasten schlüsselt „Kompetenzen in der digitalen Welt“ (KMK, Stand 16.10.2026) für Hamburger Schulen in Unterrichtsaktivitäten, Fächer- und Jahrgangsempfehlungen auf und zeigt Ansätze für Leistungsnachweise mit digitalen Anteilen (LendA). Alle Inhalte sind Entwurf und fachlich nicht freigegeben.
 
