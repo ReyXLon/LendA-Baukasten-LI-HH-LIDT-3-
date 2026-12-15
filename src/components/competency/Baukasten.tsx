@@ -41,9 +41,9 @@ function MiniCards({ c, cards, ki }: { c: Competency; cards: ExampleCard[]; ki: 
           <Level level={e.level} title={e.levelTitle} />
           <h5 className="thema" style={{ margin: 0 }}>{e.topic}</h5>
           <p className="act" style={{ margin: 0 }}>{e.action}</p>
-          <RevMark e={e} /><CurricularRef e={e} />
           <div className="card-foot">
-            <FeedbackButton label="" target={{ competencyId: c.id, elementId: e.id, elementType: ki ? 'fachbeispiel-ki' : 'fachbeispiel', elementLabel: `Fachbeispiel ${e.subject}: ${e.topic}`, subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI', preview: truncate(`${e.topic}. ${e.action}`, 280) }} />
+            <CurricularRef e={e} /><RevMark e={e} />
+            <span className="card-act"><FeedbackButton label="" target={{ competencyId: c.id, elementId: e.id, elementType: ki ? 'fachbeispiel-ki' : 'fachbeispiel', elementLabel: `Fachbeispiel ${e.subject}: ${e.topic}`, subject: e.subject, gradeBand: e.gradeOriginal, aiMode: ki ? 'mit KI' : 'ohne KI', preview: truncate(`${e.topic}. ${e.action}`, 280) }} /></span>
           </div>
         </article>
       ))}
