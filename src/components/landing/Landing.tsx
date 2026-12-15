@@ -35,7 +35,7 @@ export function Landing() {
     <div className="ld">
       <section className="ld-hero" aria-labelledby="ld-h1">
         <div className="ld-hero-text">
-          <p className="ld-eyebrow">Entwicklungsstand v0.6</p>
+          <p className="ld-eyebrow">Entwicklungsstand v0.6.1</p>
           <h1 id="ld-h1">LendA-Baukasten</h1>
           <p className="ld-lead">Die digitalen Kompetenzen der KMK, ihre unterrichtliche Entwicklung mit und ohne KI, ihre fachbezogene Anwendung und ihre Überprüfung im Rahmen von Leistungsnachweisen mit digitalen Anteilen (LendA).</p>
           <ul className="ld-stats" aria-label="Umfang">

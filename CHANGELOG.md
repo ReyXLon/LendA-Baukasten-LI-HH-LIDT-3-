@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.6.1 (Entwicklungsstand)
+- Semantische curriculare Fundierung (Pilot: Englisch, Deutsch, Religion, Musik, PGW/AuB, Informatik, Sek I): 50 wörtlich geprüfte Referenzeinträge mit PDF-Seite, 62 Beispiele zugeordnet, Status „im Plan ausdrücklich genannt“ und „semantisch begründet“, getrennt von menschlicher Prüfung. Plan „Berufliche Orientierung“ (Stadtteilschule, 2024) als AuB-Quelle erschlossen. 1.1.1 KA hybrid: Begründung an die Abfolge angeglichen. 49 Tests.
+
 ## 0.6.0 (Entwicklungsstand)
 - Kennzeichnung „LendA-Baukasten v0.6 – Entwicklungsstand“. Drei curriculare Bezugsebenen (digital, fachlich, Gegenstand) im Bildungsplanbereich, nicht voneinander abgeleitet. Abgleich der 330 priorisierten Beispiele per Inhalts-ID (Test). Fach-Label der Beispielkarte bricht nicht mehr um; Linkbeschriftungen für Merkliste und Feedback auf Tabletbreite. Qualitätsaudit `docs/LendA-Baukasten_v0.6_Qualitaetsaudit.md`, Kennzahlen `docs/qualitaet/v0.6-kennzahlen.json`, 45 Tests.
 - Qualitätsarchitektur für alle 65 Unterkompetenzen (Aussagekraft, LendA-Eignung, KI-Kontexte, Bewertungsraster mit mehreren Kriterien), redaktioneller Entwurf.

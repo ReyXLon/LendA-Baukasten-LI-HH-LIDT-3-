@@ -1,4 +1,4 @@
-# AGENTS.md · LendA-Baukasten v0.6
+# AGENTS.md · LendA-Baukasten v0.6.1
 
 Interaktive Webanwendung (React, TypeScript, Vite) zu den KMK-Kompetenzen, ihrer Entwicklung mit/ohne KI und LendA-Prüfungsbausteinen. Statische Seite, kein Backend.
 
