@@ -2,7 +2,7 @@ import type { Competency } from '../../types';
 import { provenanceOf, statusOf } from '../../services/quality';
 
 const L = {
-  source: { none: 'keine Quelle erfasst', secondary: 'Sekundärfassung', verified: 'am Original geprüft' },
+  source: { none: 'keine Quelle erfasst', secondary: 'Sekundärfassung', verified: 'Wortlaut am Original geprüft' },
   review: { none: 'ungeprüft', 'ai-precheck': 'KI-Vorprüfung', editorial: 'redaktionell geprüft', subject: 'fachlich geprüft' },
   trial: { none: 'nicht erprobt', planned: 'Erprobung geplant', tested: 'erprobt' },
   release: { draft: 'Entwurf', approved: 'freigegeben' },

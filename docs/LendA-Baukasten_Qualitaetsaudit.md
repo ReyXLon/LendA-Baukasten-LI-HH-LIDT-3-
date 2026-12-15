@@ -27,32 +27,36 @@ Parität gegen v0.4: 12.924/12.924 Textknoten, Hintergrundinfo 1.357 Vergleiche,
 - Fachliche Gleichförmigkeit: Jede Kompetenz hat in jedem Modus exakt 15 Fachkarten. Das spricht für eine systematische Erstellung. Die fachliche Passung der einzelnen Karten ist **nicht geprüft**.
 - Bildungsplan-, Teil-C- und Gütekriterien-Bezüge sind in den Daten nicht vorhanden (`docs/migration.md`: nicht belegt).
 
-## 3. Quellenlage
+## 3. Quellenlage (aktualisiert nach Zugriff auf den Ordner „1_LI_LANDESINSTITUT HAMBURG“)
 
-| Quelle | Befund |
-|---|---|
-| KMK-Beschluss vom 16.10.2026 (Original) | **Nicht im Repository.** Die Hefte und die README nennen „Stand 16.10.2026“ bzw. „Oktober 2026 Update, aufgeschlüsselt von L. Reymann“. |
-| Lokale Datei `KMK-Strategie-UmsetzungSTSGym_KI-Update_2026.xlsx` (Repo-Ordner, **nicht eingecheckt**, bleibt ungetrackt) | Enthält u. a. das Blatt „KI-Update 2026 (Wortlaut)“ mit 398 Textzellen, überschrieben „Offizieller Wortlaut der Teilkompetenz (Beschluss 16.10.2026)“, sowie Fachblätter (Deutsch, Mathe, Englisch, Französisch, Spanisch, Latein, Geschichte, Informatik, Andere Fächer, Projekte) und „Fachimpulse“. Das ist eine **Sekundärfassung** (Abschrift), nicht das Originaldokument. Eine Prüfung gegen das Original steht aus. |
-| Ordner „LENDAs Knowledge Base“ (liegt **außerhalb** des Arbeitsverzeichnisses, nur Dateinamen gesichtet, **nicht gelesen**) | Nach Namen vorhanden: „KMK_Digitale Kompetenzen-Oktober 2026 Update_aufgeschlüsselt von Leon v1“ (eigene Aufschlüsselung, kein Originaltext), KMK-Gesamtübersicht und Neuerungen als Bilder, KMK 2016 (alt), „C-TEIL_teil-c-leistungsbewertung“, „A-TEIL_Allg. BP“, „LendA-Qualitätskriterien“ (Janosch 121026 / NEU 021126), Glossar, Planungsmaske, Prüfungsskizze, „NEU_KMK Kompetenzen … KI-Kompetenzrahmen_Raster.pdf“, Gutachten „Abgleich KMK-Landkarte“ im Ordner HERMES/KompetenzTemplates. |
-| Fach-Bildungspläne Hamburg | Per Dateiname **nicht gefunden**. Offen. |
-| BSFB-Gütekriterien | Per Dateiname **nicht gefunden**. Die „LendA-Qualitätskriterien“ sind möglicherweise verwandt, Zuordnung ungeklärt. Offen. |
-| Hamburger KI-Regelungen | Per Dateiname **nicht gefunden**. Vorhanden ist nur „Handlungsempfehlungen Expertenkommission Kinder- und Jugendmedienschutz“ (20260624), das ist keine Hamburger KI-Regelung. Offen. |
-| Teil C (Leistungsbewertung) | Datei laut Name vorhanden, außerhalb des Arbeitsverzeichnisses, nicht gelesen. |
+Arbeitskopien als Text liegen nur lokal und git-ignoriert in `quellen-lokal/`. Nichts davon wird eingecheckt.
 
-Suchumfang: Dateinamen bis Tiefe 4 im Ordner „1_LI_LANDESINSTITUT HAMBURG“. Inhalte wurden nicht durchsucht. Persönliche Ordner (z. B. „LI Infos“) wurden nicht geöffnet.
+| Quelle | Befund | Nutzbar für |
+|---|---|---|
+| KMK-Kompetenzrahmen „Bildung in der digitalen Welt“, Aktualisierung im Kontext KI (2026), Beschluss der Bildungsministerkonferenz vom 16.10.2026 (Datei „NEU_KMK Kompetenzen … KI-Kompetenzrahmen_Raster.pdf“) | **Liegt vor** (Text extrahierbar, enthält alle 65 Teilkompetenzen mit Wortlaut sowie die Zuordnung der vier KI-Perspektiven zu den Bereichen) | Wortlaut-Abgleich (erledigt, siehe unten) |
+| Hamburger Bildungsplan Gymnasium Sek I, **Teil C Leistungsbewertung** (Herausgeber FHH) | **Liegt vor** (ca. 68.000 Zeichen). Erwähnt u. a. Klassenarbeit (64 ×), digital (26 ×), Leistungsnachweis, Anforderungsbereich, Operator, Erwartungshorizont. Enthält keine Begriffe zu KI oder Klausurersatzleistung. | Prüfungsbausteine, AFB, Alignment (Fundstellen nur nach Einzelprüfung) |
+| Hamburger Bildungsplan, **Allgemeiner Teil** (Teil A) | **Liegt vor** (ca. 106.000 Zeichen, digital 46 ×) | Rahmenbezüge |
+| **LendA-Qualitätskriterien (NEU, 02.11.2026)** | **Liegt vor** (sechs Kriterien: Berücksichtigung digitaler Kompetenzen, Constructive Alignment, technische Umsetzung und Absicherung unter Berücksichtigung von KI, Umsetzbarkeit, differenzierte Versionen, Datenschutz und Urheberrecht; zusätzlich allgemeine Kriterien a bis f) | Grundlage für AP2 (Alignment), AP3 (LendA-Eignung), AP4 (KI-Rolle und Zulassung) |
+| Leons Aufschlüsselung „KMK … Oktober 2026 Update“ (PDF, 6,8 MB) | Nur Bilder, ohne Text. Eigene Aufschlüsselung, kein Originaltext. Nicht ausgewertet (bräuchte OCR). | – |
+| Excel „KMK-Strategie … KI-Update 2026“ (Repo-Ordner, ungetrackt) | Sekundärfassung des Wortlauts. Nach dem Abgleich mit dem Original nicht mehr nötig. | – |
+| Fach-Bildungspläne Hamburg (Fachteile) | Per Dateiname **nicht gefunden**. Offen. | Bildungsplanbezüge je Fach |
+| BSFB-Gütekriterien | Per Dateiname **nicht gefunden**. Die LendA-Qualitätskriterien sind nicht gleichzusetzen. Offen. | – |
+| Hamburger KI-Regelungen | Per Dateiname **nicht gefunden**. Vorhanden ist nur die Empfehlung der Expertenkommission Kinder- und Jugendmedienschutz (24.06.2026). Das ist keine Hamburger KI-Regelung. Offen. | AP4 (Zulassung) bleibt ohne Hamburger Rechtsquelle |
+
+Suchumfang: Dateinamen bis Tiefe 4. Persönliche Ordner („LI Infos“) wurden nicht geöffnet.
+
+### Wortlaut-Abgleich (AP1)
+
+Alle **65 von 65** Kompetenzwortlaute der Hefte stimmen mit dem Beschluss vom 16.10.2026 überein (Abgleich ignoriert Silbentrennung, Zeichensetzung und Groß-/Kleinschreibung; ein Gegentest mit absichtlich verändertem Quelltext schlägt an). Bericht: `docs/qualitaet/wortlaut-abgleich.md`, Skript: `scripts/quality/wortlaut-abgleich.mjs`. In der App steht daher „Wortlaut am Original geprüft“, die Freigabe bleibt Entwurf.
 
 ## 4. Offene Arbeitspakete und Abhängigkeiten
 
 | Paket | Status | Voraussetzung |
 |---|---|---|
-| Abgleich Hefttexte mit KMK-Wortlaut | offen | Freigabe, die KMK-Quelle zu lesen (xlsx im Repo-Ordner oder Original-PDF) |
-| Bildungsplanbezüge je Fach | offen, **keine Quelle vorhanden** | Bildungspläne bereitstellen. Keine Fundstellen ohne Original. |
-| Teil C / Leistungsbewertung für Prüfungsbausteine | offen | Datei in den Arbeitsordner geben oder Lesezugriff freigeben |
+| Abgleich Hefttexte mit KMK-Wortlaut | **erledigt** (65/65 identisch) | – |
+| Bildungsplanbezüge je Fach | offen, **Fachteile nicht gefunden** | Fachbildungspläne bereitstellen. Keine Fundstellen ohne Original. |
+| Teil C / Leistungsbewertung für Prüfungsbausteine | Quelle vorhanden, Auswertung offen | Fundstellen nur nach Einzelprüfung am Text |
 | BSFB-Gütekriterien, Hamburger KI-Regelungen | offen, **keine Quelle vorhanden** | Quelle nennen |
 | Infrastruktur (Prüfskripte, Berichte, Tests) | unabhängig, startbar | – |
 | Deterministische Vorprüfung der 1.950 Beispiele | unabhängig, startbar | – |
 | Pilot F1–F6 (Überarbeitung je Bereich) | abhängig von Quellen für belegte Änderungen | siehe oben |
-
-## 5. Vorschlag für die Quellenfreigabe
-
-Nur nach ausdrücklicher Entscheidung: die benötigten PDFs in einen git-ignorierten Ordner `quellen-lokal/` im Arbeitsverzeichnis legen (oder den Ordner „LENDAs Knowledge Base“ als zusätzliches Verzeichnis freigeben). Nichts davon wird eingecheckt oder veröffentlicht.

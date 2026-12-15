@@ -7,11 +7,10 @@ const ids = { ex: new Set(allExamples.map((e) => e.id)), c: new Set(competencies
 const base = (): QualityOverrides => ({ schemaVersion: 1, status: {}, curricular: {}, provenance: {} });
 
 describe('Qualitätsmodell', () => {
-  it('ohne Nachweis ist alles Entwurf, Quelle ungeprüft, curricular offen', () => {
-    expect(statusOf('1.2.2')).toEqual({ source: 'none', review: 'none', trial: 'none', release: 'draft' });
+  it('Standardwerte ohne Eintrag: Entwurf, ungeprüft, curricular offen', () => {
+    expect(statusOf('0.0.0')).toEqual({ source: 'none', review: 'none', trial: 'none', release: 'draft' });
     expect(curricularOf(allExamples[0].id)).toMatchObject({ status: 'open', reference: null });
     const p = provenanceOf(competencies[0]);
-    expect(p.verification).toBe('unverified');
     expect(p.originalWording).toBe(competencies[0].kmkWording);
   });
   it('gelieferte Overrides sind gültig', () => { expect(validateQuality(overrides, ids.ex, ids.c)).toEqual([]); });
@@ -37,5 +36,15 @@ describe('Qualitätsmodell', () => {
   it('unbekannte IDs werden erkannt', () => {
     const o = base(); o.status['9.9.9'] = {}; o.curricular['x'] = { status: 'open', reference: null };
     expect(validateQuality(o, ids.ex, ids.c).length).toBe(2);
+  });
+});
+
+describe('Herkunft der Kompetenzwortlaute', () => {
+  it('alle 65 Wortlaute sind als am Original geprüft vermerkt (Abgleich mit KMK-Beschluss 16.10.2026)', () => {
+    for (const c of competencies) {
+      expect(provenanceOf(c).verification, c.id).toBe('verified');
+      expect(statusOf(c.id).source, c.id).toBe('verified');
+      expect(statusOf(c.id).release, c.id).toBe('draft');
+    }
   });
 });
