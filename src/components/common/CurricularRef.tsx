@@ -11,7 +11,7 @@ export function CurricularRef({ e }: { e: ExampleCard }) {
   const d = r.reference ? docs.find((x) => x.id === r.reference!.document) : null;
   return (
     <details className="cref">
-      <summary>Bildungsplanbezug <span className={`cref-s cref-${r.status}`}>{L[r.status]}</span></summary>
+      <summary><span className="cref-t">Bildungsplanbezug</span> <span className={`cref-s cref-${r.status}`}>{L[r.status]}</span></summary>
       {r.reference && (
         <p>{d ? `${d.title} (${d.stand})` : r.reference.document}, {r.reference.locator}.{d?.url && <> <a href={d.url} target="_blank" rel="noreferrer">Quelle</a></>}</p>
       )}
