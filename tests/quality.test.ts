@@ -95,3 +95,15 @@ describe('Versionsbezogenes Feedback', () => {
     expect(hash8('a')).not.toBe(hash8('b')); expect(CATEGORIES.length).toBe(12); expect(categoryOf('AFB-Zuordnung')).toBe('Prüfungsdidaktik'); expect(CATEGORIES).toEqual(expect.arrayContaining(['Curriculare Zuordnung', 'Prüfungsdidaktik', 'Layout, Bedienung oder technischer Fehler']));
   });
 });
+
+describe('Bildungsplan-Fundstellen', () => {
+  it('jede abgeleitete Fundstelle hat Dokument, Seite und Ausschnitt', () => {
+    const rows = allExamples.map((e) => curricularOf(e.id)).filter((r) => r.basis === 'einzelstelle');
+    expect(rows.length).toBeGreaterThan(0);
+    for (const r of rows) { expect(r.status).toBe('verified'); expect(r.reference?.locator).toMatch(/^PDF-Seite \d+: „.{20,}“$/); }
+  });
+  it('Fächer ohne Fundstelle bleiben offen', () => {
+    const e = allExamples.find((x) => x.subjectId === 'religion')!;
+    expect(curricularOf(e.id).status).toBe('open');
+  });
+});

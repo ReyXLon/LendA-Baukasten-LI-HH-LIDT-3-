@@ -750,7 +750,8 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .cref { font-size: var(--fs-0); color: var(--mute); }
 .cref > summary { cursor: pointer; }
 .cref p { margin: 4px 0 0; line-height: 1.4; }
-.cref-s { border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; margin-left: 4px; }
+.cref-t { display: block; }
+.cref-s { display: inline-block; white-space: nowrap; border: 1px solid var(--line); border-radius: 999px; padding: 0 8px; margin: 2px 0 0; }
 .cref-verified { border-color: var(--gr-b); }
 .cref-n { font-style: italic; }
 .pq-rub + .pq-rub { margin-top: var(--s-3); padding-top: var(--s-3); border-top: 1px dashed var(--line); }

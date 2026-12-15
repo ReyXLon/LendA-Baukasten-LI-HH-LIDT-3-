@@ -35,11 +35,11 @@ Index: `src/data/quality/curriculum-index.json` (29 Bildungsplan-Dokumente, URL,
 | Fachbeispiele vorgeprüft (statistisch) | 1.950 |
 | Fachbeispiele priorisiert (Priorität ≥ 60) | 330 |
 | Fachbeispiele bearbeitet | 330 von 330 (316 überarbeitet, 14 beibehalten), 0 offen; fachliche Prüfung aller offen |
-| Fachbeispiele curricular verifiziert | 2 mit Dokument und Seite; 2 plausibel; KMK-Zuordnung nur für Physik, Biologie, Chemie ableitbar; übrige offen |
+| Fachbeispiele curricular verifiziert | 280 von 1.950 mit Dokument, Seite und Plan-Ausschnitt (182 aus der KMK-Zuordnungsliste Physik/Biologie/Chemie, 96 Einzelstellen in Informatik, Mathematik, Geographie, Seminar u. a., 2 manuell); 2 plausibel; 1.668 offen. Fundstelle = Plan nennt die Teilkompetenz, fachliche Passung des Beispiels noch zu prüfen |
 | Überarbeitete Prüfbausteine | 4 |
 | Feedback-Kategorien | 12 (vorher 20) |
 | Änderungen KI-Ampel (Kontext Live-KI) | 4 Hinweise der Auswertung (u. a. 1.2.1, 2.2.2: GRÜN → GELB); KEL nie freier als Lern-Ampel |
 | Tests | 35 bestanden |
 
 ## 5. Offene Punkte
-Menschliche Fachprüfung aller Inhalte, institutionelle Freigabe, BSFB-Gütekriterien, Erprobung der Raster, curriculare Verifizierung weiterer Beispiele (Fachpläne außer Physik, Biologie, Chemie nennen keine KMK-Codes), Prüfung der Barrierefreiheit (axe), Impressum und Datenschutz mit echten Angaben.
+Menschliche Fachprüfung aller Inhalte, institutionelle Freigabe, BSFB-Gütekriterien, Erprobung der Raster, curriculare Verifizierung weiterer Beispiele (Englisch, Religion, PGW/AuB, Musik, Philosophie Sek I und weitgehend Deutsch nennen die KMK-Teilkompetenzen nicht im Wortlaut; dort bleibt die Einordnung offen), Prüfung der Barrierefreiheit (axe), Impressum und Datenschutz mit echten Angaben.
