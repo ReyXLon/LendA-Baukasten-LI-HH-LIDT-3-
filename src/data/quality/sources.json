@@ -1,6 +1,50 @@
 {
-  "kmk-2026": { "title": "KMK-Kompetenzrahmen „Bildung in der digitalen Welt“, Aktualisierung im Kontext Künstlicher Intelligenz (2026)", "version": "Beschluss der Bildungsministerkonferenz vom 16.10.2026", "scope": "bundesweit (KMK)", "binding": "Referenzrahmen" },
-  "hh-teil-c": { "title": "Bildungsplan Gymnasium Sekundarstufe I, Teil C Leistungsbewertung (Freie und Hansestadt Hamburg)", "version": "Ausgabedatum der lokalen Datei nicht geprüft", "scope": "Hamburg, Gymnasium Sek I", "binding": "verbindliche Vorgabe" },
-  "lenda-qk": { "title": "LendA-Qualitätskriterien", "version": "NEU, 02.11.2026 (Arbeitsstand, nicht als Freigabe erkennbar)", "scope": "LendA-Entwicklung", "binding": "interner Arbeitsentwurf" },
-  "redaktion": { "title": "Redaktionelle Einschätzung des LendA-Baukasten-Projekts", "version": "Entwurf", "scope": "Projekt", "binding": "redaktioneller Entwurf" }
+ "kmk-2026": {
+  "title": "KMK-Kompetenzrahmen „Bildung in der digitalen Welt“, Aktualisierung im Kontext Künstlicher Intelligenz (2026)",
+  "version": "Beschluss der Bildungsministerkonferenz vom 16.10.2026",
+  "scope": "bundesweit (KMK)",
+  "binding": "Referenzrahmen",
+  "url": null
+ },
+ "hh-teil-c": {
+  "title": "Bildungsplan Gymnasium Sekundarstufe I, Teil C Leistungsbewertung (Freie und Hansestadt Hamburg)",
+  "version": "Bildungsplan Gymnasium Sek I, Teil C; Ausgabe laut hamburg.de abgerufen am 15.12.2026",
+  "scope": "Hamburg, Gymnasium Sek I",
+  "binding": "verbindliche Vorgabe",
+  "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942"
+ },
+ "lenda-qk": {
+  "title": "LendA-Qualitätskriterien",
+  "version": "NEU, 02.11.2026 (Arbeitsstand, nicht als Freigabe erkennbar)",
+  "scope": "LendA-Entwicklung",
+  "binding": "interner Arbeitsentwurf",
+  "url": null
+ },
+ "redaktion": {
+  "title": "Redaktionelle Einschätzung des LendA-Baukasten-Projekts",
+  "version": "Entwurf",
+  "scope": "Projekt",
+  "binding": "redaktioneller Entwurf"
+ },
+ "hh-schreiben-2024": {
+  "title": "Schreiben „Leistungsnachweise mit digitalen Anteilen“ an die Schulleitungen der Stadtteilschulen und Gymnasien (Behörde für Schule und Berufsbildung, Amt für Bildung)",
+  "version": "Hamburg, August 2024",
+  "scope": "Hamburg, Stadtteilschulen und Gymnasien",
+  "binding": "verbindliche Vorgabe (behördliches Schreiben, zitiert Teil C Nr. 3 a)",
+  "url": "https://www.hamburg.de/resource/blob/1057048/5e25be9cb46b600af54e5e2d17f5217b/leistungsnachweise-mit-digitalen-anteilen-data.pdf"
+ },
+ "hh-ki-leitlinien": {
+  "title": "Leitlinien für den Einsatz von KI-Systemen (Kompetenzstelle KI, Landesinstitut für Lehrerbildung und Schulentwicklung Hamburg)",
+  "version": "Stand April 2024 laut li.hamburg.de/ki",
+  "scope": "Hamburger Schulen",
+  "binding": "Leitlinie mit Empfehlungen; Abschnitt „Rechtliche Aspekte“ gibt die Rechtslage wieder, ist selbst keine Rechtsvorschrift",
+  "url": "https://ki-portal.li-hamburg.de/#/"
+ },
+ "bsfb-gueterkriterien": {
+  "title": "BSFB-Gütekriterien für LendAs",
+  "version": "nicht öffentlich auffindbar",
+  "scope": "Hamburg",
+  "binding": "ausstehende Referenz (nicht rekonstruiert)",
+  "url": null
+ }
 }

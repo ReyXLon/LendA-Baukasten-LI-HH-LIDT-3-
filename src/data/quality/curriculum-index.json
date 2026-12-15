@@ -1,0 +1,618 @@
+{
+ "schemaVersion": 1,
+ "generatedBy": "scripts/quality/build-curriculum-index.mjs",
+ "documents": [
+  {
+   "id": "bp-gym-sek1-informatik",
+   "subjectId": "informatik",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Informatik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798514/ad3c2fdfb3a32b9545a271dfceae5772/informatik-data.pdf",
+   "pageCount": 40,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": null,
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 20
+   }
+  },
+  {
+   "id": "bp-gym-sek1-englisch",
+   "subjectId": "englisch",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Englisch",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/122938/ea8fcb338d06e068c1e13091afa61761/englisch-gym-seki-2022-data.pdf",
+   "pageCount": 49,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 10,
+    "excerpt": "Das Fach Englisch leistet vielfältige Beiträge, um einer Kultur der Digitalität souverän und produktiv zu begegnen. Es trägt sowohl zur individuellen als auch zur gemeinschaftlichen Erweiterung einer funktionalen Kompetenz bei. 10"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 14,
+    "inhalte": 28
+   }
+  },
+  {
+   "id": "bp-gym-sek1-deutsch",
+   "subjectId": "deutsch",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Deutsch",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/122934/59b37bbb0712d24e773de536ce879146/deutsch-gym-seki-2022-data.pdf",
+   "pageCount": 45,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Der Deutschunterricht in der Sekundarstufe I leistet einen wichtigen Beitrag zur Bildung in der digitalen Welt. Digitale Medien und Werkzeuge sind selbstverständlich sowohl Unterrichtsmedien als auch Unterrichtsgegenstände. Das schrittweise Erlernen eines reflektierten Ge9"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 28
+   }
+  },
+  {
+   "id": "bp-gym-sek1-mathematik",
+   "subjectId": "mathematik",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Mathematik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/122944/62db046dc3abf1ed671370d8c8b36c65/mathematik-gym-seki-2022-data.pdf",
+   "pageCount": 97,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Befähigung zur aktiven Teilhabe am sozialen, gesellschaftlichen, wirtschaftlichen, beruflichen, kulturellen und politischen Leben bedeutet in einer digital geprägten Welt, dass Schülerinnen und Schüler lernen müssen, • die technischen Möglichkeiten versiert zu nutzen, aber auch ihre Grenzen zu reflektieren, • Grundlage"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 43
+   }
+  },
+  {
+   "id": "bp-gym-sek1-physik",
+   "subjectId": "physik",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Physik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+   "pageCount": 46,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 11,
+    "excerpt": "Der Erwerb physikalischer Fachkompetenz bietet vielfältige Möglichkeiten, Schülerinnen und Schüler auf ein Leben in einer digital geprägten Welt vorzubereiten. So ist der Einsatz von digitalen Werkzeugen, Programmen und unterschiedlich komplexer Software heute in nahezu allen Berufen, im Handwerk sowie in akademischen "
+   },
+   "sections": {
+    "fachlicheKompetenzen": 15,
+    "inhalte": 29
+   }
+  },
+  {
+   "id": "bp-gym-sek1-philosophie",
+   "subjectId": "philosophie",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Philosophie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798532/588534f8a32cad82bfb3dde9e11a3046/philosophie-data.pdf",
+   "pageCount": 33,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 6,
+    "excerpt": "Im Fach Philosophie werden digitale Medien zur Erkenntnisgewinnung, zur Dokumentation von Lernprozessen sowie zur Präsentation und Kommunikation von Lernergebnissen genutzt. Schü- lerinnen und Schüler lernen, Informationen in digitalen Medien gezielt zu recherchieren, sie in geeigneter Weise zu filtern und bezüglich ih"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 9,
+    "inhalte": 13
+   }
+  },
+  {
+   "id": "bp-gym-sek1-pgw-aub",
+   "subjectId": "pgw-aub",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Politik/Gesellschaft/Wirtschaft (PGW)",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798540/139ccd5039fd548fae97e9918bb37827/politik-gesellschaft-wirtschaft-data.pdf",
+   "pageCount": 25,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 8,
+    "excerpt": "Die Auseinandersetzung mit Entwicklungen, Chancen und Problemen in der Gesellschaft unter den Bedingungen der Digitalität ist ein elementarer Bestandteil des PGW-Unterrichts. Digitale Medien ermöglichen umfassende Recherchen, prägen den politischen Diskurs, vermitteln zwischen den Bürgerinnen bzw. Bürgern und Politik u"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 10,
+    "inhalte": 12
+   }
+  },
+  {
+   "id": "bp-gym-sek1-religion",
+   "subjectId": "religion",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Religion",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/122948/ca7d9df7f4657444f6b26f7532ea249c/religion-gym-seki-2022-data.pdf",
+   "pageCount": 50,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Der Religionsunterricht fördert die digitale Mündigkeit der Schülerinnen und Schüler. Sie lernen in ihm mit digitalen Werkzeugen und Medien und reflektieren ihr Leben in einer digital geprägten Welt. Im Religionsunterricht spielt in vielen Kontexten das Suchen, Verarbeiten und Aufbewahren in und mit digitalen Medien ei"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 11,
+    "inhalte": 19
+   }
+  },
+  {
+   "id": "bp-gym-sek1-kunst",
+   "subjectId": "kunst",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Bildende Kunst",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798500/d37cc033bff958f6e7aa98687b1bd15c/bildende-kunst-data.pdf",
+   "pageCount": 39,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 11,
+    "excerpt": "Die ästhetische Auseinandersetzung mit Kunst, Alltagskultur und Architektur steht in einer digital geprägten Welt unter der besonderen Herausforderung, neue Formen der digitalen Übersetzung, Rahmung, und Vernetzung herauszuarbeiten, wahrzunehmen und zu reflektieren. Analoge Verfahren werden weiterhin Bedeutung im Kunst"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 14,
+    "inhalte": 20
+   }
+  },
+  {
+   "id": "bp-gym-sek1-musik",
+   "subjectId": "musik",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Musik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798516/419d35fc65f4a37969f942e95fc8c290/musik-data.pdf",
+   "pageCount": 27,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 6,
+    "excerpt": "Musikalische Bildung muss die Welt des Digitalen kritisch sowie produktiv mitdenken, berücksichtigen und einbeziehen. Digitale Geräte können zum Musizieren, zum Produzieren, zum Hören, zum Dokumentieren, zum Präsentieren, zum Recherchieren, zum Üben und zum Lernen genutzt werden. Ebenfalls bieten sie die Möglichkeit zu"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 8,
+    "inhalte": 15
+   }
+  },
+  {
+   "id": "bp-gym-sek1-geschichte",
+   "subjectId": "geschichte",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Geschichte",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798512/1bced517d508b24e60871e63d286ea6c/geschichte-data.pdf",
+   "pageCount": 34,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 11,
+    "excerpt": "Im Fach Geschichte werden digitale Medien zur Erkenntnisgewinnung, zur Dokumentation von Lernprozessen sowie zur Präsentation und Kommunikation von Lernergebnissen genutzt. In einem systematisch aufgebauten Lernprozess lernen die Schülerinnen und Schüler, gezielt Information im Internet und anderen digitalen Medien zu "
+   },
+   "sections": {
+    "fachlicheKompetenzen": 14,
+    "inhalte": 18
+   }
+  },
+  {
+   "id": "bp-gym-sek1-geographie",
+   "subjectId": "geographie",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Geographie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798508/861434f03667554b884d3fba9e747ecc/geographie-data.pdf",
+   "pageCount": 40,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Digitalen Medien kommt im Geographieunterricht nicht nur eine unterstützende Funktion zu; vielmehr nimmt das Fach Geographie hier eine besondere Rolle ein, indem es digitale Medien selbst zum Unterrichtsgegenstand macht. Im Fach Geographie werden digitale Medien zur Erkenntnisgewinnung, zur Dokumentation von Lernprozes"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 11,
+    "inhalte": 21
+   }
+  },
+  {
+   "id": "bp-gym-sek1-biologie",
+   "subjectId": "biologie",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Biologie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf",
+   "pageCount": 33,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 10,
+    "excerpt": "Im Biologieunterricht ermöglichen es der Einsatz digitaler Endgeräte, die Nutzung des Internets sowie die Verwendung von Multimediaanwendungen, Lernprozesse zu unterstützen und zu verbessern. Durch die Verwendung digitaler Endgeräte werden die Kommunikation und das kooperative Arbeiten erleichtert. Die Schülerinnen und"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 23
+   }
+  },
+  {
+   "id": "bp-gym-sek1-chemie",
+   "subjectId": "chemie",
+   "level": "gym-sek1",
+   "title": "Bildungsplan Gymnasium Sekundarstufe I, Chemie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2024",
+   "scope": "Hamburg, Gymnasium, Sekundarstufe I (Jahrgangsstufen 5 bis 10)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf",
+   "pageCount": 39,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 10,
+    "excerpt": "Digitale Kompetenzen nehmen aufgrund der fortschreitenden Digitalisierung in allen Lebensbereichen eine zentrale Rolle ein. Sie zielen darauf ab, digitale Werkzeuge, z. B. zur Kommunikation oder zur Produktion und Analyse von Informationen, zu nutzen, zu verstehen und zu reflektieren. Digitale Werkzeuge sind dabei Unte"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 13,
+    "inhalte": 27
+   }
+  },
+  {
+   "id": "bp-gym-sek2-informatik",
+   "subjectId": "informatik",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Informatik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123070/43be4b064591b08ff467d3a6dcbb3422/informatik-gyo-2022-data.pdf",
+   "pageCount": 23,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": null,
+   "sections": {
+    "fachlicheKompetenzen": 10,
+    "inhalte": 14
+   }
+  },
+  {
+   "id": "bp-gym-sek2-englisch",
+   "subjectId": "englisch",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Englisch",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/122990/8be6c0cd2aef732c3931bab3dc97c664/fsp-englisch-gyo-2022-data.pdf",
+   "pageCount": 35,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": null,
+   "sections": {
+    "fachlicheKompetenzen": 13,
+    "inhalte": 22
+   }
+  },
+  {
+   "id": "bp-gym-sek2-deutsch",
+   "subjectId": "deutsch",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Deutsch",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123046/1e58f3be0860bd56fcf3402fd10bcde5/deutsch-gyo-2022-data.pdf",
+   "pageCount": 30,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": null,
+   "sections": {
+    "fachlicheKompetenzen": 10,
+    "inhalte": 19
+   }
+  },
+  {
+   "id": "bp-gym-sek2-mathematik",
+   "subjectId": "mathematik",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Mathematik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123074/23276415bdfb32ba8bb652f7c1998a4c/mathematik-gyo-2022-data.pdf",
+   "pageCount": 39,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 10,
+    "excerpt": "Befähigung zur aktiven Teilhabe am sozialen, gesellschaftlichen, wirtschaftlichen, beruflichen, kulturellen und politischen Leben bedeutet in einer digital geprägten Welt, dass Schülerinnen und Schüler lernen müssen, • die technischen Möglichkeiten versiert zu nutzen, aber auch ihre Grenzen zu reflektieren, • Grundlage"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 13,
+    "inhalte": 25
+   }
+  },
+  {
+   "id": "bp-gym-sek2-physik",
+   "subjectId": "physik",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Physik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123094/2691efabaaf2679cd7dd970a95a3c748/physik-gyo-2022-data.pdf",
+   "pageCount": 34,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 7,
+    "excerpt": "Der Erwerb physikalischer Fachkompetenz bietet vielfältige Möglichkeiten, Schülerinnen und Schüler auf ein Leben in einer digital geprägten Welt vorzubereiten. So ist der Einsatz von digitalen Werkzeugen, Programmen und unterschiedlich komplexer Software heute in nahezu allen Berufen, im Handwerk so wie in akademischen"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 11,
+    "inhalte": 21
+   }
+  },
+  {
+   "id": "bp-gym-sek2-philosophie",
+   "subjectId": "philosophie",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Philosophie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123090/4ebb1840dfb42319a7bd50bf3f29a4e2/philosophie-gyo-2022-data.pdf",
+   "pageCount": 24,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 6,
+    "excerpt": "Im Fach Philosophie werden digitale Medien zur Erkenntnisgewinnung, zur Dokumentation von Lernprozessen sowie zur Präsentation und Kommunikation von Lernergebnissen genutzt. Die Schülerinnen und Schüler lernen, Informationen in digitalen Medien gezielt zu recherchieren, sie in geeigneter Weise zu filtern und bezüglich "
+   },
+   "sections": {
+    "fachlicheKompetenzen": 9,
+    "inhalte": 13
+   }
+  },
+  {
+   "id": "bp-gym-sek2-pgw-aub",
+   "subjectId": "pgw-aub",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Politik/Gesellschaft/Wirtschaft (PGW)",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123082/9e8fca4bcac88da5c5d6aa02d15b43c8/p-g-w-gyo-2022-data.pdf",
+   "pageCount": 26,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 7,
+    "excerpt": "Die Auseinandersetzung mit Entwicklungen, Chancen und Problemen in der Gesellschaft unter den Bedingungen der Digitalität ist elementarer Bestandteil des PGW-Unterrichts. Digitale Medien ermöglichen umfassende Recherchen, prägen den politischen Diskurs, vermitteln zwischen den Bürgerinnen und Bürgern und der Politik un"
+   },
+   "sections": {
+    "fachlicheKompetenzen": null,
+    "inhalte": null
+   }
+  },
+  {
+   "id": "bp-gym-sek2-religion",
+   "subjectId": "religion",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Religion",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123106/a6e405e50687e99c7856f425d7823458/religion-gyo-2022-data.pdf",
+   "pageCount": 53,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Der Religionsunterricht fördert die digitale Mündigkeit der Schülerinnen und Schüler. Sie lernen in ihm mit digitalen Werkzeugen und Medien und reflektieren ihr Leben in einer digital geprägten Welt. Im Religionsunterricht spielt in vielen Kontexten das Suchen, Verarbeiten und Aufbewahren in und mit digitalen Medien ei"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 10,
+    "inhalte": 17
+   }
+  },
+  {
+   "id": "bp-gym-sek2-kunst",
+   "subjectId": "kunst",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Bildende Kunst",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123034/0f9ac85658d0d8e9c1d141fb6da2d0a7/bildendekunst-gyo-2022-data.pdf",
+   "pageCount": 37,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 10,
+    "excerpt": "Die ästhetische Auseinandersetzung mit Kunst, Alltagskultur und Architektur steht in einer digital geprägten Welt unter der besonderen Herausforderung, neue Formen der digitalen Übersetzung, Rahmung, und Vernetzung herauszuarbeiten, wahrzunehmen und zu reflektieren. Analoge Verfahren werden weiterhin Bedeutung im Kunst"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 16
+   }
+  },
+  {
+   "id": "bp-gym-sek2-musik",
+   "subjectId": "musik",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Musik",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123078/a6c88bf664bcf27408c44f4a33d15ebd/musik-gyo-2022-data.pdf",
+   "pageCount": 21,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": null,
+   "sections": {
+    "fachlicheKompetenzen": 10,
+    "inhalte": 14
+   }
+  },
+  {
+   "id": "bp-gym-sek2-geschichte",
+   "subjectId": "geschichte",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Geschichte",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123066/390b95918bc023b3cc64885202d99ac8/geschichte-gyo-2022-data.pdf",
+   "pageCount": 44,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Im Fach Geschichte werden digitale Medien zur Erkenntnisgewinnung, zur Dokumentation von Lernprozessen sowie zur Präsentation und Kommunikation von Lernergebnissen genutzt. In einem systematisch aufgebauten Lernprozess lernen die Schülerinnen und Schüler, gezielt Information im Internet und anderen digitalen Medien zu "
+   },
+   "sections": {
+    "fachlicheKompetenzen": 11,
+    "inhalte": 16
+   }
+  },
+  {
+   "id": "bp-gym-sek2-geographie",
+   "subjectId": "geographie",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Geographie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123062/2d0432531247b6facba147b63e79328f/geographie-gyo-2022-data.pdf",
+   "pageCount": 50,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 9,
+    "excerpt": "Digitale Medien haben im Geographieunterricht nicht nur eine unterstützende Funktion, sondern das Fach Geographie nimmt hier eine besondere Rolle ein, indem es digitale Medien selbst zum Unterrichtsgegenstand macht. 9"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 18
+   }
+  },
+  {
+   "id": "bp-gym-sek2-biologie",
+   "subjectId": "biologie",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Biologie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf",
+   "pageCount": 25,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 10,
+    "excerpt": "Im Biologieunterricht ermöglichen der Einsatz digitaler Endgeräte, die Nutzung des Internets sowie die Verwendung von Multimediaanwendungen, Lernprozesse zu unterstützen und zu verbessern. Durch die Verwendung digitaler Endgeräte werden die Kommunikation und das kooperative Arbeiten erleichtert. Die Schülerinnen und Sc"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 12,
+    "inhalte": 20
+   }
+  },
+  {
+   "id": "bp-gym-sek2-chemie",
+   "subjectId": "chemie",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Chemie",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf",
+   "pageCount": 36,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 11,
+    "excerpt": "Digitale Kompetenzen nehmen aufgrund der fortschreitenden Digitalisierung in allen Lebensbereichen eine zentrale Rolle ein. Sie zielen darauf ab, digitale Werkzeuge, z. B. zur Kommunikation oder zur Produktion und Analyse von Informationen, zu nutzen, zu verstehen und zu reflektieren. Digitale Werkzeuge sind dabei Unte"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 14,
+    "inhalte": 22
+   }
+  },
+  {
+   "id": "bp-gym-sek2-seminar",
+   "subjectId": "seminar",
+   "level": "gym-sek2",
+   "title": "Bildungsplan Gymnasiale Oberstufe (Studienstufe), Seminar",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung",
+   "stand": "Hamburg 2022",
+   "scope": "Hamburg, gymnasiale Oberstufe (Studienstufe)",
+   "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/start-sek2-2022-123118",
+   "pdfUrl": "https://dokumente.hamburg.de/resource/blob/123110/d517d1f7fdfba5f1fa3e31a23d0d6616/seminar-gyo-2022-data.pdf",
+   "pageCount": 21,
+   "retrieved": "2026-12-15",
+   "leitperspektiveD": {
+    "page": 8,
+    "excerpt": "Im Seminar werden digitale Medien zur Erkenntnisgewinnung, zur Dokumentation von Lernprozessen sowie zur Präsentation und Kommunikation von Lernergebnissen genutzt. Schülerinnen und Schüler lernen, Informationen in digitalen Medien gezielt zu recherchieren, sie in geeigneter Weise zu filtern und ihre Zuverlässigkeit un"
+   },
+   "sections": {
+    "fachlicheKompetenzen": 10,
+    "inhalte": 13
+   }
+  }
+ ],
+ "otherDocuments": {
+  "hh-schreiben-2024": {
+   "title": "Schreiben „Leistungsnachweise mit digitalen Anteilen“ an die Schulleitungen der Stadtteilschulen und Gymnasien",
+   "publisher": "Freie und Hansestadt Hamburg, Behörde für Schule und Berufsbildung, Amt für Bildung",
+   "stand": "Hamburg, August 2024",
+   "scope": "Hamburg, Stadtteilschulen und Gymnasien",
+   "url": "https://www.hamburg.de/resource/blob/1057048/5e25be9cb46b600af54e5e2d17f5217b/leistungsnachweise-mit-digitalen-anteilen-data.pdf",
+   "kind": "verbindliche Vorgabe (behördliches Schreiben, zitiert Teil C Nr. 3 a)"
+  },
+  "hh-ki-leitlinien": {
+   "title": "Leitlinien für den Einsatz von KI-Systemen (Kompetenzstelle KI, Landesinstitut für Lehrerbildung und Schulentwicklung)",
+   "publisher": "Landesinstitut für Lehrerbildung und Schulentwicklung Hamburg, mit Behörde für Schule und Berufsbildung",
+   "stand": "Stand April 2024 (laut li.hamburg.de/ki)",
+   "scope": "Hamburger Schulen",
+   "url": "https://ki-portal.li-hamburg.de/#/",
+   "kind": "Leitlinie mit Empfehlungen; Abschnitt „Rechtliche Aspekte“ gibt Rechtslage wieder, ist selbst keine Rechtsvorschrift"
+  }
+ }
+}

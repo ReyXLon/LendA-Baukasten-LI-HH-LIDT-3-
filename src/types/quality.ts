@@ -35,7 +35,7 @@ export interface QualityOverrides {
 
 /* ---- Pilotstrukturen (Entwurf): Alignment, LendA-Eignung, KI-Kontexte, Bewertungsraster ---- */
 export interface SourceRef { id: string; locator: string }
-export interface SourceDoc { title: string; version: string; scope: string; binding: string }
+export interface SourceDoc { title: string; version: string; scope: string; binding: string; url?: string | null }
 export type EignungLevel = 'A' | 'B' | 'C' | 'D'; // A als LendA-Format konzipiert, B unter Bedingungen geeignet, C vorbereitend/ergänzend, D noch zu prüfen
 export type VariantId = 'ka-papier' | 'ka-hybrid' | 'kel-hybrid';
 export type AiRole = 'tutor' | 'sparring' | 'feedback' | 'assistenz' | 'kreativ' | 'analysegegenstand' | 'vorgelegtesMaterial' | 'pruefungshilfsmittel' | 'ersatz';

@@ -44,7 +44,7 @@ export function PilotPanel({ c }: { c: Competency }) {
       <Src refs={eg.sources} />
 
       <h6 className="xb-label">KI-Nutzung nach Kontext</h6>
-      <p className="pq-p">Didaktische Einschätzung. Sie ersetzt keine Zulassung: Datenschutz und Prüfungsorganisation entscheidet die Schule, eine Hamburger KI-Regelung liegt im Quellenbestand nicht vor.</p>
+      <p className="pq-p">Didaktische Einschätzung. Sie ersetzt keine Zulassung: Zulassung, Datenschutz und Prüfungsorganisation entscheidet die Schule. Die Hamburger KI-Leitlinien (Stand April 2024) sind eine Handreichung mit Empfehlungen und keine Vorschrift.</p>
       <div className="pq-ctx">{AI_CONTEXTS.map((id) => { const k = ki.contexts[id]; return (
         <div className="pq-row" key={id}>
           <div className="pq-row-h"><strong>{CTX[id]}</strong>{k.applicable === false ? <span className="pq-na">nicht vorgesehen</span> : <AmpelBadge ampel={k.light} />}</div>
