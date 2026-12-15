@@ -593,3 +593,100 @@ dialog .dlg-foot { display: flex; gap: 8px; justify-content: flex-end; padding: 
 .legal ul { padding-left: 1.3em; display: flex; flex-direction: column; gap: var(--s-2); }
 .legal-stand { color: var(--mute); font-size: var(--fs-0); }
 .legal mark { background: #ffe9b3; padding: 0 4px; border-radius: 4px; }
+
+/* ---- Prüfungsaufbau: Querbalken (links/rechts getrennt), Abstände nach --bk-* ---- */
+.xb-list { display: flex; flex-direction: column; gap: var(--bk-gap, 12px); }
+.xb { border: 1px solid var(--line); border-left: 5px solid var(--ka); border-radius: var(--r-1); background: #fff; padding: var(--bk-card-pad, 12px 16px); display: flex; flex-direction: column; gap: var(--bk-gap, 12px); font-size: var(--fs-1); min-width: 0; }
+.xb-ka-hybrid { border-left-color: var(--ka-2); }
+.xb-kel-hybrid { border-left-color: var(--kel); background: var(--kel-l); }
+.xb-prep { border-left-color: var(--vorb, #2e7d4f); }
+.xb.target { outline: 3px solid var(--ka-accent); }
+.xb-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-3); }
+.xb-head h5, .xb-prep-head h5 { margin: 0; font-size: var(--fs-2, 17px); }
+.xb-tag { background: var(--ka); color: #fff; font-size: 12px; font-weight: 800; padding: 1px 10px; border-radius: 6px; }
+.xb-kel-hybrid .xb-tag { background: var(--kel); }
+.xb-sub { color: var(--mute); font-size: var(--fs-0); }
+.xb-after { margin-left: auto; }
+.xb-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--bk-gap, 12px) var(--s-5); align-items: start; }
+.xb-split > div { display: flex; flex-direction: column; gap: var(--s-2); min-width: 0; }
+.xb-split > div + div { border-left: 1px solid var(--line); padding-left: var(--s-5); }
+.xb h6 { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; color: var(--mute); font-weight: 800; }
+.xb p, .xb ul, .xb dl { margin: 0; }
+.xb ul { padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--s-1); }
+.xb-dl { display: flex; flex-direction: column; gap: var(--s-2); }
+.xb-dl > div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: var(--s-3); }
+.xb-dl dt { font-size: 12px; text-transform: uppercase; font-weight: 800; color: var(--mute); padding-top: 3px; }
+.xb-dl dd { margin: 0; }
+.xb-kel { border-top: 1px dashed var(--kel); padding-top: var(--bk-gap, 12px); display: flex; flex-direction: column; gap: var(--s-2); }
+.xb-kel-head { font-weight: 800; color: var(--kel); }
+.xb-pd { margin-top: var(--s-2) !important; }
+.xb-help { border-top: 1px dashed var(--line); padding-top: var(--s-2); }
+.xb-help > summary { cursor: pointer; font-weight: 700; color: var(--ka); display: flex; gap: var(--s-2); align-items: center; }
+.xb-help[open] > summary { margin-bottom: var(--s-3); }
+.xb-help > * + * { margin-top: var(--s-3); }
+.xb-draft { background: var(--ka-l); color: var(--ka); font-size: 11px; font-weight: 800; padding: 1px 8px; border-radius: 999px; text-transform: uppercase; }
+.xb-lead { font-weight: 600; }
+.xb-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--bk-gap, 12px) var(--s-4); }
+.xb-steps > div { background: var(--ka-bg); border-radius: var(--r-1); padding: var(--bk-card-pad, 12px 16px); display: flex; flex-direction: column; gap: var(--s-2); }
+.xb-steps h6 { display: flex; gap: var(--s-2); align-items: center; color: var(--ka); }
+.xb-steps .num, .xb-prep-head .num { background: var(--ka); color: #fff; width: 22px; height: 22px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 12px; font-weight: 800; flex: none; }
+.xb-note { font-size: var(--fs-0); color: var(--mute); }
+.xb-prep-head { display: flex; gap: var(--s-3); align-items: flex-start; }
+.xb-prep-head > div { display: flex; flex-direction: column; gap: var(--s-1); }
+.xb-phase { font-size: var(--fs-0); font-weight: 700; color: var(--ka); }
+.xb-choice { border: 1px solid var(--ka-accent); background: var(--ka-bg); border-radius: var(--r-1); padding: var(--bk-card-pad, 12px 16px); display: flex; flex-direction: column; gap: var(--s-1); }
+.xb-choice p { margin: 0; }
+.xb-choice-h { font-size: 12px; text-transform: uppercase; font-weight: 800; color: var(--ka); }
+.xb-info { border: 1px solid var(--line); border-radius: var(--r-1); padding: var(--bk-card-pad, 12px 16px); background: #fff; font-size: var(--fs-1); }
+@media (max-width: 900px) { .xb-steps { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .xb-split { grid-template-columns: 1fr; }
+  .xb-split > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: var(--s-3); }
+  .xb-dl > div { grid-template-columns: 1fr; gap: 2px; }
+}
+.xb-sec { margin: 0; font-size: var(--fs-1); color: var(--ka); } .xb-sec small { color: var(--mute); font-weight: 400; }
+/* Feinschliff Prüfungsaufbau */
+.xb-dl > div { grid-template-columns: minmax(96px, 34%) minmax(0, 1fr); }
+.xb-dl dt { overflow-wrap: anywhere; hyphens: auto; }
+.xb-steps { grid-template-columns: 1fr; }
+.xb-steps > div { display: grid; grid-template-columns: minmax(110px, 22%) minmax(0, 1fr); align-items: start; gap: var(--s-3); }
+.xb-steps > div > h6 { align-items: flex-start; }
+.xb-steps ul { min-width: 0; }
+@media (max-width: 760px) { .xb-steps > div { grid-template-columns: 1fr; } }
+@media (max-width: 1400px) { .bk-bar .seg-wrap { max-width: 100%; } .bk-bar .seg { flex-wrap: wrap; border-radius: var(--r-2); max-width: 100%; } }
+
+/* ---- Typo-Skala Prüfungsbausteine (ein Stil je Rolle, überall gleich) ----
+   Label: 12px/1.3 · 800 · Versalien · --mute  |  Text und Liste: --fs-1/1.5 · --ink  |  Titel: --fs-3/1.3 · 700 · --ka, keine Versalien
+   Abstände: Label zu Text 4px, Absatz zu Liste 8px, Block zu Block --bk-gap, neues Label in Block 12px. */
+.xb, .xb-info { font-size: var(--fs-1); line-height: 1.5; color: var(--ink); }
+.xb-label, .xb .xb-label, .xb-info .xb-label, .bk-sec .xb-label {
+  margin: 0; font-size: 12px; line-height: 1.3; letter-spacing: .5px; text-transform: uppercase; font-weight: 800; color: var(--mute);
+}
+.bk-sec h5.xb-sec { color: var(--ka); font-size: 13px; letter-spacing: .5px; }
+.xb .xb-title, .bk-sec .xb .xb-title { margin: 0; font-size: var(--fs-3); line-height: 1.3; font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--ka); }
+.xb-info p, .xb-info ul, .xb-info dl, .xb p, .xb ul { margin: 0; font-size: var(--fs-1); line-height: 1.5; }
+.xb-info ul { padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--s-1); }
+.xb-split > div, .xb-info.xb-split > div { display: block; }
+.xb-split > div > .xb-label + * { margin-top: 4px; }
+.xb-split > div > * + .xb-label { margin-top: var(--s-3); }
+.xb-split > div > p + ul, .xb-split > div > ul + p { margin-top: var(--s-2); }
+.xb-dl dt { font-size: 12px; line-height: 1.3; letter-spacing: .5px; padding-top: 4px; }
+.xb-dl dd { font-size: var(--fs-1); line-height: 1.5; }
+.xb-steps h6.xb-label { color: var(--ka); }
+.xb-phase { font-size: var(--fs-0); line-height: 1.3; }
+.xb-sub { font-size: var(--fs-0); line-height: 1.3; }
+.bk-sec.lenda .afb-table td { font-size: var(--fs-1); line-height: 1.5; }
+.bk-sec.lenda .afb-table .lbl { margin-bottom: 4px; line-height: 1.3; letter-spacing: .5px; }
+.xb-prep-head { align-items: flex-start; }
+.xb-prep-head > div { gap: 4px; }
+@media print { .xb { break-inside: avoid; } .xb-help > summary { color: #000; } }
+
+/* ---- Hierarchie Gesamtansicht: Bereich (1,375rem) > Unterkompetenz (1,25rem) > Abschnitt (Label) ----
+   Die Kopfzeile der Unterkompetenz ist der Trenner beim Scrollen: fast so groß wie der Bereichstitel, 800, Nummern-Badge skaliert. */
+.bk-area { font-size: 1.375rem; font-weight: 800; line-height: 1.25; }
+.bk-comp > .bk-head { padding: var(--s-4) var(--bk-pad-x); gap: var(--s-3) var(--s-4); align-items: center; border-top: 4px solid var(--ohne-b2); border-bottom-width: 3px; }
+.bk-head h2, .bk-head h3 { font-size: 1.25rem; font-weight: 800; line-height: 1.3; }
+.bk-head .no { font-size: 1.25rem; line-height: 1.3; padding: 2px 12px; border-width: 2px; border-radius: 8px; flex: none; }
+.bk-comp { margin-top: var(--s-6); }
+.bk-area + .bk-areainfo + .bk-comp, .bk-area + .bk-comp { margin-top: 0; }
+@media (max-width: 760px) { .bk-head h2, .bk-head h3 { font-size: 1.125rem; } .bk-head .no { font-size: 1.125rem; padding: 1px 10px; } .bk-area { font-size: 1.25rem; } }
