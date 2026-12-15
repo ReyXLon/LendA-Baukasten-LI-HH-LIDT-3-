@@ -11,3 +11,13 @@
 ## Startseite und Anleitungsbilder
 
 `#/` zeigt die Startseite (`src/components/landing/Landing.tsx`): Auswahl zwischen dem großen Button „LendA-Baukasten“ (Gesamtansicht, `#/baukasten`) und den sechs Kompetenzbereichen, danach Einführung (AIDA), Vorgehen in fünf Schritten, Feedback und Filtererklärung. Die Screenshots in `public/guide/` werden aus der laufenden App erzeugt: `npm run dev`, dann `node scripts/screenshots/guide.mjs` (schreibt auch `src/components/landing/guideImages.ts` mit den Bildmaßen). Nach Änderungen an Leiste, Filterpanel oder Sprungliste neu erzeugen.
+
+## Erklärvideo der Startseite
+
+Das Video (`public/video/erklaervideo.webm`, ca. 80 s, 1280×720, ohne Ton) mit Poster und WebVTT-Untertiteln wird aus der laufenden App erzeugt, deterministisch und ohne externe Dienste:
+
+1. `npm run dev` starten (Port 5173).
+2. `node scripts/video/explainer.mjs [URL]` ausführen. Playwright fährt die App skriptgesteuert durch (Szenen im Skript), blendet Beschriftungen und eine Mauszeiger-Hervorhebung als HTML-Overlay ein, nimmt auf und kodiert mit dem von Playwright mitgelieferten ffmpeg zu VP9 (ca. 2,5 MB). Ohne ffmpeg bleibt die Rohaufnahme (größer).
+3. Ergebnis: `public/video/erklaervideo.webm`, `erklaervideo-poster.png`, `erklaervideo.vtt`. Die Untertitel stammen aus den Szenentexten im Skript.
+
+Nach UI-Änderungen (Beschriftungen von Schaltern, Layout) das Skript neu ausführen. Eingebettet ist es als natives `<video controls>` ohne Autoplay in `Landing.tsx`. Es werden nur Demodaten der App gezeigt.
