@@ -5097,6 +5097,334 @@
     }
    ]
   },
+  "4.1.1": {
+   "alignment": {
+    "assessable": "Ob Lernende Warnsignale in einer fiktiven Nachricht markieren, das Risiko erklären und den nächsten Schritt begründen.",
+    "notAssessable": "Das tatsächliche Verhalten bei echten Angriffen.",
+    "risks": [
+     "Echte Schadsoftware oder Phishing darf nicht eingesetzt werden, nur fiktive Nachrichten.",
+     "Eine KI-geglättete Nachricht kann Warnsignale verdecken, das Urteil darf nicht am Stil hängen."
+    ],
+    "afb": {
+     "I": "Absender, Linkziel und Anhang als auffällig oder unauffällig einordnen.",
+     "II": "Eine fiktive Nachricht prüfen, Warnsignale markieren und das Risiko erklären.",
+     "III": "Eine neue Nachricht prüfen, über das Öffnen entscheiden und begründen."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Risiken und Gefahren erkennen",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Ohne Gerät bleibt nur das Erkennen auf Ausdruck prüfbar.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Prüfen am Gerät, ohne Klick, bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Eine fiktive Nachricht am Übungsgerät macht Prüfschritte beobachtbar.",
+      "digitalShare": "Übungsgerät, fiktive Nachricht",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Nur fiktives Material und gesicherte Übungsumgebung."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Das Merkblatt mit drei Fällen und Kurzgespräch zeigt die Entscheidung als Prozess.",
+      "digitalShare": "Merkblatt, Fälle, Entscheidung digital",
+      "conditions": [
+       "Fiktives Material in gesicherter Übungsumgebung",
+       "Nutzungsnachweis",
+       "Kurzgespräch als Eigenleistungsnachweis"
+      ],
+      "limits": "Fiktive Fälle müssen neu gestaltet werden."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Begründen, warum sprachliche Qualität keine Echtheit belegt.",
+      "notAllowed": "Eine geglättete Nachricht wegen ihres guten Stils für echt halten.",
+      "reason": "Prüfschritte gelten unabhängig vom Stil."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Prüfschritte auf eine KI-geglättete fiktive Nachricht anwenden.",
+      "notAllowed": "Echte verdächtige Nachrichten in KI-Systeme eingeben.",
+      "reason": "Üben am fiktiven Material."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Risiken und Gefahren erkennen.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Eine fiktive KI-geglättete Nachricht mit den Prüfschritten untersuchen.",
+      "notAllowed": "Echte Nachrichten oder Anhänge in KI-Systeme eingeben.",
+      "reason": "Die KI kann das Urteil nicht tragen, die Prüfschritte bleiben menschlich.",
+      "documentation": "Fiktive Nachricht, Prüfschritte, Entscheidung",
+      "ownWork": "Kurzgespräch: eine neue Nachricht prüfen und die Entscheidung mündlich begründen",
+      "comparability": "Nur mit fiktivem Material.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Eine vorgelegte KI-geglättete fiktive Nachricht auf Warnsignale prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: eine neue fiktive Nachricht prüfen und die Entscheidung mündlich begründen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende lassen die KI die Nachricht auf Echtheit prüfen und übernehmen das Urteil.",
+     "why": "Die Prüfhandlung und die Begründung entfallen."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Begründete Entscheidung auf Grundlage von Warnsignalen",
+     "levels": [
+      "Es gibt keine begründete Entscheidung.",
+      "Die Entscheidung wird genannt, Warnsignale fehlen.",
+      "Warnsignale sind markiert, das Linkziel geprüft und das Risiko erklärt.",
+      "Die Entscheidung folgt aus benannten Signalen und nennt den nächsten Schritt."
+     ],
+     "evidence": [
+      "4.1.1-lenda-afb2",
+      "4.1.1-lenda-afb3"
+     ],
+     "notRated": "Anzahl der gefundenen Signale, Schnelligkeit"
+    }
+   ]
+  },
+  "4.1.2": {
+   "alignment": {
+    "assessable": "Ob Lernende einen Schutzplan entwickeln, Maßnahmen einrichten und für eine automatische Entscheidung Kontrolle und Widerspruchsweg festlegen.",
+    "notAssessable": "Die Wirksamkeit gegen reale Angriffe.",
+    "risks": [
+     "Einrichtung am echten Konto berührt Sicherheit und Datenschutz.",
+     "Mit Live-KI kann der Plan maschinell erzeugt werden."
+    ],
+    "afb": {
+     "I": "Schutzmaßnahmen Risiken zuordnen.",
+     "II": "Einen Schutzplan entwickeln und zwei Maßnahmen am Übungskonto einrichten.",
+     "III": "Beurteilen, wo eine automatische Entscheidung menschliche Kontrolle braucht."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Schutzstrategien entwickeln und anwenden",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Papier prüft Zuordnungen, nicht die Einrichtung.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Einrichten am Übungskonto bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Übungskonto und Protokoll machen Maßnahmen beobachtbar.",
+      "digitalShare": "Übungskonto, Schutzplan, Einrichtungsprotokoll",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Übungskonten ohne reale Daten."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Mappe mit Schutzplan, Erprobung und Kontrollschritt zeigt Strategie als Prozess.",
+      "digitalShare": "Plan, Protokoll, Kontrollschritt digital",
+      "conditions": [
+       "Übungskonten ohne reale Daten",
+       "Nutzungsnachweis",
+       "Kurzgespräch als Eigenleistungsnachweis"
+      ],
+      "limits": "Übungskonten und Betreuung."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Benennen, welche Angaben keinem KI-Dienst anvertraut werden.",
+      "notAllowed": "Echte Zugangsdaten in KI-Dienste eingeben.",
+      "reason": "Das Benennen ist die Denkhandlung."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Für eine KI-Entscheidung Prüfung durch Menschen und Widerspruchsweg planen.",
+      "notAllowed": "Entscheidungen der KI ohne Kontrolle hinnehmen.",
+      "reason": "Planen übt Kontrollschritte."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Schutzstrategien entwickeln und anwenden.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Eine KI-Entscheidung an einem fiktiven Fall beurteilen und Kontrollschritt und Widerspruchsweg planen.",
+      "notAllowed": "Echte Daten oder Zugänge in KI-Systeme eingeben.",
+      "reason": "Der Plan darf nicht von der KI stammen.",
+      "documentation": "Fiktiver Fall, Kontrollschritt, Widerspruchsweg",
+      "ownWork": "Kurzgespräch: für einen neuen Fall einen Schutzplan entwickeln und einen Schritt erläutern",
+      "comparability": "Nur mit fiktivem Fall.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Eine vorgelegte KI-Entscheidung an einem Fall auf Kontrollbedarf prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: für einen neuen Fall einen Schutzplan entwickeln und eine Maßnahme erläutern.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende lassen die KI den Schutzplan erstellen und reichen ihn ein.",
+     "why": "Das Entwickeln der Strategie entfällt."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Passung und Begründung des Schutzplans",
+     "levels": [
+      "Es gibt keinen Schutzplan.",
+      "Maßnahmen sind gelistet, sie passen nicht zu den Risiken.",
+      "Vier Maßnahmen passen zum Risiko, Zuständigkeit und Rhythmus sind festgelegt.",
+      "Kontrollschritt und Widerspruchsweg sind begründet, Grenzen des Plans benannt."
+     ],
+     "evidence": [
+      "4.1.2-lenda-afb2",
+      "4.1.2-lenda-afb3"
+     ],
+     "notRated": "Zahl der Maßnahmen über das Verlangte hinaus"
+    }
+   ]
+  },
   "4.2.1": {
    "alignment": {
     "assessable": "Ob Lernende Datensicherung und bewusste Dateneingabe an einem fiktiven Fall planen, durchführen und begründen.",
@@ -5251,6 +5579,1313 @@
       "4.2.1-lenda-afb3"
      ],
      "notRated": "Technische Bedienung über das Kompetenzziel hinaus"
+    }
+   ]
+  },
+  "4.2.2": {
+   "alignment": {
+    "assessable": "Ob Lernende Berechtigungen begründet begrenzen und beurteilen, welche Daten ein Dienst für seinen Zweck braucht.",
+    "notAssessable": "Die rechtliche Prüfung von Datenschutzerklärungen im Detail.",
+    "risks": [
+     "Echte Apps und Profile dürfen nicht genutzt werden.",
+     "Mit Live-KI können echte Berechtigungen in Dienste gelangen."
+    ],
+    "afb": {
+     "I": "Berechtigungen einer fiktiven Anwendung benennen.",
+     "II": "Berechtigungen begrenzen und Sichtbarkeit eines Profils einstellen.",
+     "III": "Beurteilen, welche Daten für den Zweck nötig sind, und die Einstellung begründen."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Privatsphäre schützen, Daten sparen",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Papier prüft nur das Benennen von Berechtigungen.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Einstellen in der Anwendung bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Eine Übungsanwendung macht Einstellungen prüfbar.",
+      "digitalShare": "Übungsanwendung, Einstelliste vorher und nachher",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Übungsanwendung ohne reale Daten."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Auditbericht und Demonstration zeigen Datensparsamkeit als Prozess.",
+      "digitalShare": "Auditbericht, Einstellungen digital",
+      "conditions": [
+       "Schulisch bereitgestelltes System mit geklärtem Datenschutz",
+       "Nutzungsnachweis",
+       "Kurzgespräch oder Demonstration als Eigenleistungsnachweis"
+      ],
+      "limits": "Übungsgeräte nötig."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Nötige von unnötigen Berechtigungen einer KI-Anwendung unterscheiden.",
+      "notAllowed": "KI-Anwendungen mit allen Berechtigungen ausstatten.",
+      "reason": "Die Unterscheidung ist die Denkhandlung."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "In den Datenschutzhinweisen finden, ob Eingaben weiterverwendet werden.",
+      "notAllowed": "Datenschutzhinweise ungelesen akzeptieren.",
+      "reason": "Lesen übt Datensparsamkeit."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Privatsphäre schützen, Daten sparen.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Berechtigungen einer fiktiven KI-Anwendung prüfen und begrenzen.",
+      "notAllowed": "Echte Daten in KI-Anwendungen eingeben.",
+      "reason": "Datenschutz des Prüfungssystems vorab klären.",
+      "documentation": "Berechtigungen vorher und nachher mit Begründung",
+      "ownWork": "Demonstration: eine Berechtigung am Übungsgerät begrenzen und begründen",
+      "comparability": "Nur mit Übungsanwendung.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Die vorgelegten Datenschutzhinweise einer fiktiven KI-Anwendung auf Weiterverwendung prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Demonstration: eine Berechtigung am Übungsgerät begrenzen und die Entscheidung begründen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende lassen die KI entscheiden, welche Berechtigungen nötig sind, und übernehmen deren Antwort.",
+     "why": "Die Abwägung als Prüfhandlung entfällt."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Begründung der Berechtigungen",
+     "levels": [
+      "Es gibt keine begründete Auswahl.",
+      "Berechtigungen werden begrenzt, ohne Begründung.",
+      "Jeder Zugriff ist dem Zweck zugeordnet und begründet.",
+      "Pflicht- und Zusatzdaten sind getrennt, das Urteil nennt Grenzen."
+     ],
+     "evidence": [
+      "4.2.2-lenda-afb2",
+      "4.2.2-lenda-afb3"
+     ],
+     "notRated": "Zahl der Einstellungen"
+    }
+   ]
+  },
+  "4.2.3": {
+   "alignment": {
+    "assessable": "Ob Lernende Updates prüfen, Freigaben widerrufen, protokollieren und einen Prüfrhythmus begründen.",
+    "notAssessable": "Die Wirksamkeit gegen konkrete Schwachstellen.",
+    "risks": [
+     "Menüwege unterscheiden sich je Gerät und Version.",
+     "Echte Geräte der Schule dürfen nicht verändert werden."
+    ],
+    "afb": {
+     "I": "Sicherheitseinstellungen mit Zweck nennen.",
+     "II": "Update-Stand prüfen, aktualisieren und eine Freigabe widerrufen.",
+     "III": "Einen Prüfrhythmus begründen und beurteilen, wann eine Einstellung veraltet ist."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Sicherheitseinstellungen aktuell halten",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Ohne Gerät bleibt nur Wissen.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Aktualisieren bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Übungsgerät und Protokoll machen die Handlung prüfbar.",
+      "digitalShare": "Übungsgerät, Protokoll",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Übungsgerät mit festem Stand."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Mappe mit datierten Protokollen zeigt Pflege über Zeit.",
+      "digitalShare": "Prüfplan, Protokolle, Bericht digital",
+      "conditions": [
+       "Übungsgerät ohne reale Daten",
+       "Nutzungsnachweis",
+       "Demonstration als Eigenleistungsnachweis"
+      ],
+      "limits": "Zeitliche Betreuung und Übungsgeräte."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "KI-Hinweise zu Menüwegen am Einstellungsmenü des Übungsgeräts prüfen.",
+      "notAllowed": "Menüwege der KI ungeprüft befolgen.",
+      "reason": "Das Prüfen am Gerät ist die Denkhandlung."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Im Protokoll kennzeichnen, welche Schritte aus KI-Hinweisen stammen.",
+      "notAllowed": "KI-Anleitungen ohne Kennzeichnung nutzen.",
+      "reason": "Kennzeichnung übt Transparenz."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Sicherheitseinstellungen aktuell halten.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "KI-Hinweise zu Menüwegen am Übungsgerät prüfen und kennzeichnen.",
+      "notAllowed": "Die KI die Einstellungen vornehmen lassen.",
+      "reason": "Menüwege schwanken, Vergleichbarkeit nur am gleichen Gerät.",
+      "documentation": "Protokoll mit gekennzeichneten KI-Schritten",
+      "ownWork": "Demonstration: eine Einstellung am Übungsgerät aktualisieren und erläutern",
+      "comparability": "Nur mit gleichem Gerätestand.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Einen vorgelegten KI-Hinweis zu einem Menüweg am Gerät prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Demonstration: eine Einstellung am Übungsgerät prüfen, aktualisieren und erläutern.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende folgen KI-Anweisungen zu Sicherheitseinstellungen ohne Prüfung am Gerät.",
+     "why": "Falsche Menüwege bleiben unentdeckt."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Nachvollziehbarkeit des Protokolls",
+     "levels": [
+      "Es gibt kein Protokoll.",
+      "Das Protokoll nennt Änderungen ohne Datum oder Grund.",
+      "Datum, Änderung, Grund und Ergebnis sind erfasst.",
+      "Der Prüfrhythmus wird begründet, veraltete Einstellungen werden nach Kriterium erkannt."
+     ],
+     "evidence": [
+      "4.2.3-lenda-afb2",
+      "4.2.3-lenda-afb3"
+     ],
+     "notRated": "Zahl der Geräte"
+    }
+   ]
+  },
+  "4.2.4": {
+   "alignment": {
+    "assessable": "Ob Lernende Altersfreigabe, Schutzoptionen und Kosten eines fiktiven Dienstes prüfen und die Nutzung begründet entscheiden.",
+    "notAssessable": "Rechtskenntnis im Verbraucherrecht.",
+    "risks": [
+     "Fiktive Dienste müssen vollständige Angaben enthalten.",
+     "Mit Live-KI kann die Kostenberechnung maschinell erfolgen."
+    ],
+    "afb": {
+     "I": "Altersfreigabe und Preis einem Dienst entnehmen.",
+     "II": "Schutzoptionen und Kündigungsfrist finden, Kostenfallen benennen und Kosten berechnen.",
+     "III": "Die Nutzung begründet beurteilen."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Jugend- und Verbraucherschutz berücksichtigen",
+    "variants": {
+     "ka-papier": {
+      "level": "B",
+      "reason": "Auch auf Papier ist ein Dienstprofil auswertbar, der digitale Anteil liegt in der digitalen Vorlage.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Finden in echten Diensten bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Die digitale Dienstbeschreibung wird ausgewertet.",
+      "digitalShare": "Digitale Dienstbeschreibung, Rechnung",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Fiktive Dienstbeschreibung mit allen Angaben."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Der Prüfbericht mit Kurzgespräch zeigt Beurteilung als Prozess.",
+      "digitalShare": "Bericht, Rechnung, Empfehlung digital",
+      "conditions": [
+       "Schulisch bereitgestelltes System mit geklärtem Datenschutz",
+       "Nutzungsnachweis",
+       "Kurzgespräch oder Demonstration als Eigenleistungsnachweis"
+      ],
+      "limits": "Fiktive Dienste für alle gleich."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Altersgrenze und Kostenmodell eines KI-Dienstes in den Nutzungsbedingungen prüfen.",
+      "notAllowed": "Kostenangaben der KI ungeprüft übernehmen.",
+      "reason": "Das Prüfen am Original ist die Denkhandlung."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Begründen, warum KI-Auskünfte zu Verbraucherfragen am Original geprüft werden.",
+      "notAllowed": "KI-Auskünfte als Beleg verwenden.",
+      "reason": "Begründung übt Quellenprüfung."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Jugend- und Verbraucherschutz berücksichtigen.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Eine KI-Auskunft zu einem fiktiven Dienst am Original prüfen.",
+      "notAllowed": "Die Kostenrechnung von der KI durchführen lassen.",
+      "reason": "KI-Auskünfte sind nicht reproduzierbar.",
+      "documentation": "KI-Auskunft, Originalprüfung, Rechnung",
+      "ownWork": "Kurzgespräch: einen neuen Dienst prüfen und die Entscheidung begründen",
+      "comparability": "Nur mit fiktivem Dienst.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Eine vorgelegte KI-Auskunft zu Kosten eines fiktiven Dienstes am Original prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: einen neuen Dienst prüfen und die Entscheidung begründen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende lassen die KI den Dienst bewerten und die Kosten berechnen.",
+     "why": "Prüfung und Rechnung als Denkhandlungen entfallen."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Begründete Nutzungsentscheidung",
+     "levels": [
+      "Es gibt keine begründete Entscheidung.",
+      "Die Entscheidung ist genannt, Alter, Kosten oder Schutz fehlen.",
+      "Alter, Kosten und Schutzoptionen sind belegt, die Rechnung stimmt.",
+      "Die Entscheidung stützt sich auf drei Kriterien, Kostenfallen sind benannt."
+     ],
+     "evidence": [
+      "4.2.4-lenda-afb2",
+      "4.2.4-lenda-afb3"
+     ],
+     "notRated": "Rechenweg über das Verlangte hinaus"
+    }
+   ]
+  },
+  "4.3.1": {
+   "alignment": {
+    "assessable": "Ob Lernende an einem fiktiven Fall belastende Muster erkennen, ihre Folgen erklären und einen Handlungsplan mit Zeitpunkten entwickeln.",
+    "notAssessable": "Das eigene Nutzungsverhalten der Lernenden. Persönliche Daten sind dafür nicht zu erheben.",
+    "risks": [
+     "Eigene Nutzungsdaten oder persönliche Belastungen dürfen nicht abgefragt werden.",
+     "Fälle müssen fiktiv und nicht stigmatisierend sein."
+    ],
+    "afb": {
+     "I": "Anzeichen eines belastenden Musters nennen.",
+     "II": "Den Fall mit Merkmalen abgleichen und zwei Folgen erklären.",
+     "III": "Für einen neuen Fall einen Plan mit drei Schritten und Zeitpunkten entwickeln."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Problematische Nutzungsmuster vermeiden",
+    "variants": {
+     "ka-papier": {
+      "level": "B",
+      "reason": "Ein fiktiver Fall lässt sich auch auf Papier bearbeiten, der digitale Anteil liegt im digitalen Material.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Eigene Mediennutzung bleibt ungeprüft, das ist so gewollt."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Fall und Plan liegen digital vor.",
+      "digitalShare": "Digitaler Fall, Plan",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Nur fiktive Fälle."
+     },
+     "kel-hybrid": {
+      "level": "C",
+      "reason": "Mappe und Kurzgespräch kommen dem Bereich persönlicher Belastungen nahe. Das Format ist ergänzend und nur mit fiktiven Fällen tragfähig.",
+      "digitalShare": "Fallanalyse, Plan, Merkblatt digital",
+      "conditions": [
+       "Ausschließlich fiktive Fälle",
+       "Keine Abfrage eigener Nutzungsdaten",
+       "Kurzgespräch ohne persönliche Preisgabe"
+      ],
+      "limits": "Nähe zu persönlichen Themen, Aufmerksamkeit der Lehrkraft nötig."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Erklären, wie Empfehlungen die Nutzungsdauer erhöhen können.",
+      "notAllowed": "Eigene Nutzungsdaten oder persönliche Belastungen in KI-Systeme eingeben.",
+      "reason": "KI ist Gegenstand der Analyse, persönliche Daten bleiben außen vor."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Den Plan um eine Maßnahme gegen automatisch verlängerte Nutzung ergänzen.",
+      "notAllowed": "KI-Systeme für persönliche Probleme als Beratung nutzen.",
+      "reason": "Planen am fiktiven Fall."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Problematische Nutzungsmuster vermeiden.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "ROT",
+      "roles": [
+       "analysegegenstand"
+      ],
+      "allowed": "Keine Live-KI in der Prüfung. Der Fall wird ohne KI-System bearbeitet.",
+      "notAllowed": "KI-Systeme für Fallbewertung oder persönliche Beratung einsetzen.",
+      "reason": "Die Prüfung berührt persönliche Themen, die Leistung muss ohne KI und ohne Personenbezug erbracht werden.",
+      "documentation": "Entfällt",
+      "ownWork": "Kurzgespräch: Plan erläutern und einen Schritt für einen neuen Fall entwickeln",
+      "comparability": "Nicht anwendbar.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Eine vorgelegte KI-Empfehlungslogik an einem fiktiven Fall analysieren.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: den Plan erläutern und einen Schritt für einen neuen fiktiven Fall entwickeln.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende beschreiben ihr eigenes Nutzungsverhalten einer KI und lassen sich einen Plan erstellen.",
+     "why": "Persönliche Daten gehen in ein System, Beratung wird nicht von der Schule verantwortet."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Qualität des Handlungsplans",
+     "levels": [
+      "Es gibt keinen Plan.",
+      "Schritte sind genannt, Zeitpunkte oder Begründung fehlen.",
+      "Drei Schritte mit Zeitpunkt, an den Anzeichen des Falls ausgerichtet.",
+      "Der Plan wird begründet und auf einen neuen Fall übertragen."
+     ],
+     "evidence": [
+      "4.3.1-lenda-afb3"
+     ],
+     "notRated": "Persönliche Mediennutzung der Prüflinge"
+    }
+   ]
+  },
+  "4.3.2": {
+   "alignment": {
+    "assessable": "Ob Lernende einen Arbeitsplatz begründet einrichten, Pausen planen und Ruhezeiten für Meldungen festlegen.",
+    "notAssessable": "Das tatsächliche Gesundheitsverhalten der Lernenden. Gesundheitsdaten werden nicht erhoben.",
+    "risks": [
+     "Eigene Gesundheitsdaten dürfen nicht abgefragt werden.",
+     "Mit Live-KI dürfen nur erfundene Profile eingegeben werden."
+    ],
+    "afb": {
+     "I": "Merkmale eines ergonomischen Arbeitsplatzes nennen.",
+     "II": "Einen Übungsarbeitsplatz einstellen und eine Ruhezeit festlegen.",
+     "III": "Einen fiktiven Arbeitsplatz mit Pausenplan beurteilen und zwei Änderungen begründen."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Digitale Technologien gesundheitsbewusst nutzen",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Eine Einstellung am Gerät lässt sich auf Papier nicht prüfen.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Einstellen am Gerät bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Übungsarbeitsplatz und Einstellprotokoll sind beobachtbar.",
+      "digitalShare": "Übungsarbeitsplatz, Einstellprotokoll",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Übungsarbeitsplatz mit Einstellmöglichkeiten."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Arbeitsplatzmappe und Kurzgespräch zeigen die Einrichtung begründet.",
+      "digitalShare": "Skizze, Pausenplan, Geräteeinstellung digital",
+      "conditions": [
+       "Schulisch bereitgestelltes System mit geklärtem Datenschutz",
+       "Nutzungsnachweis",
+       "Kurzgespräch oder Demonstration als Eigenleistungsnachweis"
+      ],
+      "limits": "Übungsarbeitsplätze nötig."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GRÜN",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Nur erfundene Profile statt eigener Gesundheitsdaten eingeben.",
+      "notAllowed": "Eigene Gesundheitsdaten in KI-Systeme eingeben.",
+      "reason": "Datensparsamkeit ist Teil der Kompetenz."
+     },
+     "uebung": {
+      "light": "GRÜN",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Begründen, welchen KI-Vorschlag sie übernehmen und welchen nicht.",
+      "notAllowed": "KI-Gesundheitsratschläge ungeprüft befolgen.",
+      "reason": "Die Begründung übt Urteil."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Digitale Technologien gesundheitsbewusst nutzen.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Mit erfundenen Profilen KI-Vorschläge zu Pausen prüfen und begründet übernehmen.",
+      "notAllowed": "Eigene Gesundheitsdaten eingeben.",
+      "reason": "Gesundheitsdaten sind besonders geschützt.",
+      "documentation": "Eingabe des erfundenen Profils, KI-Vorschläge, Entscheidung",
+      "ownWork": "Kurzgespräch: einen Punkt am Gerät live neu einstellen und begründen",
+      "comparability": "Nur mit erfundenem Profil.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Einen vorgelegten KI-Pausenplan für ein erfundenes Profil beurteilen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: einen Punkt am Gerät live neu einstellen und begründen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende geben eigene Gesundheitsdaten in ein KI-System ein und befolgen dessen Ratschläge.",
+     "why": "Sensible Daten gehen in ein System, die Beratung ist unbelegt."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Begründete Einrichtung und Pausenplanung",
+     "levels": [
+      "Es gibt keine begründete Einrichtung.",
+      "Einstellungen sind gesetzt, die Begründung fehlt.",
+      "Drei Einstellungen sind begründet, Pausen und Ruhezeit sind festgelegt.",
+      "Ein fiktiver Arbeitsplatz wird beurteilt, zwei Änderungen sind begründet."
+     ],
+     "evidence": [
+      "4.3.2-lenda-afb2",
+      "4.3.2-lenda-afb3"
+     ],
+     "notRated": "Persönliche Gewohnheiten"
+    }
+   ]
+  },
+  "4.3.3": {
+   "alignment": {
+    "assessable": "Ob Lernende Material zugänglicher gestalten, mit Hilfsfunktionen testen und begründen, wem eine Anpassung hilft.",
+    "notAssessable": "Die tatsächliche Zugänglichkeit für konkrete Personen mit Beeinträchtigung.",
+    "risks": [
+     "Zugänglichkeit lässt sich nur an Kriterien prüfen, nicht mit Betroffenen.",
+     "KI-erzeugte Bildbeschreibungen enthalten Fehler."
+    ],
+    "afb": {
+     "I": "Digitale Funktionen für Teilhabe nennen.",
+     "II": "Material mit Kontrast, Schriftgröße und Alternativtext zugänglicher gestalten und mit der Vorlesefunktion testen.",
+     "III": "Ein neues Material auf Zugänglichkeit beurteilen und begründen, wem was hilft."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Technologien für Wohlergehen und Eingliederung",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Kontrast und Alternativtext sind auf Papier nicht prüfbar.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Gestalten und Testen bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Das Material wird digital überarbeitet und getestet.",
+      "digitalShare": "Digitales Material, Testnotiz",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Vorlesefunktion muss verfügbar sein."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Überarbeitetes Material mit Prüfprotokoll zeigt Gestaltung als Prozess.",
+      "digitalShare": "Material vorher und nachher, Prüfprotokoll",
+      "conditions": [
+       "Schulisch bereitgestelltes System mit geklärtem Datenschutz",
+       "Nutzungsnachweis",
+       "Kurzgespräch oder Demonstration als Eigenleistungsnachweis"
+      ],
+      "limits": "Gerätevorbereitung."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Fehler in automatischen Untertiteln oder Bildbeschreibungen finden und korrigieren.",
+      "notAllowed": "KI-Beschreibungen ungeprüft einsetzen.",
+      "reason": "Das Korrigieren ist die Denkhandlung."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Kennzeichnen, welche Teile KI-erzeugt und welche geprüft sind.",
+      "notAllowed": "KI-Teile nicht ausweisen.",
+      "reason": "Kennzeichnung übt Transparenz."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Technologien für Wohlergehen und Eingliederung.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Eine KI-Bildbeschreibung prüfen, korrigieren und kennzeichnen.",
+      "notAllowed": "Das Material von der KI zugänglich machen lassen.",
+      "reason": "KI-Beschreibungen unterscheiden sich je Eingabe.",
+      "documentation": "KI-Beschreibung, Korrektur, Kennzeichnung",
+      "ownWork": "Kurzgespräch: live eine Stelle zugänglicher gestalten und begründen",
+      "comparability": "Nur mit gleichem Material.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Eine vorgelegte KI-Bildbeschreibung auf Fehler prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: live eine Stelle des Materials zugänglicher gestalten und begründen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende lassen die KI Alternativtexte erzeugen und übernehmen sie ungeprüft.",
+     "why": "Falsche Beschreibungen bleiben unentdeckt."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Zugänglichkeit und Begründung",
+     "levels": [
+      "Das Material ist nicht zugänglicher geworden.",
+      "Einzelne Anpassungen sind vorgenommen, ohne Test oder Begründung.",
+      "Kontrast, Schriftgröße und Alternativtext sind gesetzt und getestet.",
+      "Die Anpassungen sind begründet und den Gruppen zugeordnet, denen sie helfen."
+     ],
+     "evidence": [
+      "4.3.3-lenda-afb2",
+      "4.3.3-lenda-afb3"
+     ],
+     "notRated": "Gestalterische Ästhetik"
+    }
+   ]
+  },
+  "4.3.4": {
+   "alignment": {
+    "assessable": "Ob Lernende zwei offengelegte Beiträge nach Wirkung, Beziehung und Verantwortung vergleichen und eine Hilfsentscheidung begründen.",
+    "notAssessable": "Persönliche Sorgen der Lernenden. Der Fall bleibt fiktiv.",
+    "risks": [
+     "Fälle zu persönlichen Sorgen dürfen nicht echte Betroffenheit abfragen.",
+     "KI darf nicht als Gesprächspartner für persönliche Sorgen erprobt werden."
+    ],
+    "afb": {
+     "I": "Zu zwei Beiträgen je zwei Merkmale angeben.",
+     "II": "Zwei Beiträge nach Wirkung, Beziehung und Verantwortung vergleichen und am Wortlaut belegen.",
+     "III": "An einem neuen Fall begründen, wann Unterstützung bei Menschen geholt wird."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Mensch und Maschine unterscheiden",
+    "variants": {
+     "ka-papier": {
+      "level": "B",
+      "reason": "Der Vergleich zweier vorgelegter Beiträge ist auch auf Papier möglich, digitale Vorlage genügt für den Anteil.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Eigene Gespräche mit KI bleiben ungeprüft, so gewollt."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Zwei offengelegte Beiträge liegen digital vor.",
+      "digitalShare": "Digitale Beiträge, Vergleichstabelle",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Beiträge müssen fiktiv und offengelegt sein."
+     },
+     "kel-hybrid": {
+      "level": "C",
+      "reason": "Ein Format, das persönliche Hilfsentscheidungen berührt, ist ergänzend und nur mit fiktiven Fällen sinnvoll.",
+      "digitalShare": "Vergleichsbericht, Raster, Entscheidung",
+      "conditions": [
+       "Ausschließlich fiktive Fälle",
+       "Keine echten Sorgen abfragen",
+       "Kurzgespräch ohne persönliche Preisgabe"
+      ],
+      "limits": "Nähe zu persönlichen Themen."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "KI- und Menschenbeitrag nach Wirkung, Beziehung und Verantwortung vergleichen.",
+      "notAllowed": "Der KI Gefühle zuschreiben oder sie als Vertrauensperson nutzen.",
+      "reason": "KI ist Vergleichsgegenstand."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Begründen, wann bei persönlichen Sorgen Menschen die erste Anlaufstelle sind.",
+      "notAllowed": "Persönliche Sorgen der KI anvertrauen.",
+      "reason": "Begründung übt Hilfeverhalten."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Mensch und Maschine unterscheiden.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "ROT",
+      "roles": [],
+      "allowed": "Keine Live-KI in der Prüfung. Beide Beiträge werden vorgelegt.",
+      "notAllowed": "Persönliche Gespräche oder Sorgen mit einer KI führen.",
+      "reason": "Die Prüfung berührt persönliche Themen.",
+      "documentation": "Entfällt",
+      "ownWork": "Kurzgespräch: einen neuen Beitrag live vergleichen und die Hilfsentscheidung begründen",
+      "comparability": "Nicht anwendbar.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Zwei vorgelegte offengelegte Beiträge, einen von Menschen und einen von einer KI, vergleichen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: einen neuen Beitrag live vergleichen und die Hilfsentscheidung begründen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende führen ein persönliches Gespräch mit einer KI und reichen das Protokoll als Prüfungsleistung ein.",
+     "why": "Persönliche Daten gehen in ein System, die Schule verantwortet keine Beratung."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Vergleich und Hilfsentscheidung",
+     "levels": [
+      "Es gibt keinen Vergleich.",
+      "Unterschiede sind genannt, ohne Textbeleg.",
+      "Wirkung, Beziehung und Verantwortung sind am Wortlaut belegt, ohne der KI Gefühle zuzuschreiben.",
+      "Die Hilfsentscheidung folgt begründet aus dem Vergleich."
+     ],
+     "evidence": [
+      "4.3.4-lenda-afb2",
+      "4.3.4-lenda-afb3"
+     ],
+     "notRated": "Persönliche Überzeugungen"
+    }
+   ]
+  },
+  "4.4.1": {
+   "alignment": {
+    "assessable": "Ob Lernende Lebenszyklusstationen mit Umweltfolgen beschreiben, Reparatur und Neukauf vergleichen und eine Maßnahme begründen und umsetzen.",
+    "notAssessable": "Die tatsächliche Umweltbilanz eines Geräts im Detail.",
+    "risks": [
+     "Zahlen zur Umweltwirkung ändern sich, Angaben müssen vorgelegt werden.",
+     "Mit Live-KI können erfundene Zahlen entstehen."
+    ],
+    "afb": {
+     "I": "Drei Lebenszyklusstationen mit Umweltfolge beschreiben.",
+     "II": "Reparatur und Neukauf anhand vorgelegter Angaben vergleichen.",
+     "III": "Zwei Maßnahmen an einem neuen Fall beurteilen, eine umsetzen und begründen."
+    },
+    "openQuestions": [],
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 2 Constructive Alignment"
+     }
+    ]
+   },
+   "eignung": {
+    "digitalCompetence": "Umweltauswirkungen berücksichtigen",
+    "variants": {
+     "ka-papier": {
+      "level": "C",
+      "reason": "Die Umsetzung am Gerät fehlt auf Papier.",
+      "digitalShare": "Digitale Materialien nur als Ausdruck",
+      "conditions": [
+       "Material und Antwortbogen für alle gleich"
+      ],
+      "limits": "Das Umsetzen einer Maßnahme am Gerät bleibt ungeprüft."
+     },
+     "ka-hybrid": {
+      "level": "B",
+      "reason": "Vergleich und Umsetzung am Übungsgerät sind prüfbar.",
+      "digitalShare": "Übungsgerät, vorgelegte Angaben, Umsetzungsprotokoll",
+      "conditions": [
+       "Bereitstellung über schulische Plattform",
+       "Gleiche Geräte- und Bedienbedingungen",
+       "Zugangsbarrieren und Nachteilsausgleich geprüft"
+      ],
+      "limits": "Angaben für alle gleich."
+     },
+     "kel-hybrid": {
+      "level": "A",
+      "reason": "Projektbericht mit Empfehlung und umgesetzter Maßnahme zeigt Prozess.",
+      "digitalShare": "Bericht, Vergleich, Umsetzungsprotokoll digital",
+      "conditions": [
+       "Schulisch bereitgestelltes System mit geklärtem Datenschutz",
+       "Nutzungsnachweis",
+       "Kurzgespräch oder Demonstration als Eigenleistungsnachweis"
+      ],
+      "limits": "Quellenprüfung und Betreuung."
+     }
+    },
+    "sources": [
+     {
+      "id": "hh-teil-c",
+      "locator": "Abschnitt „Klassenarbeiten und Klausuren sowie entsprechende Leistungen mit digitalen Anteilen“, PDF-Seite 8"
+     },
+     {
+      "id": "hh-schreiben-2024",
+      "locator": "Zitat Teil C Nr. 3 a: Klassenarbeiten bzw. Klausuren oder entsprechende Leistungen mit digitalen Anteilen, mindestens vier je Jahrgangsstufe; verbindliche Umsetzung ab Schuljahr 2025/26 erwartet"
+     }
+    ]
+   },
+   "ki": {
+    "contexts": {
+     "unterricht": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "tutor"
+      ],
+      "allowed": "Begründen, warum KI-Nutzung Ressourcen braucht, auch wenn sie unsichtbar bleibt.",
+      "notAllowed": "KI-Nutzung als ressourcenfrei darstellen.",
+      "reason": "Die Begründung ist die Denkhandlung."
+     },
+     "uebung": {
+      "light": "GELB",
+      "roles": [
+       "sparring",
+       "feedback"
+      ],
+      "allowed": "Für drei Aufgaben je ein einfacheres Mittel gegenüberstellen.",
+      "notAllowed": "Aufgaben ohne Abwägung der KI übergeben.",
+      "reason": "Gegenüberstellung übt Abwägung."
+     },
+     "ohneLive": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial"
+      ],
+      "allowed": "Alle bearbeiten dieselbe Aufgabe ohne KI-Nutzung. Geprüft wird: Umweltauswirkungen berücksichtigen.",
+      "notAllowed": "KI-Nutzung während der Prüfung.",
+      "reason": "Vergleichbare Bedingungen für alle, die Leistung ist ohne KI erbracht.",
+      "comparability": "Hoch: gleiche Aufgabe und gleiche Bedingungen."
+     },
+     "mitLive": {
+      "light": "GELB",
+      "roles": [
+       "analysegegenstand",
+       "pruefungshilfsmittel"
+      ],
+      "allowed": "Für drei Aufgaben abwägen, ob KI oder ein einfacheres Mittel passt, und begründen.",
+      "notAllowed": "Zahlen zum Ressourcenverbrauch von der KI erfinden lassen.",
+      "reason": "KI-Zahlen sind nicht belastbar.",
+      "documentation": "Gegenüberstellung mit Begründung",
+      "ownWork": "Kurzgespräch: Umweltfolgen vergleichen, Empfehlung begründen, Maßnahme umsetzen",
+      "comparability": "Nur mit vorgelegten Angaben.",
+      "tech": "Schulisch bereitgestelltes System mit geklärtem Datenschutz"
+     },
+     "vorgelegt": {
+      "light": "GRÜN",
+      "roles": [
+       "vorgelegtesMaterial",
+       "analysegegenstand"
+      ],
+      "allowed": "Eine vorgelegte KI-Aussage zum Ressourcenverbrauch an der Quelle prüfen.",
+      "notAllowed": "Zusätzliche Hilfsmittel, die die Prüfung abnehmen.",
+      "reason": "Die KI-Ausgabe ist Material und kein Hilfsmittel."
+     },
+     "eigenleistung": {
+      "light": "GRÜN",
+      "roles": [],
+      "allowed": "Kurzgespräch: Umweltfolgen vergleichen, eine Empfehlung begründen und eine Maßnahme live umsetzen.",
+      "notAllowed": "KI im Gespräch.",
+      "reason": "Sichert, dass die Denkhandlung selbst erbracht wurde."
+     }
+    },
+    "redCase": {
+     "description": "Lernende lassen die KI den Vergleich mit erfundenen Zahlen erstellen.",
+     "why": "Quellenprüfung und Abwägung entfallen."
+    },
+    "sources": [
+     {
+      "id": "lenda-qk",
+      "locator": "Kriterium 3 Technische Umsetzung und Absicherung unter Berücksichtigung von KI"
+     },
+     {
+      "id": "hh-ki-leitlinien",
+      "locator": "Kapitel „Rechtliche Aspekte der KI-Anwendung“, Abschnitte „Leistungsbewertung“ (drei Fallgruppen: Umgang mit der KI, Auseinandersetzung mit dem Output, Weiterverarbeitung des Outputs) und „Datenschutz und KI“"
+     }
+    ]
+   },
+   "rubrics": [
+    {
+     "id": "k1",
+     "criterion": "Begründung der Maßnahme",
+     "levels": [
+      "Es gibt keine begründete Maßnahme.",
+      "Eine Maßnahme ist genannt, ohne Bezug zu den Angaben.",
+      "Der Vergleich stützt sich auf die Angaben, die Maßnahme ist umgesetzt.",
+      "Die Wahl wird an Alternativen begründet, Grenzen der Angaben werden benannt."
+     ],
+     "evidence": [
+      "4.4.1-lenda-afb2",
+      "4.4.1-lenda-afb3"
+     ],
+     "notRated": "Umfang des Berichts"
     }
    ]
   },
